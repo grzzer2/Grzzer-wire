@@ -3,60 +3,82 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0c0c0e" />
+  <meta name="theme-color" content="#0b0b0e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>Grzzer Wire</title>
   <style>
     :root {
-      --bg: #0c0c0e; --surface: #141418; --surface-2: #1c1c22; --border: #26262e;
-      --text: #f4f4f5; --muted: #9898a3; --aew: #f59e0b; --wwe: #ef4444;
-      --tickets: #10b981; --business: #3b82f6; --marvel: #a855f7; --rumors: #ec4899; --youtube: #f97316;
+      --bg: #0b0b0e; --surface: #141419; --surface-2: #1d1d24; --border: #272732;
+      --text: #f4f4f6; --muted: #9a9aa8;
+      --aew: #f59e0b; --wwe: #ef4444; --tickets: #10b981;
+      --business: #3b82f6; --marvel: #a855f7; --rumors: #ec4899; --youtube: #f97316;
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; }
-    header { position: sticky; top: 0; z-index: 20; background: rgba(12,12,14,.94); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); padding: 10px 14px; }
-    .header-inner { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 9px; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(11,11,14,.92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 11px 16px; }
+    .header-inner { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
     .header-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-    .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; }
-    .logo { width: 32px; height: 32px; border-radius: 6px; background: linear-gradient(135deg,#f59e0b,#ef4444); display: grid; place-items: center; font-weight: 900; font-size: 13px; color: #09090b; }
-    .brand-text h1 { margin: 0; font-size: 17px; font-weight: 800; }
-    .brand-text span { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; font-weight: 600; display: block; }
-    .actions { display: flex; gap: 6px; }
-    .btn { background: var(--surface-2); border: 1px solid var(--border); color: var(--text); border-radius: 6px; padding: 6px 9px; font-size: 11px; font-weight: 600; cursor: pointer; }
-    .btn.active { border-color: var(--tickets); color: var(--tickets); background: rgba(16,185,129,.1); }
-    .search-input { width: 100%; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; color: var(--text); font-size: 13px; outline: none; }
-    main { max-width: 820px; margin: 0 auto; padding: 12px 14px 96px; }
-    .status-bar { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
-    .ticker-bar { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--tickets); border-radius: 8px; padding: 7px 10px; margin-bottom: 12px; overflow: hidden; }
-    .ticker-label { flex: 0 0 auto; font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--tickets); }
+    .brand { display: flex; align-items: center; gap: 11px; cursor: pointer; }
+    .logo { width: 34px; height: 34px; border-radius: 8px; background: linear-gradient(135deg,#f59e0b,#ef4444); display: grid; place-items: center; font-weight: 900; font-size: 13px; color: #09090b; box-shadow: 0 2px 12px rgba(245,158,11,.25); }
+    .brand-text h1 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.3px; }
+    .brand-text span { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .7px; font-weight: 600; display: block; }
+    .actions { display: flex; gap: 7px; }
+    .btn { background: var(--surface-2); border: 1px solid var(--border); color: var(--text); border-radius: 7px; padding: 6px 10px; font-size: 11px; font-weight: 600; cursor: pointer; transition: .15s; }
+    .btn:hover { border-color: #3f3f4e; }
+    .btn.active { border-color: var(--tickets); color: var(--tickets); background: rgba(16,185,129,.12); }
+    .search-input { width: 100%; background: var(--surface-2); border: 1px solid var(--border); border-radius: 9px; padding: 9px 13px; color: var(--text); font-size: 13px; outline: none; }
+    .search-input:focus { border-color: var(--business); }
+    main { max-width: 920px; margin: 0 auto; padding: 14px 16px 96px; }
+    .status-bar { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 11px; padding-bottom: 7px; border-bottom: 1px solid var(--border); }
+    .ticker-bar { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--tickets); border-radius: 9px; padding: 8px 12px; margin-bottom: 16px; overflow: hidden; }
+    .ticker-label { flex: 0 0 auto; font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--tickets); letter-spacing: .5px; }
     .ticker-viewport { overflow: hidden; flex: 1; white-space: nowrap; }
-    .ticker-track { display: inline-flex; gap: 36px; animation: tickerScroll 160s linear infinite; }
+    .ticker-track { display: inline-flex; gap: 40px; animation: tickerScroll 180s linear infinite; }
     .ticker-item { color: var(--text); text-decoration: none; font-size: 12px; font-weight: 600; }
+    .ticker-item:hover { color: var(--tickets); }
     @keyframes tickerScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-    .chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 12px; scrollbar-width: none; }
-    .chip { flex: 0 0 auto; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-size: 12px; font-weight: 600; cursor: pointer; }
+    .chips { display: flex; gap: 7px; overflow-x: auto; padding: 2px 0 14px; scrollbar-width: none; }
+    .chip { flex: 0 0 auto; padding: 6px 13px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-size: 12px; font-weight: 600; cursor: pointer; }
     .chip.active { background: var(--text); color: #09090b; border-color: var(--text); }
+    .section-head { display: flex; justify-content: space-between; align-items: center; margin: 18px 0 10px; }
+    .section-head h2 { margin: 0; font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; color: var(--text); }
+    .section-head button { background: none; border: none; color: var(--business); font-size: 12px; font-weight: 600; cursor: pointer; }
+    .home-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; margin-bottom: 10px; }
+    .mini-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: border-color .15s, transform .15s; }
+    .mini-card:hover { border-color: #3a3a48; transform: translateY(-1px); }
+    .mini-thumb { width: 100%; aspect-ratio: 16/9; background: #1a1a22; overflow: hidden; position: relative; cursor: pointer; }
+    .mini-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .play-pill { position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,.78); color: #fff; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
+    .mini-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
     .feed-list { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
-    .card { padding: 13px 15px; border-bottom: 1px solid var(--border); }
+    .card { padding: 14px 16px; border-bottom: 1px solid var(--border); }
     .card:last-child { border-bottom: none; }
-    .card-top { display: flex; gap: 7px; font-size: 11px; color: var(--muted); margin-bottom: 5px; flex-wrap: wrap; }
-    .badge { font-weight: 700; text-transform: uppercase; font-size: 10px; letter-spacing: .4px; }
+    .card-top { display: flex; gap: 7px; font-size: 11px; color: var(--muted); margin-bottom: 6px; align-items: center; flex-wrap: wrap; }
+    .badge { font-weight: 800; text-transform: uppercase; font-size: 9.5px; letter-spacing: .5px; padding: 2px 6px; border-radius: 4px; background: rgba(255,255,255,.07); }
+    .badge-aew { color: var(--aew); background: rgba(245,158,11,.14); }
+    .badge-wwe { color: var(--wwe); background: rgba(239,68,68,.14); }
+    .badge-tickets { color: var(--tickets); background: rgba(16,185,129,.14); }
+    .badge-marvel { color: var(--marvel); background: rgba(168,85,247,.14); }
+    .badge-business { color: var(--business); background: rgba(59,130,246,.14); }
+    .badge-youtube { color: var(--youtube); background: rgba(249,115,22,.14); }
+    .badge-rumors { color: var(--rumors); background: rgba(236,72,153,.14); }
     .card-body { display: flex; justify-content: space-between; gap: 14px; }
-    .title { font-size: 15px; font-weight: 700; color: var(--text); text-decoration: none; display: block; margin-bottom: 4px; line-height: 1.3; }
-    .summary { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.4; }
-    .yt-thumb-compact { flex: 0 0 136px; width: 136px; aspect-ratio: 16/9; border-radius: 7px; overflow: hidden; cursor: pointer; border: 1px solid var(--border); }
-    .yt-thumb-compact img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .title { font-size: 15px; font-weight: 700; color: var(--text); text-decoration: none; display: block; line-height: 1.32; }
+    .title:hover { color: #fff; }
+    .summary { font-size: 13px; color: var(--muted); margin: 4px 0 0; line-height: 1.42; }
+    .thumb-compact { flex: 0 0 132px; width: 132px; aspect-ratio: 16/9; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--border); background: #1a1a22; }
+    .thumb-compact img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .yt-embed { position: relative; width: 100%; padding-bottom: 56.25%; margin-top: 10px; border-radius: 8px; overflow: hidden; background: #000; }
     .yt-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-    .card-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 9px; font-size: 11px; }
-    .save-btn, .watch-btn { background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 5px; padding: 3px 8px; font-size: 11px; font-weight: 600; cursor: pointer; margin-right: 6px; }
+    .card-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: 11px; }
+    .save-btn, .watch-btn { background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 5px; padding: 3px 9px; font-size: 11px; font-weight: 600; cursor: pointer; margin-right: 6px; }
     .watch-btn { color: var(--youtube); border-color: rgba(249,115,22,.4); }
     .read-link { color: var(--business); text-decoration: none; font-weight: 600; }
-    nav { position: fixed; bottom: 0; left: 0; right: 0; z-index: 30; background: rgba(12,12,14,.96); border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(6,1fr); padding: 10px 2px; }
-    nav button { background: none; border: none; color: var(--muted); font-size: 10px; font-weight: 600; cursor: pointer; }
+    nav { position: fixed; bottom: 0; left: 0; right: 0; z-index: 30; background: rgba(11,11,14,.96); backdrop-filter: blur(12px); border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(6,1fr); padding: 10px 4px; }
+    nav button { background: none; border: none; color: var(--muted); font-size: 11px; font-weight: 600; cursor: pointer; padding: 4px 0; }
     nav button.active { color: var(--text); }
-    .empty { text-align: center; color: var(--muted); padding: 28px 14px; border: 1px dashed var(--border); border-radius: 12px; }
+    .empty { text-align: center; color: var(--muted); padding: 32px 16px; border: 1px dashed var(--border); border-radius: 12px; }
   </style>
 </head>
 <body>
@@ -95,18 +117,28 @@
     let savedLinks = new Set(JSON.parse(localStorage.getItem("gw_saved_links") || "[]"));
 
     function esc(s) {
-      return String(s ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+      return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
     function cleanTitle(s) {
       return String(s || "").replace(/<[^>]*>/g, "").replace(/^NEW VIDEO:\s*/i, "").trim();
     }
+    function cleanSummaryText(i) {
+      const raw = String(i.summary || "").replace(/<[^>]*>/g, "").replace(/https?:\/\/\S+/g, "").trim();
+      if (!raw || raw.length < 20 || raw.startsWith("<a")) return `Coverage via ${i.source || "feed"}. Tap Full story to read more.`;
+      return raw.slice(0, 170);
+    }
+    function badgeClass(cat) {
+      const c = String(cat || "news").toLowerCase();
+      return `badge badge-${["aew","wwe","tickets","marvel","business","youtube","rumors"].includes(c) ? c : "news"}`;
+    }
     function getYouTubeId(url) {
       const m = String(url || "").match(/(?:v=|\/embed\/|youtu\.be\/|\/shorts\/)([a-zA-Z0-9_-]{11})/);
       return m ? m[1] : null;
+    }
+    function getThumb(i) {
+      if (i.image) return i.image;
+      const ytId = getYouTubeId(i.link);
+      return ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : "";
     }
     function toggleSpoilers() {
       spoilerShield = !spoilerShield;
@@ -125,9 +157,7 @@
       render();
     }
     function switchTab(tab) {
-      currentTab = tab;
-      activeFilter = "All";
-      ticketFilter = "All";
+      currentTab = tab; activeFilter = "All"; ticketFilter = "All";
       document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
       render();
     }
@@ -140,8 +170,7 @@
       try {
         const res = await fetch(`${FEED_URL}?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const text = await res.text();
-        const data = JSON.parse(text);
+        const data = await res.json();
         items = Array.isArray(data.items) ? data.items : [];
         tickerItems = Array.isArray(data.ticker) ? data.ticker : [];
         updatedEl.textContent = data.updatedAt ? `Updated ${new Date(data.updatedAt).toLocaleTimeString()}` : "Live feed ready";
@@ -158,28 +187,44 @@
       const wrap = document.getElementById("tickerWrap");
       const list = tickerItems.length
         ? tickerItems
-        : items.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || "")).slice(0, 16);
+        : items.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || "")).slice(0, 18);
       if (!list.length) { wrap.innerHTML = ""; return; }
       const links = list.map(t => `<a class="ticker-item" href="${esc(t.link || "#")}" target="_blank" rel="noopener">${esc(cleanTitle(t.title))}</a>`).join("");
       wrap.innerHTML = `<div class="ticker-bar"><span class="ticker-label">● Ticket Wire</span><div class="ticker-viewport"><div class="ticker-track">${links}${links}</div></div></div>`;
     }
 
+    function renderMiniCard(i) {
+      const rawLink = i.link || "#";
+      const thumb = getThumb(i);
+      const ytId = getYouTubeId(rawLink);
+      const encoded = encodeURIComponent(rawLink);
+      return `
+        <article class="mini-card">
+          ${thumb ? `<div class="mini-thumb" onclick="${ytId ? `toggleVideo(decodeURIComponent('${encoded}'))` : `window.open('${esc(rawLink)}','_blank')`}"><img src="${esc(thumb)}" loading="lazy" />${ytId ? `<span class="play-pill">▶ Watch</span>` : ""}</div>` : ""}
+          <div class="mini-body">
+            <div class="card-top"><span class="${badgeClass(i.category)}">${esc(i.category || "News")}</span><span>${esc(i.source || "")}</span></div>
+            <a class="title" href="${esc(rawLink)}" target="_blank" rel="noopener">${esc(cleanTitle(i.title))}</a>
+            <p class="summary">${esc(cleanSummaryText(i))}</p>
+          </div>
+        </article>`;
+    }
+
     function renderCard(i) {
       const rawLink = i.link || "#";
       const ytId = getYouTubeId(rawLink);
+      const thumb = getThumb(i);
       const isOpen = openVideos.has(rawLink);
       const isSaved = savedLinks.has(rawLink);
       const encoded = encodeURIComponent(rawLink);
-      const cleanSum = esc((i.summary || "").replace(/<[^>]*>/g, "").slice(0, 160));
       return `
         <article class="card">
-          <div class="card-top"><span class="badge">${esc(i.category || "News")}</span><span>•</span><span>${esc(i.source || "")}</span></div>
+          <div class="card-top"><span class="${badgeClass(i.category)}">${esc(i.category || "News")}</span><span>•</span><span>${esc(i.source || "")}</span></div>
           <div class="card-body">
             <div style="flex:1;min-width:0;">
               <a class="title" href="${esc(rawLink)}" target="_blank" rel="noopener">${esc(cleanTitle(i.title))}</a>
-              <p class="summary">${cleanSum}</p>
+              <p class="summary">${esc(cleanSummaryText(i))}</p>
             </div>
-            ${ytId && !isOpen ? `<div class="yt-thumb-compact" onclick="toggleVideo(decodeURIComponent('${encoded}'))"><img src="https://i.ytimg.com/vi/${ytId}/hqdefault.jpg" loading="lazy" /></div>` : ""}
+            ${thumb && !isOpen ? `<div class="thumb-compact" onclick="${ytId ? `toggleVideo(decodeURIComponent('${encoded}'))` : `window.open('${esc(rawLink)}','_blank')`}"><img src="${esc(thumb)}" loading="lazy" /></div>` : ""}
           </div>
           ${ytId && isOpen ? `<div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0" allowfullscreen></iframe></div>` : ""}
           <div class="card-foot">
@@ -195,8 +240,28 @@
     function render() {
       renderTicker();
       const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
-      let list = items.filter(i => !(spoilerShield && i.spoiler));
+      const safeItems = items.filter(i => !(spoilerShield && i.spoiler));
+      const chips = document.getElementById("chipsWrap");
+      const content = document.getElementById("contentWrap");
 
+      if (!q && currentTab === "Home") {
+        chips.innerHTML = "";
+        const topNews = safeItems.filter(i => !getYouTubeId(i.link) && i.category !== "Tickets").slice(0, 6);
+        const topTickets = safeItems.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || "")).slice(0, 4);
+        const topVideos = safeItems.filter(i => getYouTubeId(i.link)).slice(0, 6);
+
+        document.getElementById("countText").textContent = `${safeItems.length} live items`;
+        content.innerHTML = `
+          <div class="section-head"><h2>Top News</h2><button onclick="switchTab('News')">View all →</button></div>
+          <div class="home-grid">${topNews.map(renderMiniCard).join("")}</div>
+          <div class="section-head"><h2>Tickets &amp; Announcements</h2><button onclick="switchTab('Tickets')">View all →</button></div>
+          <div class="feed-list">${topTickets.map(renderCard).join("")}</div>
+          <div class="section-head"><h2>Latest Videos</h2><button onclick="switchTab('YouTube')">View all →</button></div>
+          <div class="home-grid">${topVideos.map(renderMiniCard).join("")}</div>`;
+        return;
+      }
+
+      let list = safeItems;
       if (q) {
         list = list.filter(i => `${i.title || ""} ${i.source || ""} ${i.category || ""}`.toLowerCase().includes(q));
       } else if (currentTab === "YouTube") {
@@ -209,7 +274,6 @@
         list = list.filter(i => savedLinks.has(i.link));
       }
 
-      const chips = document.getElementById("chipsWrap");
       if (currentTab === "News") {
         const cats = ["All", "AEW", "WWE", "Marvel", "Tickets", "Business", "Rumors"];
         chips.innerHTML = cats.map(c => `<button class="chip ${activeFilter === c ? "active" : ""}" onclick="activeFilter='${c}';render()">${c}</button>`).join("");
@@ -217,14 +281,14 @@
       } else if (currentTab === "Tickets") {
         const tcats = ["All", "AEW", "WWE"];
         chips.innerHTML = tcats.map(c => `<button class="chip ${ticketFilter === c ? "active" : ""}" onclick="ticketFilter='${c}';render()">${c}</button>`).join("");
-        if (ticketFilter === "AEW") list = list.filter(i => /aew|dynamite|collision|revolution|all in|worlds end/i.test(i.title || ""));
-        if (ticketFilter === "WWE") list = list.filter(i => /wwe|raw|smackdown|wrestlemania|royal rumble|nxt|worlds collide/i.test(i.title || ""));
+        if (ticketFilter === "AEW") list = list.filter(i => /aew|dynamite|collision|revolution|all in|worlds end|double or nothing|full gear/i.test(i.title || ""));
+        if (ticketFilter === "WWE") list = list.filter(i => /wwe|raw|smackdown|wrestlemania|royal rumble|nxt|summerslam|worlds collide/i.test(i.title || ""));
       } else {
         chips.innerHTML = "";
       }
 
       document.getElementById("countText").textContent = `${list.length} stories`;
-      document.getElementById("contentWrap").innerHTML = list.length
+      content.innerHTML = list.length
         ? `<div class="feed-list">${list.map(renderCard).join("")}</div>`
         : `<div class="empty">No matching items.</div>`;
     }
