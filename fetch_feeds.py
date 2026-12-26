@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.4)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.5)"
 
 def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
@@ -39,6 +39,11 @@ FEEDS = [
     ("YouTube • AEW Wrestling", "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA", "AEW"),
     ("F4WOnline", "https://www.f4wonline.com/feed/", "AEW"),
     ("Fightful", "https://www.fightful.com/wrestling/feed", "WWE"),
+]
+
+YOUTUBE_FALLBACK_FEEDS = [
+    ("YouTube • MCU & Doomsday", gn_rss('site:youtube.com (Marvel OR "Avengers Doomsday" OR "Secret Wars" OR ScreenCrush)', "when:14d"), "Marvel"),
+    ("YouTube • Smosh", gn_rss('site:youtube.com (Smosh OR "Smosh Pit" OR "Smosh Games")', "when:14d"), "YouTube"),
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
@@ -184,10 +189,13 @@ def main():
     seen = set()
     items = []
     ticker = []
+    source_counts = {}
 
     for group in (TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, FEEDS):
         for source, url, cat in group:
-            for entry in parse_feed(source, url, cat, limit=10):
+            got = parse_feed(source, url, cat, limit=10)
+            source_counts[source] = len(got)
+            for entry in got:
                 key = entry["title"].lower()
                 if key in seen or not entry["link"]:
                     continue
@@ -201,12 +209,24 @@ def main():
                     })
                 items.append(entry)
 
+    if sum(v for k, v in source_counts.items() if k.startswith("YouTube •")) == 0:
+        for source, url, cat in YOUTUBE_FALLBACK_FEEDS:
+            got = parse_feed(source, url, cat, limit=10)
+            source_counts[source] = len(got)
+            for entry in got:
+                key = entry["title"].lower()
+                if key in seen or not entry["link"]:
+                    continue
+                seen.add(key)
+                items.append(entry)
+
     ticker.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
     out = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "count": len(items),
+        "stats": source_counts,
         "ticker": ticker[:24],
         "items": items[:160],
     }
@@ -214,6 +234,7 @@ def main():
     with open("feed.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)
     print(f"Wrote feed.json with {len(items)} items and {len(ticker[:24])} ticker items.")
+    print("Source counts:", json.dumps(source_counts))
 
 if __name__ == "__main__":
     main()
