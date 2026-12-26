@@ -6,7 +6,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/2.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/2.1)"
 
 FEEDS = [
     ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
@@ -21,12 +21,18 @@ FEEDS = [
 def gn_rss(query):
     return f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-US&gl=US&ceid=US:en"
 
-# Covers ALL upcoming AEW & WWE events (TV, PPV, PLE, newly announced shows, AND Revolution 2027)
+# ALL upcoming AEW & WWE events (TV, PPV, PLE, newly announced shows, AND Revolution 2027)
 TICKET_FEEDS = [
     ("WrestleTix", gn_rss("WrestleTix AEW OR WWE"), "Tickets"),
     ("Wrestlenomics", gn_rss("site:wrestlenomics.com AEW OR WWE tickets OR attendance"), "Tickets"),
     ("AEW Events & Tickets", gn_rss("AEW tickets on sale OR announced OR Revolution OR Dynamite OR Collision OR PPV"), "Tickets"),
     ("WWE Events & Tickets", gn_rss("WWE tickets on sale OR announced OR Raw OR SmackDown OR WrestleMania OR PLE"), "Tickets"),
+]
+
+# Dedicated Wrestling Business, Media Rights, Ratings & Valuation feeds
+BUSINESS_FEEDS = [
+    ("Wrestling Business", gn_rss("AEW OR WWE media rights OR WBD OR Skydance OR Netflix OR Prime Video OR valuation OR revenue"), "Business"),
+    ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership"), "Business"),
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
@@ -42,7 +48,6 @@ def clean_text(text):
 
 def clean_summary(desc, title, source):
     s = clean_text(desc)
-    # Remove Google News artifacts or summaries that just repeat the title/link
     if not s or len(s) < 25 or s.lower().startswith("<a") or "news.google.com" in s.lower():
         return f"Latest update via {source}. Tap Full story to read the report."
     if s.lower() == clean_text(title).lower():
@@ -50,7 +55,6 @@ def clean_summary(desc, title, source):
     return (s[:175] + "…") if len(s) > 175 else s
 
 def extract_image(item, ns):
-    # Check media:thumbnail / media:content / enclosure / inline <img>
     for tag in ("media:thumbnail", "media:content"):
         el = item.find(tag, ns)
         if el is not None and el.attrib.get("url"):
@@ -66,16 +70,18 @@ def extract_image(item, ns):
 
 def detect_category(title, default_cat):
     t = (title or "").lower()
+    if default_cat == "Business":
+        return "Business"
     if default_cat == "Tickets" or any(k in t for k in ["wrestletix", "ticket", "distributed", "attendance", "on sale", "presale", "queue", "gate"]):
         return "Tickets"
+    if any(k in t for k in ["rights deal", "wbd", "warner", "skydance", "netflix", "prime video", "valuation", "revenue", "ratings", "viewership"]):
+        return "Business"
     if any(k in t for k in ["aew", "dynamite", "collision", "revolution", "all in", "double or nothing", "worlds end", "full gear"]):
         return "AEW"
     if any(k in t for k in ["wwe", "raw", "smackdown", "wrestlemania", "royal rumble", "nxt", "summerslam"]):
         return "WWE"
     if any(k in t for k in ["marvel", "avengers", "doomsday", "secret wars", "mcu"]):
         return "Marvel"
-    if any(k in t for k in ["rights deal", "wbd", "warner", "netflix", "prime video", "valuation", "revenue", "ratings"]):
-        return "Business"
     if any(k in t for k in ["rumor", "report:", "backstage", "leaving", "contract", "free agent"]):
         return "Rumors"
     return default_cat
@@ -100,7 +106,6 @@ def parse_feed(source, url, default_cat, limit=12):
         "media": "http://search.yahoo.com/mrss/",
     }
 
-    # Atom (YouTube)
     atom_entries = root.findall("atom:entry", ns)
     if atom_entries:
         for entry in atom_entries[:limit]:
@@ -123,7 +128,6 @@ def parse_feed(source, url, default_cat, limit=12):
             })
         return results
 
-    # RSS (News & Google News)
     for item in root.findall("./channel/item")[:limit]:
         title = clean_text(item.findtext("title", ""))
         link = (item.findtext("link", "") or "").strip()
@@ -163,6 +167,14 @@ def main():
             })
             items.append(entry)
 
+    for source, url, cat in BUSINESS_FEEDS:
+        for entry in parse_feed(source, url, cat, limit=10):
+            key = entry["title"].lower()
+            if key in seen or not entry["link"]:
+                continue
+            seen.add(key)
+            items.append(entry)
+
     for source, url, cat in FEEDS:
         for entry in parse_feed(source, url, cat, limit=10):
             key = entry["title"].lower()
@@ -175,7 +187,7 @@ def main():
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "count": len(items),
         "ticker": ticker[:24],
-        "items": items[:120],
+        "items": items[:140],
     }
 
     with open("feed.json", "w", encoding="utf-8") as f:
