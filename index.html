@@ -3,355 +3,339 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0b0b0e" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#09090c" />
   <title>Grzzer Wire</title>
   <style>
     :root {
-      --bg: #0b0b0e; --surface: #141419; --surface-2: #1d1d24; --border: #272732;
-      --text: #f4f4f6; --muted: #9a9aa8;
-      --aew: #f59e0b; --wwe: #ef4444; --tickets: #10b981;
-      --business: #3b82f6; --marvel: #a855f7; --rumors: #ec4899; --youtube: #f97316;
+      --bg: #09090c;
+      --panel: #111116;
+      --panel-2: #17171f;
+      --line: rgba(255,255,255,.08);
+      --line-strong: rgba(255,255,255,.15);
+      --text: #f5f5f7;
+      --muted: #9898a6;
+      --aew: #f59e0b;
+      --wwe: #f43f5e;
+      --tickets: #10b981;
+      --business: #60a5fa;
+      --marvel: #c084fc;
+      --rumors: #f472b6;
+      --youtube: #fb923c;
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; }
-    header { position: sticky; top: 0; z-index: 20; background: rgba(11,11,14,.92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 11px 16px; }
-    .header-inner { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
-    .header-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(9,9,12,.86); backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
     .brand { display: flex; align-items: center; gap: 11px; cursor: pointer; }
-    .logo { width: 34px; height: 34px; border-radius: 8px; background: linear-gradient(135deg,#f59e0b,#ef4444); display: grid; place-items: center; font-weight: 900; font-size: 13px; color: #09090b; box-shadow: 0 2px 12px rgba(245,158,11,.25); }
-    .brand-text h1 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.3px; }
-    .brand-text span { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .7px; font-weight: 600; display: block; }
-    .actions { display: flex; gap: 7px; }
-    .btn { background: var(--surface-2); border: 1px solid var(--border); color: var(--text); border-radius: 7px; padding: 6px 10px; font-size: 11px; font-weight: 600; cursor: pointer; transition: .15s; }
-    .btn:hover { border-color: #3f3f4e; }
-    .btn.active { border-color: var(--tickets); color: var(--tickets); background: rgba(16,185,129,.12); }
-    .search-input { width: 100%; background: var(--surface-2); border: 1px solid var(--border); border-radius: 9px; padding: 9px 13px; color: var(--text); font-size: 13px; outline: none; }
-    .search-input:focus { border-color: var(--business); }
-    main { max-width: 920px; margin: 0 auto; padding: 14px 16px 96px; }
-    .status-bar { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 11px; padding-bottom: 7px; border-bottom: 1px solid var(--border); }
-    .ticker-bar { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--tickets); border-radius: 9px; padding: 8px 12px; margin-bottom: 16px; overflow: hidden; }
-    .ticker-label { flex: 0 0 auto; font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--tickets); letter-spacing: .5px; }
-    .ticker-viewport { overflow: hidden; flex: 1; white-space: nowrap; }
-    .ticker-track { display: inline-flex; gap: 40px; animation: tickerScroll 180s linear infinite; }
-    .ticker-item { color: var(--text); text-decoration: none; font-size: 12px; font-weight: 600; }
-    .ticker-item:hover { color: var(--tickets); }
-    @keyframes tickerScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-    .chips { display: flex; gap: 7px; overflow-x: auto; padding: 2px 0 14px; scrollbar-width: none; }
-    .chip { flex: 0 0 auto; padding: 6px 13px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-size: 12px; font-weight: 600; cursor: pointer; }
-    .chip.active { background: var(--text); color: #09090b; border-color: var(--text); }
-    .section-head { display: flex; justify-content: space-between; align-items: center; margin: 18px 0 10px; }
-    .section-head h2 { margin: 0; font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; color: var(--text); }
-    .section-head button { background: none; border: none; color: var(--business); font-size: 12px; font-weight: 600; cursor: pointer; }
-    .home-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; margin-bottom: 10px; }
-    .mini-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: border-color .15s, transform .15s; }
-    .mini-card:hover { border-color: #3a3a48; transform: translateY(-1px); }
-    .mini-thumb { width: 100%; aspect-ratio: 16/9; background: #1a1a22; overflow: hidden; position: relative; cursor: pointer; }
-    .mini-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .play-pill { position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,.78); color: #fff; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
-    .mini-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-    .feed-list { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
-    .card { padding: 14px 16px; border-bottom: 1px solid var(--border); }
-    .card:last-child { border-bottom: none; }
-    .card-top { display: flex; gap: 7px; font-size: 11px; color: var(--muted); margin-bottom: 6px; align-items: center; flex-wrap: wrap; }
-    .badge { font-weight: 800; text-transform: uppercase; font-size: 9.5px; letter-spacing: .5px; padding: 2px 6px; border-radius: 4px; background: rgba(255,255,255,.07); }
-    .badge-aew { color: var(--aew); background: rgba(245,158,11,.14); }
-    .badge-wwe { color: var(--wwe); background: rgba(239,68,68,.14); }
-    .badge-tickets { color: var(--tickets); background: rgba(16,185,129,.14); }
-    .badge-marvel { color: var(--marvel); background: rgba(168,85,247,.14); }
-    .badge-business { color: var(--business); background: rgba(59,130,246,.14); }
-    .badge-youtube { color: var(--youtube); background: rgba(249,115,22,.14); }
-    .badge-rumors { color: var(--rumors); background: rgba(236,72,153,.14); }
-    .card-body { display: flex; justify-content: space-between; gap: 14px; }
-    .title { font-size: 15px; font-weight: 700; color: var(--text); text-decoration: none; display: block; line-height: 1.32; }
-    .title:hover { color: #fff; }
-    .summary { font-size: 13px; color: var(--muted); margin: 4px 0 0; line-height: 1.42; }
-    .thumb-compact { flex: 0 0 132px; width: 132px; aspect-ratio: 16/9; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--border); background: #1a1a22; }
-    .thumb-compact img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .yt-embed { position: relative; width: 100%; padding-bottom: 56.25%; margin-top: 10px; border-radius: 8px; overflow: hidden; background: #000; }
-    .yt-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-    .card-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: 11px; }
-    .save-btn, .watch-btn { background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 5px; padding: 3px 9px; font-size: 11px; font-weight: 600; cursor: pointer; margin-right: 6px; }
-    .watch-btn { color: var(--youtube); border-color: rgba(249,115,22,.4); }
-    .read-link { color: var(--business); text-decoration: none; font-weight: 600; }
-    nav { position: fixed; bottom: 0; left: 0; right: 0; z-index: 30; background: rgba(11,11,14,.96); backdrop-filter: blur(12px); border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(6,1fr); padding: 10px 4px; }
-    nav button { background: none; border: none; color: var(--muted); font-size: 11px; font-weight: 600; cursor: pointer; padding: 4px 0; }
-    nav button.active { color: var(--text); }
-    .empty { text-align: center; color: var(--muted); padding: 32px 16px; border: 1px dashed var(--border); border-radius: 12px; }
+    .mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(145deg, var(--aew), var(--wwe));
+      color: #09090c; font-weight: 900; font-size: 13px;
+      display: grid; place-items: center;
+    }
+    .brand h1 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -.02em; }
+    .brand p { margin: 1px 0 0; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+    .controls { display: flex; gap: 8px; }
+    .btn {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--line-strong);
+      border-radius: 8px; padding: 7px 11px; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .btn.on { border-color: rgba(16,185,129,.55); color: #6ee7b7; background: rgba(16,185,129,.12); }
+    .searchbar { padding-bottom: 12px; }
+    .searchbar input {
+      width: 100%; background: var(--panel); border: 1px solid var(--line);
+      border-radius: 10px; padding: 10px 14px; color: var(--text); font-size: 13px; outline: none;
+    }
+    .searchbar input:focus { border-color: rgba(96,165,250,.6); }
+
+    main { padding: 14px 0 100px; }
+    .meta-row { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 12px; }
+
+    .ticker {
+      display: flex; align-items: center; gap: 12px;
+      background: var(--panel); border: 1px solid var(--line);
+      border-left: 3px solid var(--tickets); border-radius: 10px;
+      padding: 8px 12px; margin-bottom: 14px; overflow: hidden;
+    }
+    .ticker-tag { font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--tickets); flex: 0 0 auto; }
+    .ticker-mask { overflow: hidden; flex: 1; white-space: nowrap; }
+    .ticker-move { display: inline-flex; gap: 36px; animation: scrollX 180s linear infinite; }
+    .ticker-move a { color: var(--text); text-decoration: none; font-size: 12px; font-weight: 500; }
+    .ticker-move a:hover { color: var(--tickets); }
+    @keyframes scrollX { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+    .chips { display: flex; gap: 7px; overflow-x: auto; padding-bottom: 14px; scrollbar-width: none; }
+    .chip {
+      border: 1px solid var(--line); background: var(--panel); color: var(--muted);
+      border-radius: 999px; padding: 6px 13px; font-size: 12px; font-weight: 600; cursor: pointer; flex: 0 0 auto;
+    }
+    .chip.active { background: var(--text); color: #09090c; border-color: var(--text); }
+
+    .sec-head { display: flex; justify-content: space-between; align-items: baseline; margin: 22px 0 11px; }
+    .sec-head h2 { margin: 0; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #e4e4ea; }
+    .sec-head button { background: none; border: none; color: var(--business); font-size: 12px; font-weight: 600; cursor: pointer; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(295px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+      overflow: hidden; display: flex; flex-direction: column; transition: border-color .15s, transform .15s;
+    }
+    .card:hover { border-color: var(--line-strong); transform: translateY(-1px); }
+    .media {
+      position: relative; aspect-ratio: 16/9; width: 100%; overflow: hidden; cursor: pointer;
+      background: linear-gradient(135deg, #171722, #0f0f15);
+      display: flex; align-items: flex-end; padding: 12px;
+    }
+    .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .media::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(9,9,12,.78), rgba(9,9,12,.05) 55%);
+      pointer-events: none;
+    }
+    .media-fallback { position: relative; z-index: 1; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+    .play { position: relative; z-index: 1; margin-left: auto; background: rgba(9,9,12,.82); border: 1px solid var(--line-strong); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 7px; }
+
+    .body { padding: 13px 14px 14px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+    .row-top { display: flex; align-items: center; gap: 7px; font-size: 11px; color: var(--muted); }
+    .pill { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,.07); }
+    .pill-aew { color: var(--aew); background: rgba(245,158,11,.14); }
+    .pill-wwe { color: var(--wwe); background: rgba(244,63,94,.14); }
+    .pill-tickets { color: var(--tickets); background: rgba(16,185,129,.14); }
+    .pill-business { color: var(--business); background: rgba(96,165,250,.14); }
+    .pill-marvel { color: var(--marvel); background: rgba(192,132,252,.14); }
+    .pill-youtube { color: var(--youtube); background: rgba(251,146,60,.14); }
+    .pill-rumors { color: var(--rumors); background: rgba(244,114,182,.14); }
+
+    .headline { color: var(--text); text-decoration: none; font-size: 14.5px; font-weight: 700; line-height: 1.35; }
+    .headline:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+    .snippet { margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.45; }
+    .foot { margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; }
+    .ghost { background: transparent; border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: 4px 8px; font-size: 11px; font-weight: 600; cursor: pointer; }
+    .ghost.saved { color: #fde68a; border-color: rgba(245,158,11,.45); }
+    .ext { color: var(--business); text-decoration: none; font-weight: 600; }
+
+    .embed { position: relative; width: 100%; padding-bottom: 56.25%; background: #000; }
+    .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    .empty { background: var(--panel); border: 1px dashed var(--line-strong); border-radius: 14px; padding: 34px 18px; text-align: center; color: var(--muted); font-size: 13px; }
+
+    nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: rgba(9,9,12,.94); backdrop-filter: blur(16px);
+      border-top: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(6, 1fr);
+    }
+    nav button { background: none; border: none; color: var(--muted); padding: 12px 4px; font-size: 11px; font-weight: 600; cursor: pointer; }
+    nav button.active { color: var(--text); box-shadow: inset 0 2px 0 var(--text); }
   </style>
 </head>
 <body>
   <header>
-    <div class="header-inner">
-      <div class="header-top">
-        <div class="brand" onclick="switchTab('Home')">
-          <div class="logo">GW</div>
-          <div class="brand-text"><h1>Grzzer Wire</h1><span>Live News &amp; Video Wire</span></div>
+    <div class="wrap">
+      <div class="topbar">
+        <div class="brand" onclick="setTab('Home')">
+          <div class="mark">GW</div>
+          <div><h1>Grzzer Wire</h1><p>Editorial News &amp; Video</p></div>
         </div>
-        <div class="actions">
-          <button class="btn active" id="spoilerBtn" onclick="toggleSpoilers()">Shield: ON</button>
-          <button class="btn" id="refreshBtn" onclick="loadFeed(true)">↻ Sync</button>
+        <div class="controls">
+          <button id="shieldBtn" class="btn on" onclick="toggleShield()">Shield: ON</button>
+          <button id="syncBtn" class="btn" onclick="loadFeed(true)">↻ Sync</button>
         </div>
       </div>
-      <input id="searchInput" class="search-input" type="search" placeholder="Search AEW, WWE, tickets, Marvel, Smosh..." oninput="render()" />
+      <div class="searchbar">
+        <input id="q" type="search" placeholder="Search AEW, WWE, tickets, Marvel, Smosh..." oninput="render()" />
+      </div>
     </div>
   </header>
-  <main>
-    <div class="status-bar"><span id="updatedText">Loading live feed...</span><span id="countText">0 stories</span></div>
-    <div id="tickerWrap"></div>
-    <div id="chipsWrap" class="chips"></div>
-    <div id="contentWrap"></div>
+
+  <main class="wrap">
+    <div class="meta-row"><span id="updated">Loading wire…</span><span id="count">0 items</span></div>
+    <div id="ticker"></div>
+    <div id="chips" class="chips"></div>
+    <div id="view"></div>
   </main>
+
   <nav>
-    <button class="active" data-tab="Home" onclick="switchTab('Home')">Home</button>
-    <button data-tab="News" onclick="switchTab('News')">News</button>
-    <button data-tab="YouTube" onclick="switchTab('YouTube')">YouTube</button>
-    <button data-tab="Tickets" onclick="switchTab('Tickets')">Tickets</button>
-    <button data-tab="Business" onclick="switchTab('Business')">Business</button>
-    <button data-tab="Watchlist" onclick="switchTab('Watchlist')">Saved</button>
+    <button class="active" data-tab="Home" onclick="setTab('Home')">Home</button>
+    <button data-tab="News" onclick="setTab('News')">News</button>
+    <button data-tab="YouTube" onclick="setTab('YouTube')">YouTube</button>
+    <button data-tab="Tickets" onclick="setTab('Tickets')">Tickets</button>
+    <button data-tab="Business" onclick="setTab('Business')">Business</button>
+    <button data-tab="Saved" onclick="setTab('Saved')">Saved</button>
   </nav>
+
   <script>
     const FEED_URL = "./feed.json";
-    let items = [], tickerItems = [], currentTab = "Home", activeFilter = "All", ticketFilter = "All", openVideos = new Set(), spoilerShield = true;
-    let savedLinks = new Set(JSON.parse(localStorage.getItem("gw_saved_links") || "[]"));
+    let items = [], ticker = [], tab = "Home", newsCat = "All", ticketCat = "All", shield = true;
+    let openEmbeds = new Set();
+    let saved = new Set(JSON.parse(localStorage.getItem("gw_saved") || "[]"));
 
-    function esc(s) {
-      return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-    }
-    function cleanTitle(s) {
-      return String(s || "").replace(/<[^>]*>/g, "").replace(/^NEW VIDEO:\s*/i, "").trim();
-    }
-    function cleanSummaryText(i) {
-      const raw = String(i.summary || "").replace(/<[^>]*>/g, "").replace(/https?:\/\/\S+/g, "").trim();
-      if (!raw || raw.length < 20 || raw.startsWith("<a")) return `Coverage via ${i.source || "feed"}. Tap Full story to read more.`;
-      return raw.slice(0, 170);
-    }
-    function badgeClass(cat) {
-      const c = String(cat || "news").toLowerCase();
-      return `badge badge-${["aew","wwe","tickets","marvel","business","youtube","rumors"].includes(c) ? c : "news"}`;
-    }
-    function getYouTubeId(url) {
-      const m = String(url || "").match(/(?:v=|\/embed\/|youtu\.be\/|\/shorts\/)([a-zA-Z0-9_-]{11})/);
-      return m ? m[1] : null;
-    }
-    function getThumb(i) {
-      if (i.image) return i.image;
-      const ytId = getYouTubeId(i.link);
-      return ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : "";
-    }
-    function handleThumbClick(encodedLink, isVideo) {
-      const link = decodeURIComponent(encodedLink);
-      if (isVideo) {
-        toggleVideo(link);
-      } else if (link && link !== "#") {
-        window.open(link, "_blank", "noopener");
-      }
-    }
-    function toggleSpoilers() {
-      spoilerShield = !spoilerShield;
-      const btn = document.getElementById("spoilerBtn");
-      btn.textContent = spoilerShield ? "Shield: ON" : "Shield: OFF";
-      btn.classList.toggle("active", spoilerShield);
-      render();
-    }
-    function toggleSave(link) {
-      savedLinks.has(link) ? savedLinks.delete(link) : savedLinks.add(link);
-      localStorage.setItem("gw_saved_links", JSON.stringify([...savedLinks]));
-      render();
-    }
-    function toggleVideo(link) {
-      openVideos.has(link) ? openVideos.delete(link) : openVideos.add(link);
-      render();
-    }
-    function switchTab(tab) {
-      currentTab = tab; activeFilter = "All"; ticketFilter = "All";
-      document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
-      render();
-    }
+    const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    const cleanTitle = s => String(s || "").replace(/<[^>]*>/g,"").replace(/^NEW VIDEO:\s*/i,"").trim();
+    const ytId = u => (String(u||"").match(/(?:v=|\/embed\/|youtu\.be\/|\/shorts\/)([a-zA-Z0-9_-]{11})/) || [])[1] || null;
+    const thumbOf = i => i.image || (ytId(i.link) ? `https://i.ytimg.com/vi/${ytId(i.link)}/hqdefault.jpg` : "");
+    const snippetOf = i => {
+      const s = String(i.summary || "").replace(/<[^>]*>/g,"").replace(/https?:\/\/\S+/g,"").trim();
+      return (!s || s.length < 18 || s.startsWith("<a")) ? `Latest coverage via ${i.source || "Wire"}.` : s.slice(0, 150);
+    };
+    const pillClass = c => {
+      const k = String(c || "").toLowerCase();
+      return ["aew","wwe","tickets","business","marvel","youtube","rumors"].includes(k) ? `pill pill-${k}` : "pill";
+    };
+
+    function toggleShield() { shield = !shield; const b = document.getElementById("shieldBtn"); b.textContent = shield ? "Shield: ON" : "Shield: OFF"; b.classList.toggle("on", shield); render(); }
+    function setTab(t) { tab = t; newsCat = "All"; ticketCat = "All"; document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.tab === t)); render(); }
+    function toggleSave(enc) { const u = decodeURIComponent(enc); saved.has(u) ? saved.delete(u) : saved.add(u); localStorage.setItem("gw_saved", JSON.stringify([...saved])); render(); }
+    function toggleEmbed(enc) { const u = decodeURIComponent(enc); openEmbeds.has(u) ? openEmbeds.delete(u) : openEmbeds.add(u); render(); }
+    function onMediaClick(enc, isVid) { const u = decodeURIComponent(enc); if (isVid) toggleEmbed(enc); else if (u && u !== "#") window.open(u, "_blank", "noopener"); }
 
     async function loadFeed(manual = false) {
-      const btn = document.getElementById("refreshBtn");
-      const updatedEl = document.getElementById("updatedText");
-      const contentEl = document.getElementById("contentWrap");
-      if (manual && btn) btn.textContent = "...";
+      const btn = document.getElementById("syncBtn");
+      if (manual) btn.textContent = "…";
       try {
         const res = await fetch(`${FEED_URL}?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         items = Array.isArray(data.items) ? data.items : [];
-        tickerItems = Array.isArray(data.ticker) ? data.ticker : [];
-        updatedEl.textContent = data.updatedAt ? `Updated ${new Date(data.updatedAt).toLocaleTimeString()}` : "Live feed ready";
+        ticker = Array.isArray(data.ticker) ? data.ticker : [];
+        document.getElementById("updated").textContent = data.updatedAt ? `Updated ${new Date(data.updatedAt).toLocaleTimeString()}` : "Live";
         render();
-      } catch (err) {
-        updatedEl.textContent = "Feed load error";
-        contentEl.innerHTML = `<div class="empty">Could not load feed.json: ${esc(err.message)}</div>`;
+      } catch (e) {
+        document.getElementById("updated").textContent = "Sync error";
+        document.getElementById("view").innerHTML = `<div class="empty">Could not load feed.json (${esc(e.message)}).</div>`;
       } finally {
-        if (btn) btn.textContent = "↻ Sync";
+        btn.textContent = "↻ Sync";
       }
     }
 
     function renderTicker() {
-      const wrap = document.getElementById("tickerWrap");
-      const list = tickerItems.length
-        ? tickerItems
-        : items.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || "")).slice(0, 18);
-      if (!list.length) { wrap.innerHTML = ""; return; }
-      const links = list.map(t => `<a class="ticker-item" href="${esc(t.link || "#")}" target="_blank" rel="noopener">${esc(cleanTitle(t.title))}</a>`).join("");
-      wrap.innerHTML = `<div class="ticker-bar"><span class="ticker-label">● Ticket Wire</span><div class="ticker-viewport"><div class="ticker-track">${links}${links}</div></div></div>`;
+      const el = document.getElementById("ticker");
+      const list = ticker.length ? ticker : items.filter(i => i.category === "Tickets").slice(0, 16);
+      if (!list.length) { el.innerHTML = ""; return; }
+      const links = list.map(t => `<a href="${esc(t.link||"#")}" target="_blank" rel="noopener">${esc(cleanTitle(t.title))}</a>`).join("");
+      el.innerHTML = `<div class="ticker"><span class="ticker-tag">● Tickets</span><div class="ticker-mask"><div class="ticker-move">${links}${links}</div></div></div>`;
     }
 
-    function renderMiniCard(i) {
-      const rawLink = i.link || "#";
-      const thumb = getThumb(i);
-      const ytId = getYouTubeId(rawLink);
-      const encoded = encodeURIComponent(rawLink);
-      return `
-        <article class="mini-card">
-          ${thumb ? `<div class="mini-thumb" onclick="handleThumbClick('${encoded}', ${Boolean(ytId)})"><img src="${esc(thumb)}" loading="lazy" />${ytId ? `<span class="play-pill">▶ Watch</span>` : ""}</div>` : ""}
-          <div class="mini-body">
-            <div class="card-top"><span class="${badgeClass(i.category)}">${esc(i.category || "News")}</span><span>${esc(i.source || "")}</span></div>
-            <a class="title" href="${esc(rawLink)}" target="_blank" rel="noopener">${esc(cleanTitle(i.title))}</a>
-            <p class="summary">${esc(cleanSummaryText(i))}</p>
-          </div>
-        </article>`;
-    }
-
-    function renderCard(i) {
-      const rawLink = i.link || "#";
-      const ytId = getYouTubeId(rawLink);
-      const thumb = getThumb(i);
-      const isOpen = openVideos.has(rawLink);
-      const isSaved = savedLinks.has(rawLink);
-      const encoded = encodeURIComponent(rawLink);
+    function cardHTML(i) {
+      const link = i.link || "#";
+      const enc = encodeURIComponent(link);
+      const vid = ytId(link);
+      const img = thumbOf(i);
+      const isEmbed = vid && openEmbeds.has(link);
+      const isSaved = saved.has(link);
       return `
         <article class="card">
-          <div class="card-top"><span class="${badgeClass(i.category)}">${esc(i.category || "News")}</span><span>•</span><span>${esc(i.source || "")}</span></div>
-          <div class="card-body">
-            <div style="flex:1;min-width:0;">
-              <a class="title" href="${esc(rawLink)}" target="_blank" rel="noopener">${esc(cleanTitle(i.title))}</a>
-              <p class="summary">${esc(cleanSummaryText(i))}</p>
+          ${isEmbed
+            ? `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" allowfullscreen></iframe></div>`
+            : `<div class="media" onclick="onMediaClick('${enc}', ${Boolean(vid)})">
+                ${img ? `<img src="${esc(img)}" loading="lazy" alt="" onerror="this.remove()" />` : ""}
+                <span class="media-fallback">${esc(i.category || "Wire")}</span>
+                ${vid ? `<span class="play">▶ Watch</span>` : ""}
+              </div>`}
+          <div class="body">
+            <div class="row-top"><span class="${pillClass(i.category)}">${esc(i.category || "News")}</span><span>${esc(i.source || "")}</span></div>
+            <a class="headline" href="${esc(link)}" target="_blank" rel="noopener">${esc(cleanTitle(i.title))}</a>
+            <p class="snippet">${esc(snippetOf(i))}</p>
+            <div class="foot">
+              <div>
+                <button class="ghost ${isSaved ? "saved" : ""}" onclick="toggleSave('${enc}')">${isSaved ? "★ Saved" : "☆ Save"}</button>
+                ${vid ? `<button class="ghost" onclick="toggleEmbed('${enc}')">${isEmbed ? "Close" : "Embed"}</button>` : ""}
+              </div>
+              <a class="ext" href="${esc(link)}" target="_blank" rel="noopener">${vid ? "YouTube ↗" : "Read ↗"}</a>
             </div>
-            ${thumb && !isOpen ? `<div class="thumb-compact" onclick="handleThumbClick('${encoded}', ${Boolean(ytId)})"><img src="${esc(thumb)}" loading="lazy" /></div>` : ""}
-          </div>
-          ${ytId && isOpen ? `<div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0" allowfullscreen></iframe></div>` : ""}
-          <div class="card-foot">
-            <div>
-              <button class="save-btn" onclick="toggleSave(decodeURIComponent('${encoded}'))">${isSaved ? "★ Saved" : "☆ Save"}</button>
-              ${ytId ? `<button class="watch-btn" onclick="toggleVideo(decodeURIComponent('${encoded}'))">${isOpen ? "✕ Close" : "▶ Watch"}</button>` : ""}
-            </div>
-            <a class="read-link" href="${esc(rawLink)}" target="_blank" rel="noopener">${ytId ? "YouTube ↗" : "Full story ↗"}</a>
           </div>
         </article>`;
     }
 
-    function renderSectionGrid(heading, list, maxCount, showBtnText, onBtnClick) {
+    function sectionHTML(title, list, limit, moreTab) {
       if (!list.length) return "";
-      const slice = list.slice(0, maxCount);
+      const slice = list.slice(0, limit);
       return `
-        <div class="section-head">
-          <h2>${heading}</h2>
-          ${showBtnText ? `<button onclick="${onBtnClick}">${showBtnText}</button>` : ""}
+        <div class="sec-head">
+          <h2>${esc(title)}</h2>
+          ${moreTab ? `<button onclick="setTab('${moreTab}')">See all →</button>` : ""}
         </div>
-        <div class="home-grid">${slice.map(renderMiniCard).join("")}</div>`;
+        <div class="grid">${slice.map(cardHTML).join("")}</div>`;
     }
 
     function render() {
-      try {
-        renderTicker();
-        const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
-        const safeItems = items.filter(i => !(spoilerShield && i.spoiler));
-        const chips = document.getElementById("chipsWrap");
-        const content = document.getElementById("contentWrap");
+      renderTicker();
+      const q = document.getElementById("q").value.trim().toLowerCase();
+      const safe = items.filter(i => !(shield && i.spoiler));
+      const chips = document.getElementById("chips");
+      const view = document.getElementById("view");
+      chips.innerHTML = "";
 
-        if (q) {
-          chips.innerHTML = "";
-          const found = safeItems.filter(i => `${i.title || ""} ${i.source || ""} ${i.category || ""}`.toLowerCase().includes(q));
-          document.getElementById("countText").textContent = `${found.length} results`;
-          content.innerHTML = found.length
-            ? `<div class="home-grid">${found.slice(0, 12).map(renderMiniCard).join("")}</div>`
-            : `<div class="empty">No matching items for "${esc(q)}".</div>`;
-          return;
-        }
+      if (q) {
+        const res = safe.filter(i => `${i.title||""} ${i.source||""} ${i.category||""}`.toLowerCase().includes(q));
+        document.getElementById("count").textContent = `${res.length} matches`;
+        view.innerHTML = res.length ? sectionHTML("Search Results", res, 12, "") : `<div class="empty">No matches for "${esc(q)}".</div>`;
+        return;
+      }
 
-        if (currentTab === "Home") {
-          chips.innerHTML = "";
-          const topNews = safeItems.filter(i => !getYouTubeId(i.link) && i.category !== "Tickets");
-          const topTickets = safeItems.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || ""));
-          const topVideos = safeItems.filter(i => getYouTubeId(i.link));
-          document.getElementById("countText").textContent = `${safeItems.length} live items`;
-          content.innerHTML =
-            renderSectionGrid("Top News", topNews, 6, "View all →", "switchTab('News')") +
-            renderSectionGrid("Tickets & Announcements", topTickets, 4, "View all →", "switchTab('Tickets')") +
-            renderSectionGrid("Latest Videos", topVideos, 6, "View all →", "switchTab('YouTube')");
-          return;
-        }
+      if (tab === "Home") {
+        const news = safe.filter(i => !ytId(i.link) && !["Tickets","Business"].includes(i.category));
+        const tickets = safe.filter(i => i.category === "Tickets");
+        const videos = safe.filter(i => ytId(i.link));
+        document.getElementById("count").textContent = `${safe.length} live items`;
+        view.innerHTML =
+          sectionHTML("Top News", news, 6, "News") +
+          sectionHTML("Upcoming Event Tickets", tickets, 4, "Tickets") +
+          sectionHTML("Latest Videos", videos, 6, "YouTube");
+        return;
+      }
 
-        if (currentTab === "News") {
-          const cats = ["All", "AEW", "WWE", "Marvel", "Tickets", "Business", "Rumors"];
-          chips.innerHTML = cats.map(c => `<button class="chip ${activeFilter === c ? "active" : ""}" onclick="activeFilter='${c}';render()">${c}</button>`).join("");
-          const pool = activeFilter === "All" ? safeItems : safeItems.filter(i => i.category === activeFilter);
-          const articles = pool.filter(i => !getYouTubeId(i.link));
-          const videos = pool.filter(i => getYouTubeId(i.link));
-          document.getElementById("countText").textContent = `${pool.length} stories`;
-          content.innerHTML =
-            (articles.length ? renderSectionGrid(`Top ${activeFilter === "All" ? "News" : activeFilter} Articles`, articles, 6, "", "") : "") +
-            (videos.length ? renderSectionGrid("Related Videos", videos, 4, "", "") : "") ||
-            `<div class="empty">No matching items in ${esc(activeFilter)}.</div>`;
-          return;
-        }
+      if (tab === "News") {
+        const cats = ["All","AEW","WWE","Marvel","Rumors"];
+        chips.innerHTML = cats.map(c => `<button class="chip ${newsCat===c?"active":""}" onclick="newsCat='${c}';render()">${c}</button>`).join("");
+        const pool = safe.filter(i => !ytId(i.link) && i.category !== "Tickets" && (newsCat === "All" || i.category === newsCat));
+        document.getElementById("count").textContent = `${pool.length} stories`;
+        view.innerHTML = pool.length ? sectionHTML(`${newsCat} News`, pool, 6, "") : `<div class="empty">No stories in ${esc(newsCat)}.</div>`;
+        return;
+      }
 
-        if (currentTab === "YouTube") {
-          chips.innerHTML = "";
-          const videos = safeItems.filter(i => getYouTubeId(i.link));
-          const smosh = videos.filter(i => /smosh/i.test(i.source || ""));
-          const wrestling = videos.filter(i => /aew|wwe/i.test(i.source || i.title || ""));
-          const marvel = videos.filter(i => /screencrush|marvel|avengers/i.test(i.source || i.title || ""));
-          document.getElementById("countText").textContent = `${videos.length} videos`;
-          content.innerHTML =
-            renderSectionGrid("Latest Wrestling Videos", wrestling, 6, "", "") +
-            renderSectionGrid("Latest Smosh", smosh, 6, "", "") +
-            renderSectionGrid("Latest Marvel & Trailers", marvel, 6, "", "");
-          return;
-        }
+      if (tab === "YouTube") {
+        const vids = safe.filter(i => ytId(i.link));
+        document.getElementById("count").textContent = `${vids.length} videos`;
+        view.innerHTML = vids.length
+          ? sectionHTML("Wrestling", vids.filter(i => /aew|wwe/i.test((i.source||"")+(i.title||""))), 6, "") +
+            sectionHTML("Smosh", vids.filter(i => /smosh/i.test(i.source||"")), 6, "") +
+            sectionHTML("Marvel & Film", vids.filter(i => /screencrush|marvel|avengers/i.test((i.source||"")+(i.title||""))), 6, "")
+          : `<div class="empty">No videos in the latest feed — tap ↻ Sync or re-run the workflow.</div>`;
+        return;
+      }
 
-        if (currentTab === "Tickets") {
-          const tcats = ["All", "AEW", "WWE"];
-          chips.innerHTML = tcats.map(c => `<button class="chip ${ticketFilter === c ? "active" : ""}" onclick="ticketFilter='${c}';render()">${c}</button>`).join("");
-          let pool = safeItems.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || ""));
-          if (ticketFilter === "AEW") pool = pool.filter(i => /aew|dynamite|collision|revolution|all in|worlds end|double or nothing|full gear/i.test(i.title || ""));
-          if (ticketFilter === "WWE") pool = pool.filter(i => /wwe|raw|smackdown|wrestlemania|royal rumble|nxt|summerslam|worlds collide/i.test(i.title || ""));
-          document.getElementById("countText").textContent = `${pool.length} ticket reports`;
-          content.innerHTML = pool.length
-            ? renderSectionGrid(`${ticketFilter} Ticket Sales & Announcements`, pool, 6, "", "") +
-              (pool.length > 6 ? `<div class="section-head"><h2>More Updates</h2></div><div class="feed-list">${pool.slice(6).map(renderCard).join("")}</div>` : "")
-            : `<div class="empty">No matching ticket reports.</div>`;
-          return;
-        }
+      if (tab === "Tickets") {
+        const cats = ["All","AEW","WWE"];
+        chips.innerHTML = cats.map(c => `<button class="chip ${ticketCat===c?"active":""}" onclick="ticketCat='${c}';render()">${c}</button>`).join("");
+        let pool = safe.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title||""));
+        if (ticketCat === "AEW") pool = pool.filter(i => /aew|dynamite|collision|revolution|all in|worlds end|full gear/i.test(i.title||""));
+        if (ticketCat === "WWE") pool = pool.filter(i => /wwe|raw|smackdown|wrestlemania|royal rumble|nxt|summerslam/i.test(i.title||""));
+        document.getElementById("count").textContent = `${pool.length} reports`;
+        view.innerHTML = pool.length ? sectionHTML(`${ticketCat} Ticket Sales & Announcements`, pool, 6, "") : `<div class="empty">No ticket reports for ${esc(ticketCat)}.</div>`;
+        return;
+      }
 
-        if (currentTab === "Business") {
-          chips.innerHTML = "";
-          const biz = safeItems.filter(i => i.category === "Business");
-          document.getElementById("countText").textContent = `${biz.length} business stories`;
-          content.innerHTML = biz.length
-            ? renderSectionGrid("Media Rights, Ratings & Business", biz, 6, "", "") +
-              (biz.length > 6 ? `<div class="section-head"><h2>More Business Coverage</h2></div><div class="feed-list">${biz.slice(6).map(renderCard).join("")}</div>` : "")
-            : `<div class="empty">No business stories yet — run Update Grzzer Wire Feeds in Actions.</div>`;
-          return;
-        }
+      if (tab === "Business") {
+        const biz = safe.filter(i => i.category === "Business");
+        document.getElementById("count").textContent = `${biz.length} stories`;
+        view.innerHTML = biz.length ? sectionHTML("Business & Media Rights", biz, 6, "") : `<div class="empty">No business coverage in this sync yet.</div>`;
+        return;
+      }
 
-        if (currentTab === "Watchlist") {
-          chips.innerHTML = "";
-          const saved = safeItems.filter(i => savedLinks.has(i.link));
-          document.getElementById("countText").textContent = `${saved.length} saved`;
-          content.innerHTML = saved.length
-            ? `<div class="home-grid">${saved.map(renderMiniCard).join("")}</div>`
-            : `<div class="empty">No saved items yet. Tap ☆ Save on any story or video.</div>`;
-        }
-      } catch (err) {
-        document.getElementById("contentWrap").innerHTML = `<div class="empty">Render error: ${esc(err.message)}</div>`;
+      if (tab === "Saved") {
+        const list = safe.filter(i => saved.has(i.link));
+        document.getElementById("count").textContent = `${list.length} saved`;
+        view.innerHTML = list.length ? sectionHTML("Saved Items", list, 12, "") : `<div class="empty">Nothing saved yet.</div>`;
       }
     }
+
     loadFeed();
   </script>
 </body>
