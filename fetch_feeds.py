@@ -7,11 +7,21 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/4.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/4.1)"
 
-def gn_rss(query, window="when:14d"):
+def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
     return f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&hl=en-US&gl=US&ceid=US:en"
+
+AEW_FEEDS = [
+    ("AEW News", gn_rss("AEW OR All Elite Wrestling", "when:7d"), "AEW"),
+    ("AEW Dynamite & Collision", gn_rss("AEW Dynamite OR AEW Collision OR AEW Revolution", "when:14d"), "AEW"),
+    ("AEW Roster & News", gn_rss("AEW signing OR contract OR injury OR return OR promo", "when:14d"), "AEW"),
+]
+
+WWE_FEEDS = [
+    ("WWE News", gn_rss("WWE Raw OR SmackDown OR WrestleMania OR NXT", "when:7d"), "WWE"),
+]
 
 MARVEL_FEEDS = [
     ("Marvel News", gn_rss("Marvel OR MCU OR Avengers Doomsday OR Secret Wars", "when:7d"), "Marvel"),
@@ -238,9 +248,10 @@ def main():
     source_counts = {}
     now_iso = datetime.now(timezone.utc).isoformat()
 
-    for group in (TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, FEEDS):
+    for group in (AEW_FEEDS, WWE_FEEDS, TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, FEEDS):
         for source, url, cat in group:
-            got = parse_feed(source, url, cat, limit=10)
+            limit = 16 if source in ("F4WOnline", "Fightful") else 10
+            got = parse_feed(source, url, cat, limit=limit)
             source_counts[source] = len(got)
             for entry in got:
                 key = entry["title"].lower()
@@ -281,7 +292,7 @@ def main():
 
     videos = [i for i in items if i.get("type") == "video"]
     articles = [i for i in items if i.get("type") != "video"]
-    merged = videos[:40] + articles[:120]
+    merged = videos[:40] + articles[:150]
     merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
     breakdown = {
