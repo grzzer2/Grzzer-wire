@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:30:17.587959+00:00",
+  "updatedAt": "2026-12-26T16:37:19.143256+00:00",
   "count": 179,
   "stats": {
     "AEW News": 10,
@@ -17,14 +17,25 @@
     "Marvel Studios": 10,
     "F4WOnline": 15,
     "Fightful": 10,
+    "YouTube \u2022 Marvel Entertainment": 10,
+    "YouTube \u2022 ScreenCrush": 0,
+    "YouTube \u2022 ScreenCrush (html)": 0,
+    "YouTube \u2022 New Rockstars": 0,
+    "YouTube \u2022 New Rockstars (html)": 0,
+    "YouTube \u2022 AEW Wrestling": 10,
+    "YouTube \u2022 WWE": 10,
     "YouTube \u2022 Smosh": 10,
     "YouTube \u2022 Smosh Pit": 0,
-    "YouTube \u2022 Smosh Games": 10,
-    "YouTube \u2022 ScreenCrush": 0,
-    "YouTube \u2022 AEW Wrestling": 10,
-    "YouTube \u2022 WWE": 10
+    "YouTube \u2022 Smosh Pit (html)": 0,
+    "YouTube \u2022 Smosh Games": 10
   },
   "ticker": [
+    {
+      "title": "AAA pleased with U.S. ticket sales, expects more events in 2027 | Exclusive",
+      "link": "https://www.f4wonline.com/news/wwe/aaa-pleased-us-ticket-sales-more-events-2027/",
+      "source": "F4WOnline",
+      "pubDate": "Sat, 26 Dec 2026 16:02:42 +0000"
+    },
     {
       "title": "Friday Night SmackDown - WWE",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jamwzZXk1LWZXeWltN2hWUmhfUUJUUzFBM3JXZzdraTNFX2NYdzlCY19VNkxDYXlIbW0wZ0MxNXRWdnpJM3NFcVRmMndsTEY5QThYMjU5QzVwOHBZYlNxSA?oc=5",
@@ -38,22 +49,10 @@
       "pubDate": "Fri, 25 Dec 2026 17:02:35 GMT"
     },
     {
-      "title": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down",
-      "link": "https://www.f4wonline.com/newsletters/wrestling-observer-newsletter/december-28-2026-observer-newsletter-aew-revolution-ticket-sales-worlds-end-review-gleat-shutting-down/",
-      "source": "F4WOnline",
-      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000"
-    },
-    {
       "title": "Updated Estimate Of First Day Ticket Sales For AEW Revolution 2027 At SoFi Stadium - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFF3LVhFUEVpeUk2QTJkMXVYbTRGc2VtS1NPNXpPU0txVlV3M3FTMHhUdGotQS1BeTZuLXVPdy1lVVdwMVluenhhM3dZSWV4bXFKY3dwYlBSSHRzbldhVGpqLU1Kbm1fMmlnbDhudXBxSUZ5VlJsSWpyclFsQjVlNFdaSUlYek0?oc=5",
       "source": "WrestleTix",
       "pubDate": "Wed, 23 Dec 2026 22:03:03 GMT"
-    },
-    {
-      "title": "WWE Raw & SmackDown Washington tickets on sale - TicketNews",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVBWcXVDczBSc0tzT3NuekFfTm9RSkg1d2x2eWVxWW1yUm03Mm8wc3o4TnlCY0dSd1BLSno5U1JUZ0JWTXdxcnlNXzBGeUxMNjVESzBaRjZSLTlxcjd1NVFPMnlETWw2bms1VlRmS2NLVE9PYjRhMm8tbkUtVkNpNllEUzA5aG8?oc=5",
-      "source": "WWE Events & Tickets",
-      "pubDate": "Wed, 23 Dec 2026 21:50:27 GMT"
     },
     {
       "title": "AEW Revolution: Revised ticket sales count paints slightly rosier picture - Cageside Seats",
@@ -62,10 +61,10 @@
       "pubDate": "Wed, 23 Dec 2026 15:30:00 GMT"
     },
     {
-      "title": "WrestleTix Revises AEW Revolution Ticket Count After Missing 3,474 Seats At SoFi Stadium - Wrestling Headlines",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdnVENlltU29IT3pZeDEzTThrN3o2aERZU3puNHplVVFfSVo1RGhZUmg3bDl2T0JJZkhKVzlXOXUzc3RHZ1J3WXh4QUNlN3V1dnE1VU5XMlR5YnBGNml6VTM0YkhRc0p1OTNBUkRyNVozU3JTSHVGeTJDX2ZEeTdiRHBwUDVyLVRKZGY00gHEAUFVX3lxTFByakUzcmRqbEx6VVZDd1p3Q0JUQkRPcGszei1ySmVuOEZqTlVhQ01HRlZIQkpxNENJbGZOOFVZenFFYVJJMS1KOFpwQnRfN1FlT3BGZ2c1Nm1jZzB5UlRnODQ1M0ZNeFI2emkyLV9lNXFxcmNxZkRuVm1aczhWTXhHRkZzM2FWcldYYV9IcmV6Wmk4STNyWE0wZ2xuclRkTlNaNjZLRXlzYnJ4cm1xc3lLdnNFeHMwWXltdVJJSmpnM1RXRlg?oc=5",
-      "source": "WrestleTix",
-      "pubDate": "Wed, 23 Dec 2026 12:16:36 GMT"
+      "title": "WWE Raw & SmackDown Washington tickets on sale - TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVBWcXVDczBSc0tzT3NuekFfTm9RSkg1d2x2eWVxWW1yUm03Mm8wc3o4TnlCY0dSd1BLSno5U1JUZ0JWTXdxcnlNXzBGeUxMNjVESzBaRjZSLTlxcjd1NVFPMnlETWw2bms1VlRmS2NLVE9PYjRhMm8tbkUtVkNpNllEUzA5aG8?oc=5",
+      "source": "WWE Events & Tickets",
+      "pubDate": "Wed, 23 Dec 2026 10:27:51 GMT"
     },
     {
       "title": "Detroit Pistons WWE Night - December 27 vs Portland - NBA.com",
@@ -92,6 +91,12 @@
       "pubDate": "Tue, 22 Dec 2026 04:32:09 GMT"
     },
     {
+      "title": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTBhUjdQVWJSTUdXOTBCODl2UDhpY3VocWVKRnFORXZic2pHRzU0YWpmWmtnM3pXTFdsWk5LTFhXNUdCVUU4Z1psMkFNVzJTelg3UHRMS3pWaV9ueE5fdlBnTnJobWRZT2J2TUd6anQ2blc4WHJ1enZEdVc4eDh3RXBnTzI3QjhaM2RyTWhYR1M1UllHeEdTVw?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "pubDate": "Tue, 22 Dec 2026 04:32:00 GMT"
+    },
+    {
       "title": "Report: 12,100+ Tickets Currently Distributed For AEW Revolution 2027 - Fightful",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdU9yUnpyX3AtLVJ5LWNpUW1nckFoajVmSUpXcUJiVTF1bFFuUjlPOGlWZVk4dFBlcDZ0dzRnYlNWeXp0TkNQOTB3VUVic0dPZVVEbEQ1OUpKMjhETWEycF8tcTlpbmIzOVprUmo5alZCZHVydk96WGdsQ1pGcXJNdHZyNGpBRVpGbndUNVlBeFYtcmN4aU1lQjdfeGJXSXdrdFNxZQ?oc=5",
       "source": "WrestleTix",
@@ -104,21 +109,9 @@
       "pubDate": "Tue, 22 Dec 2026 02:31:33 GMT"
     },
     {
-      "title": "Two Shows, One Night: RAW & SmackDown - WWE",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tSWMyNXNma1dFSWRGMHNXSXo3OE5NTXpRY0oyYXppOUJoZDI5SUhfWXAtMVJieHBaYTg1OWN1enU4c3QtbGxKXzFoN1NTZzdSWGhodmg1ekhOczZPU1Y0a2FpbEZJQklRVUhDbGN3?oc=5",
-      "source": "WWE Events & Tickets",
-      "pubDate": "Mon, 21 Dec 2026 23:30:00 GMT"
-    },
-    {
-      "title": "WWE RAW PREVIEW (12/21): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2RHY3hENkNqS2U5OVY4dzdxczJhM25mVmRwZTdCSU1GdElRb2hTN2p2Mk1HcHFlZlM1VWduMzZVbFdJX2xaQlhLcTQyR1hHYngxcWNQTUxmTVItZHN1OHRDWkc4WXVPd3hKMGJydlRkaW9pQ2poc3JhTDhhQVpnY1IxLVBobS1GX05hSUZuV2pCTFVkZEg5M2NXaTY0M0t2QWp1a01kSlBBQnY2MDdobm5KV041dw?oc=5",
-      "source": "WWE Events & Tickets",
-      "pubDate": "Mon, 21 Dec 2026 19:25:28 GMT"
-    },
-    {
       "title": "AEW Revolution 2027 Rally: Ticket Go On Sale As Tony Khan Announces 16,000 In Queue - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckZQNkdzLWdNdy13LTBQdl9ROWc2UjFablJsX1U2UVozTnRUUnJHMi1oYmM0UG8xdHVUdlJGZjdDMTVFbXhnTzJUR1NNb0VBQk5la21mZkV0ZmZzYUhlUmtqUE1ISktZOGZWdHMtY3pORnEwNmZmRmxYd1pJZzhJTTZLSVE5TnFYdWpFYm5YV216aVM2cHc?oc=5",
-      "source": "AEW Dynamite & Collision",
+      "source": "AEW Events & Tickets",
       "pubDate": "Mon, 21 Dec 2026 18:46:44 GMT"
     },
     {
@@ -160,17 +153,227 @@
     {
       "title": "RAF Real American Freestyle | Sat \u2022 Dec 19 | Nassau Veterans Memorial Coliseum at Uniondale, NY - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlJhVDdLM0diOUhNZWZmdnZ1R0Q1OEhXMTZVd3JYaDdYYjBiTmdqSWhkMUc3UHJ4eEQ3WEswSjcxZ3EtR3VSekxpVWhadV9NUW9sMV9INE5LYUhUaEx3UGd1TG9maXZsMEtzcGd6T29xM3M3ekdFdkVZUDd6MkJCWGk3ZTl0dnByLWVuZGdQUkVmUkcxVXBnY3Q3aHlCWk9CbVJ1NWd0aGpGT0tEYUtERUFIdVY0VnNISWRoMWh0S1Y5TndQNW5mV20zNXU1WUM5cFdOLTdIbWh4cFRSbjJweDFZdnhmdw?oc=5",
-      "source": "Wrestlenomics",
+      "source": "WrestleTix",
       "pubDate": "Sun, 20 Dec 2026 05:00:00 GMT"
     },
     {
-      "title": "AEW Worlds End [Target Center, Minneapolis, MN] update - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2dPeXJCOUVwRVFhMWpiZVgzUWhTRnMzTGVKUGhpSkQ5VnpNdUR2am5NMnYxejUtRHFXMjlPQ3lwMUFlbXNab0FHM3lPWU5VRGdia3dEZ2pjdFdJN2dMbWdXcjJ0MHhqSS11ZGpXZGRoNG01MmU3STVIMHVFUS02SkdXZDNIaGtrNFkybzlEZmR1Q1ZDZS0zUw?oc=5",
-      "source": "Wrestlenomics",
-      "pubDate": "Fri, 18 Dec 2026 14:29:28 GMT"
+      "title": "WWE SMACKDOWN PREVIEW (12/18): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZGd5b3IybFNRVUN5ZWZMUWo3MzJsZnE0blRjbzdMTFotZm9PSHE4SE5oN0xYSkhEbS1MOGZCbVN1aUJKWmF5REVzMFBpQjJmMWJpX0U2amtLNlczWlFFd0lfOE9qWFI3czU0aV9fTXAyM0FORmlkUnpmcnUzZzdtVU5teUZqd2dacF84WWF0M3pXVm4xcUZ0aWsyNlhIMmViamtiNm14MXZBVy1mcFBERnVURUpDNUZ2R0tDc0xR?oc=5",
+      "source": "WWE Events & Tickets",
+      "pubDate": "Fri, 18 Dec 2026 18:16:01 GMT"
+    },
+    {
+      "title": "WWE Worlds Collide | Tue \u2022 Dec 15 | AdventHealth Arena at ESPN Wide World of Sports at Kissimmee, FL - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSHdpMHJDd3FQaVE3cnIyZ2N3aWNxcHRuY2Q5bXJIT2pnWjdaZ3NZMUpSS2lUQXViYU1OSS1kZWl5R3l2UTFGY3c5bjI2Tlh3ellZNXduNjE0OEl5TG1lZ3F1SUV3QVVhQWtXdHNNNFJIVGU3ZHVja0ktWlQ1RXVQX204VERvSUNla2R6OER0czNMVHVnbGdIeXJwQlo1YVNyRXNUUzI2MTZIaUljRk1SSWZaNWc1aS1nZzhPSXUxUkxDZG9ZN1l4YS1oWm1uaFZQRnpUSUlZX0F3cXZBNzJ3a2RmeE1aTXRtMWppTg?oc=5",
+      "source": "WrestleTix",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "WWE Saturday Night\u2019s Main Event Orlando tickets on sale Dec. 18 - TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTlXc0sxcEU4dE5xS19yTXJoSHdLT3ZmOUFOM0ViNUJJS045ZEMycURJNHhBd256U3JPcXNMajhncGJac1dObDA4VTRTMnZlODdhbW16anFaaUhrZWlqQlVSd2luVTl5YTVMWVdsZndSQTBEN0o0a1h5blJ4Qk9WWDhRckQ2RWlhd3kzSUpIT21fNnU2Y2xLMQ?oc=5",
+      "source": "WWE Events & Tickets",
+      "pubDate": "Fri, 18 Dec 2026 07:43:56 GMT"
     }
   ],
   "items": [
+    {
+      "title": "Callum Newman Believes He Has Surpassed Other NJPW Gaijins Like Will Ospreay, Kenny Omega, AJ Styles And More",
+      "link": "https://www.fightful.com/wrestling-news/callum-newman-believes-he-has-surpassed-other-njpw-gaijins-like-will-ospreay-kenny-omega-aj-styles-and-more",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 16:16:43 +0000",
+      "summary": "Callum Newman believes he has surpassed the other famous examples of gaijins succeeding in New Japan Pro Wrestling. Over the years, there have been a litany of pro wrestlers\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14231519/Untitled-Design-15.jpg?v=20261226161643",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AAA pleased with U.S. ticket sales, expects more events in 2027 | Exclusive",
+      "link": "https://www.f4wonline.com/news/wwe/aaa-pleased-us-ticket-sales-more-events-2027/",
+      "source": "F4WOnline",
+      "category": "Tickets",
+      "pubDate": "Sat, 26 Dec 2026 16:02:42 +0000",
+      "summary": "AAA is said to be pleased with ticket sales for most of its upcoming live events in the United States, and the promotion is expected to hold more shows, as well as some\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/07/AAA-Lucha-Libre-Logo.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Tatsumi Fujinami wins the IWGP Title \u2013 December 26 1990 | WON Flashback",
+      "link": "https://www.f4wonline.com/news/new-japan/tatsumi-fujinami-wins-iwgp-title-december-26-1990-won-flashback/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sat, 26 Dec 2026 16:00:00 +0000",
+      "summary": "December 26 1990 was the date that Tatsumi Fujinami defeated Riki Choshu to win the IWGP Title from Hamamatsu Arena. You can find Dave\u2019s review of the matches from NJPW King\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Tatsumi-Fujinami-wins-the-IWGP-Title-December-26-1990-_-WON-Flashback.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Callum Newman: If I See MJF Backstage At The Tokyo Dome I'm Going To Kick His Teeth In",
+      "link": "https://www.fightful.com/wrestling-news/callum-newman-if-i-see-mjf-backstage-at-the-tokyo-dome-im-going-to-kick-his-teeth-in",
+      "source": "Fightful",
+      "category": "Rumors",
+      "pubDate": "Sat, 26 Dec 2026 15:51:09 +0000",
+      "summary": "Callum Newman speaks about Wrestle Kingdom 21, noting that he will kick MJF's teeth in if he sees him backstage at the event. Originally at the event, Newman was scheduled to\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21070202/Screenshot-2026-12-21-at-7.00.27-AM.png?v=20261226155109",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Lucha Libre AAA Guerra de Titanes Preview, Start Time, How To Watch, Location (12/26)",
+      "link": "https://www.fightful.com/wrestling-news/lucha-libre-aaa-guerra-de-titanes-preview-start-time-how-to-watch-location-12-26",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 15:35:28 +0000",
+      "summary": "Viewing information and lineup for Lucha Libre AAA Guerra de Titanes on December 26. Lucha Libre AAA Guerra de Titanes (December 26, 2026) Venue: Arena Guadalajara City:\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26103406/HabGK4TasAA7YkC.jpeg?v=20261226153528",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Collision: Holiday Bash Preview (Dec. 26, 2026) \u2013 Full Card & Start Time - All Elite Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWVneVg4aWhHM0lYOGRiUGxmdUx0UExIYUVBQVVOWGR0S05zZ0cxZFAzWF9OZFRXc1lNS2tqbTY1c1FOLUdoaWQwbXVtN05aYkdEejRYVE5Yek1ubTVZMTlCY0k0b1c2SXhBVGdhajM3LTRyc0pFemgtTF9Vc2RGSnI1RW5HUEMxM0ZtWXhzTmZKNWZi?oc=5",
+      "source": "AEW News",
+      "category": "AEW",
+      "pubDate": "Sat, 26 Dec 2026 15:30:00 GMT",
+      "summary": "AEW Collision: Holiday Bash Preview (Dec. 26, 2026) \u2013 Full Card & Start Time All Elite Wrestling",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "MJF: Konosuke Takeshita Has A Lot Of Fire, He's An Incredible Japanese Professional Wrestler",
+      "link": "https://www.fightful.com/wrestling-news/mjf-konosuke-takeshita-has-a-lot-of-fire-hes-an-incredible-japanese-professional-wrestler",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 15:21:32 +0000",
+      "summary": "MJF discusses Konosuke Takeshita in a recent interview, noting that he has a lot of fire and is an incredible professional wrestler. At AEW New Year's Smash, Max is set to\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/24115536/Screenshot-565.png?v=20261226152132",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "\u23ea 2026: When Paige made her WWE return and shocked us all! \ud83d\ude24",
+      "link": "https://www.youtube.com/shorts/85oHVMiixfE",
+      "source": "YouTube \u2022 WWE",
+      "category": "YouTube",
+      "pubDate": "2026-12-26T15:00:26+00:00",
+      "summary": "New video from WWE.",
+      "image": "https://i.ytimg.com/vi/85oHVMiixfE/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Title Changes On This Day in Wrestling (December 26th)",
+      "link": "https://www.f4wonline.com/news/other-wrestling/title-changes-on-this-day-pro-wrestling-december-26th/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
+      "summary": "December 26 has been fairly busy for pro wrestling title changes. According to wrestlingdata.com, there have been around 162 major/notable title changes on this date\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Austin-Aries-ROH-Champion-2004.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "MJF: Kazuchika Okada Is Pretty Much A Wrestling God",
+      "link": "https://www.fightful.com/wrestling-news/mjf-kazuchika-okada-is-pretty-much-a-wrestling-god",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 14:54:33 +0000",
+      "summary": "MJF has spoken about Kazuchika Okada, noting that he has been 'pretty much a wrestling god' throughout his wrestling career. Throughout Okada's time in All Elite Wrestling,\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/04091351/Untitled-Design-4.jpg?v=20261226145433",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "MJF praises Kazuchika Okada as an \u2018incredible professional wrestler,\u2019 \u2018pretty much a wrestling god\u2019",
+      "link": "https://www.f4wonline.com/news/aew/mjf-praises-kazuchika-okada/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sat, 26 Dec 2026 14:18:02 +0000",
+      "summary": "MJF praised Kazuchika Okada in a promotional video published by Hulu Japan on Saturday. The AEW World Champion responded to a question about Japanese wrestlers in the AEW\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/03_IN_RING_PROMO_MJF_KYLE_FLETCHER__ANDRADE___12_09_2026_005_large.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The Great Khali Says Working With The Undertaker Was His Favorite Matchup In WWE: 'This Make Me An Overnight Star'",
+      "link": "https://www.fightful.com/wrestling-news/the-great-khali-says-working-with-the-undertaker-was-his-favorite-matchup-in-wwe-this-make-me-an-overnight-star",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 14:07:22 +0000",
+      "summary": "The Great Khali shares that working with The Undertaker was his favorite matchup during his time in WWE, making him an overnight star. In 2006 and 2007, Khali would be one of\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26090724/maxresdefault-147.jpg?v=20261226140722",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Samoa Joe\u2019s 21-month title reign ends \u2013 ROH Final Battle 2004 | WON Flashback",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/samoa-joe-21-month-title-reign-ends-roh-final-battle-2004-won-flashback/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sat, 26 Dec 2026 14:00:00 +0000",
+      "summary": "December 26 2004 was the date of ROH Final Battle 2004, and the main event saw Austin Aries defeat Samoa Joe to end the latter\u2019s 21-month reign as Ring of Honor Champion. You\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Samoa-Joe-ROH-Final-Battle-2004.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Matt Hardy addresses possible TNA creative role while still an active wrestler",
+      "link": "https://www.f4wonline.com/news/tna-wrestling/matt-hardy-addresses-possible-tna-creative-role/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sat, 26 Dec 2026 13:53:14 +0000",
+      "summary": "Matt Hardy has addressed the possibility of taking on a creative role with TNA Wrestling while remaining an active wrestler. On the latest episode of The Extreme Life of Matt\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/08/Matt-Hardy-AEW-Pose.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The Great Khali Explains Who Suggested He Use A Chop To The Head And The Vice Grip As Finishers",
+      "link": "https://www.fightful.com/wrestling-news/the-great-khali-explains-who-suggested-he-use-a-chop-to-the-head-and-the-vice-grip-as-finishers",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 13:46:39 +0000",
+      "summary": "The Great Khali recalls who suggested that he use a chop to the head and The Vice Grip as finishing maneuvers in WWE. During his tenure in WWE, Khali would be one of the most\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/08/12122757/khali-wwe-14122688611.jpg?v=20261226134639",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Bryan Alvarez\u2019s WWE SmackDown December 25 report for subscribers",
+      "link": "https://www.f4wonline.com/news/wwe/bryan-alvarez-wwe-smackdown-december-25-report-for-subscribers/",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 13:36:26 +0000",
+      "summary": "Bryan Alvarez\u2019s report on the December 25, 2026 edition of WWE SmackDown is now available for subscribers.",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Untitled-Design-36-1.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The Casino Battle Royale for an AEW World Championship Match! | AEW Worlds End 2026 Buy In",
+      "link": "https://www.youtube.com/watch?v=meW8uVVJcNk",
+      "source": "YouTube \u2022 AEW Wrestling",
+      "category": "YouTube",
+      "pubDate": "2026-12-26T13:00:38+00:00",
+      "summary": "New video from AEW Wrestling.",
+      "image": "https://i.ytimg.com/vi/meW8uVVJcNk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Collision Holiday Bash Preview, Start Time, How To Watch, Location (12/26)",
+      "link": "https://www.fightful.com/wrestling-news/aew-collision-holiday-bash-preview-start-time-how-to-watch-location-12-26",
+      "source": "Fightful",
+      "category": "AEW",
+      "pubDate": "Sat, 26 Dec 2026 13:00:00 +0000",
+      "summary": "Viewing information and lineup for AEW Collision Holiday Bash on December 26, 2026 AEW Collision Holiday Bash (December 26, 2026) Venue: Wintrust Arena City: Chicago, IL\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25192710/HaT9fHAXUAAWewa.jpeg?v=20261226002742",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "Jacy Jayne Becomes Longest Reigning WWE Women's US Champion",
       "link": "https://www.fightful.com/wrestling-news/jacy-jayne-becomes-longest-reigning-wwe-womens-us-champion",
@@ -238,6 +441,17 @@
       "spoiler": false
     },
     {
+      "title": "WWE SmackDown Winners, Live Grades, Reaction and Highlights From December 25 - Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWo3TDJOMWU2V1N1dDlYSjFXQ2ZFSGdxeVhJNlh6ZFpVMTM5MUJRN3EzelBGa2hDOVVKQVB5LWZKa3E0ZVQ0R3RhVFVLMnBXaTNMZkRvZUpoSUNiZVlvQnExbWpXcVJLeUYtWnhCbkE3QjJ2OXEwUk9wbXpXeU1UMExBb2VsN0RBaFJ1ZjdyOHpTUEVYTW1IV1ExTy1ibUVVVzFEdnN6dFNqNURMbUtrUndfeng?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 03:00:16 GMT",
+      "summary": "WWE SmackDown Winners, Live Grades, Reaction and Highlights From December 25 Bleacher Report",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Look at Frosty go! \u26c4\ufe0f\ud83e\udeb1\ud83d\ude02",
       "link": "https://www.youtube.com/shorts/MJ99OFXFYMM",
       "source": "YouTube \u2022 WWE",
@@ -293,17 +507,6 @@
       "spoiler": false
     },
     {
-      "title": "We wish you a Merry Christmashausen! \ud83c\udf85",
-      "link": "https://www.youtube.com/shorts/LbYeCcBkm1k",
-      "source": "YouTube \u2022 WWE",
-      "category": "YouTube",
-      "pubDate": "2026-12-26T02:43:48+00:00",
-      "summary": "New video from WWE.",
-      "image": "https://i.ytimg.com/vi/LbYeCcBkm1k/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "WWE SmackDown Results & Booking Grades (12/25/26): A Very Danhausen Christmas - Sports Illustrated",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UWVIxemxHRGhTdTZqdVVnX3BDYnFTMGF3Zkp3ZnIyeUc3bm1yV18zY0NBZkVmSExBS1J4WDl4QlFsakwxS1JjSWlvelliRzVQSnNtVjFJbUxfLThZaEJYc2pwMFZselJjX2Voc0diQlhEZmFZRUZPYlV3?oc=5",
       "source": "WWE News",
@@ -326,17 +529,6 @@
       "spoiler": true
     },
     {
-      "title": "Daryl Makes WWE Debut",
-      "link": "https://www.fightful.com/wrestling-news/daryl-makes-wwe-debut",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Sat, 26 Dec 2026 02:24:35 +0000",
-      "summary": "Daryl has come to WWE. On Friday's WWE SmackDown, Kyoki received a special gift from Santahausen, the Gingerbread Man, and Giulia, who was dressed as Mrs. Claus. When he\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25212411/Habho8SaUAAjLCh.jpeg?v=20261226022435",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Two title matches, Cody Rhodes vs. Baron Corbin set for next WWE SmackDown",
       "link": "https://www.f4wonline.com/news/wwe/two-title-matches-cody-rhodes-vs-baron-corbin-set-for-next-wwe-smackdown/",
       "source": "F4WOnline",
@@ -346,39 +538,6 @@
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Untitled-Design-36-1.jpg",
       "type": "article",
       "spoiler": false
-    },
-    {
-      "title": "Cody Rhodes vs. Baron Corbin, Men's And Women's US Title Bouts, More Set For 1/1 WWE SmackDown",
-      "link": "https://www.fightful.com/wrestling-news/cody-rhodes-vs-baron-corbin-mens-and-womens-us-title-bouts-more-set-for-1-1-wwe-smackdown",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Sat, 26 Dec 2026 02:19:13 +0000",
-      "summary": "The lineup is set for the first episode of WWE SmackDown of 2027. On Friday's SmackDown it was announced that Cody Rhodes and Baron Corbin will meet once again on the January\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25211841/HabiGioaAAEbu6o.jpeg?v=20261226021913",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Shiloh Hill Appears On WWE SmackDown",
-      "link": "https://www.fightful.com/wrestling-news/shiloh-hill-appears-on-wwe-smackdown",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Sat, 26 Dec 2026 02:01:43 +0000",
-      "summary": "Shiloh Hill made his way to the blue brand. The NXT superstar made an appearance on the December 25 episode of WWE SmackDown, meeting backstage with general manager Nick\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25210123/HabgysrW4AAg5gN.jpeg?v=20261226020143",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE SmackDown Results (12/25): Very Naughty, Very Nice Street Fight",
-      "link": "https://www.fightful.com/wrestling-news/wwe-smackdown-results-12-25-very-naughty-very-nice-street-fight",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Sat, 26 Dec 2026 00:21:46 +0000",
-      "summary": "World Wrestling Entertainment aired the latest episode of WWE SmackDown on December 25 from the Capital One Arena in Washington, DC. The event aired on USA Network and\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25192128/20261218_SD_Match_HausenSaintsNaughtyNice_16x9_Tonight-2.jpg?v=20261226024135",
-      "type": "article",
-      "spoiler": true
     },
     {
       "title": "WWE SmackDown live results: Danhausen vs. Ricky Saints in a Very Naughty, Very Nice Street Fight",
@@ -425,28 +584,6 @@
       "spoiler": false
     },
     {
-      "title": "Wrestling Open RI Results (12/21)",
-      "link": "https://www.fightful.com/wrestling-news/wrestling-open-ri-results-12-21",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 20:16:55 +0000",
-      "summary": "Beyond Wrestling held the latest episode of its Wrestling Open RI series on December 21 from Rhodes On The Pawtuxet in Cranston, Rhode Island. The event aired on IWTV. Full\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25151631/HaJvxmIWMAAZecM.jpg.webp?v=20261225201655",
-      "type": "article",
-      "spoiler": true
-    },
-    {
-      "title": "Watch: The Toni Storm Tapes | Episode 5: DEATH",
-      "link": "https://www.fightful.com/wrestling-news/watch-the-toni-storm-tapes-episode-5-death",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 19:55:04 +0000",
-      "summary": "The fifth and final tape is labeled \u201cDEATH\u201d. \ud83d\udcfc\ud83d\udc8b Since March 18, 2026, no one has seen or heard from Toni Storm. Last Wednesday, a package arrived at AEW\u2019s offices in\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25150029/maxresdefault-146.jpg?v=20261225200027",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Report: TNA production team unaware Mustafa Ali was departing company",
       "link": "https://www.f4wonline.com/news/report-tna-production-team-unaware-mustafa-ali-was-departing-company/",
       "source": "F4WOnline",
@@ -454,17 +591,6 @@
       "pubDate": "Fri, 25 Dec 2026 19:52:19 +0000",
       "summary": "There were apparently some people within TNA Wrestling who were unaware that Mustafa Ali would be departing the company. In his hometown of Chicago this Wednesday, Ali made\u2026",
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Mustafa-Ali-debuts-on-AEW-Dynamite.png",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Details On Mustafa Ali Leaving TNA Wrestling",
-      "link": "https://www.fightful.com/wrestling-news/details-on-mustafa-ali-leaving-tna-wrestling",
-      "source": "Fightful",
-      "category": "Rumors",
-      "pubDate": "Fri, 25 Dec 2026 18:52:16 +0000",
-      "summary": "More details on Mustafa Ali leaving TNA. Fightful Select reports, \"Mustafa Ali's deal with TNA expired after the companies recent El Paso tapings. The production team didn't\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24090638/Screenshot-371-e1798121211587.png?v=20261225185216",
       "type": "article",
       "spoiler": false
     },
@@ -502,17 +628,6 @@
       "spoiler": false
     },
     {
-      "title": "Oba Femi Return, John Cena To Make Special Announcement On 1/11 WWE Raw",
-      "link": "https://www.fightful.com/wrestling-news/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 17:27:07 +0000",
-      "summary": "Oba Femi and John Cena will appear. The January 11th edition of WWE Monday Night Raw on Netflix will take place at the United Center in Chicago, Illinois. WWE announced on\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25121440/IMG_8738.jpeg?v=20261225172707",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Kyle Fletcher believes AEW forced WWE \u2018into a corner\u2019 with Revolution announcement",
       "link": "https://www.f4wonline.com/news/aew/kyle-fletcher-believes-aew-forced-wwe-into-a-corner-with-revolution-announcement/",
       "source": "F4WOnline",
@@ -535,36 +650,14 @@
       "spoiler": false
     },
     {
-      "title": "WWE SmackDown Start Time Tonight (12-25-2026)",
-      "link": "https://www.f4wonline.com/event-guides/wwe-smackdown-start-time-tonight-12-25-2026/",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
-      "summary": "WWE SmackDown airs tonight as a pre-taped show after being filmed on Monday in Washington, D.C at Capital One Arena, with a start time of 8pm Eastern, 7pm Central and 5pm\u2026",
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/05/WWE-SmackDown-Logo-Arena-2026.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE sets date for Oba Femi\u2019s Raw return, John Cena special announcement",
-      "link": "https://www.f4wonline.com/news/wwe/wwe-sets-date-for-oba-femis-raw-return-john-cena-special-announcement/",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 16:59:03 +0000",
-      "summary": "A huge episode of WWE Raw is on tap for January 11, 2027. WWE has announced that the January 11 Raw episode from the United Center in Chicago will include Oba Femi\u2019s return,\u2026",
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/obacenaraw-scaled.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "AEW releases final episode of \u2018The Toni Storm Tapes\u2019",
-      "link": "https://www.f4wonline.com/news/aew/aew-releases-final-episode-of-the-toni-storm-tapes/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Fri, 25 Dec 2026 16:31:32 +0000",
-      "summary": "AEW has released the final episode of \u201cThe Toni Storm Tapes\u201d \u2014 with still no answers about what happened to Storm or when she\u2019ll be back on television. The five-part series\u2026",
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/tonitapesfinal-scaled.jpg",
-      "type": "article",
+      "title": "Avengers: Doomsday | Cast Answers Holiday Questions",
+      "link": "https://www.youtube.com/watch?v=wln18pioLss",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-25T17:00:21+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/wln18pioLss/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -579,17 +672,6 @@
       "spoiler": false
     },
     {
-      "title": "Harley Cameron & Kris Statlander address criticism of AEW Blood & Guts",
-      "link": "https://www.f4wonline.com/news/aew/harley-cameron-kris-statlander-address-criticism-of-aew-blood-guts/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Fri, 25 Dec 2026 16:28:00 +0000",
-      "summary": "Former AEW Women\u2019s Tag Team Champions Harley Cameron and Kris Statlander believe the AEW Blood & Guts matches haven\u2019t gone too far with their violence. Speaking to Rick\u2026",
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Harley-Cameron-Kris-Statlander-address-criticism-of-AEW-Blood-Guts.webp",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Marvel Is Giving the Fantastic Four a Wild New Makeover - Collider",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORkxWc1dtTk1xcXpRMlM1NnQtSE11UF9WYXd3al9WWndaRmJKamUtdVBEXzhXek4wZGtPRDBUWVo1aFNqeGN0S3podjJKOG5ZVUpwOHUxSm1lUnJVYno1cU1XWnNhRGVyN2xoN1NHWjdyazhxU2x1Rl9PT1g0NHlxMzF3?oc=5",
       "source": "Marvel Comics",
@@ -597,39 +679,6 @@
       "pubDate": "Fri, 25 Dec 2026 16:01:12 GMT",
       "summary": "Marvel Is Giving the Fantastic Four a Wild New Makeover Collider",
       "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "The Christmas-themed IMPACT \u2013 TNA IMPACT 2007 | WON Flashback",
-      "link": "https://www.f4wonline.com/news/tna-wrestling/the-christmas-themed-impact-tna-impact-2007-won-flashback/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000",
-      "summary": "TNA had a Christmas-themed episode of IMPACT back in 2007. While it didn\u2019t actually air on December 25 (it went out on December 20 2007), it\u2019s still full on Crimbo. The main\u2026",
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/AJ-Styles-TNA-IMPACT-Christmas-2007.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down",
-      "link": "https://www.f4wonline.com/newsletters/wrestling-observer-newsletter/december-28-2026-observer-newsletter-aew-revolution-ticket-sales-worlds-end-review-gleat-shutting-down/",
-      "source": "F4WOnline",
-      "category": "Tickets",
-      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000",
-      "summary": "Here\u2019s a preview of what\u2019s inside this week\u2019s Wrestling Observer Newsletter. A subscription is needed to read the full stories. Top Stories AEW Revolution Tickets on Sale,\u2026",
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/rev2027aew.jpeg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Matt Hardy addresses potential TNA debut for former WWE wrestler",
-      "link": "https://www.f4wonline.com/news/tna-wrestling/matt-hardy-addresses-potential-tna-debut-for-former-wwe-wrestler/",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 15:49:26 +0000",
-      "summary": "Could we see former WWE wrestler Bo Dallas/Uncle Howdy end up in TNA Wrestling? It sounds like Matt Hardy thinks it\u2019s a very realistic possibility. During a Q&A session on\u2026",
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Untitled-Design-44.jpg",
       "type": "article",
       "spoiler": false
     },
@@ -675,6 +724,17 @@
       "summary": "New video from AEW Wrestling.",
       "image": "https://i.ytimg.com/vi/ttd-va5cN9o/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Mustafa Ali makes surprise debut on AEW Dynamite, signs contract - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeUNmbThnWTJaUGxhYmZxaW9McnJpUFlBQU9WM1RiYmpJYWdfc191ckM3am1LVGNZZERvTUJMV1BSdDRKNXM5QjFURkRJRHF5UlFXbFp5bzh1S2xSdWVtWVZST2lBTGY1dGt2cmY2OGJSWlVNNGtxNjQtU0hVbzVrc29KRjBramVWcThXUWI3NEM2NnJKQVhqT1RSSjI2V2VkSjlrWkZVeHRzdWVHemM4MUp5UkJGNG5DTEZlT05yV3c?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Fri, 25 Dec 2026 05:29:14 GMT",
+      "summary": "Mustafa Ali makes surprise debut on AEW Dynamite, signs contract NewsBreak: Local News & Alerts",
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -784,6 +844,17 @@
       "pubDate": "2026-12-24T17:00:28+00:00",
       "summary": "New video from Smosh.",
       "image": "https://i.ytimg.com/vi/njOQLN1aFGU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Celebrate the holidays with Marvel \u2603\ufe0f\ud83c\udf81\ud83e\udd8c",
+      "link": "https://www.youtube.com/shorts/BTY6_-Rr_z0",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-24T17:00:20+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/BTY6_-Rr_z0/hqdefault.jpg",
       "type": "video",
       "spoiler": false
     },
@@ -898,17 +969,6 @@
       "spoiler": false
     },
     {
-      "title": "MJF's night went from BAD to WORSE! | AEW Dynamite: Holiday Bash 2026",
-      "link": "https://www.youtube.com/watch?v=fynhYdM09Ks",
-      "source": "YouTube \u2022 AEW Wrestling",
-      "category": "YouTube",
-      "pubDate": "2026-12-24T05:00:29+00:00",
-      "summary": "New video from AEW Wrestling.",
-      "image": "https://i.ytimg.com/vi/fynhYdM09Ks/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "AEW Dynamite: Holiday Bash Results | Dec. 23, 2026 Recap - All Elite Wrestling",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOFVxTllfQWEtMTRRSGpuVGlQYzdjdTlTZFo4R0trOE5xSlpWSTlUVS1MQVI3OHRxcXE2NHdzY3hGZEhURWRMVDlzdHB1bVI2VktabS0xb1lwVDNWcnhXOXd5LTBVckphZFdRRVBaN1d1dW96Qm83NnpIUXBzTmtEdldfM3ZXci1rOExveGZGTUJ5ZHM?oc=5",
       "source": "AEW News",
@@ -953,6 +1013,17 @@
       "spoiler": false
     },
     {
+      "title": "Avengers: Doomsday | Now Playing In Theaters",
+      "link": "https://www.youtube.com/watch?v=dr8e-Ow48Cw",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-24T00:53:12+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/dr8e-Ow48Cw/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "WWE Smackdown, Dec 18 on USA Network: 1,080,000 viewers; 0.21 P18-49 rating - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUWtud3NvVjU3aHdsdmhSeVZqQ1ZnZTI5S2U1WUNTQmNoUkZJc200WHhOSHpSemxqdldWelc2TFR2ZTJiSjdQQUxrN2tTV1RHZDM1TklGTUVfRWJQXzJwNktrUmVjNXp1ZWhsTWtMYkd6eGhsUGNBWFA3QjlPVWpscDhBWQ?oc=5",
       "source": "Wrestlenomics",
@@ -975,14 +1046,14 @@
       "spoiler": false
     },
     {
-      "title": "WWE Raw & SmackDown Washington tickets on sale - TicketNews",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVBWcXVDczBSc0tzT3NuekFfTm9RSkg1d2x2eWVxWW1yUm03Mm8wc3o4TnlCY0dSd1BLSno5U1JUZ0JWTXdxcnlNXzBGeUxMNjVESzBaRjZSLTlxcjd1NVFPMnlETWw2bms1VlRmS2NLVE9PYjRhMm8tbkUtVkNpNllEUzA5aG8?oc=5",
-      "source": "WWE Events & Tickets",
-      "category": "Tickets",
-      "pubDate": "Wed, 23 Dec 2026 21:50:27 GMT",
-      "summary": "WWE Raw & SmackDown Washington tickets on sale TicketNews",
-      "image": "",
-      "type": "article",
+      "title": "A heartfelt exchange between Professor X and Magneto \u2764\ufe0f\u200d\ud83e\ude79",
+      "link": "https://www.youtube.com/shorts/GNnzPFLxbIA",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-23T22:00:20+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/GNnzPFLxbIA/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -992,6 +1063,17 @@
       "category": "AEW",
       "pubDate": "Wed, 23 Dec 2026 21:45:12 GMT",
       "summary": "New details emerge on Bayley possibly leaving WWE for big money in AEW Cageside Seats",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "\u2018Avengers: Secret Wars\u2019 Is Going to Be \u2018High Fantasy\u2019 - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaVZfNlFTaGt0dFJXMmpCYlYwWmpOVDRKVHNoay1MdHR4U3I5dUMzWTQwWi1ZWWxoa2ZwUFJjZzlqUHFPWUJDYk9qNjR4RmpNd2ZwTXp6Mk42TmRxRlpCc0tqNjNmbzNaTlYtTWtuakxFWWVoX2xqX2VzV19Nb0g0OGdjWVJBZw?oc=5",
+      "source": "Marvel News",
+      "category": "Marvel",
+      "pubDate": "Wed, 23 Dec 2026 20:00:32 GMT",
+      "summary": "\u2018Avengers: Secret Wars\u2019 Is Going to Be \u2018High Fantasy\u2019 Gizmodo",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1021,7 +1103,7 @@
     {
       "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director\u2019s Cut - Comic Book Resources",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0V2hlTW16V0Judw?oc=5",
-      "source": "Marvel Studios",
+      "source": "Marvel News",
       "category": "Marvel",
       "pubDate": "Wed, 23 Dec 2026 19:00:12 GMT",
       "summary": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director\u2019s Cut Comic Book Resources",
@@ -1038,6 +1120,17 @@
       "summary": "TKO Q2 Revenue Climbs 18% as UFC, WWE Drive Growth TicketNews",
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Franklin Revives Sue \ud83e\udd2f The Fantastic Four: First Steps",
+      "link": "https://www.youtube.com/shorts/Xp0jO3NJPhU",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-23T18:00:07+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/Xp0jO3NJPhU/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1085,23 +1178,23 @@
       "spoiler": false
     },
     {
+      "title": "AEW Dynamite & Collision Viewership & Ratings Report, 12/16/2026 - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0JCZXBTX0dMcE5Lc3JpMUZ0cU8yX2IxTzlXUE93VGlDbXhPbnQ3U1RLaHgxRGlxODlSSUdWY3BSZlhNRTZRM3BycmZaNXIwWG50Q01OblZRR01fdWg3X1VidUptVXMxd3hfY1pwcnRXOWkzUnVyNk9UVnh6SGNwZS1TdDZON2pkMDZTQ0JJWnhwVnVpWmJlTg?oc=5",
+      "source": "TV Ratings & Quarters",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 15:30:00 GMT",
+      "summary": "AEW Dynamite & Collision Viewership & Ratings Report, 12/16/2026 Wrestling Inc.",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Tom Holland\u2019s Spider-Man Will Return in \u2018Avengers: Secret Wars\u2019 - Collider",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iVjVXVlR1YktBNVhxOTBKRTlQbzZKbXl3Tlkxd0VwSzY3dDQ4X1F4MG1ldXRaemhkMDkwV0VpMEJFSjlGbEtRTnN2dVpfM1ZRanZUR2o1MUZ4RmNvOHM0ZW1sS2lFajJhQTZMUjFXNW9PYjQ?oc=5",
       "source": "Marvel News",
       "category": "Marvel",
       "pubDate": "Wed, 23 Dec 2026 15:22:33 GMT",
       "summary": "Tom Holland\u2019s Spider-Man Will Return in \u2018Avengers: Secret Wars\u2019 Collider",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WrestleTix Revises AEW Revolution Ticket Count After Missing 3,474 Seats At SoFi Stadium - Wrestling Headlines",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdnVENlltU29IT3pZeDEzTThrN3o2aERZU3puNHplVVFfSVo1RGhZUmg3bDl2T0JJZkhKVzlXOXUzc3RHZ1J3WXh4QUNlN3V1dnE1VU5XMlR5YnBGNml6VTM0YkhRc0p1OTNBUkRyNVozU3JTSHVGeTJDX2ZEeTdiRHBwUDVyLVRKZGY00gHEAUFVX3lxTFByakUzcmRqbEx6VVZDd1p3Q0JUQkRPcGszei1ySmVuOEZqTlVhQ01HRlZIQkpxNENJbGZOOFVZenFFYVJJMS1KOFpwQnRfN1FlT3BGZ2c1Nm1jZzB5UlRnODQ1M0ZNeFI2emkyLV9lNXFxcmNxZkRuVm1aczhWTXhHRkZzM2FWcldYYV9IcmV6Wmk4STNyWE0wZ2xuclRkTlNaNjZLRXlzYnJ4cm1xc3lLdnNFeHMwWXltdVJJSmpnM1RXRlg?oc=5",
-      "source": "WrestleTix",
-      "category": "Tickets",
-      "pubDate": "Wed, 23 Dec 2026 12:16:36 GMT",
-      "summary": "WrestleTix Revises AEW Revolution Ticket Count After Missing 3,474 Seats At SoFi Stadium Wrestling Headlines",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1124,6 +1217,17 @@
       "category": "Marvel",
       "pubDate": "Wed, 23 Dec 2026 11:00:13 GMT",
       "summary": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four IMDb",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Raw & SmackDown Washington tickets on sale - TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVBWcXVDczBSc0tzT3NuekFfTm9RSkg1d2x2eWVxWW1yUm03Mm8wc3o4TnlCY0dSd1BLSno5U1JUZ0JWTXdxcnlNXzBGeUxMNjVESzBaRjZSLTlxcjd1NVFPMnlETWw2bms1VlRmS2NLVE9PYjRhMm8tbkUtVkNpNllEUzA5aG8?oc=5",
+      "source": "WWE Events & Tickets",
+      "category": "Tickets",
+      "pubDate": "Wed, 23 Dec 2026 10:27:51 GMT",
+      "summary": "WWE Raw & SmackDown Washington tickets on sale TicketNews",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1168,39 +1272,6 @@
       "category": "Business",
       "pubDate": "Wed, 23 Dec 2026 02:56:58 GMT",
       "summary": "AEW star Orange Cassidy previews Holiday Bash in Chicago | ChicagoLIVE Prime-Time FOX 32 Chicago",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE Raw ratings notes: Wrestlepalooza fallout show & John Cena Classic hit record viewership lows - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2pad21EMGlyNnRfOF9hSEh1bkJxR01nWlRiN19RYXBJdmtGT1RHdHZTYlpkTFdCRy1GV3hKQXp5OWZsbEl1Vm1vNFlLckFzdUFoZEhjRHM0WHRMYW1nMGJIeVppak54dGFmYm15UXZPamk4T0FieldYNlVPa0JDQU5xYWdyazlzckVSeWVLbw?oc=5",
-      "source": "TV Ratings & Quarters",
-      "category": "Business",
-      "pubDate": "Wed, 23 Dec 2026 02:38:26 GMT",
-      "summary": "WWE Raw ratings notes: Wrestlepalooza fallout show & John Cena Classic hit record viewership lows F4W/WON",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE NXT results, live discussion: Hail vs. Grey - Cageside Seats",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUHdXTDRHX3JBMnFaQl9vMThNQTRjMDBQWmZQNGRxeHE3ZlpYV0VuWjJwR01HYmQ3dkQyU3FVUU1fV0hvRG54cnB6MHY1OUtVSVlyRjNmelN1ODZKcHRiQnJkSlM1U3NmaDBLb015Wks5YXVxTk9uNjZ2LXNETHdfTXJYLWN5bHFtZm5nSGdkWlBiZWZuSkFqajFGT0ZkUQ?oc=5",
-      "source": "WWE News",
-      "category": "WWE",
-      "pubDate": "Wed, 23 Dec 2026 01:00:00 GMT",
-      "summary": "WWE NXT results, live discussion: Hail vs. Grey Cageside Seats",
-      "image": "",
-      "type": "article",
-      "spoiler": true
-    },
-    {
-      "title": "WWE Monday Night Raw John Cena Classic 2026 - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORlBRd3dSU1V0MndXOGZWdE5sTEctckdDMUZyNE91SG1UQjkteXFuZVYyWFlCYXA2OFZBTnVaV2VhWndOcDZsZmZUTHp6MmVHcnE1QVZhdEltNWJpM2tPaUJwZHNFMi1obVNhV1VDQVBmVW9PdmRxN0ZPaC1aNDBCbzhJank2dVloSHg5Mw?oc=5",
-      "source": "Wrestling Business",
-      "category": "Business",
-      "pubDate": "Tue, 22 Dec 2026 22:33:09 GMT",
-      "summary": "WWE Monday Night Raw John Cena Classic 2026 Wrestlenomics",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1272,6 +1343,39 @@
       "spoiler": false
     },
     {
+      "title": "A brief #MarvelComics history of Reed Richards and Doctor Doom.",
+      "link": "https://www.youtube.com/shorts/fEGEC1SlGsk",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-22T20:00:01+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/fEGEC1SlGsk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Yep, that was rehearsal footage WWE aired on Raw last night - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUNNeURER1J1VUw4V01aZU50Rlp2T1NJejF2Vm5ZcG5oRnJlWjRQMjRGbFZ4Vlg0YmEwV1BvSXE0b19GSk92eFFuMkc4TWZRT1hyREFjRFpfNmNUaDAxVkpYYWJwazRJcHZGdlB5bjdrUjJYbFozX0lIWkExRU9YYXhXVmY4aW1jTVE4cVJSNmJwWE1CWjExeFBhSi1BRmxsQlViZ1g3ckF4N0puX2dj?oc=5",
+      "source": "Wrestling Business",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 19:31:40 GMT",
+      "summary": "Yep, that was rehearsal footage WWE aired on Raw last night Cageside Seats",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "He used to be kind. He used to be caring.",
+      "link": "https://www.youtube.com/shorts/w68LlIk8B2M",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-22T19:00:28+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/w68LlIk8B2M/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Detroit Pistons WWE Night - December 27 vs Portland - NBA.com",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KcW9PRDdOWUtqR29xUEFFWDMwT1FGS196dTZOek1QUnFJTTQwOGJ0Zmk2clR3RXBGVTY5ZHlKQUtwZzRwRUVPN1FaLXh4RjZtYktGWDhfOFM3RTFNRmxnZnM4OVQwNGZiZEFpNWw0RWR2YmMtZFJUbEJUUW9pZw?oc=5",
       "source": "WWE Events & Tickets",
@@ -1327,6 +1431,17 @@
       "spoiler": false
     },
     {
+      "title": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTBhUjdQVWJSTUdXOTBCODl2UDhpY3VocWVKRnFORXZic2pHRzU0YWpmWmtnM3pXTFdsWk5LTFhXNUdCVUU4Z1psMkFNVzJTelg3UHRMS3pWaV9ueE5fdlBnTnJobWRZT2J2TUd6anQ2blc4WHJ1enZEdVc4eDh3RXBnTzI3QjhaM2RyTWhYR1M1UllHeEdTVw?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "category": "Tickets",
+      "pubDate": "Tue, 22 Dec 2026 04:32:00 GMT",
+      "summary": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show Yahoo Sports",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Report: 12,100+ Tickets Currently Distributed For AEW Revolution 2027 - Fightful",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdU9yUnpyX3AtLVJ5LWNpUW1nckFoajVmSUpXcUJiVTF1bFFuUjlPOGlWZVk4dFBlcDZ0dzRnYlNWeXp0TkNQOTB3VUVic0dPZVVEbEQ1OUpKMjhETWEycF8tcTlpbmIzOVprUmo5alZCZHVydk96WGdsQ1pGcXJNdHZyNGpBRVpGbndUNVlBeFYtcmN4aU1lQjdfeGJXSXdrdFNxZQ?oc=5",
       "source": "WrestleTix",
@@ -1360,17 +1475,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Raw Results As Royce Keys \u201cRetains\u201d World Title - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzZLUUwxcUJRWXVBaDV0V283SzVYR0pvNzV6R185S2xvTTk0R1dZM0d2bDhUVTVNNVpVdS1TRzJpcGVMcWFUbW9td29iUmkzaHA4OVh1NXlMbG5EQnBNTkVISkJHWDNod0c4cjJZa1ZIVkVUZ2h3TlVDRjNrTTEzQS1EVFRNUnJtX2JVaTlVc0lTNHBSZ1pQMkxiM05GNTNlZ0hybU1n?oc=5",
-      "source": "WWE News",
-      "category": "WWE",
-      "pubDate": "Tue, 22 Dec 2026 02:14:37 GMT",
-      "summary": "WWE Raw Results As Royce Keys \u201cRetains\u201d World Title Forbes",
-      "image": "",
-      "type": "article",
-      "spoiler": true
-    },
-    {
       "title": "WWE Raw Results (12/21/26): IYO SKY Relinquishes Women's Intercontinental Title - Sports Illustrated",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjFPV3hJSzJiYTR3LWoyMDQwMWZHdkpKMDgtWnphM0s2akt5X2hvMlltQ0hkUER3WGR5dmZtZFN5VmdNQ3JlTWYyMlR4SFNnV3hBOFBDQnl4SjZIV2k3d1VQSl9VX0QzQ01JdlJUMGtUcHF3UTh6eWl3T0xpdGFuWV94Q01UbXk4Y1h4VVdqaUFjb3ppbDFMNWZQOTF6SXQyN01XZERra3FxaGFkSFhTUlF6SU41ekNXa1Vn?oc=5",
       "source": "WWE News",
@@ -1395,8 +1499,8 @@
     {
       "title": "Two Shows, One Night: RAW & SmackDown - WWE",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tSWMyNXNma1dFSWRGMHNXSXo3OE5NTXpRY0oyYXppOUJoZDI5SUhfWXAtMVJieHBaYTg1OWN1enU4c3QtbGxKXzFoN1NTZzdSWGhodmg1ekhOczZPU1Y0a2FpbEZJQklRVUhDbGN3?oc=5",
-      "source": "WWE Events & Tickets",
-      "category": "Tickets",
+      "source": "WWE News",
+      "category": "WWE",
       "pubDate": "Mon, 21 Dec 2026 23:30:00 GMT",
       "summary": "Two Shows, One Night: RAW & SmackDown WWE",
       "image": "",
@@ -1426,6 +1530,17 @@
       "spoiler": false
     },
     {
+      "title": "AEW Collision Winter Is Coming Viewership & Ratings Report: 12/12/2026 - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWxrQ21EVnVicjJ1X2NDdnVXbXZTXzlKRHlxOFdTZWhXUzFCWU9YYy1TSGVlbU9JRVJ0R1BsZEIwckp0cDRKS2pid3l6T2E2Z1Y2S0hRMWhXdFIzc0xYc3FrSUs1eGpSeTVPY2hTX1RCVF91RXBYeUdUUjZhX3E5VzliMjd3d194QnVOeGRQRk9oVVQwaUttTU9sUnBOYWpTYnhVa2RGSQ?oc=5",
+      "source": "TV Ratings & Quarters",
+      "category": "Business",
+      "pubDate": "Mon, 21 Dec 2026 20:22:44 GMT",
+      "summary": "AEW Collision Winter Is Coming Viewership & Ratings Report: 12/12/2026 Wrestling Inc.",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Fantastic Four: Incursions #1 Preview: In The Final Hours Before Oblivion, Will MARVEL'S FIRST FAMILY Save Their World... Or Find The Courage To Say Goodbye - Comic Watch",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPbFhRcU5lRFpBdnhrYm1YcGFMa1laUzdidzZmRHZyR3FIa1ZsUHZMZG5ITkh6cHMyZ0NNY3YwYkhEWTdmbnJPT3JkZXpJWE0waTJDaXZyanYxUlZlLXEtaDdmOFZUQkZmVjZxTDRFQUt5elk3djFHY19MaFdwNENXR2FEZTYtYUFQS196bUJwZ0NxU1lxOWsxOUMzSWJkNHlMbDREMk1nbVN0V3B0WmNzSEdtU0wzbHFObWh1dGdKLWdxUnJFQlhKcEplOEdDN2gybVdZd3dzVzlhbDBZUi13RXRpNkoxUkdOdnlvZUFRc0Q3YzBuNXBMbmtZekZEWmJId25fX0hjYXlHZHVSSHp0RV9nWnE0d0I0SWtkMDl3?oc=5",
       "source": "Marvel Comics",
@@ -1434,6 +1549,17 @@
       "summary": "Fantastic Four: Incursions #1 Preview: In The Final Hours Before Oblivion, Will MARVEL'S FIRST FAMILY Save Their World... Or Find The Courage To Say Goodbye Comic Watch",
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "This Cast is Delightfully Unhinged \ud83d\ude06",
+      "link": "https://www.youtube.com/shorts/03RhXuU3QUw",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-21T20:00:33+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/03RhXuU3QUw/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1448,17 +1574,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE RAW PREVIEW (12/21): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2RHY3hENkNqS2U5OVY4dzdxczJhM25mVmRwZTdCSU1GdElRb2hTN2p2Mk1HcHFlZlM1VWduMzZVbFdJX2xaQlhLcTQyR1hHYngxcWNQTUxmTVItZHN1OHRDWkc4WXVPd3hKMGJydlRkaW9pQ2poc3JhTDhhQVpnY1IxLVBobS1GX05hSUZuV2pCTFVkZEg5M2NXaTY0M0t2QWp1a01kSlBBQnY2MDdobm5KV041dw?oc=5",
-      "source": "WWE Events & Tickets",
-      "category": "Tickets",
-      "pubDate": "Mon, 21 Dec 2026 19:25:28 GMT",
-      "summary": "WWE RAW PREVIEW (12/21): Announced matches, location, ticket sales, how to watch Pro Wrestling Torch",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "How WWE Became Hip-Hop\u2019s New Courtside - boardroom.tv",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2UEdjVEtWWURWX3FvR1ozRUFGcklBWGdycm9uNElFckNXaXNCSG1GSTZaZVZZYXJ0dndHTTVRZlExMDRGX1BsTVEzRWRrYmJtYVZGeGpqZ3lFSWE4czlObThma1FlQ1U?oc=5",
       "source": "Wrestling Business",
@@ -1470,9 +1585,20 @@
       "spoiler": false
     },
     {
+      "title": "Avengers: Doomsday Breaks Box Office Opening Record, Despite Divided Audience & Critic Reviews - Disney Tourist Blog",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHI2T1NIT1NCNDE2dmo2VzJoNDZ6SWxnX2k3QjZTamhSdEtlTndTcmZXR1RzbXJPY2VtX040MzNVRHU0Ul9OUVlXaHZ1R2RoUzNfQ09qS3JmOWhPeTBhNHZqVDZWOGxaV2daNXZBNVFVVG5DbFhwaGtpYmJMaFc4ZnNFcWZERzEtOWZTM3ZuSzRwS0VUOEFaVElIZVQtdndSMFlYeEtkTk5KWkJRQXpCRHhSVlA4bk9GWkJRX24zX0psbDQ?oc=5",
+      "source": "Marvel Studios",
+      "category": "Marvel",
+      "pubDate": "Mon, 21 Dec 2026 18:51:10 GMT",
+      "summary": "Avengers: Doomsday Breaks Box Office Opening Record, Despite Divided Audience & Critic Reviews Disney Tourist Blog",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "AEW Revolution 2027 Rally: Ticket Go On Sale As Tony Khan Announces 16,000 In Queue - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckZQNkdzLWdNdy13LTBQdl9ROWc2UjFablJsX1U2UVozTnRUUnJHMi1oYmM0UG8xdHVUdlJGZjdDMTVFbXhnTzJUR1NNb0VBQk5la21mZkV0ZmZzYUhlUmtqUE1ISktZOGZWdHMtY3pORnEwNmZmRmxYd1pJZzhJTTZLSVE5TnFYdWpFYm5YV216aVM2cHc?oc=5",
-      "source": "AEW Dynamite & Collision",
+      "source": "AEW Events & Tickets",
       "category": "Tickets",
       "pubDate": "Mon, 21 Dec 2026 18:46:44 GMT",
       "summary": "AEW Revolution 2027 Rally: Ticket Go On Sale As Tony Khan Announces 16,000 In Queue Yahoo Sports",
@@ -1547,12 +1673,23 @@
       "spoiler": false
     },
     {
-      "title": "Post-Worlds End AEW Injury Report: Kyle Fletcher, Swerve Strickland & More (AEW News) - WhatCulture.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUVnZ2FJR1Q5Qnl0SUswby1GV3pGMjZad2l5MC1hcElNX1MtS2JZalprcWd2dFRPRW9vYXJkMm5ETXVHSk0zU1JwbU51NXBDcmM4RWdZMXo5R0hMdElRRTRsUnR0cnZQQ001Mi1OZ0EtbjVqWVZyZGpiM0hvd1dneTdHYU1YczRDS1dYeXlNSl9MTVJZZlI1Z2dJWFB5SE9UOXBkWWdfX0FaRmc?oc=5",
-      "source": "AEW Roster & News",
-      "category": "AEW",
-      "pubDate": "Mon, 21 Dec 2026 09:31:23 GMT",
-      "summary": "Post-Worlds End AEW Injury Report: Kyle Fletcher, Swerve Strickland & More (AEW News) WhatCulture.com",
+      "title": "Bucky and Sam Fight John Walker | The Falcon and the Winter Solder | Official Clip",
+      "link": "https://www.youtube.com/watch?v=8xPshvldnMY",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-21T14:00:39+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/8xPshvldnMY/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Marvel Studios\u2019 Avengers: Doomsday Is Now In Cinemas - Disney+",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45Rm05dno0UElFY0NjNDhjNW5RU1FQUHdHQ01DVWF6WWpUcDlNdmg1Vl8zQ1J2eWdvT29kaHgxcGJuR3ljcW5CZGNFcW54eG9OV0Nzb1hBOUlfamdwU3pveEdtMEVVb1VBU19pMUVWY1VJMlpFcVE?oc=5",
+      "source": "Marvel Studios",
+      "category": "Marvel",
+      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "summary": "Marvel Studios\u2019 Avengers: Doomsday Is Now In Cinemas Disney+",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1564,17 +1701,6 @@
       "category": "AEW",
       "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
       "summary": "Wrestling Contract Expiration Dates: WWE, AEW, TNA, & More Fightful",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Marvel Studios\u2019 Avengers: Doomsday Is Now In Cinemas - Disney+",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45Rm05dno0UElFY0NjNDhjNW5RU1FQUHdHQ01DVWF6WWpUcDlNdmg1Vl8zQ1J2eWdvT29kaHgxcGJuR3ljcW5CZGNFcW54eG9OV0Nzb1hBOUlfamdwU3pveEdtMEVVb1VBU19pMUVWY1VJMlpFcVE?oc=5",
-      "source": "Marvel Studios",
-      "category": "Marvel",
-      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "summary": "Marvel Studios\u2019 Avengers: Doomsday Is Now In Cinemas Disney+",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1613,23 +1739,23 @@
       "spoiler": false
     },
     {
+      "title": "Stronger and better together.",
+      "link": "https://www.youtube.com/shorts/xe_5-NJqp_8",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-20T22:00:24+00:00",
+      "summary": "New video from Marvel Entertainment.",
+      "image": "https://i.ytimg.com/vi/xe_5-NJqp_8/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "When WWE Star Oba Femi Could Return To Raw - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNk9GZ0NnNm1od1JuV0NOQmY1Z0VQZlBuUWl1MTNzWmZyRHFNSjg1TUg1UXZWa0Zwejh6dWZ4aU9VMEFGbWZBV3FqSzFMdE5mSU9MYW5rYXpnSXZmRVdKblZIaGVCa09nVndiTGFXWEZOLW84T01abjJ1S3V0ZjF1eVVqWVBhQVlKc0E?oc=5",
       "source": "Wrestling Business",
       "category": "Business",
       "pubDate": "Sun, 20 Dec 2026 20:25:35 GMT",
       "summary": "When WWE Star Oba Femi Could Return To Raw Yahoo Sports",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "\u2018Avengers: Doomsday\u2019 Scores Biggest Weekend Ever With $365M, Beating \u2018Spider-Man: Brand New Day\u2019 - The Hollywood Reporter",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNKVFZTZkpYUVl3cFFZNVJfaVJ4b2JMNDd2YUFoV1JDYTI2dWQ1N2FqVlY2NGdoMFI?oc=5",
-      "source": "Marvel Studios",
-      "category": "Marvel",
-      "pubDate": "Sun, 20 Dec 2026 19:13:12 GMT",
-      "summary": "\u2018Avengers: Doomsday\u2019 Scores Biggest Weekend Ever With $365M, Beating \u2018Spider-Man: Brand New Day\u2019 The Hollywood Reporter",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1646,56 +1772,12 @@
       "spoiler": false
     },
     {
-      "title": "\u2018Avengers: Doomsday\u2019 and \u2018Dune 3\u2019 Obliterate Record for Biggest Weekend in Box Office History With $465 Million - Variety",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1lOc01na2ZwMnVvc3BwTGdmZXRpSUhlN1pOWlhyQUFDbnBmek9rVFVjcXU2cHk4UDh5S1J2c001c05hTWktQW5kLTRVdzBtSEhhOGNXbnpuS180R190M1Jtd05wak5Zb0QzbXd1eUJCeXJDWXpMQmlsTkcxLU5LaUNtc3lrbWJoeFdBeG9saUk2Unc1ak9qRF9HRkNTTElRUFhvUlNLMWpOR1VqVEN3Wg?oc=5",
-      "source": "Marvel Studios",
-      "category": "Marvel",
-      "pubDate": "Sun, 20 Dec 2026 17:00:00 GMT",
-      "summary": "\u2018Avengers: Doomsday\u2019 and \u2018Dune 3\u2019 Obliterate Record for Biggest Weekend in Box Office History With $465 Million Variety",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Invisible Woman\u2019s MALICE Persona Explained, All Fantastic Four Comic Lore - ScreenRant",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXZfd0tiQ296Y1NvMGlQZm9IR2VjakhKNVlVTk5zZDlCUGhNZnBSckRLUG1BZk50TDVqcW04dGNuNWRnZVlxbG5CVEpkZG1aeXVNR0hyYzY1bWc2cG5qdXFsQnZ6b0Jwb0dUQTJiWkJVT0twQVZuWDROcVRMWjJvVGhn?oc=5",
-      "source": "Marvel Comics",
-      "category": "Marvel",
-      "pubDate": "Sun, 20 Dec 2026 16:02:45 GMT",
-      "summary": "Invisible Woman\u2019s MALICE Persona Explained, All Fantastic Four Comic Lore ScreenRant",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "FIRST COUNT: AEW Dynamite [UW - Milwaukee Panther Arena , Milwaukee, WI] - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOE1aQ0lobUlVanowSlg3dmZTcEt1ckVub1Z5Rkp6aG1kY1lJV2Q0LXZXdDhiVmNrbm9KelFOdHh6WjFadTVHcjNkNG5DQms3VUpSX2VCLXFZUXRKUFlDd3IwdE81Y2V5dkd6eTM0R1lEdWRDUDBleU5YY25KQ2pycGpOMWZLWFFPaW9wMy1xZHZRcWc3em9lYktuVjZTMlJmekxGOHNtZjVYOFU?oc=5",
       "source": "Wrestlenomics",
       "category": "Tickets",
       "pubDate": "Sun, 20 Dec 2026 15:00:04 GMT",
       "summary": "FIRST COUNT: AEW Dynamite [UW - Milwaukee Panther Arena , Milwaukee, WI] Wrestlenomics",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "A First Look At Midnight X-Men/Spider-Man/Fantastic Four #4 For 2027 - Bleeding Cool News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGVwNXh6MkV6Sk1SOUVoTzEycXJKWHNYdkFZUU9mTDFFdWNWYl9xQmtzWGgtN3ZjaFdMYnpVbDV3WnJPd1RTTUpuYkFfWE5jVEZPYnIyd1lCOFE0VDU4MERxMnd5dHNNb3E0cW9HRThIWXJpQ2NaZFpRdjVUbTJDUjFGM2p1UmJ2b1lhcUNFaGxyZGI1cW5STVBWeWU1cng1M2c?oc=5",
-      "source": "Marvel Comics",
-      "category": "Marvel",
-      "pubDate": "Sun, 20 Dec 2026 14:57:15 GMT",
-      "summary": "A First Look At Midnight X-Men/Spider-Man/Fantastic Four #4 For 2027 Bleeding Cool News",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four - Polygon.com",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBldEdrUDJwZHhGVTBpVE8xNVZpcDNoTDk0LUJEWUJwQmIwUHJoU012STYta0ZGRWpjdVc4TEsySUNSRXdVUGJ5MHBuOFFQTGsxVzhCV3pkenNpY0hpZE40bmgzaTMwbV9GcW1aSmJsN29fTWNTUDV2SjBULW9iNzA?oc=5",
-      "source": "Marvel Comics",
-      "category": "Marvel",
-      "pubDate": "Sun, 20 Dec 2026 10:00:16 GMT",
-      "summary": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four Polygon.com",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1769,7 +1851,7 @@
     {
       "title": "RAF Real American Freestyle | Sat \u2022 Dec 19 | Nassau Veterans Memorial Coliseum at Uniondale, NY - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlJhVDdLM0diOUhNZWZmdnZ1R0Q1OEhXMTZVd3JYaDdYYjBiTmdqSWhkMUc3UHJ4eEQ3WEswSjcxZ3EtR3VSekxpVWhadV9NUW9sMV9INE5LYUhUaEx3UGd1TG9maXZsMEtzcGd6T29xM3M3ekdFdkVZUDd6MkJCWGk3ZTl0dnByLWVuZGdQUkVmUkcxVXBnY3Q3aHlCWk9CbVJ1NWd0aGpGT0tEYUtERUFIdVY0VnNISWRoMWh0S1Y5TndQNW5mV20zNXU1WUM5cFdOLTdIbWh4cFRSbjJweDFZdnhmdw?oc=5",
-      "source": "Wrestlenomics",
+      "source": "WrestleTix",
       "category": "Tickets",
       "pubDate": "Sun, 20 Dec 2026 05:00:00 GMT",
       "summary": "RAF Real American Freestyle | Sat \u2022 Dec 19 | Nassau Veterans Memorial Coliseum at Uniondale, NY Wrestlenomics",
@@ -1811,61 +1893,6 @@
       "spoiler": false
     },
     {
-      "title": "\u2018Avengers: Doomsday\u2019 Earns First Ever $100 Million-Plus Friday at U.S. Box Office - TheWrap",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQldOMjloMVhzdFk2Mld4bi1WbUxpRGF0MUdKSmg3RFNvdmZ0SnloRkdGSkhlc2oxRTJ3ZXFzVFpLZWZMM2JJbXU2NG5PSWpDRUdSRU9xdFNQZmxQcmNIUXBVU3BIOXRtS3NxanlQUWo5c1JnU19hNU5iaURDazNSWjFBaDhQbFFUYi1VRjBYS3BhS2ltekxtVjBrVWFXN0EwOWtPN2hvSWFJc1k?oc=5",
-      "source": "Marvel Studios",
-      "category": "Marvel",
-      "pubDate": "Sat, 19 Dec 2026 16:08:03 GMT",
-      "summary": "\u2018Avengers: Doomsday\u2019 Earns First Ever $100 Million-Plus Friday at U.S. Box Office TheWrap",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "\u2018Avengers: Doomsday\u2019 Earns First Ever $100 Million-Plus Friday at U.S. Box Office - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUNRNmFQcmk2cUh3bzdkWVF5Yk1oekhubFdqVWpPcUJuUzZhSTg3c1RqYjlZZEE1RW84UHNqaUZ5VmZIQW5VUFpFNlJzSDgtakNTRW5pZW0tU0cySGVTWEhKZ3NwdEM2SzZnTnpCSktDa1NkRW9ZbTkyNXQxZm8wX2hzclZWNVlGMkpGSURtODh1MnBIcEhWYXhFVE94d00wRC1tLWN6OFZhZHZKWDVCdDVMb0RGX2V2NFlqbA?oc=5",
-      "source": "Marvel Studios",
-      "category": "Marvel",
-      "pubDate": "Sat, 19 Dec 2026 16:08:03 GMT",
-      "summary": "\u2018Avengers: Doomsday\u2019 Earns First Ever $100 Million-Plus Friday at U.S. Box Office Yahoo",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "AEW Worlds End Preview: Match Card, Start Time, How to Watch, More - All Elite Wrestling",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3lWbUNMT0t1d3dRYUg1QndDNktxaDdERHJfaGRFU003ZmZSdDNSSEMteW8xcFlhelo5MGFNZ1Y4cTZKR0JyX2FJeWdaUEE0TUxFYVZrRUtZT3Y5NjdsOUpCdWREQ1F3em9nTDlkRzBZeUpMVmM3ckJ0SmZRWC1iUk8xd1ZhYkdNSXJHMmFYSHg0WDBwYXg0Ny1zQnp1c0xJZldr?oc=5",
-      "source": "AEW News",
-      "category": "AEW",
-      "pubDate": "Sat, 19 Dec 2026 14:36:12 GMT",
-      "summary": "AEW Worlds End Preview: Match Card, Start Time, How to Watch, More All Elite Wrestling",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "The Question Marvel Must Ask Itself Now - The Hollywood Reporter",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDh0TzVLUzd6eGVLbW8yODhHelg5cFZoM3N4UkVnS3p4S3lfdFRzZl9wUUFNWTg5UVBsTG80cmQtLVZCWFdnOFQ5SWlWSDZFQkF1STAxOFlMemNpTVRIS3NpM2JxUVBPTjFTN3Qya2gyMDFSRDEzVmtVSFVtZTNRaV9QeFlwRG05amV2UGNMMWdvR0tGX2U0QnE2NF9VVml1QjdVem5jeGRUbkE?oc=5",
-      "source": "Marvel News",
-      "category": "Marvel",
-      "pubDate": "Sat, 19 Dec 2026 14:15:21 GMT",
-      "summary": "The Question Marvel Must Ask Itself Now The Hollywood Reporter",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "The next Avengers film is coming\u2026 but what is Secret Wars? - PCWorld",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzBMTkRCcXpaNG5RWGNZS0xOWE5jTkpjSzlpUldLRzJyTER5cGZsN2VoSjRzZzlPTE55VWhSMUpPNnFPVVJZZmpHZkRwR3d1VWpId0NELURvckU4MVdqem5UTkU1SS1BUGp3Nzg1UEhQbGRDOXlOOGloOUFIaFR2N0k4MUFOQVE4NEVQNUw3SEowQW9COXRObWdDV2FuazFhcm9R?oc=5",
-      "source": "Marvel News",
-      "category": "Marvel",
-      "pubDate": "Sat, 19 Dec 2026 14:00:35 GMT",
-      "summary": "The next Avengers film is coming\u2026 but what is Secret Wars? PCWorld",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Dralistico\u2019s AEW Future Gets a Major Update Amid Contract Expiration - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTUhSRGJrSHU3a2tuOVc4QlRYSjFSNGZ2QjRiQVpiUVpydDRrQnpCZnpNRE0wc3NOWXFOTU5TOE55blBPRTVpQU5YSXlHbVZoazZhR1ZXeGtDSGFxajJLQi11TzBYYTd0bHdVMkJ1M3BVdjZ3SVNIZS05MV91UEZYdEY2d2pYMHZIS1FzdHNKTTYwZ2ttMWZQYTltVmxMZThYT01yaTFrQ09UeXNCNkFkbDJzZFNxdUVxakZzeGZKVXRWZ2ZnS2dV?oc=5",
       "source": "AEW Roster & News",
@@ -1877,23 +1904,12 @@
       "spoiler": false
     },
     {
-      "title": "Marvel Officially Reveals Doctor Doom's Terrifying New Design - Comic Book Resources",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUFFMjFnNXJSN3JZazRTMDg2UDB0d2NCSXk5UTdFbXhqTmJTeDZKOFFyWGljQVNteHFXcDhzY1RoSGJTNWxNbXpWR0xBQXBwRzczbXFwSzRDdTAza1U2cGdYSVRFUElzcnlIVjJ4VzdFRk5IdDVPWkI2bHNSelVmV1VRVkludWM?oc=5",
-      "source": "Marvel Comics",
-      "category": "Marvel",
-      "pubDate": "Sat, 19 Dec 2026 00:00:12 GMT",
-      "summary": "Marvel Officially Reveals Doctor Doom's Terrifying New Design Comic Book Resources",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "'Avengers: Doomsday' Totally Wastes Doom - Time Magazine",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HQ3JmZUF1MUVvcGdZc3FYUTYzenBjcl9XbTFSOFc3OEVoRl9fblJFa01WNk1rd2V5amt2Z3dRMy0wUnlEcEExakhDVlhnNFVQU3FxOU56VWd5cmMyWTJtb2JELUl6bkIzZFk0UEx1a3VBRlE?oc=5",
-      "source": "Marvel Comics",
-      "category": "Marvel",
-      "pubDate": "Fri, 18 Dec 2026 19:49:28 GMT",
-      "summary": "'Avengers: Doomsday' Totally Wastes Doom Time Magazine",
+      "title": "WWE SMACKDOWN PREVIEW (12/18): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZGd5b3IybFNRVUN5ZWZMUWo3MzJsZnE0blRjbzdMTFotZm9PSHE4SE5oN0xYSkhEbS1MOGZCbVN1aUJKWmF5REVzMFBpQjJmMWJpX0U2amtLNlczWlFFd0lfOE9qWFI3czU0aV9fTXAyM0FORmlkUnpmcnUzZzdtVU5teUZqd2dacF84WWF0M3pXVm4xcUZ0aWsyNlhIMmViamtiNm14MXZBVy1mcFBERnVURUpDNUZ2R0tDc0xR?oc=5",
+      "source": "WWE Events & Tickets",
+      "category": "Tickets",
+      "pubDate": "Fri, 18 Dec 2026 18:16:01 GMT",
+      "summary": "WWE SMACKDOWN PREVIEW (12/18): Announced matches, location, ticket sales, how to watch Pro Wrestling Torch",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1932,17 +1948,6 @@
       "spoiler": false
     },
     {
-      "title": "AEW Worlds End [Target Center, Minneapolis, MN] update - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2dPeXJCOUVwRVFhMWpiZVgzUWhTRnMzTGVKUGhpSkQ5VnpNdUR2am5NMnYxejUtRHFXMjlPQ3lwMUFlbXNab0FHM3lPWU5VRGdia3dEZ2pjdFdJN2dMbWdXcjJ0MHhqSS11ZGpXZGRoNG01MmU3STVIMHVFUS02SkdXZDNIaGtrNFkybzlEZmR1Q1ZDZS0zUw?oc=5",
-      "source": "Wrestlenomics",
-      "category": "Tickets",
-      "pubDate": "Fri, 18 Dec 2026 14:29:28 GMT",
-      "summary": "AEW Worlds End [Target Center, Minneapolis, MN] update Wrestlenomics",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE Worlds Collide | Tue \u2022 Dec 15 | AdventHealth Arena at ESPN Wide World of Sports at Kissimmee, FL - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSHdpMHJDd3FQaVE3cnIyZ2N3aWNxcHRuY2Q5bXJIT2pnWjdaZ3NZMUpSS2lUQXViYU1OSS1kZWl5R3l2UTFGY3c5bjI2Tlh3ellZNXduNjE0OEl5TG1lZ3F1SUV3QVVhQWtXdHNNNFJIVGU3ZHVja0ktWlQ1RXVQX204VERvSUNla2R6OER0czNMVHVnbGdIeXJwQlo1YVNyRXNUUzI2MTZIaUljRk1SSWZaNWc1aS1nZzhPSXUxUkxDZG9ZN1l4YS1oWm1uaFZQRnpUSUlZX0F3cXZBNzJ3a2RmeE1aTXRtMWppTg?oc=5",
       "source": "WrestleTix",
@@ -1965,17 +1970,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE New Zealand Live Tour | Thu \u2022 Dec 17 | Spark Arena at Auckland, New Zealand - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR3hiVy0yYlNmN2NxM1JBZmtSek9hSHllc0s0Qm0xcGhrazN6aU1WYmFWT2tFNEo0ZVlnUXhJdV92MzllaW1pUERGSFE4b2ZlRjAtYTVhUm9jQjRHRFU3d1FDcENhV3NTTzBsdnZydzIwcXdCQ1JEbU9YWWdxRU9ZeXN6X0luak5ncVBXVkRsa2xldnIzVTAzT2k1R2Ewbk93ZDNELURqc2Fjb0NVSklYNWZsU0txVFNGd1dZQm1HZDdFTkVGWGhtTGxsWDBmSkNs?oc=5",
-      "source": "Wrestlenomics",
-      "category": "Tickets",
-      "pubDate": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "summary": "WWE New Zealand Live Tour | Thu \u2022 Dec 17 | Spark Arena at Auckland, New Zealand Wrestlenomics",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Everyone needs a SHUT UP button!",
       "link": "https://www.youtube.com/shorts/_hFc7Ze3DX0",
       "source": "YouTube \u2022 Smosh",
@@ -1987,23 +1981,23 @@
       "spoiler": false
     },
     {
-      "title": "Bruce Banner Gets a Tragic New Origin in Fantastic Four: Incursions #1 Preview [Exclusive] - ComicBook.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTF9qZkZHYWxZbmc4eUl3ZkZ0VUZzSm91S1lDOGF0Ny16WWU1aXp0TjNpZTd3SVZDUmRfcnBHWUZtMVhnZW1iRUEtNzdDaWFfYnFCMkNCTFItZmlxMGhaVlFWOG1qZW5rS1RLaFk1dWExSnlPRC1xcGV4RXdsMkJrMzdyRHZzbDNMMzVKbVpXQ1ZIbGVxWXhHd0FEeWFFd1NPdFcwbGU5TUdqWkhOcHJWWHdPVWpTZTlER1VpOHNn?oc=5",
-      "source": "Marvel Comics",
-      "category": "Marvel",
-      "pubDate": "Thu, 17 Dec 2026 19:00:00 GMT",
-      "summary": "Bruce Banner Gets a Tragic New Origin in Fantastic Four: Incursions #1 Preview [Exclusive] ComicBook.com",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "AEW Revolution 2027 Ticket Sales Off to a Huge Start, Says Tony Khan - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDBkX1ZNb2UwZVJUVzdMb2d0N3JlWWE5LTFWRW5TX3JEMEQ4SDlLS2xqSExUUGltTUE5NTBJVk1vV1ZvOHRvNzkwNmlXUGZQZVYzRDF4eXAzUGxXTlhSQWMyRFVSMDFDNGMtbFJzdGlrajhwc3ZldHlNYjRWc2FKckJUYkZKV3RLdnJCd0J2bXE5VlRRbnc?oc=5",
       "source": "AEW Events & Tickets",
       "category": "Tickets",
       "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
       "summary": "AEW Revolution 2027 Ticket Sales Off to a Huge Start, Says Tony Khan Yahoo Sports",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Smackdown, Dec 11 on USA Network: 1,183,000 viewers; 0.24 P18-49 rating - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZU1JSVNPUE00bWZFUktzTW8tLVZiMVFYNzl0bnVaM1F1UVAyY2RPWXpPNUxmdks2T29fSWRGaGg3NmV1czNQVERFZDVoRmpzTXh2dGJ3cDlnWVYzOVR2TWVlNlVvR1VoOHJYZG96UkpDRmdjbnVkTEJfTFYwWHF2UlhPaw?oc=5",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Wed, 16 Dec 2026 22:07:37 GMT",
+      "summary": "WWE Smackdown, Dec 11 on USA Network: 1,183,000 viewers; 0.24 P18-49 rating Wrestlenomics",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -2072,6 +2066,17 @@
       "summary": "New video from Smosh Games.",
       "image": "https://i.ytimg.com/vi/lU8gkAteRjE/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WWE announces seven new dates as part of Road to WrestleMania tour - WWE",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkcwNktscFVmZ25YSjJLSGVQTXgwZ3ZmdUZmZzZENHl1WEZ1QTQ4a29uT2JlVkZLY0dCanVNMm9sZTBoNVJQcmE2akp3SGxhZnB1Z3o2dGxvNHB5aWxBaGVDNUVKZFNZTDkwRmxDZXBwclFKSmR4Tm15U2Jvb2FkRXBUT19SSEJPM2l2Nlh1b1hNNHFNUmIwZ3Jn?oc=5",
+      "source": "WWE Events & Tickets",
+      "category": "Tickets",
+      "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "summary": "WWE announces seven new dates as part of Road to WrestleMania tour WWE",
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
