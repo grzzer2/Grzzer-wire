@@ -72,6 +72,24 @@
       border-bottom: 1px solid var(--border);
     }
     .dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--tickets); margin-right: 6px; vertical-align: middle; }
+    .ticker-bar {
+      display: flex; align-items: center; gap: 10px; background: var(--surface);
+      border: 1px solid var(--border); border-left: 3px solid var(--tickets);
+      border-radius: 8px; padding: 7px 10px; margin-bottom: 12px; overflow: hidden;
+    }
+    .ticker-label {
+      flex: 0 0 auto; font-size: 10px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.5px; color: var(--tickets);
+    }
+    .ticker-viewport { overflow: hidden; flex: 1; white-space: nowrap; }
+    .ticker-track { display: inline-flex; gap: 28px; animation: tickerScroll 45s linear infinite; }
+    .ticker-track:hover { animation-play-state: paused; }
+    .ticker-item { color: var(--text); text-decoration: none; font-size: 12px; font-weight: 600; }
+    .ticker-item:hover { color: var(--tickets); }
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
     .section-head { display: flex; justify-content: space-between; align-items: center; margin: 14px 0 8px; }
     .section-head h2 { margin: 0; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; }
     .section-link { font-size: 11px; font-weight: 600; color: var(--business); background: none; border: none; cursor: pointer; padding: 0; }
@@ -206,6 +224,7 @@
       <div id="countText">0 stories</div>
     </div>
 
+    <div id="tickerWrap"></div>
     <div id="chipsWrap" class="chips"></div>
     <div id="kpiWrap"></div>
     <div id="contentWrap"></div>
@@ -241,6 +260,7 @@
   <script>
     const FEED_URL = "./feed.json";
     let items = [];
+    let tickerItems = [];
     let currentTab = "Home";
     let activeFilter = "All";
     let searchQuery = "";
@@ -362,6 +382,7 @@
         if (!res.ok) throw new Error("Feed not found");
         const data = await res.json();
         items = (Array.isArray(data.items) ? data.items : []).map(i => ({ ...i, _cat: inferCategory(i) }));
+        tickerItems = Array.isArray(data.ticker) ? data.ticker : [];
         updatedText.textContent = data.updatedAt ? `Updated ${timeAgo(data.updatedAt)}` : "Live feed ready";
         document.getElementById("liveDot").style.background = "#10b981";
         render();
@@ -380,13 +401,30 @@
       return hay.includes(searchQuery);
     }
 
+    function renderTicker() {
+      const wrap = document.getElementById("tickerWrap");
+      if (!wrap) return;
+      const list = tickerItems.length ? tickerItems : items.filter(i => i._cat === "Tickets").slice(0, 15);
+      if (!list.length) { wrap.innerHTML = ""; return; }
+      const links = list.map(t => {
+        const label = cleanTitle(t.title).replace(/\s*-\s*[^-]+$/, "");
+        return `<a class="ticker-item" href="${encodeURI(t.link || "#")}" target="_blank" rel="noopener">${label}</a>`;
+      }).join("");
+      wrap.innerHTML = `
+        <div class="ticker-bar">
+          <span class="ticker-label">● Live Ticket Wire</span>
+          <div class="ticker-viewport">
+            <div class="ticker-track">${links}${links}</div>
+          </div>
+        </div>`;
+    }
+
     function renderChips() {
       const wrap = document.getElementById("chipsWrap");
-      if (currentTab === "News") {
-        const filters = ["All", "AEW", "WWE", "Marvel", "Tickets", "Business", "Rumors"];
-        wrap.innerHTML = filters.map(f => `<button class="chip ${activeFilter === f ? "active" : ""}" onclick="setFilter('${f}')">${f}</button>`).join("");
-      } else if (currentTab === "YouTube") {
-        const filters = ["All", "YouTube", "AEW", "WWE", "Marvel", "Tickets", "Business", "Rumors"];
+      if (currentTab === "News" || currentTab === "YouTube") {
+        const filters = currentTab === "YouTube"
+          ? ["All", "YouTube", "AEW", "WWE", "Marvel", "Tickets", "Business", "Rumors"]
+          : ["All", "AEW", "WWE", "Marvel", "Tickets", "Business", "Rumors"];
         wrap.innerHTML = filters.map(f => `<button class="chip ${activeFilter === f ? "active" : ""}" onclick="setFilter('${f}')">${f}</button>`).join("");
       } else {
         wrap.innerHTML = "";
@@ -469,6 +507,7 @@
     }
 
     function render() {
+      renderTicker();
       renderChips();
       renderKpis();
       const wrap = document.getElementById("contentWrap");
