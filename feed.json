@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T06:41:44.472381+00:00",
-  "count": 120,
+  "updatedAt": "2026-12-26T06:52:48.899917+00:00",
+  "count": 109,
   "stats": {
     "WrestleTix": 10,
     "Wrestlenomics": 10,
@@ -11,14 +11,13 @@
     "Marvel News": 10,
     "Marvel Comics": 10,
     "Marvel Studios": 10,
-    "YouTube \u2022 Smosh": 10,
+    "YouTube \u2022 Smosh": 0,
     "YouTube \u2022 Smosh Pit": 0,
-    "YouTube \u2022 Smosh Games": 0,
+    "YouTube \u2022 Smosh Games": 10,
     "YouTube \u2022 ScreenCrush": 0,
     "YouTube \u2022 AEW Wrestling": 0,
     "F4WOnline": 9,
-    "Fightful": 10,
-    "YouTube \u2022 MCU & Doomsday": 10
+    "Fightful": 10
   },
   "ticker": [
     {
@@ -82,10 +81,10 @@
       "pubDate": "Tue, 22 Dec 2026 02:31:33 GMT"
     },
     {
-      "title": "WWE RAW ticket update ahead of tonight\u2019s show (12-21-2026) - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON000RUMzR2VxcmdmS2NhUFFoVk5sVXgzNE10SVJ6b3g2VmhHaUx3VXhUd0ZUTlRENUhXam5iWkU1QlloRk9RTkowTFpmN1pnN3hvSV9NR0RmeFlZMjVuQ01ySjZ6YTVuckpmUTh4R2xDV3lpb3pwVkh4REV6d1UtZllOWTlEUjJYMnROdE9UMTZqOG0yVnpSaWMyTnY5bTRBUUo2N1ZqaS1CT29RU3c5a2RCNWw0NVE?oc=5",
+      "title": "WWE RAW PREVIEW (12/21): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2RHY3hENkNqS2U5OVY4dzdxczJhM25mVmRwZTdCSU1GdElRb2hTN2p2Mk1HcHFlZlM1VWduMzZVbFdJX2xaQlhLcTQyR1hHYngxcWNQTUxmTVItZHN1OHRDWkc4WXVPd3hKMGJydlRkaW9pQ2poc3JhTDhhQVpnY1IxLVBobS1GX05hSUZuV2pCTFVkZEg5M2NXaTY0M0t2QWp1a01kSlBBQnY2MDdobm5KV041dw?oc=5",
       "source": "WWE Events & Tickets",
-      "pubDate": "Mon, 21 Dec 2026 19:05:55 GMT"
+      "pubDate": "Mon, 21 Dec 2026 19:25:28 GMT"
     },
     {
       "title": "AEW Revolution 2027 Rally: Ticket Go On Sale As Tony Khan Announces 16,000 In Queue - Yahoo Sports",
@@ -142,12 +141,6 @@
       "pubDate": "Sun, 20 Dec 2026 05:00:00 GMT"
     },
     {
-      "title": "WWE SMACKDOWN PREVIEW (12/18): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZGd5b3IybFNRVUN5ZWZMUWo3MzJsZnE0blRjbzdMTFotZm9PSHE4SE5oN0xYSkhEbS1MOGZCbVN1aUJKWmF5REVzMFBpQjJmMWJpX0U2amtLNlczWlFFd0lfOE9qWFI3czU0aV9fTXAyM0FORmlkUnpmcnUzZzdtVU5teUZqd2dacF84WWF0M3pXVm4xcUZ0aWsyNlhIMmViamtiNm14MXZBVy1mcFBERnVURUpDNUZ2R0tDc0xR?oc=5",
-      "source": "WWE Events & Tickets",
-      "pubDate": "Fri, 18 Dec 2026 18:16:01 GMT"
-    },
-    {
       "title": "AEW Worlds End [Target Center, Minneapolis, MN] update - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2dPeXJCOUVwRVFhMWpiZVgzUWhTRnMzTGVKUGhpSkQ5VnpNdUR2am5NMnYxejUtRHFXMjlPQ3lwMUFlbXNab0FHM3lPWU5VRGdia3dEZ2pjdFdJN2dMbWdXcjJ0MHhqSS11ZGpXZGRoNG01MmU3STVIMHVFUS02SkdXZDNIaGtrNFkybzlEZmR1Q1ZDZS0zUw?oc=5",
       "source": "Wrestlenomics",
@@ -164,9 +157,26 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTlXc0sxcEU4dE5xS19yTXJoSHdLT3ZmOUFOM0ViNUJJS045ZEMycURJNHhBd256U3JPcXNMajhncGJac1dObDA4VTRTMnZlODdhbW16anFaaUhrZWlqQlVSd2luVTl5YTVMWVdsZndSQTBEN0o0a1h5blJ4Qk9WWDhRckQ2RWlhd3kzSUpIT21fNnU2Y2xLMQ?oc=5",
       "source": "WWE Events & Tickets",
       "pubDate": "Fri, 18 Dec 2026 07:43:56 GMT"
+    },
+    {
+      "title": "WWE New Zealand Live Tour | Thu \u2022 Dec 17 | Spark Arena at Auckland, New Zealand - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR3hiVy0yYlNmN2NxM1JBZmtSek9hSHllc0s0Qm0xcGhrazN6aU1WYmFWT2tFNEo0ZVlnUXhJdV92MzllaW1pUERGSFE4b2ZlRjAtYTVhUm9jQjRHRFU3d1FDcENhV3NTTzBsdnZydzIwcXdCQ1JEbU9YWWdxRU9ZeXN6X0luak5ncVBXVkRsa2xldnIzVTAzT2k1R2Ewbk93ZDNELURqc2Fjb0NVSklYNWZsU0txVFNGd1dZQm1HZDdFTkVGWGhtTGxsWDBmSkNs?oc=5",
+      "source": "Wrestlenomics",
+      "pubDate": "Fri, 18 Dec 2026 05:00:00 GMT"
     }
   ],
   "items": [
+    {
+      "title": "Jacy Jayne Becomes Longest Reigning WWE Women's US Champion",
+      "link": "https://www.fightful.com/wrestling-news/jacy-jayne-becomes-longest-reigning-wwe-womens-us-champion",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 05:01:00 +0000",
+      "summary": "Jacy Jayne has made history. Jacy Jayne is now the longest reigning WWE Women's United States Champion, holding the title for 134 days, surpassing Giula's record of 133 days\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/12212607/029_MITB_10102026CM_155144-e1791854783704.jpg?v=20261225151022",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "Hornswoggle Returns To WWE On WWE SmackDown",
       "link": "https://www.fightful.com/wrestling-news/hornswoggle-returns-to-wwe-on-wwe-smackdown",
@@ -256,28 +266,6 @@
       "spoiler": false
     },
     {
-      "title": "Her favorite desserts \ud83c\udf68\ud83c\udf67\ud83c\udf70 - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52ZWNweHBPb21lYkJxNzNibVhNSDVFb2kzVmFVMk16QzhabGFpSFkxYldlYVB4ZTNrNTdzamlzT3dHYTFmUDdGRE5ncnpaWURJQnZwbQ?oc=5",
-      "source": "YouTube \u2022 Smosh",
-      "category": "YouTube",
-      "pubDate": "Fri, 25 Dec 2026 22:00:02 GMT",
-      "summary": "Her favorite desserts \ud83c\udf68\ud83c\udf67\ud83c\udf70 YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "All Confirmed Characters Coming in Avengers Secret Wars - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UzBJalhTUWp3WVhIazlVODJreWlzbmNhTXNpdF90UEdLSVZ6V2xRMGV5WGc1SlV5MTVOemcwdDFBcVN0OG5ncnFCTWFRanN5UmZoZQ?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Fri, 25 Dec 2026 21:36:36 GMT",
-      "summary": "All Confirmed Characters Coming in Avengers Secret Wars YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Olympic gold medalist feels she was \u2018tainted\u2019 by WWE, \u2018smut-rewarding industry\u2019",
       "link": "https://www.f4wonline.com/news/wwe/olympic-gold-medalist-feels-she-was-tainted-by-wwe-smut-rewarding-industry/",
       "source": "F4WOnline",
@@ -344,14 +332,14 @@
       "spoiler": false
     },
     {
-      "title": "Christmas Morning - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PX05tSlBhc1lrRUhRZXYzcWQtZ1AyRktRUEY3dlEzVXBCdlhsaTJ4YU15MEwxQV9NWmpSeUNRMkFfX0E2N1ljVGlhc2JQLU54MG5ib0V3?oc=5",
-      "source": "YouTube \u2022 Smosh",
+      "title": "Christmas Morning",
+      "link": "https://www.youtube.com/watch?v=kn39z3PzCCk",
+      "source": "YouTube \u2022 Smosh Games",
       "category": "YouTube",
-      "pubDate": "Fri, 25 Dec 2026 18:00:25 GMT",
-      "summary": "Christmas Morning YouTube",
-      "image": "",
-      "type": "article",
+      "pubDate": "2026-12-25T18:00:25+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/kn39z3PzCCk/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -399,28 +387,6 @@
       "spoiler": false
     },
     {
-      "title": "Loki Reveals His Secret Plan \u2013 Avengers: Doomsday - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CLUhwVDJHSFR1cEktMlZOTURZcWk5UkUtQ3E3dHBpUUR2d1pPSHlMX2FzekZuOUR0MVhlMTBWX3RNWFBNVVBZVzhxREJDSmxabDFheWNn?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Fri, 25 Dec 2026 17:00:32 GMT",
-      "summary": "Loki Reveals His Secret Plan \u2013 Avengers: Doomsday YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Avengers: Doomsday | Cast Answers Holiday Questions - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TYWhHX3Z6OFdQTWlPQXRiZ053QVM1clZxRnVBOThWVHVQenJOaVlWcF96Yk1xZFloMXpudjd3Z2R5dWEyd2t3SENMLXA1Mm10Z3NTVVhB?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Fri, 25 Dec 2026 17:00:21 GMT",
-      "summary": "Avengers: Doomsday | Cast Answers Holiday Questions YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE SmackDown Start Time Tonight (12-25-2026)",
       "link": "https://www.f4wonline.com/event-guides/wwe-smackdown-start-time-tonight-12-25-2026/",
       "source": "F4WOnline",
@@ -454,67 +420,12 @@
       "spoiler": false
     },
     {
-      "title": "Avengers Doomsday Is The MCU's Rock Bottom - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GWkFuekw2Z0sxTUhsODhNZjlBNjlLOFBBX1Q2N3o3TVk0Q1Roc2Z6dFhyZkxuVEhVYmxqUTVjeWNkRmMtOEpySGFTcVNDZkZkZ1RsUFVB?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Fri, 25 Dec 2026 16:00:45 GMT",
-      "summary": "Avengers Doomsday Is The MCU's Rock Bottom YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Avengers: Doomsday \u2013 Every Cameo And Surprise Character Appearance - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94NXJ4WEVjaE9UM2ZQYnVwYm5hdVNwRVh1N2gzTWJCSHR1ZmpGX1E1cjhKNmFxX0pyaGZMZ1NmbFlnWlVURl9sRGx5RGJqakhhUnBleUxB?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Fri, 25 Dec 2026 16:00:24 GMT",
-      "summary": "Avengers: Doomsday \u2013 Every Cameo And Surprise Character Appearance YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE SmackDown Preview, Start Time, How To Watch, Location (12/25)",
-      "link": "https://www.fightful.com/wrestling-news/wwe-smackdown-preview-start-time-how-to-watch-location-12-25",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 13:18:09 +0000",
-      "summary": "Viewership information and lineup for the December 25, 2026, episode of WWE SmackDown. WWE SmackDown (December 25, 2026) Venue: Capital One Arena City: Washington, DC Time: 8\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08195538/WWE-SmackDown-logo-new-2024-e1726613767434.jpg?v=20261225131809",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Plot Twists Reddit Stories! Ft. Shayne Topp & Courtney Miller || Two Hot Takes Podcast - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DVzJzeDV2UnlOOGIxTWFTdjBaMjktN3RLSFl0SFJLUHprVFBYcG9fZFlDOXUxWUJkTGJFWS1QZ19BQzAtN01PaWVGMWVqMUFRQXlETWJn?oc=5",
-      "source": "YouTube \u2022 Smosh",
-      "category": "YouTube",
-      "pubDate": "Fri, 25 Dec 2026 03:21:57 GMT",
-      "summary": "Plot Twists Reddit Stories! Ft. Shayne Topp & Courtney Miller || Two Hot Takes Podcast YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "'Avengers: Doomsday' is tying with 'Spider-Man: Brand New Day' as the fastest to $500M at U.S. box office. Read more below. - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUHNRUmhUVzBpVkJMNms5UjJtbUIxQWhvQ0xiRnRUVVlDTk9xb05XZHJfWER2VW5rOW84YlhGaTBpREp2OHhIQm1VNzdvMnoxanZWaWFaSkpTLVNQM19sZm12YlBPMjczazlNT2Viajl3U1gxaC02NG5IUzdjV0thU1dzZ3dNbzNPOG9XQlFjSVpod0tXaVNrdzc2MXE2cEVhVXNqVXlBTk16TGFOcFFpbTFnNEtrUVJfdENfQjhncWFBdnpwZGFWZC1rNXhINC15cWdN?oc=5",
       "source": "Marvel Studios",
       "category": "Marvel",
       "pubDate": "Thu, 24 Dec 2026 20:00:19 GMT",
       "summary": "'Avengers: Doomsday' is tying with 'Spider-Man: Brand New Day' as the fastest to $500M at U.S. box office. Read more below. Facebook",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Avengers: Doomsday Pitch Meeting - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96b1RVOTlGVXYxUVMzWFY4VUlOWnVWUG01dE5jbU5FdXBWc3B0bjh3OFJLazFWYTJGVHQ2RHRvVEpGTU1ZdHBlSmFYaWRabmJZZGdZcXFB?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Thu, 24 Dec 2026 19:00:38 GMT",
-      "summary": "Avengers: Doomsday Pitch Meeting YouTube",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -586,17 +497,6 @@
       "spoiler": false
     },
     {
-      "title": "Avengers: Doomsday | Now Playing In Theaters - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CRm5TekF5Q0Nyckd4ckluaUp1OFJqN0g1d3N2OWUwdzkwTkhHYkhhMWN4M0VGbXhYTkhEbVBCU09ZNGwwTDVxeE5BeTA3TVNfMlVpTTBB?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Thu, 24 Dec 2026 00:53:12 GMT",
-      "summary": "Avengers: Doomsday | Now Playing In Theaters YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE Smackdown, Dec 18 on USA Network: 1,080,000 viewers; 0.21 P18-49 rating - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUWtud3NvVjU3aHdsdmhSeVZqQ1ZnZTI5S2U1WUNTQmNoUkZJc200WHhOSHpSemxqdldWelc2TFR2ZTJiSjdQQUxrN2tTV1RHZDM1TklGTUVfRWJQXzJwNktrUmVjNXp1ZWhsTWtMYkd6eGhsUGNBWFA3QjlPVWpscDhBWQ?oc=5",
       "source": "Wrestlenomics",
@@ -606,17 +506,6 @@
       "image": "",
       "type": "article",
       "spoiler": false
-    },
-    {
-      "title": "AEW Dynamite: Holiday Bash Results (12/23/2026) - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHFJNFBsaE1sM3Y1N2dUWS1vcjZ5SVY4cjM0Z0dreWpUcURydkxDaWIzSk5sUlUwdlE2bkpQaGJqbnpUUUZiajZMZWhHMmhlTTQ3SkxOZVEwQm5lWkdLdUlBc3hveE1sQ1dzRmhkc3RvRS1wRHFqZnpWdktESl8xZlV5YkZodWE5VXdiaVhLUFhHNi1QM1ZfWFRsU2w3cGtkR2JyWkZXWWdpSy1CclE?oc=5",
-      "source": "TV Ratings & Quarters",
-      "category": "Business",
-      "pubDate": "Wed, 23 Dec 2026 23:53:02 GMT",
-      "summary": "AEW Dynamite: Holiday Bash Results (12/23/2026) NewsBreak: Local News & Alerts",
-      "image": "",
-      "type": "article",
-      "spoiler": true
     },
     {
       "title": "Updated Estimate Of First Day Ticket Sales For AEW Revolution 2027 At SoFi Stadium - Wrestling Inc.",
@@ -638,6 +527,17 @@
       "summary": "WWE Raw & SmackDown Washington tickets on sale TicketNews",
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Wouldn't that be a Christmas miracle...",
+      "link": "https://www.youtube.com/shorts/ltH0fK_emFY",
+      "source": "YouTube \u2022 Smosh Games",
+      "category": "YouTube",
+      "pubDate": "2026-12-23T20:00:18+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/ltH0fK_emFY/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -762,6 +662,17 @@
       "spoiler": false
     },
     {
+      "title": "Subscribers only: Dave Meltzer on WWE Raw, John Cena Classic, SmackDown ratings - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHZyVFNHUTUyMVhpTmVRZ1U4Q1NJNDhTTm9VVkNjVzloZWc5QUJ3TnpVUERVSjd2b2NldERRYlpydHVhZ1JpdWlvdms1RU1WYkRvLWQ0OUdBNkZ1MVdjUGFIc1hMTmN0QVA1ZWcxenRPYXdTS2lYWldiblRyeklaSW5pOW9fSjJsZnRjRXBTS1YtUDhZWlE?oc=5",
+      "source": "TV Ratings & Quarters",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 22:29:59 GMT",
+      "summary": "Subscribers only: Dave Meltzer on WWE Raw, John Cena Classic, SmackDown ratings F4W/WON",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE Raw, Dec 14 on Netflix: 1,800,000 global views - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15Z3pWQ254UkYwbF83N2kybXlJdDk3X2NXQTNDZVE2dGk0d2hXelI3QVhTNkxwdG1rUXR5LVpfSW1ISFZyeTBlbEY4WVVsSUZGN3RWNEd1dlNsZy1HcHhoY255Zk50aGI3NVlVTXBQbVZPaTg4VTQ3T01Idw?oc=5",
       "source": "Wrestlenomics",
@@ -795,28 +706,6 @@
       "spoiler": false
     },
     {
-      "title": "Try Not To Laugh Challenge #199 - Gauntlet w/ Our Crew! - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Rnh0ZmhKZG5zUDJsM3ZVamhhdklsMGZXUEdQbC1CME13cHZGWXlWSW9aSVJBUDEyLU5hOTh1MU9OX2g5ZzN3SF9IVzhldFJJcXFaS25n?oc=5",
-      "source": "YouTube \u2022 Smosh",
-      "category": "YouTube",
-      "pubDate": "Tue, 22 Dec 2026 18:00:27 GMT",
-      "summary": "Try Not To Laugh Challenge #199 - Gauntlet w/ Our Crew! YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "I was an AVENGERS DOOMSDAY extra!!!!! - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ha3F2NHNYN0I5cE1LMmJwLVZpMktiWGlnWE1aTnNGV2hPanA5MU9HVXBTNGNRY1VIVm1tSWVjSWgzMkZpYnIzdU5HYnpaRmdjNEtzRQ?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Tue, 22 Dec 2026 17:09:57 GMT",
-      "summary": "I was an AVENGERS DOOMSDAY extra!!!!! YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Detroit Pistons WWE Night - December 27 vs Portland - NBA.com",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KcW9PRDdOWUtqR29xUEFFWDMwT1FGS196dTZOek1QUnFJTTQwOGJ0Zmk2clR3RXBGVTY5ZHlKQUtwZzRwRUVPN1FaLXh4RjZtYktGWDhfOFM3RTFNRmxnZnM4OVQwNGZiZEFpNWw0RWR2YmMtZFJUbEJUUW9pZw?oc=5",
       "source": "WWE Events & Tickets",
@@ -834,17 +723,6 @@
       "category": "Tickets",
       "pubDate": "Tue, 22 Dec 2026 16:02:13 GMT",
       "summary": "Initial ticket sales for AEW Revolution called \u2018okay\u2019, \u2018lukewarm\u2019 Cageside Seats",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Doomsday: What Next, with Marvel Head Kevin Feige - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xTzFScDdTc0JPX0VvMkd6SV9uQWM3dzFMcWRkTGc1UlJqRzNkdmxIbmtqOTFtajRmbEZBSHpERHQ2X2pVd3FQdVlST19HdHVYMC1pSml3?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
-      "category": "Marvel",
-      "pubDate": "Tue, 22 Dec 2026 14:16:22 GMT",
-      "summary": "Doomsday: What Next, with Marvel Head Kevin Feige YouTube",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -878,6 +756,17 @@
       "category": "Tickets",
       "pubDate": "Tue, 22 Dec 2026 03:16:57 GMT",
       "summary": "Report: 12,100+ Tickets Currently Distributed For AEW Revolution 2027 Fightful",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Raw Winners, Live Grades, Reaction and Highlights From December 21 - Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGdMb212bGxzUnZTN2N3N3JHak9MbjZLWWlwVUEwMTVUV1V5b1RtemlxZzA2cTdBS3VUOUZ5Q0NJUHBVUWd1aGJNM3hkQkZYdzAxT0xjLWNVb2t5TmlrRnJCUmhGWW5BX3E4WVZTaUg1WjVsbWQxNk9wVTQxeE9ZMGNYVzE4QnJhdHdsbV81VThtZ0hDaE1fLV9lN3lZODMwTjdDQTFtLXlaNkNk?oc=5",
+      "source": "Wrestling Business",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 03:00:26 GMT",
+      "summary": "WWE Raw Winners, Live Grades, Reaction and Highlights From December 21 Bleacher Report",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -938,12 +827,23 @@
       "spoiler": false
     },
     {
-      "title": "WWE RAW ticket update ahead of tonight\u2019s show (12-21-2026) - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON000RUMzR2VxcmdmS2NhUFFoVk5sVXgzNE10SVJ6b3g2VmhHaUx3VXhUd0ZUTlRENUhXam5iWkU1QlloRk9RTkowTFpmN1pnN3hvSV9NR0RmeFlZMjVuQ01ySjZ6YTVuckpmUTh4R2xDV3lpb3pwVkh4REV6d1UtZllOWTlEUjJYMnROdE9UMTZqOG0yVnpSaWMyTnY5bTRBUUo2N1ZqaS1CT29RU3c5a2RCNWw0NVE?oc=5",
+      "title": "An attempt was made",
+      "link": "https://www.youtube.com/shorts/R4SUkR5vYTE",
+      "source": "YouTube \u2022 Smosh Games",
+      "category": "YouTube",
+      "pubDate": "2026-12-21T20:00:22+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/R4SUkR5vYTE/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WWE RAW PREVIEW (12/21): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2RHY3hENkNqS2U5OVY4dzdxczJhM25mVmRwZTdCSU1GdElRb2hTN2p2Mk1HcHFlZlM1VWduMzZVbFdJX2xaQlhLcTQyR1hHYngxcWNQTUxmTVItZHN1OHRDWkc4WXVPd3hKMGJydlRkaW9pQ2poc3JhTDhhQVpnY1IxLVBobS1GX05hSUZuV2pCTFVkZEg5M2NXaTY0M0t2QWp1a01kSlBBQnY2MDdobm5KV041dw?oc=5",
       "source": "WWE Events & Tickets",
       "category": "Tickets",
-      "pubDate": "Mon, 21 Dec 2026 19:05:55 GMT",
-      "summary": "WWE RAW ticket update ahead of tonight\u2019s show (12-21-2026) NewsBreak: Local News & Alerts",
+      "pubDate": "Mon, 21 Dec 2026 19:25:28 GMT",
+      "summary": "WWE RAW PREVIEW (12/21): Announced matches, location, ticket sales, how to watch Pro Wrestling Torch",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -977,17 +877,6 @@
       "category": "Tickets",
       "pubDate": "Mon, 21 Dec 2026 17:50:37 GMT",
       "summary": "WWE RAW ticket update ahead of tonight\u2019s show (12-21-2026) F4W/WON",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Try Not To Laugh: The Podcast (Elimination Mode) (This Time We're For Serious) | Smosh Mouth 174 - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sdmVUQTc3bGtiMEJwVTBPTk1Vak9peDRxQ2d0QlRzaUVqcnFma25JbGViRmttcnhDeFRaTWtkTUdwTEY5Q0hPdHVaN1o4VEVtWEZmTGJn?oc=5",
-      "source": "YouTube \u2022 Smosh",
-      "category": "YouTube",
-      "pubDate": "Mon, 21 Dec 2026 17:00:20 GMT",
-      "summary": "Try Not To Laugh: The Podcast (Elimination Mode) (This Time We're For Serious) | Smosh Mouth 174 YouTube",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1059,17 +948,6 @@
       "spoiler": false
     },
     {
-      "title": "Omnibus Marvel, \u2018Avengers: Doomsday\u2019 - Book and Film Globe",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BZGYwZGxSSFRJdGdEWm9oZUg4MDAzeVlKZDVCV28tdDE3Mk43bVBpeEFKbFBwR2liMUZELUVwak9PZDBxcTJZWGNma2xtVFRsUXhsX2Z4VXY1eXAxb2xqWmZBZDNiM2w4MUxYT1l5ZGc2bXhoZllQUA?oc=5",
-      "source": "Marvel Comics",
-      "category": "Marvel",
-      "pubDate": "Mon, 21 Dec 2026 02:36:30 GMT",
-      "summary": "Omnibus Marvel, \u2018Avengers: Doomsday\u2019 Book and Film Globe",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE Raw Before Christmas: Special Start Time, Location, & Full Card - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM00wUTEtU2ZuYVczcXJibk9VQkVZV0NDRFhyeDJEcEVzc2lXODNibXNEbWVpbFZRVGI0TmhFdUdrdXRLTEw0NG1qZVVGQWtmaUhtWklFOW5BcmxGTG1CUFpzOW1NaTRUVE9IRWdUM1BtS0p1cGJWUHVLVjZkejdGenBqR1ZtVU5GcG5JNjZvUnlCQlFM?oc=5",
       "source": "Wrestling Business",
@@ -1103,14 +981,14 @@
       "spoiler": false
     },
     {
-      "title": "We\u2019ve Got Some PROBLEMS - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wMXJud2g4amhKNUVaVDRTVG8xcWNtdC16VXBZRFM2bVUxUmNFdHZiZ0ljd0RzTkVYTkFOUTdZek54OUVYeGZqREh4Um5mVnFwMFBFUU5B?oc=5",
-      "source": "YouTube \u2022 Smosh",
+      "title": "We\u2019ve Got Some PROBLEMS",
+      "link": "https://www.youtube.com/watch?v=GUi2TAGmLJE",
+      "source": "YouTube \u2022 Smosh Games",
       "category": "YouTube",
-      "pubDate": "Sun, 20 Dec 2026 18:00:03 GMT",
-      "summary": "We\u2019ve Got Some PROBLEMS YouTube",
-      "image": "",
-      "type": "article",
+      "pubDate": "2026-12-20T18:00:03+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/GUi2TAGmLJE/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1169,17 +1047,6 @@
       "spoiler": false
     },
     {
-      "title": "Watch the AEW Worlds End post-show media scrum - Cageside Seats",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQei1XMXZ2bHl3Zzk5Ty1NQWYxYjRBZ0d2VFpkN0xXc20tWTB3bnc1bmx2aVFrdUtFR21ZaVhqWGtZNndVRXdkN1F0M01lbVFUMzlUc3JmdE9ZSWlEU2NCMldmNlpWc2J3VjJfTFpZaER0LXdybV9tUF9IZl9uU1JwUTltRnpBWmxZcGFnZjBXNlVueXl4WW1MUkNDby1rNXkxajZtVGNNVkVIcVlZcWRGNA?oc=5",
-      "source": "Wrestling Business",
-      "category": "Business",
-      "pubDate": "Sun, 20 Dec 2026 05:31:00 GMT",
-      "summary": "Watch the AEW Worlds End post-show media scrum Cageside Seats",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "AEW Worlds End | Sat \u2022 Dec 19 | Target Center at Minneapolis, MN - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHlUc3ZlWjVnTUpwLUhNMkgxZm04RWtMRWZiTHpoNHZTS0xFVnNOWHA1NjhiRy1VTV9YZFNXR3RyUkhIbXhHNWtpRDlBZVhTRDlRV0FPZTFSYnNyZFBVNHR6VjV2dnhaSFJ4TnVncWZaWTRzVGRIQ1YtbkxKTGU0bWo2aVlHRWFaSzlzdHhsUFFUSTJNUW1CN1ZSeHpya3lYNGZoWWxISERPZ1V3cklWLXJBNTN5djhTbEw3YQ?oc=5",
       "source": "WrestleTix",
@@ -1213,25 +1080,14 @@
       "spoiler": true
     },
     {
-      "title": "The Smosh Winter Games Reunion - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15dWJXSmk5ZnRhd0tTYUk5LVBVd0RoSFNNaDdzZGszaVRaVlJIb2xIWlE3S3VuclpldXRxb2dKc0VzZ2xLSEM3d3F6VW55SHE1Y0QyZXZB?oc=5",
-      "source": "YouTube \u2022 Smosh",
+      "title": "He is the one who pays",
+      "link": "https://www.youtube.com/shorts/QdTtAhpo3co",
+      "source": "YouTube \u2022 Smosh Games",
       "category": "YouTube",
-      "pubDate": "Sat, 19 Dec 2026 19:00:00 GMT",
-      "summary": "The Smosh Winter Games Reunion YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Live From London (Night 2) | Reading Reddit Stories - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55dXlJX3dfbmp4MnByd05SaUpLRjlyVE9FVmh6S01ETVlGanhtNW9zbHh4MmVQZ2NsazR2OU0tcW83YmtlMmRqaUI0VzRjSU9ZbFZVeERB?oc=5",
-      "source": "YouTube \u2022 Smosh",
-      "category": "YouTube",
-      "pubDate": "Sat, 19 Dec 2026 18:00:24 GMT",
-      "summary": "Live From London (Night 2) | Reading Reddit Stories YouTube",
-      "image": "",
-      "type": "article",
+      "pubDate": "2026-12-19T20:00:12+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/QdTtAhpo3co/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1301,36 +1157,25 @@
       "spoiler": false
     },
     {
-      "title": "\u2018Avengers: Doomsday\u2019 Cast Test Their Marvel Knowledge - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HTS10VTRYdy13QmVLTnNMSzdlTDBHMkJYZXNCZGp6UjBsZVhkQk5GUlB4N0RITjNERFFVc1dCMkdkUHlvZ0JNYWtTT25DT28wNThZODh3?oc=5",
-      "source": "YouTube \u2022 MCU & Doomsday",
+      "title": "'Avengers: Doomsday' Totally Wastes Doom - Time Magazine",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HQ3JmZUF1MUVvcGdZc3FYUTYzenBjcl9XbTFSOFc3OEVoRl9fblJFa01WNk1rd2V5amt2Z3dRMy0wUnlEcEExakhDVlhnNFVQU3FxOU56VWd5cmMyWTJtb2JELUl6bkIzZFk0UEx1a3VBRlE?oc=5",
+      "source": "Marvel Comics",
       "category": "Marvel",
-      "pubDate": "Fri, 18 Dec 2026 19:33:56 GMT",
-      "summary": "\u2018Avengers: Doomsday\u2019 Cast Test Their Marvel Knowledge YouTube",
+      "pubDate": "Fri, 18 Dec 2026 19:49:28 GMT",
+      "summary": "'Avengers: Doomsday' Totally Wastes Doom Time Magazine",
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "WWE SMACKDOWN PREVIEW (12/18): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZGd5b3IybFNRVUN5ZWZMUWo3MzJsZnE0blRjbzdMTFotZm9PSHE4SE5oN0xYSkhEbS1MOGZCbVN1aUJKWmF5REVzMFBpQjJmMWJpX0U2amtLNlczWlFFd0lfOE9qWFI3czU0aV9fTXAyM0FORmlkUnpmcnUzZzdtVU5teUZqd2dacF84WWF0M3pXVm4xcUZ0aWsyNlhIMmViamtiNm14MXZBVy1mcFBERnVURUpDNUZ2R0tDc0xR?oc=5",
-      "source": "WWE Events & Tickets",
-      "category": "Tickets",
-      "pubDate": "Fri, 18 Dec 2026 18:16:01 GMT",
-      "summary": "WWE SMACKDOWN PREVIEW (12/18): Announced matches, location, ticket sales, how to watch Pro Wrestling Torch",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Smosh Winter Games 2026: The Competitions - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DNFF2Q2E4RFNYTTYwcE5TUTlvMzBNaF95TmRFcXh5Mm5taWhvS29TRE9ROHVtSVhGT21wbUU3MndmNTluUEVhZHU4Wk83YlhtQUx3QURn?oc=5",
-      "source": "YouTube \u2022 Smosh",
+      "title": "A New Hues & Cues? | Board AF: Hints & Tints",
+      "link": "https://www.youtube.com/watch?v=FqzKzBQL_iA",
+      "source": "YouTube \u2022 Smosh Games",
       "category": "YouTube",
-      "pubDate": "Fri, 18 Dec 2026 17:00:01 GMT",
-      "summary": "Smosh Winter Games 2026: The Competitions YouTube",
-      "image": "",
-      "type": "article",
+      "pubDate": "2026-12-18T18:00:32+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/FqzKzBQL_iA/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1400,17 +1245,6 @@
       "spoiler": false
     },
     {
-      "title": "10 Hours of Reddit! ALL UPDATES! || Two Hot Takes Podcast - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDYm1ONXBVUFo4SnBDXzRSeUFLY0xZS2dIamYyMzRKZ1U2NEg1QzktdU9DM2VrWC1MWmQwX05FTzJTekk3UXVSR3pGdElPVEtvZjd0UjBB?oc=5",
-      "source": "YouTube \u2022 Smosh",
-      "category": "YouTube",
-      "pubDate": "Thu, 17 Dec 2026 22:16:10 GMT",
-      "summary": "10 Hours of Reddit! ALL UPDATES! || Two Hot Takes Podcast YouTube",
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Bruce Banner Gets a Tragic New Origin in Fantastic Four: Incursions #1 Preview [Exclusive] - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTF9qZkZHYWxZbmc4eUl3ZkZ0VUZzSm91S1lDOGF0Ny16WWU1aXp0TjNpZTd3SVZDUmRfcnBHWUZtMVhnZW1iRUEtNzdDaWFfYnFCMkNCTFItZmlxMGhaVlFWOG1qZW5rS1RLaFk1dWExSnlPRC1xcGV4RXdsMkJrMzdyRHZzbDNMMzVKbVpXQ1ZIbGVxWXhHd0FEeWFFd1NPdFcwbGU5TUdqWkhOcHJWWHdPVWpTZTlER1VpOHNn?oc=5",
       "source": "Marvel Comics",
@@ -1419,6 +1253,17 @@
       "summary": "Bruce Banner Gets a Tragic New Origin in Fantastic Four: Incursions #1 Preview [Exclusive] ComicBook.com",
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "We're in the post-ironic phase of this number",
+      "link": "https://www.youtube.com/shorts/CVmomzIyF-8",
+      "source": "YouTube \u2022 Smosh Games",
+      "category": "YouTube",
+      "pubDate": "2026-12-16T20:00:16+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/CVmomzIyF-8/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1466,6 +1311,17 @@
       "spoiler": false
     },
     {
+      "title": "YEOWCH!",
+      "link": "https://www.youtube.com/shorts/lU8gkAteRjE",
+      "source": "YouTube \u2022 Smosh Games",
+      "category": "YouTube",
+      "pubDate": "2026-12-14T20:00:07+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/lU8gkAteRjE/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "WWE announces seven new dates as part of Road to WrestleMania tour - WWE",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkcwNktscFVmZ25YSjJLSGVQTXgwZ3ZmdUZmZzZENHl1WEZ1QTQ4a29uT2JlVkZLY0dCanVNMm9sZTBoNVJQcmE2akp3SGxhZnB1Z3o2dGxvNHB5aWxBaGVDNUVKZFNZTDkwRmxDZXBwclFKSmR4Tm15U2Jvb2FkRXBUT19SSEJPM2l2Nlh1b1hNNHFNUmIwZ3Jn?oc=5",
       "source": "WWE Events & Tickets",
@@ -1474,6 +1330,28 @@
       "summary": "WWE announces seven new dates as part of Road to WrestleMania tour WWE",
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Hot Wheels Are Still AWESOME",
+      "link": "https://www.youtube.com/watch?v=fWFdZ3-tSAM",
+      "source": "YouTube \u2022 Smosh Games",
+      "category": "YouTube",
+      "pubDate": "2026-12-13T18:00:28+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/fWFdZ3-tSAM/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Big Steppin' in the Winter Time!",
+      "link": "https://www.youtube.com/shorts/bmmC2l-b88A",
+      "source": "YouTube \u2022 Smosh Games",
+      "category": "YouTube",
+      "pubDate": "2026-12-12T20:00:28+00:00",
+      "summary": "New video from Smosh Games.",
+      "image": "https://i.ytimg.com/vi/bmmC2l-b88A/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
