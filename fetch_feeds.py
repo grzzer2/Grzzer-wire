@@ -21,7 +21,7 @@ YOUTUBE_FEEDS = [
     {"channel_id": "UCYJPby9DRCteedh5tfxVbrw", "source": "Smosh Pit", "category": "YouTube"},
     {"channel_id": "UCJ2ZDzMRgSrxmwphstrm8Ww", "source": "Smosh Games", "category": "YouTube"},
     # Add ScreenCrush & similar breakdown channels once you grab their UC... channel_id
-    # Example: {"channel_id": "UC_REPLACE_WITH_SCREENSCRUSH_ID", "source": "ScreenCrush", "category": "Marvel"},
+     {"channel_id": "UCgMJGv4cQl8-q71AyFeFmtg", "source": "ScreenCrush", "category": "Marvel"},
 ]
 
 ATOM_NS = {"atom": "http://www.w3.org/2005/Atom"}
