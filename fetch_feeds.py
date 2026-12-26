@@ -1,3 +1,4 @@
+import gzip
 import html
 import json
 import re
@@ -7,7 +8,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/4.3)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
 def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
@@ -41,7 +42,7 @@ BUSINESS_FEEDS = [
     ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership", "when:7d"), "Business"),
 ]
 
-# Direct YouTube Atom feeds (ONLY these give real yt:videoId thumbnails + playable embeds)
+# Direct YouTube Atom feeds (primary source for real yt:videoId + embeds)
 YOUTUBE_ATOM_FEEDS = [
     ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
     ("YouTube • Smosh Pit", "https://www.youtube.com/feeds/videos.xml?channel_id=UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
@@ -53,6 +54,13 @@ YOUTUBE_ATOM_FEEDS = [
     ("YouTube • WWE", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg", "YouTube"),
 ]
 
+# Fallback video discovery if direct Atom feeds are rate-limited or empty on runners
+YOUTUBE_FALLBACK_FEEDS = [
+    ("YouTube • Marvel Entertainment", gn_rss('site:youtube.com/watch "Marvel Entertainment" OR "Avengers: Doomsday" OR "Secret Wars"', "when:30d"), "YouTube"),
+    ("YouTube • ScreenCrush", gn_rss('site:youtube.com/watch "ScreenCrush" Marvel OR MCU', "when:30d"), "YouTube"),
+    ("YouTube • New Rockstars", gn_rss('site:youtube.com/watch "New Rockstars" Marvel OR MCU', "when:30d"), "YouTube"),
+]
+
 NEWS_RSS_FEEDS = [
     ("F4WOnline", "https://www.f4wonline.com/feed/", "AEW"),
     ("Fightful", "https://www.fightful.com/wrestling/feed", "WWE"),
@@ -61,6 +69,7 @@ NEWS_RSS_FEEDS = [
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
 PROMO_RE = re.compile(r"(\$\d+\.\d{2}|months for \$|christmas sale|flash sale|ends tonight|subscribe now)", re.I)
 RATINGS_ONLY_RE = re.compile(r"\b(ratings|viewership|quarter-hours|global views|p18-49)\b", re.I)
+YT_ID_RE = re.compile(r"(?:v=|/embed/|youtu\.be/|/shorts/)([a-zA-Z0-9_-]{11})")
 
 def parse_pub_ts(date_str):
     if not date_str:
@@ -131,14 +140,19 @@ def fetch_xml(url):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+            "User-Agent": USER_AGENT,
             "Accept": "application/atom+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Encoding": "gzip, deflate",
         },
     )
     with urllib.request.urlopen(req, timeout=15) as resp:
-        return resp.read()
+        raw = resp.read()
+        enc = (resp.headers.get("Content-Encoding") or "").lower()
+        if "gzip" in enc or raw[:2] == b"\x1f\x8b":
+            raw = gzip.decompress(raw)
+        return raw
 
-def parse_feed(source, url, default_cat, limit=12):
+def parse_feed(source, url, default_cat, limit=12, allow_yt_fallback=False):
     results = []
     try:
         raw = fetch_xml(url)
@@ -164,7 +178,7 @@ def parse_feed(source, url, default_cat, limit=12):
             pub = (entry.findtext("atom:published", "", ns) or "").strip()
             vid_id = (entry.findtext("yt:videoId", "", ns) or "").strip()
             if not vid_id:
-                m = re.search(r"v=([a-zA-Z0-9_-]{11})", link)
+                m = YT_ID_RE.search(link)
                 vid_id = m.group(1) if m else ""
             thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg" if vid_id else ""
             if vid_id and not link:
@@ -191,6 +205,25 @@ def parse_feed(source, url, default_cat, limit=12):
         desc = item.findtext("description", "") or ""
         img = extract_image(item, ns)
         cat = detect_category(title, default_cat)
+
+        if allow_yt_fallback:
+            m = YT_ID_RE.search(link) or YT_ID_RE.search(desc)
+            if not m:
+                continue
+            vid_id = m.group(1)
+            results.append({
+                "title": title,
+                "link": f"https://www.youtube.com/watch?v={vid_id}",
+                "source": source,
+                "category": "YouTube",
+                "pubDate": pub,
+                "summary": f"Video coverage via {source.replace('YouTube • ', '')}.",
+                "image": f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg",
+                "type": "video",
+                "spoiler": False,
+            })
+            continue
+
         results.append({
             "title": title,
             "link": link,
@@ -230,23 +263,58 @@ def main():
                     })
                 items.append(entry)
 
-    # Pull real, playable YouTube videos with thumbnails only
-    videos = []
+    # Pull real, playable YouTube videos with per-channel balancing
+    by_channel = {}
     for source, url, cat in YOUTUBE_ATOM_FEEDS:
         got = parse_feed(source, url, cat, limit=10)
         source_counts[source] = len(got)
+        bucket = []
         for entry in got:
             key = entry["link"] or entry["title"].lower()
             if key in seen or not entry["image"]:
                 continue
             seen.add(key)
-            videos.append(entry)
+            bucket.append(entry)
+        by_channel[source] = bucket
+
+    marvel_film_sources = (
+        "YouTube • Marvel Entertainment",
+        "YouTube • ScreenCrush",
+        "YouTube • New Rockstars",
+    )
+    if sum(len(by_channel.get(s, [])) for s in marvel_film_sources) < 6:
+        for source, url, cat in YOUTUBE_FALLBACK_FEEDS:
+            got = parse_feed(source, url, cat, limit=8, allow_yt_fallback=True)
+            source_counts[f"{source} (fallback)"] = len(got)
+            bucket = by_channel.setdefault(source, [])
+            for entry in got:
+                key = entry["link"] or entry["title"].lower()
+                if key in seen or not entry["image"]:
+                    continue
+                seen.add(key)
+                bucket.append(entry)
+
+    videos = []
+    # Guarantee up to 6 items per channel first so Marvel/ScreenCrush/New Rockstars aren't crowded out
+    for source in by_channel:
+        videos.extend(by_channel[source][:6])
+    # Add remaining videos up to 80
+    seen_vid_links = {v["link"] for v in videos}
+    for source in by_channel:
+        for entry in by_channel[source][6:]:
+            if entry["link"] not in seen_vid_links:
+                videos.append(entry)
+                seen_vid_links.add(entry["link"])
 
     ticker.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     videos.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
-    merged = videos[:60] + items[:150]
+    marvel_articles = [i for i in items if i.get("category") == "Marvel"][:20]
+    other_articles = [i for i in items if i.get("category") != "Marvel"][:130]
+    balanced_articles = marvel_articles + other_articles
+
+    merged = videos[:60] + balanced_articles
     merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
     out = {
@@ -259,7 +327,7 @@ def main():
 
     with open("feed.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)
-    print(f"Wrote feed.json with {len(videos)} playable videos and {len(items)} articles.")
+    print(f"Wrote feed.json with {len(videos)} playable videos and {len(balanced_articles)} articles.")
     print("Source counts:", json.dumps(source_counts))
 
 if __name__ == "__main__":
