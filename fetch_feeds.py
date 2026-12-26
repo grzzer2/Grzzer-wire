@@ -16,16 +16,17 @@ RSS_FEEDS = [
 ]
 
 YOUTUBE_FEEDS = [
-    # Smosh channels (verified IDs)
+    # Smosh channels
     {"channel_id": "UCY30JRSgfhYXA6i6xX1erWg", "source": "Smosh", "category": "YouTube"},
     {"channel_id": "UCYJPby9DRCteedh5tfxVbrw", "source": "Smosh Pit", "category": "YouTube"},
     {"channel_id": "UCJ2ZDzMRgSrxmwphstrm8Ww", "source": "Smosh Games", "category": "YouTube"},
-    # Add ScreenCrush & similar breakdown channels once you grab their UC... channel_id
-     {"channel_id": "UCgMJGv4cQl8-q71AyFeFmtg", "source": "ScreenCrush", "category": "Marvel"},
+    # Breakdown & wrestling channels
+    {"channel_id": "UCgMJGv4cQl8-q71AyFeFmtg", "source": "ScreenCrush", "category": "Marvel"},
+    {"channel_id": "UCFN4JkGP_bVhAdBsoV9xftA", "source": "AEW Wrestling", "category": "AEW"},
+    {"channel_id": "UC7yRILFFJ2QZCykymr8LPwA", "source": "New Rockstars", "category": "Marvel"},
 ]
-{"channel_id": "UCFN4JkGP_bVhAdBsoV9xftA", "source": "AEW Wrestling", "category": "Wrestling"},
-{"channel_id": "UC7yRILFFJ2QZCykymr8LPwA", "source": "New Rockstars", "category": "Marvel"},
 
+VALID_CATEGORIES = {"AEW", "WWE", "Tickets", "Business", "Marvel", "Rumors", "YouTube"}
 ATOM_NS = {"atom": "http://www.w3.org/2005/Atom"}
 
 def detect_category(title, default_cat):
@@ -42,7 +43,7 @@ def detect_category(title, default_cat):
         return "AEW"
     if "wwe" in t or "raw" in t or "smackdown" in t or "wrestlemania" in t:
         return "WWE"
-    return default_cat
+    return default_cat if default_cat in VALID_CATEGORIES else "Rumors"
 
 def fetch_rss(headers):
     items = []
@@ -91,6 +92,8 @@ def fetch_youtube(headers):
                 if not title:
                     continue
                 cat = detect_category(title, ch["category"]) if ch["source"] == "ScreenCrush" else ch["category"]
+                if cat not in VALID_CATEGORIES:
+                    cat = "YouTube"
                 items.append({
                     "title": f"NEW VIDEO: {title}",
                     "link": link,
