@@ -2,9 +2,11 @@ import gzip
 import html
 import json
 import re
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import zlib
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
@@ -42,19 +44,18 @@ BUSINESS_FEEDS = [
     ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership", "when:7d"), "Business"),
 ]
 
-# Direct YouTube Atom feeds (primary source for real yt:videoId + embeds)
+# Ordered so Marvel/ScreenCrush/New Rockstars are requested first before higher-volume channels
 YOUTUBE_ATOM_FEEDS = [
-    ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
-    ("YouTube • Smosh Pit", "https://www.youtube.com/feeds/videos.xml?channel_id=UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
-    ("YouTube • Smosh Games", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
-    ("YouTube • Marvel Entertainment", "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA", "YouTube"),
-    ("YouTube • New Rockstars", "https://www.youtube.com/feeds/videos.xml?channel_id=UC7yRILFFJ2QZCykYmJR8S0A", "YouTube"),
-    ("YouTube • ScreenCrush", "https://www.youtube.com/feeds/videos.xml?channel_id=UCgMJDy6N7Q2LQQDYr9bCHhA", "YouTube"),
-    ("YouTube • AEW Wrestling", "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA", "YouTube"),
-    ("YouTube • WWE", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg", "YouTube"),
+    ("YouTube • Marvel Entertainment", "UCvC4D8onUfXzvjTOM-dBfEA", "YouTube"),
+    ("YouTube • ScreenCrush", "UCgMJDy6N7Q2LQQDYr9bCHhA", "YouTube"),
+    ("YouTube • New Rockstars", "UC7yRILFFJ2QZCykYmJR8S0A", "YouTube"),
+    ("YouTube • AEW Wrestling", "UCFN4JkGP_bVhAdBsoV9xftA", "YouTube"),
+    ("YouTube • WWE", "UCJ5v_MCY6GNUBTO8-D3XoAg", "YouTube"),
+    ("YouTube • Smosh", "UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
+    ("YouTube • Smosh Pit", "UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
+    ("YouTube • Smosh Games", "UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
 ]
 
-# Fallback video discovery if direct Atom feeds are rate-limited or empty on runners
 YOUTUBE_FALLBACK_FEEDS = [
     ("YouTube • Marvel Entertainment", gn_rss('site:youtube.com/watch "Marvel Entertainment" OR "Avengers: Doomsday" OR "Secret Wars"', "when:30d"), "YouTube"),
     ("YouTube • ScreenCrush", gn_rss('site:youtube.com/watch "ScreenCrush" Marvel OR MCU', "when:30d"), "YouTube"),
@@ -69,7 +70,7 @@ NEWS_RSS_FEEDS = [
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
 PROMO_RE = re.compile(r"(\$\d+\.\d{2}|months for \$|christmas sale|flash sale|ends tonight|subscribe now)", re.I)
 RATINGS_ONLY_RE = re.compile(r"\b(ratings|viewership|quarter-hours|global views|p18-49)\b", re.I)
-YT_ID_RE = re.compile(r"(?:v=|/embed/|youtu\.be/|/shorts/)([a-zA-Z0-9_-]{11})")
+YT_ID_RE = re.compile(r"(?:v=|/embed/|youtu\.be/|/shorts/|/vi/)([a-zA-Z0-9_-]{11})")
 
 def parse_pub_ts(date_str):
     if not date_str:
@@ -136,21 +137,41 @@ def detect_category(title, default_cat):
         return "Rumors"
     return default_cat
 
-def fetch_xml(url):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "application/atom+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Encoding": "gzip, deflate",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        raw = resp.read()
-        enc = (resp.headers.get("Content-Encoding") or "").lower()
-        if "gzip" in enc or raw[:2] == b"\x1f\x8b":
-            raw = gzip.decompress(raw)
-        return raw
+def fetch_xml(url, retries=2):
+    last_err = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": USER_AGENT,
+                    "Accept": "application/atom+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8",
+                    "Accept-Encoding": "gzip, deflate",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                raw = resp.read()
+                enc = (resp.headers.get("Content-Encoding") or "").lower()
+                if "gzip" in enc or raw[:2] == b"\x1f\x8b":
+                    raw = gzip.decompress(raw)
+                elif "deflate" in enc:
+                    try:
+                        raw = zlib.decompress(raw)
+                    except zlib.error:
+                        raw = zlib.decompress(raw, -zlib.MAX_WBITS)
+                return raw
+        except Exception as e:
+            last_err = e
+            if attempt < retries:
+                time.sleep(1.0 * (attempt + 1))
+    raise last_err
+
+def extract_yt_id(text):
+    if not text:
+        return ""
+    decoded = urllib.parse.unquote(html.unescape(str(text)))
+    m = YT_ID_RE.search(decoded)
+    return m.group(1) if m else ""
 
 def parse_feed(source, url, default_cat, limit=12, allow_yt_fallback=False):
     results = []
@@ -175,11 +196,8 @@ def parse_feed(source, url, default_cat, limit=12, allow_yt_fallback=False):
                 continue
             link_el = entry.find("atom:link", ns)
             link = link_el.attrib.get("href", "") if link_el is not None else ""
-            pub = (entry.findtext("atom:published", "", ns) or "").strip()
-            vid_id = (entry.findtext("yt:videoId", "", ns) or "").strip()
-            if not vid_id:
-                m = YT_ID_RE.search(link)
-                vid_id = m.group(1) if m else ""
+            pub = (entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns) or "").strip()
+            vid_id = (entry.findtext("yt:videoId", "", ns) or "").strip() or extract_yt_id(link)
             thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg" if vid_id else ""
             if vid_id and not link:
                 link = f"https://www.youtube.com/watch?v={vid_id}"
@@ -207,10 +225,9 @@ def parse_feed(source, url, default_cat, limit=12, allow_yt_fallback=False):
         cat = detect_category(title, default_cat)
 
         if allow_yt_fallback:
-            m = YT_ID_RE.search(link) or YT_ID_RE.search(desc)
-            if not m:
+            vid_id = extract_yt_id(link) or extract_yt_id(desc) or extract_yt_id(img)
+            if not vid_id:
                 continue
-            vid_id = m.group(1)
             results.append({
                 "title": title,
                 "link": f"https://www.youtube.com/watch?v={vid_id}",
@@ -263,10 +280,17 @@ def main():
                     })
                 items.append(entry)
 
-    # Pull real, playable YouTube videos with per-channel balancing
+    # Pull real, playable YouTube videos with spacing, RSSHub fallback, and per-channel balance
     by_channel = {}
-    for source, url, cat in YOUTUBE_ATOM_FEEDS:
-        got = parse_feed(source, url, cat, limit=10)
+    for idx, (source, channel_id, cat) in enumerate(YOUTUBE_ATOM_FEEDS):
+        if idx > 0:
+            time.sleep(0.6)
+        atom_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+        got = parse_feed(source, atom_url, cat, limit=10)
+        if not got:
+            rsshub_url = f"https://rsshub.app/youtube/channel/{channel_id}"
+            got = parse_feed(source, rsshub_url, cat, limit=10)
+            source_counts[f"{source} (rsshub)"] = len(got)
         source_counts[source] = len(got)
         bucket = []
         for entry in got:
@@ -295,10 +319,8 @@ def main():
                 bucket.append(entry)
 
     videos = []
-    # Guarantee up to 6 items per channel first so Marvel/ScreenCrush/New Rockstars aren't crowded out
     for source in by_channel:
         videos.extend(by_channel[source][:6])
-    # Add remaining videos up to 80
     seen_vid_links = {v["link"] for v in videos}
     for source in by_channel:
         for entry in by_channel[source][6:]:
