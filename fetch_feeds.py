@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.6)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.7)"
 
 def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
@@ -42,9 +42,9 @@ FEEDS = [
 ]
 
 YOUTUBE_FALLBACK_FEEDS = [
-    ("YouTube • MCU & Doomsday", gn_rss('site:youtube.com (Marvel OR "Avengers Doomsday" OR "Secret Wars" OR ScreenCrush)', "when:14d"), "YouTube"),
-    ("YouTube • Smosh", gn_rss('site:youtube.com (Smosh OR "Smosh Pit" OR "Smosh Games")', "when:14d"), "YouTube"),
-    ("YouTube • AEW & Wrestling", gn_rss('site:youtube.com (AEW OR Dynamite OR Collision OR "WrestleTix")', "when:14d"), "YouTube"),
+    ("YouTube • MCU & Doomsday", gn_rss('site:youtube.com (Marvel OR "Avengers Doomsday" OR "Secret Wars" OR ScreenCrush)', "when:30d"), "YouTube"),
+    ("YouTube • Smosh", gn_rss('site:youtube.com (Smosh OR "Smosh Pit" OR "Smosh Games")', "when:30d"), "YouTube"),
+    ("YouTube • AEW & Wrestling", gn_rss('site:youtube.com (AEW OR Dynamite OR Collision OR WWE)', "when:30d"), "YouTube"),
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
@@ -212,11 +212,8 @@ def main():
                     })
                 items.append(entry)
 
-    direct_yt_count = sum(
-        1 for i in items
-        if i.get("type") == "video" and "youtube.com/feeds/" not in i.get("link", "")
-    )
-    if direct_yt_count == 0:
+    video_items_count = sum(1 for i in items if i.get("type") == "video")
+    if video_items_count == 0:
         for source, url, cat in YOUTUBE_FALLBACK_FEEDS:
             got = parse_feed(source, url, cat, limit=10, force_video=True)
             source_counts[source] = len(got)
