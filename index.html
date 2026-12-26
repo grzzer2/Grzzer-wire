@@ -39,9 +39,10 @@
     .ticker-move { display: inline-flex; gap: 34px; animation: scrollX 180s linear infinite; }
     .ticker-move a { color: var(--text); text-decoration: none; font-size: 11.5px; font-weight: 500; }
     @keyframes scrollX { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-    .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 12px; scrollbar-width: none; }
+    .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 12px; scrollbar-width: none; align-items: center; }
     .chip { border: 1px solid var(--line); background: var(--panel); color: var(--muted); border-radius: 999px; padding: 5px 12px; font-size: 11.5px; font-weight: 600; cursor: pointer; flex: 0 0 auto; }
     .chip.active { background: var(--text); color: #09090c; border-color: var(--text); }
+    .web-link { margin-left: auto; font-size: 11.5px; font-weight: 600; color: var(--marvel); text-decoration: none; white-space: nowrap; }
     .sec-head { display: flex; justify-content: space-between; align-items: center; margin: 20px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
     .sec-head h2 { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: #e4e4ea; }
     .sec-head button { background: none; border: none; color: var(--business); font-size: 11.5px; font-weight: 600; cursor: pointer; }
@@ -249,7 +250,10 @@
         }
         if (tab === "News") {
           const cats = ["All","AEW","WWE","Marvel","Rumors"];
-          chips.innerHTML = cats.map(c => `<button class="chip ${newsCat===c?"active":""}" onclick="newsCat='${c}';render()">${c}</button>`).join("");
+          const marvelLink = newsCat === "Marvel"
+            ? `<a class="web-link" href="https://news.google.com/search?q=Marvel%20MCU%20Avengers%20Doomsday%20Secret%20Wars" target="_blank" rel="noopener">Search Web for Marvel ↗</a>`
+            : "";
+          chips.innerHTML = cats.map(c => `<button class="chip ${newsCat===c?"active":""}" onclick="newsCat='${c}';render()">${c}</button>`).join("") + marvelLink;
           const pool = safe.filter(i => !ytId(i.link) && i.category !== "Tickets" && (newsCat === "All" || i.category === newsCat));
           document.getElementById("count").textContent = `${pool.length} stories`;
           view.innerHTML = pool.length ? heroListSection(`${newsCat} Headlines`, pool, 5, "") + (pool.length > 6 ? gridSection("More Coverage", pool.slice(6), 6, "") : "") : `<div class="empty">No stories in ${esc(newsCat)}.</div>`;
