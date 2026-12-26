@@ -6,7 +6,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/2.1)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.0)"
 
 FEEDS = [
     ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
@@ -36,6 +36,7 @@ BUSINESS_FEEDS = [
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
+PROMO_RE = re.compile(r"(\$\d+\.\d{2}|months for \$|christmas sale|flash sale|ends tonight|subscribe now)", re.I)
 
 def clean_text(text):
     if not text:
@@ -52,7 +53,11 @@ def clean_summary(desc, title, source):
         return f"Latest update via {source}. Tap Full story to read the report."
     if s.lower() == clean_text(title).lower():
         return f"Coverage via {source}. Tap Full story for full details."
-    return (s[:175] + "…") if len(s) > 175 else s
+    # Trim at a word boundary when possible so snippets don't chop mid-word
+    if len(s) > 175:
+        cut = s[:175].rsplit(" ", 1)[0]
+        return (cut or s[:175]) + "…"
+    return s
 
 def extract_image(item, ns):
     for tag in ("media:thumbnail", "media:content"):
@@ -106,10 +111,13 @@ def parse_feed(source, url, default_cat, limit=12):
         "media": "http://search.yahoo.com/mrss/",
     }
 
+    # Atom (YouTube)
     atom_entries = root.findall("atom:entry", ns)
     if atom_entries:
         for entry in atom_entries[:limit]:
             title = clean_text(entry.findtext("atom:title", "", ns))
+            if not title or PROMO_RE.search(title):
+                continue
             link_el = entry.find("atom:link", ns)
             link = link_el.attrib.get("href", "") if link_el is not None else ""
             pub = entry.findtext("atom:published", "", ns).strip()
@@ -128,8 +136,11 @@ def parse_feed(source, url, default_cat, limit=12):
             })
         return results
 
+    # RSS (News & Google News)
     for item in root.findall("./channel/item")[:limit]:
         title = clean_text(item.findtext("title", ""))
+        if not title or PROMO_RE.search(title):
+            continue
         link = (item.findtext("link", "") or "").strip()
         pub = (item.findtext("pubDate", "") or "").strip()
         desc = item.findtext("description", "") or ""
