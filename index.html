@@ -124,12 +124,73 @@
       color: var(--text); text-decoration: none; display: block;
     }
     .summary { font-size: 13px; line-height: 1.45; color: #d4d4d8; margin: 0 0 10px; }
-    .card-foot { display: flex; justify-content: space-between; align-items: center; }
+    .yt-thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      margin: 10px 0;
+      border-radius: 9px;
+      overflow: hidden;
+      background: #000;
+      cursor: pointer;
+    }
+    .yt-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .yt-play-overlay {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: rgba(0, 0, 0, 0.28);
+      transition: background .15s;
+    }
+    .yt-thumb-wrap:hover .yt-play-overlay { background: rgba(0, 0, 0, 0.42); }
+    .yt-play-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(249, 115, 22, 0.92);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+    }
+    .yt-play-circle svg { width: 24px; height: 24px; fill: #09090b; margin-left: 3px; }
+    .yt-embed {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      margin: 10px 0;
+      border-radius: 9px;
+      overflow: hidden;
+      background: #000;
+    }
+    .yt-embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
     .save-btn {
       background: transparent; border: 1px solid var(--border); color: var(--muted);
       border-radius: 7px; padding: 4px 9px; font-size: 11px; font-weight: 600; cursor: pointer;
     }
     .save-btn.saved { color: var(--aew); border-color: rgba(245,158,11,.45); }
+    .watch-btn {
+      background: rgba(249, 115, 22, 0.14);
+      border: 1px solid rgba(249, 115, 22, 0.4);
+      color: var(--youtube);
+      border-radius: 7px;
+      padding: 4px 9px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
     .read-link { font-size: 11px; color: var(--business); text-decoration: none; font-weight: 600; }
     .blurred .blur-target { filter: blur(6px); user-select: none; }
     .spoiler-tag {
@@ -210,6 +271,7 @@
     let currentTab = "Feed";
     let activeFilter = "All";
     let revealed = new Set();
+    let openVideos = new Set();
 
     function safeGet(key, fallback) {
       try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
@@ -221,6 +283,18 @@
 
     let spoilerShield = safeGet("gw_spoiler_shield", true);
     let savedLinks = new Set(safeGet("gw_saved_links", []));
+
+    function getYouTubeId(url) {
+      if (!url) return null;
+      const m = url.match(/(?:v=|\/embed\/|youtu\.be\/|\/shorts\/)([a-zA-Z0-9_-]{11})/);
+      return m ? m[1] : null;
+    }
+
+    function toggleVideo(link) {
+      if (openVideos.has(link)) openVideos.delete(link);
+      else openVideos.add(link);
+      render();
+    }
 
     function stripHtml(str) {
       const d = document.createElement("div");
@@ -357,9 +431,14 @@
         const isBlurred = spoilerShield && i.spoiler && !revealed.has(i.link);
         const isSaved = savedLinks.has(i.link);
         const safeLink = encodeURI(i.link || "#");
+        const safeKey = i.link.replace(/'/g, "\\'");
         const cleanSummary = stripHtml(i.summary);
+        const ytId = getYouTubeId(i.link);
+        const isVideoOpen = openVideos.has(i.link);
+        const thumbUrl = ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : "";
+
         return `
-          <article class="card ${isBlurred ? "blurred" : ""}" ${isBlurred ? `onclick="revealItem('${i.link.replace(/'/g, "\\'")}')"` : ""}>
+          <article class="card ${isBlurred ? "blurred" : ""}" ${isBlurred ? `onclick="revealItem('${safeKey}')"` : ""}>
             <div class="card-top">
               <span class="badge b-${i.category}">${i.category}</span>
               <span class="meta">${i.source} • ${timeAgo(i.pubDate)}</span>
@@ -368,10 +447,29 @@
             <div class="blur-target">
               <a class="title" href="${safeLink}" target="_blank" rel="noopener">${stripHtml(i.title)}</a>
               ${cleanSummary ? `<p class="summary">${cleanSummary}</p>` : ""}
+              ${ytId ? (
+                isVideoOpen
+                  ? `<div class="yt-embed">
+                       <iframe src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0"
+                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                         allowfullscreen></iframe>
+                     </div>`
+                  : `<div class="yt-thumb-wrap" onclick="event.stopPropagation(); toggleVideo('${safeKey}')">
+                       <img src="${thumbUrl}" alt="${stripHtml(i.title).replace(/"/g, '&quot;')}" loading="lazy" />
+                       <div class="yt-play-overlay">
+                         <div class="yt-play-circle">
+                           <svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                         </div>
+                       </div>
+                     </div>`
+              ) : ""}
             </div>
             <div class="card-foot">
-              <button class="save-btn ${isSaved ? "saved" : ""}" onclick="event.stopPropagation(); toggleSave('${i.link.replace(/'/g, "\\'")}')">${isSaved ? "★ Saved" : "☆ Save"}</button>
-              <a class="read-link" href="${safeLink}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Read full story ↗</a>
+              <div style="display:flex;gap:6px;align-items:center;">
+                <button class="save-btn ${isSaved ? "saved" : ""}" onclick="event.stopPropagation(); toggleSave('${safeKey}')">${isSaved ? "★ Saved" : "☆ Save"}</button>
+                ${ytId ? `<button class="watch-btn" onclick="event.stopPropagation(); toggleVideo('${safeKey}')">${isVideoOpen ? "✕ Close" : "▶ Watch"}</button>` : ""}
+              </div>
+              <a class="read-link" href="${safeLink}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${ytId ? "Open on YouTube ↗" : "Read full story ↗"}</a>
             </div>
           </article>`;
       }).join("");
