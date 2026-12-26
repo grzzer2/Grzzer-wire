@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.7)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.8)"
 
 def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
@@ -42,9 +42,11 @@ FEEDS = [
 ]
 
 YOUTUBE_FALLBACK_FEEDS = [
-    ("YouTube • MCU & Doomsday", gn_rss('site:youtube.com (Marvel OR "Avengers Doomsday" OR "Secret Wars" OR ScreenCrush)', "when:30d"), "YouTube"),
-    ("YouTube • Smosh", gn_rss('site:youtube.com (Smosh OR "Smosh Pit" OR "Smosh Games")', "when:30d"), "YouTube"),
-    ("YouTube • AEW & Wrestling", gn_rss('site:youtube.com (AEW OR Dynamite OR Collision OR WWE)', "when:30d"), "YouTube"),
+    ("YouTube • AEW", gn_rss("site:youtube.com AEW Dynamite Collision", "when:30d"), "YouTube"),
+    ("YouTube • WWE", gn_rss("site:youtube.com WWE Raw SmackDown", "when:30d"), "YouTube"),
+    ("YouTube • Marvel", gn_rss("site:youtube.com Marvel Avengers Doomsday", "when:30d"), "YouTube"),
+    ("YouTube • ScreenCrush", gn_rss("site:youtube.com ScreenCrush", "when:30d"), "YouTube"),
+    ("YouTube • Smosh Fallback", gn_rss("site:youtube.com Smosh", "when:30d"), "YouTube"),
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
@@ -212,10 +214,13 @@ def main():
                     })
                 items.append(entry)
 
-    video_items_count = sum(1 for i in items if i.get("type") == "video")
-    if video_items_count == 0:
+    non_smosh_videos = sum(
+        1 for i in items
+        if i.get("type") == "video" and "smosh" not in (i.get("source", "") + i.get("title", "")).lower()
+    )
+    if non_smosh_videos == 0:
         for source, url, cat in YOUTUBE_FALLBACK_FEEDS:
-            got = parse_feed(source, url, cat, limit=10, force_video=True)
+            got = parse_feed(source, url, cat, limit=8, force_video=True)
             source_counts[source] = len(got)
             for entry in got:
                 key = entry["title"].lower()
@@ -227,17 +232,22 @@ def main():
     ticker.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
+    videos = [i for i in items if i.get("type") == "video"]
+    articles = [i for i in items if i.get("type") != "video"]
+    merged = (videos[:30] + articles[:130])
+    merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
+
     out = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "count": len(items),
+        "count": len(merged),
         "stats": source_counts,
         "ticker": ticker[:24],
-        "items": items[:160],
+        "items": merged,
     }
 
     with open("feed.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)
-    print(f"Wrote feed.json with {len(items)} items and {len(ticker[:24])} ticker items.")
+    print(f"Wrote feed.json with {len(merged)} items and {len(ticker[:24])} ticker items.")
     print("Source counts:", json.dumps(source_counts))
 
 if __name__ == "__main__":
