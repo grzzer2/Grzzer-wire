@@ -1,7 +1,11 @@
 {
-  "updatedAt": "2026-12-26T07:05:31.307582+00:00",
-  "count": 117,
+  "updatedAt": "2026-12-26T07:09:09.738415+00:00",
+  "count": 150,
   "stats": {
+    "AEW News": 0,
+    "AEW Dynamite & Collision": 10,
+    "AEW Roster & News": 10,
+    "WWE News": 10,
     "WrestleTix": 10,
     "Wrestlenomics": 10,
     "AEW Events & Tickets": 10,
@@ -16,7 +20,7 @@
     "YouTube \u2022 Smosh Games": 0,
     "YouTube \u2022 ScreenCrush": 0,
     "YouTube \u2022 AEW Wrestling": 0,
-    "F4WOnline": 9,
+    "F4WOnline": 15,
     "Fightful": 10,
     "YouTube \u2022 AEW Clips": 6,
     "YouTube \u2022 WWE Clips": 6,
@@ -33,6 +37,12 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdVJIYks3TlR2d3U5b0Vha0VTaEd5NDVSUS15VHJKVEs2OTJsUG9GRFM4WUo4Rk1fLUxENks1Z0pfUXltODJGMVBvVktTcU56c192Q0JCM2FvN3F0TXpEanZjZE1FeURTUDM0bDVmYXd3TTFwbHpNblBkQXBqSG00THlpYlRKX2k4d0FLNm44Y1M5NmhDVXlqTXNRQlpaRW05Z2hZY290RnlkZm1hdVRmVUtzS2VMZw?oc=5",
       "source": "WrestleTix",
       "pubDate": "Fri, 25 Dec 2026 17:02:35 GMT"
+    },
+    {
+      "title": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down",
+      "link": "https://www.f4wonline.com/newsletters/wrestling-observer-newsletter/december-28-2026-observer-newsletter-aew-revolution-ticket-sales-worlds-end-review-gleat-shutting-down/",
+      "source": "F4WOnline",
+      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000"
     },
     {
       "title": "Updated Estimate Of First Day Ticket Sales For AEW Revolution 2027 At SoFi Stadium - Wrestling Inc.",
@@ -73,7 +83,7 @@
     {
       "title": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show - Forbes",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjluWVI2czllWFEzNDJPWF9ta2x3Q3dsUTFkdFdKVHhiYzlaTU02Z0lzRTFPYlB1LVZVMFVJRTZwMU91cGUybFRLZ0tXZllQZVdMWnlQOXo0bEN3dGNJQkpFbm9uWGFFeFhoRloyUFFwMkJEZFFoM0FQZ3FvdGh4WGI1NF9SZUJiWEJpTENzcHpfSjJfaVIyV0NIclRXRHhyNzF1aXYyX2RRMUFTN1BBazFTbUx0alFnamNvLWRSUUVTQ0pz?oc=5",
-      "source": "AEW Events & Tickets",
+      "source": "AEW Dynamite & Collision",
       "pubDate": "Tue, 22 Dec 2026 04:32:09 GMT"
     },
     {
@@ -97,7 +107,7 @@
     {
       "title": "AEW Revolution 2027 Rally: Ticket Go On Sale As Tony Khan Announces 16,000 In Queue - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckZQNkdzLWdNdy13LTBQdl9ROWc2UjFablJsX1U2UVozTnRUUnJHMi1oYmM0UG8xdHVUdlJGZjdDMTVFbXhnTzJUR1NNb0VBQk5la21mZkV0ZmZzYUhlUmtqUE1ISktZOGZWdHMtY3pORnEwNmZmRmxYd1pJZzhJTTZLSVE5TnFYdWpFYm5YV216aVM2cHc?oc=5",
-      "source": "AEW Events & Tickets",
+      "source": "AEW Dynamite & Collision",
       "pubDate": "Mon, 21 Dec 2026 18:46:44 GMT"
     },
     {
@@ -165,15 +175,20 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTlXc0sxcEU4dE5xS19yTXJoSHdLT3ZmOUFOM0ViNUJJS045ZEMycURJNHhBd256U3JPcXNMajhncGJac1dObDA4VTRTMnZlODdhbW16anFaaUhrZWlqQlVSd2luVTl5YTVMWVdsZndSQTBEN0o0a1h5blJ4Qk9WWDhRckQ2RWlhd3kzSUpIT21fNnU2Y2xLMQ?oc=5",
       "source": "WWE Events & Tickets",
       "pubDate": "Fri, 18 Dec 2026 07:43:56 GMT"
-    },
-    {
-      "title": "WWE New Zealand Live Tour | Thu \u2022 Dec 17 | Spark Arena at Auckland, New Zealand - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR3hiVy0yYlNmN2NxM1JBZmtSek9hSHllc0s0Qm0xcGhrazN6aU1WYmFWT2tFNEo0ZVlnUXhJdV92MzllaW1pUERGSFE4b2ZlRjAtYTVhUm9jQjRHRFU3d1FDcENhV3NTTzBsdnZydzIwcXdCQ1JEbU9YWWdxRU9ZeXN6X0luak5ncVBXVkRsa2xldnIzVTAzT2k1R2Ewbk93ZDNELURqc2Fjb0NVSklYNWZsU0txVFNGd1dZQm1HZDdFTkVGWGhtTGxsWDBmSkNs?oc=5",
-      "source": "Wrestlenomics",
-      "pubDate": "Fri, 18 Dec 2026 05:00:00 GMT"
     }
   ],
   "items": [
+    {
+      "title": "Jacy Jayne Becomes Longest Reigning WWE Women's US Champion",
+      "link": "https://www.fightful.com/wrestling-news/jacy-jayne-becomes-longest-reigning-wwe-womens-us-champion",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 05:01:00 +0000",
+      "summary": "Jacy Jayne has made history. Jacy Jayne is now the longest reigning WWE Women's United States Champion, holding the title for 134 days, surpassing Giula's record of 133 days\u2026",
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/12212607/029_MITB_10102026CM_155144-e1791854783704.jpg?v=20261225151022",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "Hornswoggle Returns To WWE On WWE SmackDown",
       "link": "https://www.fightful.com/wrestling-news/hornswoggle-returns-to-wwe-on-wwe-smackdown",
@@ -261,6 +276,17 @@
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/09/09_MOXLEY_VS_OSPREAY___09_26_2026_77_large.jpg",
       "type": "article",
       "spoiler": false
+    },
+    {
+      "title": "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight - WWE",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UcWw2Uk9qdGUyN0hDdHNtb2labWFlYjFWYTI2OHMtX1JBOGJ5NldSOGE0NV9DbGVNMFI4Z0hUdFU1Y19heG4yWlIzcmZYRk1NR2xwa1RTRHFLQQ?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Fri, 25 Dec 2026 21:36:16 GMT",
+      "summary": "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight WWE",
+      "image": "",
+      "type": "article",
+      "spoiler": true
     },
     {
       "title": "Olympic gold medalist feels she was \u2018tainted\u2019 by WWE, \u2018smut-rewarding industry\u2019",
@@ -384,6 +410,28 @@
       "spoiler": false
     },
     {
+      "title": "WWE sets date for Oba Femi\u2019s Raw return, John Cena special announcement",
+      "link": "https://www.f4wonline.com/news/wwe/wwe-sets-date-for-oba-femis-raw-return-john-cena-special-announcement/",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Fri, 25 Dec 2026 16:59:03 +0000",
+      "summary": "A huge episode of WWE Raw is on tap for January 11, 2027. WWE has announced that the January 11 Raw episode from the United Center in Chicago will include Oba Femi\u2019s return,\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/obacenaraw-scaled.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW releases final episode of \u2018The Toni Storm Tapes\u2019",
+      "link": "https://www.f4wonline.com/news/aew/aew-releases-final-episode-of-the-toni-storm-tapes/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Fri, 25 Dec 2026 16:31:32 +0000",
+      "summary": "AEW has released the final episode of \u201cThe Toni Storm Tapes\u201d \u2014 with still no answers about what happened to Storm or when she\u2019ll be back on television. The five-part series\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/tonitapesfinal-scaled.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Everything We Know About Avengers: Secret Wars - Polygon.com",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JVzhkaTJ0NDhsS1gxR0U1cVFPdndhcFVLdGhQdGVDU3lHUEdHcmh4bHFOWHFpN2QxOGtVTEVUb3l3R1EzMDN0aDNzdFJPRXVULWtKc2JId1l1RzZ3MHFYdHUxa1EyanVNUS00YjZmWHV2clhXLU9Leg?oc=5",
       "source": "Marvel News",
@@ -391,6 +439,17 @@
       "pubDate": "Fri, 25 Dec 2026 16:30:18 GMT",
       "summary": "Everything We Know About Avengers: Secret Wars Polygon.com",
       "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Harley Cameron & Kris Statlander address criticism of AEW Blood & Guts",
+      "link": "https://www.f4wonline.com/news/aew/harley-cameron-kris-statlander-address-criticism-of-aew-blood-guts/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Fri, 25 Dec 2026 16:28:00 +0000",
+      "summary": "Former AEW Women\u2019s Tag Team Champions Harley Cameron and Kris Statlander believe the AEW Blood & Guts matches haven\u2019t gone too far with their violence. Speaking to Rick\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Harley-Cameron-Kris-Statlander-address-criticism-of-AEW-Blood-Guts.webp",
       "type": "article",
       "spoiler": false
     },
@@ -406,13 +465,101 @@
       "spoiler": false
     },
     {
-      "title": "WWE SmackDown Preview, Start Time, How To Watch, Location (12/25)",
-      "link": "https://www.fightful.com/wrestling-news/wwe-smackdown-preview-start-time-how-to-watch-location-12-25",
-      "source": "Fightful",
+      "title": "The Christmas-themed IMPACT \u2013 TNA IMPACT 2007 | WON Flashback",
+      "link": "https://www.f4wonline.com/news/tna-wrestling/the-christmas-themed-impact-tna-impact-2007-won-flashback/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000",
+      "summary": "TNA had a Christmas-themed episode of IMPACT back in 2007. While it didn\u2019t actually air on December 25 (it went out on December 20 2007), it\u2019s still full on Crimbo. The main\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/AJ-Styles-TNA-IMPACT-Christmas-2007.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down",
+      "link": "https://www.f4wonline.com/newsletters/wrestling-observer-newsletter/december-28-2026-observer-newsletter-aew-revolution-ticket-sales-worlds-end-review-gleat-shutting-down/",
+      "source": "F4WOnline",
+      "category": "Tickets",
+      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000",
+      "summary": "Here\u2019s a preview of what\u2019s inside this week\u2019s Wrestling Observer Newsletter. A subscription is needed to read the full stories. Top Stories AEW Revolution Tickets on Sale,\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/rev2027aew.jpeg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Matt Hardy addresses potential TNA debut for former WWE wrestler",
+      "link": "https://www.f4wonline.com/news/tna-wrestling/matt-hardy-addresses-potential-tna-debut-for-former-wwe-wrestler/",
+      "source": "F4WOnline",
       "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 13:18:09 +0000",
-      "summary": "Viewership information and lineup for the December 25, 2026, episode of WWE SmackDown. WWE SmackDown (December 25, 2026) Venue: Capital One Arena City: Washington, DC Time: 8\u2026",
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08195538/WWE-SmackDown-logo-new-2024-e1726613767434.jpg?v=20261225131809",
+      "pubDate": "Fri, 25 Dec 2026 15:49:26 +0000",
+      "summary": "Could we see former WWE wrestler Bo Dallas/Uncle Howdy end up in TNA Wrestling? It sounds like Matt Hardy thinks it\u2019s a very realistic possibility. During a Q&A session on\u2026",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Untitled-Design-44.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE, AEW Rumors on Kazuchika Okada's Contract, Bayley's Future and Mustafa Ali's Dynamite Debut - Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1RlalZYQW5JclRDV0gweW40ZU1nMnR3TlNoZHhYc0Z0WVpxbGdSZFA0WkVuQ3NJS2FJZVluX2NfUFlqTE1jRVhKZHNHaWc2TkdGLU1DRDNUSV9DWnRuRW9ETG5GTzdJYXR5Yk5tUUp0VXVFR2hONlVDYkxHa3hHV3E4bnRVSlNOUzBEdzdMNXVnb2dDLVFxVWhhdGFkQkEzZVJQSE5pMXZMMldYa1dGV08zdU9GZ1BPSkJZa2h2WUlxNW5VUkczRFVlS2I?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Fri, 25 Dec 2026 15:36:56 GMT",
+      "summary": "WWE, AEW Rumors on Kazuchika Okada's Contract, Bayley's Future and Mustafa Ali's Dynamite Debut Bleacher Report",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE SmackDown Preview (12/25/26): Start Time, Match Card, How To Watch & Live Stream - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLUlFVG13aFlpam44QjlqYTNCRGhuQS1lYk1YMm0tNEZPaUpEQlhuV3VtQnZ2NjBiTE5KME84RHJ0ZHJPUXRSVFZkY1F3Z1V1NTgza2k3NEdFcTJ3a0JaY3daWDdXNkdIS2RyTU5xeW15UG9OU1c5WjBKd3NZN25QZlFkWlVJcDR6dlQyVGEwVQ?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Fri, 25 Dec 2026 12:44:03 GMT",
+      "summary": "WWE SmackDown Preview (12/25/26): Start Time, Match Card, How To Watch & Live Stream Yahoo Sports",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mustafa Ali makes surprise debut on AEW Dynamite, signs contract - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeUNmbThnWTJaUGxhYmZxaW9McnJpUFlBQU9WM1RiYmpJYWdfc191ckM3am1LVGNZZERvTUJMV1BSdDRKNXM5QjFURkRJRHF5UlFXbFp5bzh1S2xSdWVtWVZST2lBTGY1dGt2cmY2OGJSWlVNNGtxNjQtU0hVbzVrc29KRjBramVWcThXUWI3NEM2NnJKQVhqT1RSSjI2V2VkSjlrWkZVeHRzdWVHemM4MUp5UkJGNG5DTEZlT05yV3c?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Fri, 25 Dec 2026 05:29:14 GMT",
+      "summary": "Mustafa Ali makes surprise debut on AEW Dynamite, signs contract NewsBreak: Local News & Alerts",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Backstage Update On Kazuchika Okada's AEW Contract - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0RzLWo3aU43MmhRdTBYd3lSeE53bzdIbjNCcHF6MUNjekdMVGl2UG9FUTV4ZEs3b3VzY01xX0xURDA3YVJWeXVZc2t1aDdTVFZOb0RuMlVYSFJWZzBnamhaeldiekpzb1o0ZFJmQUJPRmlfQlYwaUNKVGRUbXMwdUdCVWNrQkxxSXkw?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Thu, 24 Dec 2026 23:14:59 GMT",
+      "summary": "Backstage Update On Kazuchika Okada's AEW Contract Wrestling Inc.",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Kazuchika Okada's AEW Contract Will Expire Soon: Does WWE Have Interest? - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDByVlJSMF9MRmtPVHBYVGc5UjJpdmozYWM3c0VVMklfenZJcC01OGxhZmJneXFSeHhFdWNoMEFwdW4wTkI0RU5XR044N25SWjhfbWRZQnBSQmEzcWFWTF9iZk9WeGRJSXVibnNqOXIyOUtkcWhYUUVzWEY5TXdzSldLQVJkbGJPWWFiYXdkSHhBeXJRQ0NjRWNQVk40VFR5UWRHbFVORHFDUlE?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Thu, 24 Dec 2026 22:42:27 GMT",
+      "summary": "Kazuchika Okada's AEW Contract Will Expire Soon: Does WWE Have Interest? Sports Illustrated",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Report: Kazuchika Okada\u2019s AEW contract coming up soon, WWE expected to have interest - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWGFIMjE1MEtlMFZyVUNkdTNobll6TEZjUGhUYzl3aXVwclhEXzJidWsyNzltM3BGSHFIenh0eHZXeWRORHRWWXNnNGVZTzJRRFV4V0lTOURzQW4ycXBpMjdkelhiLWE3WXhfN094MUtHZWM3TXh1SnZOMnFXMERjczlPb2NKek5Yc3pQYk1JdDIwc3pQNFVlRUlqU0NSM0RONzhicV9pNnZ6ZjZwLXpPcEtEN2ZqZkF1?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Thu, 24 Dec 2026 21:28:09 GMT",
+      "summary": "Report: Kazuchika Okada\u2019s AEW contract coming up soon, WWE expected to have interest F4W/WON",
+      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -423,6 +570,17 @@
       "category": "Marvel",
       "pubDate": "Thu, 24 Dec 2026 20:00:19 GMT",
       "summary": "'Avengers: Doomsday' is tying with 'Spider-Man: Brand New Day' as the fastest to $500M at U.S. box office. Read more below. Facebook",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE NXT recruit reminds fans about the reason for the Christmas season - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN2U2Qllyc2Fqbk5ianZlampyMW5GX0RRZ01QWHRXeVBNNkgtMk9naEV5cDJtN3FQcHNtRXU4LTlmcEVCOGVSWVU1cG9DdTVna1VNekEzaHRvdHZfb0tucmpRb2xLTWtnc2p3RGxybE9JcmxzdVR4VDNOYmh5d2h3VVFsTC0wT1QzOU93WUYweEJ0UUlQT0E?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Thu, 24 Dec 2026 16:55:25 GMT",
+      "summary": "WWE NXT recruit reminds fans about the reason for the Christmas season Fox News",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -461,6 +619,17 @@
       "spoiler": false
     },
     {
+      "title": "WWE SmackDown on Christmas Day 2026 is taped, not live - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcC1OTURJRG9zR3BIUXl1UGFReENpR1dXa20xSGN6VUgtNlRySmV3VVNHSXZLMF9Qd1hMcHJaM2dXUkUxMkpIeEVJa3Y2QjVTLUoxR1lRLVFqTkZUN3VBQmlVWTJISlFjLWRtekRvTmJIMG9qWG1VOUtKdkFsVTQwSXdkNlotTFpoWUNTQzV0VUM5NnhlNEE?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Thu, 24 Dec 2026 07:28:00 GMT",
+      "summary": "WWE SmackDown on Christmas Day 2026 is taped, not live Yahoo Sports",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE SmackDown Ratings For 12/18/26 - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaGt4YUlhc2YyZEduajJVa3J2cEstdHl0NC1iRmlNN21fZmMxQk43ZzJJSVgyczVZb1c1VTdWTktPczczWkgxMlFGRENkWWtjZFpVMldpMlkwNHVTYmNxOFVQQUdBN01xSE5DU1hIbGdtRVpjMGhXcW90c0dFMHc0Sk5fOWc5c29RS0ZnQmt2aEtHaEVNM0JVd094YWxEYkZi?oc=5",
       "source": "TV Ratings & Quarters",
@@ -470,6 +639,17 @@
       "image": "",
       "type": "article",
       "spoiler": false
+    },
+    {
+      "title": "AEW Dynamite: Holiday Bash Results | Dec. 23, 2026 Recap - All Elite Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOFVxTllfQWEtMTRRSGpuVGlQYzdjdTlTZFo4R0trOE5xSlpWSTlUVS1MQVI3OHRxcXE2NHdzY3hGZEhURWRMVDlzdHB1bVI2VktabS0xb1lwVDNWcnhXOXd5LTBVckphZFdRRVBaN1d1dW96Qm83NnpIUXBzTmtEdldfM3ZXci1rOExveGZGTUJ5ZHM?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "category": "AEW",
+      "pubDate": "Thu, 24 Dec 2026 04:05:53 GMT",
+      "summary": "AEW Dynamite: Holiday Bash Results | Dec. 23, 2026 Recap All Elite Wrestling",
+      "image": "",
+      "type": "article",
+      "spoiler": true
     },
     {
       "title": "Complete AEW Dynamite Holiday Bash Results & Highlights: Mustafa Ali is All Elite! (Dec. 23, 2026) - Yahoo Sports",
@@ -560,6 +740,28 @@
       "spoiler": false
     },
     {
+      "title": "New details emerge on Bayley possibly leaving WWE for big money in AEW - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNE1TYkNqMEtOVGhBSC1oVVZLMjAzWS0xRVhpZWQ4V1F0UGtmY2pNdzJqTDdWV0VlaVQxX3ZKM1NIdlRFWHpEeU9vSjhVT0FpVFZRU2dtbGlTWFp1eUNqaG5wSTFYbmVXTnQ3eERjNVhRdU5lbE1MYTNsNTdyc05Rcm5XYk9KTk9VOWFVMHZuODFBOG9PTDQyWHNDRGtYQkNwYVB4eW1xZ1hkR3E5RFdRRWNlVnJubGUtWndzTmFEazBEMXlXTEttWTZR?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Wed, 23 Dec 2026 21:45:12 GMT",
+      "summary": "New details emerge on Bayley possibly leaving WWE for big money in AEW Cageside Seats",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Tony Khan Says Tonight's AEW Dynamite Will Need A New Card Due To Injuries, Illness - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZXF6dmx4cHU5VmZYMW1FUS1CZG9ZeHVNakxfR0Y1S1VQZFdzQURLRGxjYURaTGVtbFh2QllITDNaZ2xkWmpPcFhoaUN4U0dlelJybHJTc2pnd1B0RkVVdXJKZ3dQc2hmY2diZVU0RWV1QjZ1aWtRTUlydFZMWGR2OUdzaw?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "category": "AEW",
+      "pubDate": "Wed, 23 Dec 2026 19:13:37 GMT",
+      "summary": "Tony Khan Says Tonight's AEW Dynamite Will Need A New Card Due To Injuries, Illness Wrestling Inc.",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director\u2019s Cut - Comic Book Resources",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0V2hlTW16V0Judw?oc=5",
       "source": "Marvel Studios",
@@ -577,6 +779,17 @@
       "category": "Business",
       "pubDate": "Wed, 23 Dec 2026 18:28:42 GMT",
       "summary": "TKO Q2 Revenue Climbs 18% as UFC, WWE Drive Growth TicketNews",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Tonight's AEW Dynamite Set for Major Last Minute Changes - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzZoR3VJV3dGUXpqZmpmTnZ5ZUZkZ09tVU5FQlZNVWprME5xX0plOHZpSW1TR2RJaHFFYlNrSzJpSmxzSm94eDlwakNZYWkwU1FSRU5GLVBpaUVzY04zREJoV0dHRkdKSk8tWktXTDlCbTNfUkV4ZzNFTnVwaHZ4YVVhMmlkaGJpeXNJbUJuYV9vaXc?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "category": "AEW",
+      "pubDate": "Wed, 23 Dec 2026 17:43:53 GMT",
+      "summary": "Tonight's AEW Dynamite Set for Major Last Minute Changes Sports Illustrated",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -659,6 +872,28 @@
       "spoiler": false
     },
     {
+      "title": "New Twist In Bayley WWE Contract Drama (AEW News) - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRllvN1U2eTNvX1pTQXhTR2d5dzc4LWNVVkROTWVXZXdicVhQQVMwQVhtbzVPdkJocDZ5OHVCa1RpVlItXzczNnF0dk5aLU5pME9ZR2hoT0g1U01CenE4bzhCMDdiTldLNFVXb0pMcmhJTEkxRHhDU2xoY2IyeHpObVMyanB3ODJDYWRlLTU5RHYzMmlW?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Wed, 23 Dec 2026 09:32:25 GMT",
+      "summary": "New Twist In Bayley WWE Contract Drama (AEW News) Yahoo Sports",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "NXT results: Dec. 22, 2026 - WWE",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16Y0I4NU5SbGVENEt0cElFaUp0dWRNWWpDWUVmTHE2bXl4VjhrN3dMNVY0R2dvUE5RVm0yNWdDUEVhVmY2dnJfZVpVVzcwZnQxOGFVSldMSVljbjZfcTRUWA?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Wed, 23 Dec 2026 05:30:47 GMT",
+      "summary": "NXT results: Dec. 22, 2026 WWE",
+      "image": "",
+      "type": "article",
+      "spoiler": true
+    },
+    {
       "title": "AEW star Orange Cassidy previews Holiday Bash in Chicago | ChicagoLIVE Prime-Time - FOX 32 Chicago",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uT3VFY3BBUEJTYUFwNWZTaHZsUHZkS25TR2M0YksyUUtGNGVyTVFzRGZ1T2IxV01IVDJ6QTJwS2FZbnYxTjNKcjViVHg5cXl3WFdleFozVEJXOTlqTUJPUWhrLWFLZ9IBa0FVX3lxTFAzeDEtbWtsVXk4MkxQUURONFcyYzB2NmJxSFVvcngtd0V4TWdvLW1ON09kQS1nSHFnSE9jNGFyUDNGZ2x0OF9zQ2Y0SDhBOHlqeFA5Y2NIOFlGTVJjdTUydHVMSUhHeEhaR0c4?oc=5",
       "source": "Wrestling Business",
@@ -668,6 +903,17 @@
       "image": "",
       "type": "article",
       "spoiler": false
+    },
+    {
+      "title": "WWE NXT results, live discussion: Hail vs. Grey - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUHdXTDRHX3JBMnFaQl9vMThNQTRjMDBQWmZQNGRxeHE3ZlpYV0VuWjJwR01HYmQ3dkQyU3FVUU1fV0hvRG54cnB6MHY1OUtVSVlyRjNmelN1ODZKcHRiQnJkSlM1U3NmaDBLb015Wks5YXVxTk9uNjZ2LXNETHdfTXJYLWN5bHFtZm5nSGdkWlBiZWZuSkFqajFGT0ZkUQ?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Wed, 23 Dec 2026 01:00:00 GMT",
+      "summary": "WWE NXT results, live discussion: Hail vs. Grey Cageside Seats",
+      "image": "",
+      "type": "article",
+      "spoiler": true
     },
     {
       "title": "Subscribers only: Dave Meltzer on WWE Raw, John Cena Classic, SmackDown ratings - F4W/WON",
@@ -714,6 +960,17 @@
       "spoiler": false
     },
     {
+      "title": "WWE's Potential Exit Can Create AEW's Huge Revolution Main Event - TheSportster",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFQzNHpfSGRvZmt6REpGUUEtWVRBTWhwWC1mdUpSVG9ZelJ6Yl9sWmo2M2loN0hfWlpMbWl3eWdhZ09FekR1eGJVdWtTRTVVYXVGdlBLMXlpRUxtUGpXd1BXcE1JTWJGQkREVms0cEdUcDNySVc0OFE4cFpZRkgxdnM2cE54OEJnbURzY0s2dzg2WEhCbS1uQw?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "category": "AEW",
+      "pubDate": "Tue, 22 Dec 2026 21:01:21 GMT",
+      "summary": "WWE's Potential Exit Can Create AEW's Huge Revolution Main Event TheSportster",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "'American Gladiators' reboot renewed for Season 2 at Prime Video - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFNwRFUyVlhVNXhDN2ZHSDlqYjNQOW1JOThUZGsyQUdTMTh4RG5RRVlyeEl1REdSSzJaTUpuc2Z2dE93ZFV3TTFNeGs5dDBydmNHWUFDa1NFS2xKdENEWmdZTmhaalFWdG13cnhoaXcycXhSRFZQMVpicTQxdXhiZnhsUnplSVkyWWltd0VOc2xVal9lU0IxN2JDMzluY1NwSzNFaWJhQnhrcjFJRVJHWXU0SEJNVE5rQ3c?oc=5",
       "source": "Wrestling Business",
@@ -736,6 +993,17 @@
       "spoiler": false
     },
     {
+      "title": "MJF & Worlds End Final 3 Added to Dynamite: Holiday Bash - All Elite Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTlRMZkdpdGZXTHRIN3FrVnE0S0RHMXg0cXEyUkpCMDlJYjlhQ0tMb1hON2l5aFBrNTR4UTVEZE9QMmlqY1FOcFh4MUZRbnlPbzBxRWthSTNKZm1QcnlRRkg4dlg5Rk1ySDVGNkQ3QXdGZFZLOHpCdWZkUTlGdlZpLWRqbUpSemJxWDdrOXlkYTFjZFNkeVRzSTdnTlktMlpXeU5QQUZmVFBNSVBBeV9WSFhfWUY?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "category": "AEW",
+      "pubDate": "Tue, 22 Dec 2026 17:00:00 GMT",
+      "summary": "MJF & Worlds End Final 3 Added to Dynamite: Holiday Bash All Elite Wrestling",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Initial ticket sales for AEW Revolution called \u2018okay\u2019, \u2018lukewarm\u2019 - Cageside Seats",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGZyRWM0a0h1QU5YN3pQU083OThHSjBfVkxTalFVc01STEVlNlZjNUJ3em9samRMUm9uZEZuOFpOM1hBUWh0NjF3MHFOUkNuYlN4QW9CSWxicjl4M0xsU2VwMmJhU1pMS0ZRNzc4WWZKMWtIbTktYWtfdmhWa0VPVUpxSnF6RGR2bnBNWGl3dThJaVdtektYcHB1Q0dmREpEaFE?oc=5",
       "source": "WrestleTix",
@@ -745,6 +1013,28 @@
       "image": "",
       "type": "article",
       "spoiler": false
+    },
+    {
+      "title": "5 Bryan Danielson Opponent Ideas at AEW: Revolution 2027, Including Kyle Fletcher - Sportsnaut",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY19IUlVMYW55bkJkSV83TmpQVktlNXZQVVdmOVoyTDRRb0RGX0Z4azROU3hLc2tHcTFVVDhQb1B3c0dTQXZkSVhqR0JWLWp5anJPSG5HVlU1cU9RN195bjVJXzc4a3E0T3lDLVJtVFFwTlJPRzd3QU4yRTczU0RFdDgzU1BZZWNSNnc?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "category": "AEW",
+      "pubDate": "Tue, 22 Dec 2026 15:18:52 GMT",
+      "summary": "5 Bryan Danielson Opponent Ideas at AEW: Revolution 2027, Including Kyle Fletcher Sportsnaut",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE SmackDown Spoilers for December 25 from Washington D.C. - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZDFURWF0aDZXcEdTemhUYkNDa3VmSldicGs5djd0VTZ5eDRvRERkMDdFX1Z3ODM2YW1Ja1pVdWc5cm8tV1U0QzY5eFZEYk1TZVVJOEFCaTQ0bnJnV3NsaWc3eGdTcklJbkZZUXoyekRybjhrS3p6aWFpaS1acExPX0hIX3g0Y09mbWMzcU4wbUJpTmFqWGJacUVaazZZRy1POGc?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "summary": "WWE SmackDown Spoilers for December 25 from Washington D.C. Sports Illustrated",
+      "image": "",
+      "type": "article",
+      "spoiler": true
     },
     {
       "title": "WWE Raw | Mon \u2022 Dec 21 | Capital One Arena at Washington, DC - Wrestlenomics",
@@ -760,7 +1050,7 @@
     {
       "title": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show - Forbes",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjluWVI2czllWFEzNDJPWF9ta2x3Q3dsUTFkdFdKVHhiYzlaTU02Z0lzRTFPYlB1LVZVMFVJRTZwMU91cGUybFRLZ0tXZllQZVdMWnlQOXo0bEN3dGNJQkpFbm9uWGFFeFhoRloyUFFwMkJEZFFoM0FQZ3FvdGh4WGI1NF9SZUJiWEJpTENzcHpfSjJfaVIyV0NIclRXRHhyNzF1aXYyX2RRMUFTN1BBazFTbUx0alFnamNvLWRSUUVTQ0pz?oc=5",
-      "source": "AEW Events & Tickets",
+      "source": "AEW Dynamite & Collision",
       "category": "Tickets",
       "pubDate": "Tue, 22 Dec 2026 04:32:09 GMT",
       "summary": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show Forbes",
@@ -780,6 +1070,17 @@
       "spoiler": false
     },
     {
+      "title": "WWE Raw Winners, Live Grades, Reaction and Highlights From December 21 - Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGdMb212bGxzUnZTN2N3N3JHak9MbjZLWWlwVUEwMTVUV1V5b1RtemlxZzA2cTdBS3VUOUZ5Q0NJUHBVUWd1aGJNM3hkQkZYdzAxT0xjLWNVb2t5TmlrRnJCUmhGWW5BX3E4WVZTaUg1WjVsbWQxNk9wVTQxeE9ZMGNYVzE4QnJhdHdsbV81VThtZ0hDaE1fLV9lN3lZODMwTjdDQTFtLXlaNkNk?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Tue, 22 Dec 2026 03:00:26 GMT",
+      "summary": "WWE Raw Winners, Live Grades, Reaction and Highlights From December 21 Bleacher Report",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "First ticket estimate for AEW Revolution at SoFi Stadium - POST Wrestling",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEtTMTRpbnNPVWw0Ui1nOW1uZG5Yd0pZLUk0RDY2b3VuOG42aktFYVRaWjE5WE9DNnBhVlNSRVNVRUY4MXo5UmtmaDR6Mnk5YklmLUVmN1gydW45V2JNU1hXTjFEVXRWdE51T3hEYTlVT2o4TXFhVk5Sd2ZxZ1U1a1R5SWRiX1hsSUk2RUdnaFJ2OWhpajVSbmdKaGQtRDA?oc=5",
       "source": "AEW Events & Tickets",
@@ -789,6 +1090,28 @@
       "image": "",
       "type": "article",
       "spoiler": false
+    },
+    {
+      "title": "WWE Raw Results As Royce Keys \u201cRetains\u201d World Title - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzZLUUwxcUJRWXVBaDV0V283SzVYR0pvNzV6R185S2xvTTk0R1dZM0d2bDhUVTVNNVpVdS1TRzJpcGVMcWFUbW9td29iUmkzaHA4OVh1NXlMbG5EQnBNTkVISkJHWDNod0c4cjJZa1ZIVkVUZ2h3TlVDRjNrTTEzQS1EVFRNUnJtX2JVaTlVc0lTNHBSZ1pQMkxiM05GNTNlZ0hybU1n?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Tue, 22 Dec 2026 02:14:37 GMT",
+      "summary": "WWE Raw Results As Royce Keys \u201cRetains\u201d World Title Forbes",
+      "image": "",
+      "type": "article",
+      "spoiler": true
+    },
+    {
+      "title": "WWE Raw Results (12/21/26): IYO SKY Relinquishes Women's Intercontinental Title - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjFPV3hJSzJiYTR3LWoyMDQwMWZHdkpKMDgtWnphM0s2akt5X2hvMlltQ0hkUER3WGR5dmZtZFN5VmdNQ3JlTWYyMlR4SFNnV3hBOFBDQnl4SjZIV2k3d1VQSl9VX0QzQ01JdlJUMGtUcHF3UTh6eWl3T0xpdGFuWV94Q01UbXk4Y1h4VVdqaUFjb3ppbDFMNWZQOTF6SXQyN01XZERra3FxaGFkSFhTUlF6SU41ekNXa1Vn?oc=5",
+      "source": "WWE News",
+      "category": "WWE",
+      "pubDate": "Tue, 22 Dec 2026 01:18:08 GMT",
+      "summary": "WWE Raw Results (12/21/26): IYO SKY Relinquishes Women's Intercontinental Title Sports Illustrated",
+      "image": "",
+      "type": "article",
+      "spoiler": true
     },
     {
       "title": "Avengers: Doomsday set for a record-breaking Disney Plus release date - Bam Smack Pow",
@@ -859,10 +1182,21 @@
     {
       "title": "AEW Revolution 2027 Rally: Ticket Go On Sale As Tony Khan Announces 16,000 In Queue - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckZQNkdzLWdNdy13LTBQdl9ROWc2UjFablJsX1U2UVozTnRUUnJHMi1oYmM0UG8xdHVUdlJGZjdDMTVFbXhnTzJUR1NNb0VBQk5la21mZkV0ZmZzYUhlUmtqUE1ISktZOGZWdHMtY3pORnEwNmZmRmxYd1pJZzhJTTZLSVE5TnFYdWpFYm5YV216aVM2cHc?oc=5",
-      "source": "AEW Events & Tickets",
+      "source": "AEW Dynamite & Collision",
       "category": "Tickets",
       "pubDate": "Mon, 21 Dec 2026 18:46:44 GMT",
       "summary": "AEW Revolution 2027 Rally: Ticket Go On Sale As Tony Khan Announces 16,000 In Queue Yahoo Sports",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Watch the AEW Revolution Rally from Hollywood Park - All Elite Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmhLOHNibzlfMU5pejJTNVpTZTRnYVNkOFNwM2JNQ05jVEVHZjZEX2x5OEpUc3NtX3ptMXhSV1h5TnBkT3dOVjRBYUdiOURqeTl2Sk5zR0UyUHQwcndDZjZFWTRYaGlSWmtKZlBmcDk5ZEptU1Z6SG1KaGlhN2oxaHlublhwczl1TmRjblFMclpnV2c?oc=5",
+      "source": "AEW Dynamite & Collision",
+      "category": "AEW",
+      "pubDate": "Mon, 21 Dec 2026 18:15:00 GMT",
+      "summary": "Watch the AEW Revolution Rally from Hollywood Park All Elite Wrestling",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -918,6 +1252,28 @@
       "category": "Tickets",
       "pubDate": "Mon, 21 Dec 2026 14:45:17 GMT",
       "summary": "AEW Revolution Tickets On Sale As WWE Books Same Night NewsBreak: Local News & Alerts",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Post-Worlds End AEW Injury Report: Kyle Fletcher, Swerve Strickland & More (AEW News) - WhatCulture.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUVnZ2FJR1Q5Qnl0SUswby1GV3pGMjZad2l5MC1hcElNX1MtS2JZalprcWd2dFRPRW9vYXJkMm5ETXVHSk0zU1JwbU51NXBDcmM4RWdZMXo5R0hMdElRRTRsUnR0cnZQQ001Mi1OZ0EtbjVqWVZyZGpiM0hvd1dneTdHYU1YczRDS1dYeXlNSl9MTVJZZlI1Z2dJWFB5SE9UOXBkWWdfX0FaRmc?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Mon, 21 Dec 2026 09:31:23 GMT",
+      "summary": "Post-Worlds End AEW Injury Report: Kyle Fletcher, Swerve Strickland & More (AEW News) WhatCulture.com",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Wrestling Contract Expiration Dates: WWE, AEW, TNA, & More - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTC0tWFNvOXhPTTk2TWFuRnR4QnlTdEExeFJPUy1KbTRhWFBGbWF0MGhyTWw4UmNqZFFwRE81bUxyYnN2a2xvU29RUF9aMnJYeHU1RGlrWkNxb0draUV3elAyUThPVVIxOGFDazR6SGRkYXRzUVktUjBKTjRZR0pfUnVB?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "summary": "Wrestling Contract Expiration Dates: WWE, AEW, TNA, & More Fightful",
       "image": "",
       "type": "article",
       "spoiler": false
@@ -1055,10 +1411,21 @@
       "spoiler": false
     },
     {
+      "title": "AEW Worlds End 2026 scrum notes: Injury updates, Tony Khan talks potential CBS broadcasts & PPV lengths - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa0FpY1UyM1BCN2R4ZDlZamRxUXp5dFFQTjFJdVoxeGljQjBuZ3pSbWZUV2MwZ1pZZERwUkEwdTViUlA0Q0x0ZlNNekhaNWRoaWtkeTkxSUhmWEdHdjZkVm9rQ3pDZDR1aTNJWnhnZTMwb2RtMk81RmllQTJONnh0bmx5bW1KT3NvTHhBcGs4YkNpN1RMZnVpZVEzUmhKVnVTckNPR3Zsa01wS19XOURmWS1Gc1RWTFVBQjdOYmNNeFZjOTBOaGxOeDR3NjExTmZJZkhv?oc=5",
+      "source": "AEW Roster & News",
+      "category": "AEW",
+      "pubDate": "Sun, 20 Dec 2026 08:43:53 GMT",
+      "summary": "AEW Worlds End 2026 scrum notes: Injury updates, Tony Khan talks potential CBS broadcasts & PPV lengths F4W/WON",
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Watch the AEW Worlds End post-show media scrum - Cageside Seats",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQei1XMXZ2bHl3Zzk5Ty1NQWYxYjRBZ0d2VFpkN0xXc20tWTB3bnc1bmx2aVFrdUtFR21ZaVhqWGtZNndVRXdkN1F0M01lbVFUMzlUc3JmdE9ZSWlEU2NCMldmNlpWc2J3VjJfTFpZaER0LXdybV9tUF9IZl9uU1JwUTltRnpBWmxZcGFnZjBXNlVueXl4WW1MUkNDby1rNXkxajZtVGNNVkVIcVlZcWRGNA?oc=5",
-      "source": "Wrestling Business",
-      "category": "Business",
+      "source": "AEW Dynamite & Collision",
+      "category": "AEW",
       "pubDate": "Sun, 20 Dec 2026 05:31:00 GMT",
       "summary": "Watch the AEW Worlds End post-show media scrum Cageside Seats",
       "image": "",
@@ -1363,17 +1730,6 @@
       "spoiler": false
     },
     {
-      "title": "Complete WWE SmackDown Results & Highlights: Cody Rhodes vs. Baron Corbin (12/11/26) - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnR4dWNNVG9mZUgwWlBINmpCVzA1VXRvRkNnMGpOVzRKaVR4am5maFZiWTRaLXJuREpsODNoNzFlMk5maElzWmZiZHdLQ1Q3bkktVFhaS2Y1R2dyZHV0T0lLZVg2MTA2eVl5NjFxbWo2ZnV0Vk9vNnV6eHdwRmVfUnRyclQzMXBzRktSTjMtbFg3aDhjdnBkZU9Ec1I?oc=5",
-      "source": "YouTube \u2022 WWE Clips",
-      "category": "YouTube",
-      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "summary": "Complete WWE SmackDown Results & Highlights: Cody Rhodes vs. Baron Corbin (12/11/26) Yahoo Sports",
-      "image": "",
-      "type": "video",
-      "spoiler": true
-    },
-    {
       "title": "AEW Collision Highlights: December 5, 2026 - All Elite Wrestling",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTRnOEE1QVMxNVdwZEdvcGd0aU02VTFBMHItWk9XRFpOODNRaUhsUEx4LXM1OE5VbmdDV0NLaWFsNm9lMGhvcHFmWGxiQV8yYVdKZTd3LVNFUmVWaWtOTTlNbmdHSmhSU2laTGpXVGpkTGZpRDNIbnZhSUJqUXl3eHBacVNEZw?oc=5",
       "source": "YouTube \u2022 AEW Clips",
@@ -1413,6 +1769,17 @@
       "category": "YouTube",
       "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
       "summary": "Full SmackDown highlights: Dec. 4, 2026 WWE",
+      "image": "",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "SmackDown highlights: Dec. 4, 2026 - WWE",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qUjBzcTNWWEJHUVdQLUlUcllQdVNFQ2VSYUVlRWRfcDZsMkRKQm5zYy1VODNTbW1FTkxWR3Jsel9ncFR5aWVkeE1kOEwwRmFCcjVVSGFNbldTMDFwUHMyU29IbU9qODltY0tNNQ?oc=5",
+      "source": "YouTube \u2022 WWE Clips",
+      "category": "YouTube",
+      "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "summary": "SmackDown highlights: Dec. 4, 2026 WWE",
       "image": "",
       "type": "video",
       "spoiler": false
