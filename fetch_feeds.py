@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/4.2)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/4.3)"
 
 def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
@@ -46,6 +46,8 @@ YOUTUBE_ATOM_FEEDS = [
     ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
     ("YouTube • Smosh Pit", "https://www.youtube.com/feeds/videos.xml?channel_id=UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
     ("YouTube • Smosh Games", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
+    ("YouTube • Marvel Entertainment", "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA", "YouTube"),
+    ("YouTube • New Rockstars", "https://www.youtube.com/feeds/videos.xml?channel_id=UC7yRILFFJ2QZCykYmJR8S0A", "YouTube"),
     ("YouTube • ScreenCrush", "https://www.youtube.com/feeds/videos.xml?channel_id=UCgMJDy6N7Q2LQQDYr9bCHhA", "YouTube"),
     ("YouTube • AEW Wrestling", "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA", "YouTube"),
     ("YouTube • WWE", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg", "YouTube"),
@@ -244,7 +246,7 @@ def main():
     videos.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
-    merged = videos[:48] + items[:150]
+    merged = videos[:60] + items[:150]
     merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
     out = {
