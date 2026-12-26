@@ -7,20 +7,16 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.2)"
-
-FEEDS = [
-    ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
-    ("YouTube • Smosh Pit", "https://www.youtube.com/feeds/videos.xml?channel_id=UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
-    ("YouTube • Smosh Games", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
-    ("YouTube • ScreenCrush", "https://www.youtube.com/feeds/videos.xml?channel_id=UCgMJDy6N7Q2LQQDYr9bCHhA", "Marvel"),
-    ("YouTube • AEW Wrestling", "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA", "AEW"),
-    ("F4WOnline", "https://www.f4wonline.com/feed/", "AEW"),
-    ("Fightful", "https://www.fightful.com/wrestling/feed", "WWE"),
-]
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.3)"
 
 def gn_rss(query):
     return f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-US&gl=US&ceid=US:en"
+
+MARVEL_FEEDS = [
+    ("Marvel News", gn_rss("Marvel OR MCU OR Avengers Doomsday OR Secret Wars"), "Marvel"),
+    ("Marvel Comics", gn_rss("Marvel Comics omnibus OR Hickman OR Fantastic Four OR X-Men"), "Marvel"),
+    ("Marvel Studios", gn_rss("Marvel Studios casting OR trailer OR box office OR Disney Plus"), "Marvel"),
+]
 
 TICKET_FEEDS = [
     ("WrestleTix", gn_rss("WrestleTix AEW OR WWE"), "Tickets"),
@@ -32,6 +28,16 @@ TICKET_FEEDS = [
 BUSINESS_FEEDS = [
     ("Wrestling Business", gn_rss("AEW OR WWE media rights OR WBD OR Skydance OR Netflix OR Prime Video OR valuation OR revenue"), "Business"),
     ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership"), "Business"),
+]
+
+FEEDS = [
+    ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
+    ("YouTube • Smosh Pit", "https://www.youtube.com/feeds/videos.xml?channel_id=UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
+    ("YouTube • Smosh Games", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
+    ("YouTube • ScreenCrush", "https://www.youtube.com/feeds/videos.xml?channel_id=UCgMJDy6N7Q2LQQDYr9bCHhA", "Marvel"),
+    ("YouTube • AEW Wrestling", "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA", "AEW"),
+    ("F4WOnline", "https://www.f4wonline.com/feed/", "AEW"),
+    ("Fightful", "https://www.fightful.com/wrestling/feed", "WWE"),
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
@@ -95,15 +101,21 @@ def detect_category(title, default_cat):
         return "AEW"
     if any(k in t for k in ["wwe", "raw", "smackdown", "wrestlemania", "royal rumble", "nxt", "summerslam"]):
         return "WWE"
-    if any(k in t for k in ["marvel", "avengers", "doomsday", "secret wars", "mcu"]):
+    if default_cat == "Marvel" or any(k in t for k in ["marvel", "avengers", "doomsday", "secret wars", "mcu", "x-men", "fantastic four"]):
         return "Marvel"
     if any(k in t for k in ["rumor", "report:", "backstage", "leaving", "contract", "free agent"]):
         return "Rumors"
     return default_cat
 
 def fetch_xml(url):
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=12) as resp:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/atom+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=15) as resp:
         return resp.read()
 
 def parse_feed(source, url, default_cat, limit=12):
@@ -172,7 +184,7 @@ def main():
     items = []
     ticker = []
 
-    for group in (TICKET_FEEDS, BUSINESS_FEEDS, FEEDS):
+    for group in (TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, FEEDS):
         for source, url, cat in group:
             for entry in parse_feed(source, url, cat, limit=10):
                 key = entry["title"].lower()
@@ -195,7 +207,7 @@ def main():
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "count": len(items),
         "ticker": ticker[:24],
-        "items": items[:140],
+        "items": items[:160],
     }
 
     with open("feed.json", "w", encoding="utf-8") as f:
