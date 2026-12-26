@@ -254,7 +254,7 @@
             ? `<a class="web-link" href="https://news.google.com/search?q=Marvel%20MCU%20Avengers%20Doomsday%20Secret%20Wars" target="_blank" rel="noopener">Search Web for Marvel ↗</a>`
             : "";
           chips.innerHTML = cats.map(c => `<button class="chip ${newsCat===c?"active":""}" onclick="newsCat='${c}';render()">${c}</button>`).join("") + marvelLink;
-          const pool = safe.filter(i => !ytId(i.link) && i.category !== "Tickets" && (newsCat === "All" || i.category === newsCat));
+          const pool = safe.filter(i => !ytId(i.link) && !["Tickets","Business"].includes(i.category) && (newsCat === "All" || i.category === newsCat));
           document.getElementById("count").textContent = `${pool.length} stories`;
           view.innerHTML = pool.length ? heroListSection(`${newsCat} Headlines`, pool, 5, "") + (pool.length > 6 ? gridSection("More Coverage", pool.slice(6), 6, "") : "") : `<div class="empty">No stories in ${esc(newsCat)}.</div>`;
           return;
