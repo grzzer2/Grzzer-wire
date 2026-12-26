@@ -5,8 +5,9 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.1)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.2)"
 
 FEEDS = [
     ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
@@ -35,6 +36,21 @@ BUSINESS_FEEDS = [
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
 PROMO_RE = re.compile(r"(\$\d+\.\d{2}|months for \$|christmas sale|flash sale|ends tonight|subscribe now)", re.I)
+RATINGS_ONLY_RE = re.compile(r"\b(ratings|viewership|quarter-hours|global views|p18-49)\b", re.I)
+
+def parse_pub_ts(date_str):
+    if not date_str:
+        return 0.0
+    try:
+        dt = datetime.fromisoformat(str(date_str).replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            dt = parsedate_to_datetime(str(date_str))
+        except Exception:
+            return 0.0
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.timestamp()
 
 def clean_text(text):
     if not text:
@@ -69,11 +85,11 @@ def extract_image(item, ns):
 
 def detect_category(title, default_cat):
     t = (title or "").lower()
-    if default_cat == "Business":
+    if default_cat == "Business" or RATINGS_ONLY_RE.search(t):
         return "Business"
     if default_cat == "Tickets" or any(k in t for k in ["wrestletix", "ticket", "distributed", "attendance", "on sale", "presale", "queue", "gate"]):
         return "Tickets"
-    if any(k in t for k in ["rights deal", "wbd", "warner", "skydance", "netflix", "prime video", "valuation", "revenue", "ratings", "viewership"]):
+    if any(k in t for k in ["rights deal", "wbd", "warner", "skydance", "netflix", "prime video", "valuation", "revenue"]):
         return "Business"
     if any(k in t for k in ["aew", "dynamite", "collision", "revolution", "all in", "double or nothing", "worlds end", "full gear"]):
         return "AEW"
@@ -163,7 +179,7 @@ def main():
                 if key in seen or not entry["link"]:
                     continue
                 seen.add(key)
-                if cat == "Tickets" and len(ticker) < 24:
+                if entry["category"] == "Tickets" and not RATINGS_ONLY_RE.search(entry["title"]):
                     ticker.append({
                         "title": entry["title"],
                         "link": entry["link"],
@@ -171,6 +187,9 @@ def main():
                         "pubDate": entry["pubDate"],
                     })
                 items.append(entry)
+
+    ticker.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
+    items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
     out = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
