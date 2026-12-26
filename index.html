@@ -237,6 +237,17 @@
         </article>`;
     }
 
+    function renderSectionGrid(heading, list, maxCount, showBtnText, onBtnClick) {
+      if (!list.length) return "";
+      const slice = list.slice(0, maxCount);
+      return `
+        <div class="section-head">
+          <h2>${heading}</h2>
+          ${showBtnText ? `<button onclick="${onBtnClick}">${showBtnText}</button>` : ""}
+        </div>
+        <div class="home-grid">${slice.map(renderMiniCard).join("")}</div>`;
+    }
+
     function render() {
       renderTicker();
       const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
@@ -244,55 +255,75 @@
       const chips = document.getElementById("chipsWrap");
       const content = document.getElementById("contentWrap");
 
-      if (!q && currentTab === "Home") {
+      if (q) {
         chips.innerHTML = "";
-        const topNews = safeItems.filter(i => !getYouTubeId(i.link) && i.category !== "Tickets").slice(0, 6);
-        const topTickets = safeItems.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || "")).slice(0, 4);
-        const topVideos = safeItems.filter(i => getYouTubeId(i.link)).slice(0, 6);
-
-        document.getElementById("countText").textContent = `${safeItems.length} live items`;
-        content.innerHTML = `
-          <div class="section-head"><h2>Top News</h2><button onclick="switchTab('News')">View all →</button></div>
-          <div class="home-grid">${topNews.map(renderMiniCard).join("")}</div>
-          <div class="section-head"><h2>Tickets &amp; Announcements</h2><button onclick="switchTab('Tickets')">View all →</button></div>
-          <div class="feed-list">${topTickets.map(renderCard).join("")}</div>
-          <div class="section-head"><h2>Latest Videos</h2><button onclick="switchTab('YouTube')">View all →</button></div>
-          <div class="home-grid">${topVideos.map(renderMiniCard).join("")}</div>`;
+        const found = safeItems.filter(i => `${i.title || ""} ${i.source || ""} ${i.category || ""}`.toLowerCase().includes(q));
+        document.getElementById("countText").textContent = `${found.length} results`;
+        content.innerHTML = found.length
+          ? `<div class="home-grid">${found.slice(0, 12).map(renderMiniCard).join("")}</div>`
+          : `<div class="empty">No matching items for "${esc(q)}".</div>`;
         return;
       }
 
-      let list = safeItems;
-      if (q) {
-        list = list.filter(i => `${i.title || ""} ${i.source || ""} ${i.category || ""}`.toLowerCase().includes(q));
-      } else if (currentTab === "YouTube") {
-        list = list.filter(i => getYouTubeId(i.link));
-      } else if (currentTab === "Tickets") {
-        list = list.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || ""));
-      } else if (currentTab === "Business") {
-        list = list.filter(i => i.category === "Business");
-      } else if (currentTab === "Watchlist") {
-        list = list.filter(i => savedLinks.has(i.link));
+      if (currentTab === "Home") {
+        chips.innerHTML = "";
+        const topNews = safeItems.filter(i => !getYouTubeId(i.link) && i.category !== "Tickets");
+        const topTickets = safeItems.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || ""));
+        const topVideos = safeItems.filter(i => getYouTubeId(i.link));
+        document.getElementById("countText").textContent = `${safeItems.length} live items`;
+        content.innerHTML =
+          renderSectionGrid("Top News", topNews, 6, "View all →", "switchTab('News')") +
+          renderSectionGrid("Tickets & Announcements", topTickets, 4, "View all →", "switchTab('Tickets')") +
+          renderSectionGrid("Latest Videos", topVideos, 6, "View all →", "switchTab('YouTube')");
+        return;
       }
 
       if (currentTab === "News") {
         const cats = ["All", "AEW", "WWE", "Marvel", "Tickets", "Business", "Rumors"];
         chips.innerHTML = cats.map(c => `<button class="chip ${activeFilter === c ? "active" : ""}" onclick="activeFilter='${c}';render()">${c}</button>`).join("");
-        if (activeFilter !== "All") list = list.filter(i => i.category === activeFilter);
-      } else if (currentTab === "Tickets") {
-        const tcats = ["All", "AEW", "WWE"];
-        chips.innerHTML = tcats.map(c => `<button class="chip ${ticketFilter === c ? "active" : ""}" onclick="ticketFilter='${c}';render()">${c}</button>`).join("");
-        if (ticketFilter === "AEW") list = list.filter(i => /aew|dynamite|collision|revolution|all in|worlds end|double or nothing|full gear/i.test(i.title || ""));
-        if (ticketFilter === "WWE") list = list.filter(i => /wwe|raw|smackdown|wrestlemania|royal rumble|nxt|summerslam|worlds collide/i.test(i.title || ""));
-      } else {
-        chips.innerHTML = "";
+        const pool = activeFilter === "All" ? safeItems : safeItems.filter(i => i.category === activeFilter);
+        const articles = pool.filter(i => !getYouTubeId(i.link));
+        const videos = pool.filter(i => getYouTubeId(i.link));
+        document.getElementById("countText").textContent = `${pool.length} stories`;
+        content.innerHTML =
+          (articles.length ? renderSectionGrid(`Top ${activeFilter === "All" ? "News" : activeFilter} Articles`, articles, 6, "", "") : "") +
+          (videos.length ? renderSectionGrid("Related Videos", videos, 4, "", "") : "") ||
+          `<div class="empty">No matching items in ${esc(activeFilter)}.</div>`;
+        return;
       }
 
-      document.getElementById("countText").textContent = `${list.length} stories`;
-      content.innerHTML = list.length
-        ? `<div class="feed-list">${list.map(renderCard).join("")}</div>`
-        : `<div class="empty">No matching items.</div>`;
-    }
-    loadFeed();
-  </script>
-</body>
-</html>
+      if (currentTab === "YouTube") {
+        chips.innerHTML = "";
+        const videos = safeItems.filter(i => getYouTubeId(i.link));
+        const smosh = videos.filter(i => /smosh/i.test(i.source || ""));
+        const wrestling = videos.filter(i => /aew|wwe/i.test(i.source || i.title || ""));
+        const marvel = videos.filter(i => /screencrush|marvel|avengers/i.test(i.source || i.title || ""));
+        document.getElementById("countText").textContent = `${videos.length} videos`;
+        content.innerHTML =
+          renderSectionGrid("Latest Wrestling Videos", wrestling, 6, "", "") +
+          renderSectionGrid("Latest Smosh", smosh, 6, "", "") +
+          renderSectionGrid("Latest Marvel & Trailers", marvel, 6, "", "");
+        return;
+      }
+
+      if (currentTab === "Tickets") {
+        const tcats = ["All", "AEW", "WWE"];
+        chips.innerHTML = tcats.map(c => `<button class="chip ${ticketFilter === c ? "active" : ""}" onclick="ticketFilter='${c}';render()">${c}</button>`).join("");
+        let pool = safeItems.filter(i => i.category === "Tickets" || /ticket|wrestletix|distributed/i.test(i.title || ""));
+        if (ticketFilter === "AEW") pool = pool.filter(i => /aew|dynamite|collision|revolution|all in|worlds end|double or nothing|full gear/i.test(i.title || ""));
+        if (ticketFilter === "WWE") pool = pool.filter(i => /wwe|raw|smackdown|wrestlemania|royal rumble|nxt|summerslam|worlds collide/i.test(i.title || ""));
+        document.getElementById("countText").textContent = `${pool.length} ticket reports`;
+        content.innerHTML = pool.length
+          ? renderSectionGrid(`${ticketFilter} Ticket Sales & Announcements`, pool, 6, "", "") +
+            (pool.length > 6 ? `<div class="section-head"><h2>More Updates</h2></div><div class="feed-list">${pool.slice(6).map(renderCard).join("")}</div>` : "")
+          : `<div class="empty">No matching ticket reports.</div>`;
+        return;
+      }
+
+      if (currentTab === "Business") {
+        chips.innerHTML = "";
+        const biz = safeItems.filter(i => i.category === "Business");
+        document.getElementById("countText").textContent = `${biz.length} business stories`;
+        content.innerHTML = biz.length
+          ? renderSectionGrid("Media Rights, Ratings & Business", biz, 6, "", "") +
+            (biz.
