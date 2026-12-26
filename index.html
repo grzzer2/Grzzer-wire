@@ -262,11 +262,17 @@
         }
         if (tab === "YouTube") {
           const vids = safe.filter(isVideoItem);
+          const wrestling = vids.filter(i => /aew|wwe|wrestletix|dynamite|collision/i.test((i.source||"")+(i.title||"")));
+          const smosh = vids.filter(i => /smosh/i.test((i.source||"")+(i.title||"")));
+          const marvelFilm = vids.filter(i => /screencrush|marvel|avengers|doomsday|secret wars|mcu/i.test((i.source||"")+(i.title||"")));
+          const used = new Set([...wrestling, ...smosh, ...marvelFilm]);
+          const other = vids.filter(i => !used.has(i));
           document.getElementById("count").textContent = `${vids.length} videos`;
           view.innerHTML = vids.length
-            ? gridSection("Wrestling", vids.filter(i => /aew|wwe|wrestletix|dynamite|collision/i.test((i.source||"")+(i.title||""))), 6, "") +
-              gridSection("Smosh", vids.filter(i => /smosh/i.test((i.source||"")+(i.title||""))), 6, "") +
-              gridSection("Marvel & Film", vids.filter(i => /screencrush|marvel|avengers|doomsday|secret wars|mcu/i.test((i.source||"")+(i.title||""))), 6, "")
+            ? gridSection("Wrestling", wrestling, 6, "") +
+              gridSection("Smosh", smosh, 6, "") +
+              gridSection("Marvel & Film", marvelFilm, 6, "") +
+              gridSection("More Videos", other, 12, "")
             : `<div class="empty">No videos in the latest feed — YouTube RSS feeds returned 0 items in the last sync.</div>`;
           return;
         }
