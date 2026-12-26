@@ -7,27 +7,28 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.3)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.4)"
 
-def gn_rss(query):
-    return f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-US&gl=US&ceid=US:en"
+def gn_rss(query, window="when:7d"):
+    q = f"{query} {window}".strip()
+    return f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&hl=en-US&gl=US&ceid=US:en"
 
 MARVEL_FEEDS = [
-    ("Marvel News", gn_rss("Marvel OR MCU OR Avengers Doomsday OR Secret Wars"), "Marvel"),
-    ("Marvel Comics", gn_rss("Marvel Comics omnibus OR Hickman OR Fantastic Four OR X-Men"), "Marvel"),
-    ("Marvel Studios", gn_rss("Marvel Studios casting OR trailer OR box office OR Disney Plus"), "Marvel"),
+    ("Marvel News", gn_rss("Marvel OR MCU OR Avengers Doomsday OR Secret Wars", "when:7d"), "Marvel"),
+    ("Marvel Comics", gn_rss("Marvel Comics omnibus OR Hickman OR Fantastic Four OR X-Men", "when:14d"), "Marvel"),
+    ("Marvel Studios", gn_rss("Marvel Studios casting OR trailer OR box office OR Disney Plus", "when:7d"), "Marvel"),
 ]
 
 TICKET_FEEDS = [
-    ("WrestleTix", gn_rss("WrestleTix AEW OR WWE"), "Tickets"),
-    ("Wrestlenomics", gn_rss("site:wrestlenomics.com AEW OR WWE tickets OR attendance"), "Tickets"),
-    ("AEW Events & Tickets", gn_rss("AEW tickets on sale OR announced OR Revolution OR Dynamite OR Collision OR PPV"), "Tickets"),
-    ("WWE Events & Tickets", gn_rss("WWE tickets on sale OR announced OR Raw OR SmackDown OR WrestleMania OR PLE"), "Tickets"),
+    ("WrestleTix", gn_rss("WrestleTix AEW OR WWE", "when:14d"), "Tickets"),
+    ("Wrestlenomics", gn_rss("site:wrestlenomics.com AEW OR WWE tickets OR attendance", "when:14d"), "Tickets"),
+    ("AEW Events & Tickets", gn_rss("AEW tickets on sale OR announced OR Revolution OR Dynamite OR Collision OR PPV", "when:14d"), "Tickets"),
+    ("WWE Events & Tickets", gn_rss("WWE tickets on sale OR announced OR Raw OR SmackDown OR WrestleMania OR PLE", "when:14d"), "Tickets"),
 ]
 
 BUSINESS_FEEDS = [
-    ("Wrestling Business", gn_rss("AEW OR WWE media rights OR WBD OR Skydance OR Netflix OR Prime Video OR valuation OR revenue"), "Business"),
-    ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership"), "Business"),
+    ("Wrestling Business", gn_rss("AEW OR WWE media rights OR WBD OR Skydance OR Netflix OR Prime Video OR valuation OR revenue", "when:7d"), "Business"),
+    ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership", "when:7d"), "Business"),
 ]
 
 FEEDS = [
