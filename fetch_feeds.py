@@ -6,7 +6,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.1)"
 
 FEEDS = [
     ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
@@ -21,7 +21,6 @@ FEEDS = [
 def gn_rss(query):
     return f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-US&gl=US&ceid=US:en"
 
-# ALL upcoming AEW & WWE events (TV, PPV, PLE, newly announced shows, AND Revolution 2027)
 TICKET_FEEDS = [
     ("WrestleTix", gn_rss("WrestleTix AEW OR WWE"), "Tickets"),
     ("Wrestlenomics", gn_rss("site:wrestlenomics.com AEW OR WWE tickets OR attendance"), "Tickets"),
@@ -29,7 +28,6 @@ TICKET_FEEDS = [
     ("WWE Events & Tickets", gn_rss("WWE tickets on sale OR announced OR Raw OR SmackDown OR WrestleMania OR PLE"), "Tickets"),
 ]
 
-# Dedicated Wrestling Business, Media Rights, Ratings & Valuation feeds
 BUSINESS_FEEDS = [
     ("Wrestling Business", gn_rss("AEW OR WWE media rights OR WBD OR Skydance OR Netflix OR Prime Video OR valuation OR revenue"), "Business"),
     ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership"), "Business"),
@@ -41,11 +39,10 @@ PROMO_RE = re.compile(r"(\$\d+\.\d{2}|months for \$|christmas sale|flash sale|en
 def clean_text(text):
     if not text:
         return ""
-    s = html.unescape(text)
+    s = html.unescape(str(text))
     s = re.sub(r"<[^>]+>", " ", s)
     s = re.sub(r"https?://\S+", "", s)
-    s = re.sub(r"\s+", " ", s).strip()
-    return s
+    return re.sub(r"\s+", " ", s).strip()
 
 def clean_summary(desc, title, source):
     s = clean_text(desc)
@@ -53,7 +50,6 @@ def clean_summary(desc, title, source):
         return f"Latest update via {source}. Tap Full story to read the report."
     if s.lower() == clean_text(title).lower():
         return f"Coverage via {source}. Tap Full story for full details."
-    # Trim at a word boundary when possible so snippets don't chop mid-word
     if len(s) > 175:
         cut = s[:175].rsplit(" ", 1)[0]
         return (cut or s[:175]) + "…"
@@ -69,9 +65,7 @@ def extract_image(item, ns):
         return enc.attrib["url"]
     desc = item.findtext("description", "") or ""
     m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', desc, re.I)
-    if m:
-        return m.group(1)
-    return ""
+    return m.group(1) if m else ""
 
 def detect_category(title, default_cat):
     t = (title or "").lower()
@@ -93,7 +87,7 @@ def detect_category(title, default_cat):
 
 def fetch_xml(url):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    with urllib.request.urlopen(req, timeout=12) as resp:
         return resp.read()
 
 def parse_feed(source, url, default_cat, limit=12):
@@ -111,7 +105,6 @@ def parse_feed(source, url, default_cat, limit=12):
         "media": "http://search.yahoo.com/mrss/",
     }
 
-    # Atom (YouTube)
     atom_entries = root.findall("atom:entry", ns)
     if atom_entries:
         for entry in atom_entries[:limit]:
@@ -120,8 +113,8 @@ def parse_feed(source, url, default_cat, limit=12):
                 continue
             link_el = entry.find("atom:link", ns)
             link = link_el.attrib.get("href", "") if link_el is not None else ""
-            pub = entry.findtext("atom:published", "", ns).strip()
-            vid_id = entry.findtext("yt:videoId", "", ns).strip()
+            pub = (entry.findtext("atom:published", "", ns) or "").strip()
+            vid_id = (entry.findtext("yt:videoId", "", ns) or "").strip()
             thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg" if vid_id else ""
             results.append({
                 "title": title,
@@ -136,7 +129,6 @@ def parse_feed(source, url, default_cat, limit=12):
             })
         return results
 
-    # RSS (News & Google News)
     for item in root.findall("./channel/item")[:limit]:
         title = clean_text(item.findtext("title", ""))
         if not title or PROMO_RE.search(title):
@@ -164,35 +156,21 @@ def main():
     items = []
     ticker = []
 
-    for source, url, cat in TICKET_FEEDS:
-        for entry in parse_feed(source, url, cat, limit=10):
-            key = entry["title"].lower()
-            if key in seen or not entry["link"]:
-                continue
-            seen.add(key)
-            ticker.append({
-                "title": entry["title"],
-                "link": entry["link"],
-                "source": entry["source"],
-                "pubDate": entry["pubDate"],
-            })
-            items.append(entry)
-
-    for source, url, cat in BUSINESS_FEEDS:
-        for entry in parse_feed(source, url, cat, limit=10):
-            key = entry["title"].lower()
-            if key in seen or not entry["link"]:
-                continue
-            seen.add(key)
-            items.append(entry)
-
-    for source, url, cat in FEEDS:
-        for entry in parse_feed(source, url, cat, limit=10):
-            key = entry["title"].lower()
-            if key in seen or not entry["link"]:
-                continue
-            seen.add(key)
-            items.append(entry)
+    for group in (TICKET_FEEDS, BUSINESS_FEEDS, FEEDS):
+        for source, url, cat in group:
+            for entry in parse_feed(source, url, cat, limit=10):
+                key = entry["title"].lower()
+                if key in seen or not entry["link"]:
+                    continue
+                seen.add(key)
+                if cat == "Tickets" and len(ticker) < 24:
+                    ticker.append({
+                        "title": entry["title"],
+                        "link": entry["link"],
+                        "source": entry["source"],
+                        "pubDate": entry["pubDate"],
+                    })
+                items.append(entry)
 
     out = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
