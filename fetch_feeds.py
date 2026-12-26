@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.5)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.6)"
 
 def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
@@ -42,8 +42,9 @@ FEEDS = [
 ]
 
 YOUTUBE_FALLBACK_FEEDS = [
-    ("YouTube • MCU & Doomsday", gn_rss('site:youtube.com (Marvel OR "Avengers Doomsday" OR "Secret Wars" OR ScreenCrush)', "when:14d"), "Marvel"),
+    ("YouTube • MCU & Doomsday", gn_rss('site:youtube.com (Marvel OR "Avengers Doomsday" OR "Secret Wars" OR ScreenCrush)', "when:14d"), "YouTube"),
     ("YouTube • Smosh", gn_rss('site:youtube.com (Smosh OR "Smosh Pit" OR "Smosh Games")', "when:14d"), "YouTube"),
+    ("YouTube • AEW & Wrestling", gn_rss('site:youtube.com (AEW OR Dynamite OR Collision OR "WrestleTix")', "when:14d"), "YouTube"),
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
@@ -97,6 +98,8 @@ def extract_image(item, ns):
 
 def detect_category(title, default_cat):
     t = (title or "").lower()
+    if default_cat == "YouTube":
+        return "YouTube"
     if default_cat == "Business" or RATINGS_ONLY_RE.search(t):
         return "Business"
     if default_cat == "Tickets" or any(k in t for k in ["wrestletix", "ticket", "distributed", "attendance", "on sale", "presale", "queue", "gate"]):
@@ -124,7 +127,7 @@ def fetch_xml(url):
     with urllib.request.urlopen(req, timeout=15) as resp:
         return resp.read()
 
-def parse_feed(source, url, default_cat, limit=12):
+def parse_feed(source, url, default_cat, limit=12, force_video=False):
     results = []
     try:
         raw = fetch_xml(url)
@@ -180,7 +183,7 @@ def parse_feed(source, url, default_cat, limit=12):
             "pubDate": pub,
             "summary": clean_summary(desc, title, source),
             "image": img,
-            "type": "article",
+            "type": "video" if force_video else "article",
             "spoiler": bool(SPOILER_RE.search(title)),
         })
     return results
@@ -209,9 +212,13 @@ def main():
                     })
                 items.append(entry)
 
-    if sum(v for k, v in source_counts.items() if k.startswith("YouTube •")) == 0:
+    direct_yt_count = sum(
+        1 for i in items
+        if i.get("type") == "video" and "youtube.com/feeds/" not in i.get("link", "")
+    )
+    if direct_yt_count == 0:
         for source, url, cat in YOUTUBE_FALLBACK_FEEDS:
-            got = parse_feed(source, url, cat, limit=10)
+            got = parse_feed(source, url, cat, limit=10, force_video=True)
             source_counts[source] = len(got)
             for entry in got:
                 key = entry["title"].lower()
