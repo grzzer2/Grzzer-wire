@@ -38,20 +38,25 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(12, 12, 14, 0.92);
+      background: rgba(12, 12, 14, 0.94);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
-      padding: 12px 16px;
+      padding: 10px 14px;
     }
     .header-inner {
       max-width: 780px;
       margin: 0 auto;
       display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .header-top {
+      display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; }
     .logo {
       width: 32px; height: 32px; border-radius: 6px;
       background: linear-gradient(135deg, #f59e0b, #ef4444);
@@ -75,31 +80,133 @@
       display: block;
       margin-top: 2px;
     }
-    .actions { display: flex; align-items: center; gap: 8px; }
+    .actions { display: flex; align-items: center; gap: 6px; }
     .btn {
       background: var(--surface-2);
       border: 1px solid var(--border);
       color: var(--text);
       border-radius: 6px;
-      padding: 6px 10px;
+      padding: 6px 9px;
       font-size: 11px;
       font-weight: 600;
       cursor: pointer;
     }
     .btn.active { border-color: var(--tickets); color: var(--tickets); background: rgba(16,185,129,0.1); }
+
+    /* Search Bar */
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .search-wrap svg {
+      position: absolute;
+      left: 10px;
+      width: 14px;
+      height: 14px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 32px 8px 32px;
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--business); }
+    .search-input::placeholder { color: var(--muted); }
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 14px;
+      cursor: pointer;
+      padding: 2px 4px;
+      display: none;
+    }
+
     main { max-width: 780px; margin: 0 auto; padding: 12px 14px 96px; }
     .status-bar {
       display: flex; justify-content: space-between; align-items: center;
-      font-size: 11px; color: var(--muted); margin-bottom: 10px;
-      padding: 6px 2px;
+      font-size: 11px; color: var(--muted); margin-bottom: 12px;
+      padding-bottom: 6px;
       border-bottom: 1px solid var(--border);
     }
     .dot {
       display: inline-block; width: 6px; height: 6px; border-radius: 50%;
       background: var(--tickets); margin-right: 6px; vertical-align: middle;
     }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 14px 0 8px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--text);
+    }
+    .section-link {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--business);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    /* Horizontal Latest Videos Strip on Home */
+    .video-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scrollbar-width: none;
+    }
+    .video-strip::-webkit-scrollbar { display: none; }
+    .video-tile {
+      flex: 0 0 210px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .video-tile-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+    .video-tile-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .video-tile-info { padding: 8px 10px; }
+    .video-tile-title {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 3px;
+    }
+    .video-tile-meta { font-size: 10px; color: var(--muted); }
+
     .chips {
-      display: flex; gap: 6px; overflow-x: auto; padding: 4px 0 12px;
+      display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 12px;
       scrollbar-width: none;
     }
     .chips::-webkit-scrollbar { display: none; }
@@ -110,16 +217,6 @@
       color: var(--muted); font-size: 12px; font-weight: 600; cursor: pointer;
     }
     .chip.active { background: var(--text); color: #09090b; border-color: var(--text); }
-    .kpi-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px;
-    }
-    .kpi {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 10px; padding: 12px;
-    }
-    .kpi .label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); margin-bottom: 4px; font-weight: 700; }
-    .kpi .val { font-size: 17px; font-weight: 800; }
-    .kpi .sub { font-size: 11px; color: var(--tickets); margin-top: 2px; }
 
     /* News Feed List */
     .feed-list {
@@ -129,27 +226,17 @@
       overflow: hidden;
     }
     .card {
-      padding: 14px 16px;
+      padding: 13px 15px;
       border-bottom: 1px solid var(--border);
       transition: background .15s;
     }
     .card:last-child { border-bottom: none; }
     .card:hover { background: rgba(255, 255, 255, 0.015); }
-
     .card-top {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 6px;
-      font-size: 11px;
-      color: var(--muted);
+      display: flex; align-items: center; gap: 8px;
+      margin-bottom: 5px; font-size: 11px; color: var(--muted);
     }
-    .badge {
-      font-size: 10px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
+    .badge { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; }
     .b-AEW { color: var(--aew); }
     .b-WWE { color: var(--wwe); }
     .b-Tickets { color: var(--tickets); }
@@ -158,109 +245,47 @@
     .b-Rumors { color: var(--rumors); }
     .b-YouTube { color: var(--youtube); }
 
-    /* Horizontal Headline + Compact Thumbnail Row */
-    .card-body {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 14px;
-    }
+    .card-body { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
     .card-text { flex: 1; min-width: 0; }
     .title {
-      font-size: 15px;
-      font-weight: 700;
-      line-height: 1.3;
-      margin: 0 0 4px;
-      color: var(--text);
-      text-decoration: none;
-      display: block;
+      font-size: 15px; font-weight: 700; line-height: 1.3;
+      margin: 0 0 4px; color: var(--text); text-decoration: none; display: block;
     }
     .title:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--muted); }
     .summary {
-      font-size: 13px;
-      line-height: 1.4;
-      color: var(--muted);
-      margin: 0;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+      font-size: 13px; line-height: 1.4; color: var(--muted); margin: 0;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
     }
 
-    /* Compact 16:9 Thumbnail */
     .yt-thumb-compact {
-      position: relative;
-      flex: 0 0 148px;
-      width: 148px;
-      aspect-ratio: 16 / 9;
-      border-radius: 7px;
-      overflow: hidden;
-      background: #000;
-      cursor: pointer;
+      position: relative; flex: 0 0 144px; width: 144px; aspect-ratio: 16 / 9;
+      border-radius: 7px; overflow: hidden; background: #000; cursor: pointer;
       border: 1px solid var(--border);
     }
-    .yt-thumb-compact img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    .yt-thumb-compact img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .yt-play-mini {
-      position: absolute;
-      inset: 0;
-      display: grid;
-      place-items: center;
-      background: rgba(0, 0, 0, 0.22);
-      transition: background .15s;
+      position: absolute; inset: 0; display: grid; place-items: center;
+      background: rgba(0, 0, 0, 0.24);
     }
-    .yt-thumb-compact:hover .yt-play-mini { background: rgba(0, 0, 0, 0.4); }
     .yt-play-mini span {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: rgba(249, 115, 22, 0.92);
-      display: grid;
-      place-items: center;
+      width: 34px; height: 34px; border-radius: 50%;
+      background: rgba(249, 115, 22, 0.92); display: grid; place-items: center;
       box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
     }
     .yt-play-mini svg { width: 14px; height: 14px; fill: #09090b; margin-left: 2px; }
 
-    /* Expanded Video Player */
     .yt-embed {
-      position: relative;
-      width: 100%;
-      padding-bottom: 56.25%;
-      margin: 12px 0 6px;
-      border-radius: 8px;
-      overflow: hidden;
-      background: #000;
-      border: 1px solid var(--border);
+      position: relative; width: 100%; padding-bottom: 56.25%;
+      margin: 12px 0 6px; border-radius: 8px; overflow: hidden;
+      background: #000; border: 1px solid var(--border);
     }
-    .yt-embed iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
+    .yt-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
-    .card-foot {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-top: 10px;
-    }
+    .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 9px; }
     .foot-left { display: flex; gap: 6px; align-items: center; }
     .save-btn, .watch-btn {
-      background: transparent;
-      border: 1px solid var(--border);
-      color: var(--muted);
-      border-radius: 5px;
-      padding: 3px 8px;
-      font-size: 11px;
-      font-weight: 600;
-      cursor: pointer;
+      background: transparent; border: 1px solid var(--border); color: var(--muted);
+      border-radius: 5px; padding: 3px 8px; font-size: 11px; font-weight: 600; cursor: pointer;
     }
     .save-btn.saved { color: var(--aew); border-color: rgba(245,158,11,.45); }
     .watch-btn { color: var(--youtube); border-color: rgba(249,115,22,.4); background: rgba(249,115,22,.08); }
@@ -282,7 +307,7 @@
     }
     nav {
       position: fixed; bottom: 0; left: 0; right: 0; z-index: 30;
-      background: rgba(12, 12, 14, 0.95); backdrop-filter: blur(14px);
+      background: rgba(12, 12, 14, 0.96); backdrop-filter: blur(14px);
       border-top: 1px solid var(--border);
       display: grid; grid-template-columns: repeat(5, 1fr);
       padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
@@ -299,16 +324,23 @@
 <body>
   <header>
     <div class="header-inner">
-      <div class="brand">
-        <div class="logo">GW</div>
-        <div class="brand-text">
-          <h1>Grzzer Wire</h1>
-          <span id="subStatus">Live News & Video Wire</span>
+      <div class="header-top">
+        <div class="brand" onclick="switchTab('Home')">
+          <div class="logo">GW</div>
+          <div class="brand-text">
+            <h1>Grzzer Wire</h1>
+            <span>Live News & Video Wire</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn active" id="spoilerBtn" onclick="toggleSpoilers()">Shield: ON</button>
+          <button class="btn" id="refreshBtn" onclick="loadFeed(true)">↻ Sync</button>
         </div>
       </div>
-      <div class="actions">
-        <button class="btn active" id="spoilerBtn" onclick="toggleSpoilers()">Shield: ON</button>
-        <button class="btn" id="refreshBtn" onclick="loadFeed(true)">↻ Sync</button>
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="searchInput" class="search-input" type="search" placeholder="Search headlines, wrestlers, Marvel, Smosh..." oninput="onSearchInput()" />
+        <button id="searchClear" class="search-clear" onclick="clearSearch()" aria-label="Clear search">✕</button>
       </div>
     </div>
   </header>
@@ -320,22 +352,21 @@
     </div>
 
     <div id="chipsWrap" class="chips"></div>
-    <div id="kpiWrap"></div>
-    <div id="feedWrap"></div>
+    <div id="contentWrap"></div>
   </main>
 
   <nav>
-    <button class="active" data-tab="Feed" onclick="switchTab('Feed')">
+    <button class="active" data-tab="Home" onclick="switchTab('Home')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Home
+    </button>
+    <button data-tab="News" onclick="switchTab('News')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
-      Feed
+      News
     </button>
-    <button data-tab="Tickets" onclick="switchTab('Tickets')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V9z"/></svg>
-      Tickets
-    </button>
-    <button data-tab="Business" onclick="switchTab('Business')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg>
-      Business
+    <button data-tab="YouTube" onclick="switchTab('YouTube')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+      YouTube
     </button>
     <button data-tab="Marvel" onclick="switchTab('Marvel')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9 12 2"/></svg>
@@ -350,8 +381,9 @@
   <script>
     const FEED_URL = "./feed.json";
     let items = [];
-    let currentTab = "Feed";
+    let currentTab = "Home";
     let activeFilter = "All";
+    let searchQuery = "";
     let revealed = new Set();
     let openVideos = new Set();
 
@@ -378,6 +410,11 @@
       render();
     }
 
+    function openVideoFromHome(link) {
+      openVideos.add(link);
+      switchTab("YouTube");
+    }
+
     function stripHtml(str) {
       const d = document.createElement("div");
       d.innerHTML = str || "";
@@ -397,6 +434,21 @@
       const hrs = Math.floor(mins / 60);
       if (hrs < 24) return `${hrs}h ago`;
       return `${Math.floor(hrs / 24)}d ago`;
+    }
+
+    function onSearchInput() {
+      const input = document.getElementById("searchInput");
+      searchQuery = input.value.trim().toLowerCase();
+      document.getElementById("searchClear").style.display = searchQuery ? "block" : "none";
+      render();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById("searchInput");
+      input.value = "";
+      searchQuery = "";
+      document.getElementById("searchClear").style.display = "none";
+      render();
     }
 
     function toggleSpoilers() {
@@ -452,118 +504,143 @@
       } catch (e) {
         updatedText.textContent = "Waiting for feed.json";
         document.getElementById("liveDot").style.background = "#f59e0b";
-        document.getElementById("feedWrap").innerHTML = `<div class="empty">Could not load <b>feed.json</b> yet. Make sure GitHub Actions ran successfully and GitHub Pages is active.</div>`;
+        document.getElementById("contentWrap").innerHTML = `<div class="empty">Could not load <b>feed.json</b> yet.</div>`;
       } finally {
         refreshBtn.textContent = "↻ Sync";
       }
     }
 
+    function matchesSearch(item) {
+      if (!searchQuery) return true;
+      const hay = `${item.title || ""} ${item.summary || ""} ${item.source || ""} ${item.category || ""}`.toLowerCase();
+      return hay.includes(searchQuery);
+    }
+
     function renderChips() {
       const wrap = document.getElementById("chipsWrap");
-      if (currentTab === "Feed") {
-        const filters = ["All", "YouTube", "AEW", "WWE", "Tickets", "Business", "Marvel", "Rumors"];
+      if (currentTab === "News") {
+        const filters = ["All", "AEW", "WWE", "Tickets", "Business", "Rumors"];
         wrap.innerHTML = filters.map(f => `<button class="chip ${activeFilter === f ? "active" : ""}" onclick="setFilter('${f}')">${f}</button>`).join("");
       } else {
         wrap.innerHTML = "";
       }
     }
 
-    function renderKpis() {
-      const wrap = document.getElementById("kpiWrap");
-      if (currentTab === "Tickets") {
-        wrap.innerHTML = `
-          <div class="kpi-grid">
-            <div class="kpi">
-              <div class="label">AEW Revolution 2027</div>
-              <div class="val">SoFi Stadium</div>
-              <div class="sub">Apr 10, 2027</div>
-            </div>
-            <div class="kpi">
-              <div class="label">Live Trackers</div>
-              <div class="val" style="font-size:14px;display:flex;gap:8px;margin-top:4px;">
-                <a class="read-link" href="https://x.com/WrestleTix" target="_blank">WrestleTix ↗</a>
-                <a class="read-link" href="https://x.com/AEWTicketMap" target="_blank">AEWTicketMap ↗</a>
-              </div>
-              <div class="sub">Real-time maps</div>
-            </div>
-          </div>`;
-      } else {
-        wrap.innerHTML = "";
-      }
-    }
+    function renderCard(i) {
+      const isBlurred = spoilerShield && i.spoiler && !revealed.has(i.link);
+      const isSaved = savedLinks.has(i.link);
+      const safeLink = encodeURI(i.link || "#");
+      const safeKey = i.link.replace(/'/g, "\\'");
+      const cleanSummary = stripHtml(i.summary);
+      const displayTitle = cleanTitle(i.title);
+      const ytId = getYouTubeId(i.link);
+      const isVideoOpen = openVideos.has(i.link);
+      const thumbUrl = ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : "";
 
-    function getFilteredItems() {
-      if (currentTab === "Watchlist") return items.filter(i => savedLinks.has(i.link));
-      if (currentTab === "Tickets") return items.filter(i => i.category === "Tickets");
-      if (currentTab === "Business") return items.filter(i => i.category === "Business");
-      if (currentTab === "Marvel") return items.filter(i => i.category === "Marvel");
-      if (activeFilter === "All") return items;
-      return items.filter(i => i.category === activeFilter);
+      return `
+        <article class="card ${isBlurred ? "blurred" : ""}" ${isBlurred ? `onclick="revealItem('${safeKey}')"` : ""}>
+          <div class="card-top">
+            <span class="badge b-${i.category}">${i.category}</span>
+            <span>•</span>
+            <span>${i.source}</span>
+            <span>•</span>
+            <span>${timeAgo(i.pubDate)}</span>
+          </div>
+          ${isBlurred ? `<span class="spoiler-tag">Spoiler shielded — tap to reveal</span>` : ""}
+          <div class="blur-target">
+            <div class="card-body">
+              <div class="card-text">
+                <a class="title" href="${safeLink}" target="_blank" rel="noopener">${displayTitle}</a>
+                ${cleanSummary ? `<p class="summary">${cleanSummary}</p>` : ""}
+              </div>
+              ${ytId && !isVideoOpen ? `
+                <div class="yt-thumb-compact" onclick="event.stopPropagation(); toggleVideo('${safeKey}')">
+                  <img src="${thumbUrl}" alt="${displayTitle.replace(/"/g, '&quot;')}" loading="lazy" />
+                  <div class="yt-play-mini"><span><svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg></span></div>
+                </div>` : ""}
+            </div>
+            ${ytId && isVideoOpen ? `
+              <div class="yt-embed">
+                <iframe src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                  allowfullscreen></iframe>
+              </div>` : ""}
+          </div>
+          <div class="card-foot">
+            <div class="foot-left">
+              <button class="save-btn ${isSaved ? "saved" : ""}" onclick="event.stopPropagation(); toggleSave('${safeKey}')">${isSaved ? "★ Saved" : "☆ Save"}</button>
+              ${ytId ? `<button class="watch-btn" onclick="event.stopPropagation(); toggleVideo('${safeKey}')">${isVideoOpen ? "✕ Close" : "▶ Watch"}</button>` : ""}
+            </div>
+            <a class="read-link" href="${safeLink}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${ytId ? "YouTube ↗" : "Full story ↗"}</a>
+          </div>
+        </article>`;
     }
 
     function render() {
       renderChips();
-      renderKpis();
-      const list = getFilteredItems();
-      document.getElementById("countText").textContent = `${list.length} ${list.length === 1 ? "story" : "stories"}`;
-      const wrap = document.getElementById("feedWrap");
+      const wrap = document.getElementById("contentWrap");
 
-      if (!list.length) {
-        wrap.innerHTML = `<div class="empty">${currentTab === "Watchlist" ? "No saved stories yet. Tap Save on any card to bookmark it here." : "No matching headlines in the latest feed drop."}</div>`;
+      if (searchQuery) {
+        const results = items.filter(matchesSearch);
+        document.getElementById("countText").textContent = `${results.length} result${results.length === 1 ? "" : "s"}`;
+        wrap.innerHTML = results.length
+          ? `<div class="feed-list">${results.map(renderCard).join("")}</div>`
+          : `<div class="empty">No matches found for "<b>${stripHtml(searchQuery)}</b>".</div>`;
         return;
       }
 
-      wrap.innerHTML = `<div class="feed-list">` + list.map(i => {
-        const isBlurred = spoilerShield && i.spoiler && !revealed.has(i.link);
-        const isSaved = savedLinks.has(i.link);
-        const safeLink = encodeURI(i.link || "#");
-        const safeKey = i.link.replace(/'/g, "\\'");
-        const cleanSummary = stripHtml(i.summary);
-        const displayTitle = cleanTitle(i.title);
-        const ytId = getYouTubeId(i.link);
-        const isVideoOpen = openVideos.has(i.link);
-        const thumbUrl = ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : "";
-
-        return `
-          <article class="card ${isBlurred ? "blurred" : ""}" ${isBlurred ? `onclick="revealItem('${safeKey}')"` : ""}>
-            <div class="card-top">
-              <span class="badge b-${i.category}">${i.category}</span>
-              <span>•</span>
-              <span>${i.source}</span>
-              <span>•</span>
-              <span>${timeAgo(i.pubDate)}</span>
+      if (currentTab === "Home") {
+        const latestVideos = items.filter(i => getYouTubeId(i.link)).slice(0, 8);
+        const latestNews = items.filter(i => !getYouTubeId(i.link)).slice(0, 12);
+        document.getElementById("countText").textContent = `${latestVideos.length + latestNews.length} highlighted`;
+        let html = "";
+        if (latestVideos.length) {
+          html += `
+            <div class="section-head">
+              <h2>Latest Videos</h2>
+              <button class="section-link" onclick="switchTab('YouTube')">See all →</button>
             </div>
-            ${isBlurred ? `<span class="spoiler-tag">Spoiler shielded — tap to reveal</span>` : ""}
-            <div class="blur-target">
-              <div class="card-body">
-                <div class="card-text">
-                  <a class="title" href="${safeLink}" target="_blank" rel="noopener">${displayTitle}</a>
-                  ${cleanSummary ? `<p class="summary">${cleanSummary}</p>` : ""}
-                </div>
-                ${ytId && !isVideoOpen ? `
-                  <div class="yt-thumb-compact" onclick="event.stopPropagation(); toggleVideo('${safeKey}')">
-                    <img src="${thumbUrl}" alt="${displayTitle.replace(/"/g, '&quot;')}" loading="lazy" />
-                    <div class="yt-play-mini">
-                      <span><svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
+            <div class="video-strip">
+              ${latestVideos.map(v => {
+                const ytId = getYouTubeId(v.link);
+                const safeKey = v.link.replace(/'/g, "\\'");
+                return `
+                  <div class="video-tile" onclick="openVideoFromHome('${safeKey}')">
+                    <div class="video-tile-thumb">
+                      <img src="https://i.ytimg.com/vi/${ytId}/hqdefault.jpg" alt="${cleanTitle(v.title).replace(/"/g, '&quot;')}" loading="lazy" />
+                      <div class="yt-play-mini"><span><svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg></span></div>
                     </div>
-                  </div>` : ""}
-              </div>
-              ${ytId && isVideoOpen ? `
-                <div class="yt-embed">
-                  <iframe src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-                    allowfullscreen></iframe>
-                </div>` : ""}
-            </div>
-            <div class="card-foot">
-              <div class="foot-left">
-                <button class="save-btn ${isSaved ? "saved" : ""}" onclick="event.stopPropagation(); toggleSave('${safeKey}')">${isSaved ? "★ Saved" : "☆ Save"}</button>
-                ${ytId ? `<button class="watch-btn" onclick="event.stopPropagation(); toggleVideo('${safeKey}')">${isVideoOpen ? "✕ Close" : "▶ Watch"}</button>` : ""}
-              </div>
-              <a class="read-link" href="${safeLink}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${ytId ? "YouTube ↗" : "Full story ↗"}</a>
-            </div>
-          </article>`;
-      }).join("") + `</div>`;
+                    <div class="video-tile-info">
+                      <div class="video-tile-title">${cleanTitle(v.title)}</div>
+                      <div class="video-tile-meta">${v.source.replace("YouTube • ", "")} • ${timeAgo(v.pubDate)}</div>
+                    </div>
+                  </div>`;
+              }).join("")}
+            </div>`;
+        }
+        html += `
+          <div class="section-head">
+            <h2>Latest News</h2>
+            <button class="section-link" onclick="switchTab('News')">See all →</button>
+          </div>
+          <div class="feed-list">${latestNews.map(renderCard).join("")}</div>`;
+        wrap.innerHTML = html;
+        return;
+      }
+
+      let list = [];
+      if (currentTab === "YouTube") list = items.filter(i => getYouTubeId(i.link));
+      else if (currentTab === "Marvel") list = items.filter(i => i.category === "Marvel");
+      else if (currentTab === "Watchlist") list = items.filter(i => savedLinks.has(i.link));
+      else {
+        list = items.filter(i => !getYouTubeId(i.link));
+        if (activeFilter !== "All") list = list.filter(i => i.category === activeFilter);
+      }
+
+      document.getElementById("countText").textContent = `${list.length} ${list.length === 1 ? "story" : "stories"}`;
+      wrap.innerHTML = list.length
+        ? `<div class="feed-list">${list.map(renderCard).join("")}</div>`
+        : `<div class="empty">${currentTab === "Watchlist" ? "No saved stories yet." : "No matching items in the latest feed drop."}</div>`;
     }
 
     updateSpoilerBtn();
