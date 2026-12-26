@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.8)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/3.9)"
 
 def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
@@ -42,11 +42,47 @@ FEEDS = [
 ]
 
 YOUTUBE_FALLBACK_FEEDS = [
-    ("YouTube • AEW", gn_rss("site:youtube.com AEW Dynamite Collision", "when:30d"), "YouTube"),
-    ("YouTube • WWE", gn_rss("site:youtube.com WWE Raw SmackDown", "when:30d"), "YouTube"),
-    ("YouTube • Marvel", gn_rss("site:youtube.com Marvel Avengers Doomsday", "when:30d"), "YouTube"),
-    ("YouTube • ScreenCrush", gn_rss("site:youtube.com ScreenCrush", "when:30d"), "YouTube"),
-    ("YouTube • Smosh Fallback", gn_rss("site:youtube.com Smosh", "when:30d"), "YouTube"),
+    ("YouTube • AEW", gn_rss("youtube AEW Dynamite Collision", "when:30d"), "YouTube"),
+    ("YouTube • WWE", gn_rss("youtube WWE Raw SmackDown", "when:30d"), "YouTube"),
+    ("YouTube • Marvel", gn_rss("youtube Marvel Avengers Doomsday Secret Wars", "when:30d"), "YouTube"),
+    ("YouTube • ScreenCrush", gn_rss("youtube ScreenCrush Marvel", "when:30d"), "YouTube"),
+    ("YouTube • Smosh Fallback", gn_rss("youtube Smosh Games Pit", "when:30d"), "YouTube"),
+]
+
+CURATED_YOUTUBE_CARDS = [
+    {
+        "title": "AEW Official YouTube — Latest Clips & Highlights",
+        "link": "https://www.youtube.com/@AEW/videos",
+        "source": "YouTube • AEW Wrestling",
+        "category": "YouTube",
+        "pubDate": "",
+        "summary": "Direct channel feed fallback (RSS blocked on runner).",
+        "image": "",
+        "type": "video",
+        "spoiler": False,
+    },
+    {
+        "title": "WWE Official YouTube — Latest Clips & Highlights",
+        "link": "https://www.youtube.com/@WWE/videos",
+        "source": "YouTube • WWE",
+        "category": "YouTube",
+        "pubDate": "",
+        "summary": "Direct channel feed fallback (RSS blocked on runner).",
+        "image": "",
+        "type": "video",
+        "spoiler": False,
+    },
+    {
+        "title": "ScreenCrush — MCU, Doomsday & Secret Wars Breakdowns",
+        "link": "https://www.youtube.com/@ScreenCrush/videos",
+        "source": "YouTube • ScreenCrush",
+        "category": "YouTube",
+        "pubDate": "",
+        "summary": "Direct channel feed fallback (RSS blocked on runner).",
+        "image": "",
+        "type": "video",
+        "spoiler": False,
+    },
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
@@ -214,31 +250,41 @@ def main():
                     })
                 items.append(entry)
 
-    non_smosh_videos = sum(
-        1 for i in items
-        if i.get("type") == "video" and "smosh" not in (i.get("source", "") + i.get("title", "")).lower()
-    )
-    if non_smosh_videos == 0:
-        for source, url, cat in YOUTUBE_FALLBACK_FEEDS:
-            got = parse_feed(source, url, cat, limit=8, force_video=True)
-            source_counts[source] = len(got)
-            for entry in got:
-                key = entry["title"].lower()
-                if key in seen or not entry["link"]:
-                    continue
-                seen.add(key)
-                items.append(entry)
+    for source, url, cat in YOUTUBE_FALLBACK_FEEDS:
+        got = parse_feed(source, url, cat, limit=8, force_video=True)
+        source_counts[source] = len(got)
+        for entry in got:
+            key = entry["title"].lower()
+            if key in seen or not entry["link"]:
+                continue
+            seen.add(key)
+            items.append(entry)
+
+    videos = [i for i in items if i.get("type") == "video"]
+    has_wrestling_vid = any(re.search(r"aew|wwe|wrestletix|dynamite|collision", (i.get("source", "") + i.get("title", "")), re.I) for i in videos)
+    has_marvel_vid = any(re.search(r"screencrush|marvel|avengers|doomsday|secret wars|mcu", (i.get("source", "") + i.get("title", "")), re.I) for i in videos)
+
+    if not has_wrestling_vid or not has_marvel_vid:
+        for card in CURATED_YOUTUBE_CARDS:
+            if card["title"].lower() not in seen:
+                seen.add(card["title"].lower())
+                items.append(card)
 
     ticker.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
     videos = [i for i in items if i.get("type") == "video"]
     articles = [i for i in items if i.get("type") != "video"]
-    merged = (videos[:30] + articles[:130])
+    merged = (videos[:36] + articles[:124])
     merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
+    now_iso = datetime.now(timezone.utc).isoformat()
+    for card in merged:
+        if card.get("type") == "video" and not card.get("pubDate"):
+            card["pubDate"] = now_iso
+
     out = {
-        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "updatedAt": now_iso,
         "count": len(merged),
         "stats": source_counts,
         "ticker": ticker[:24],
