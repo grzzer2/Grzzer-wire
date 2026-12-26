@@ -23,6 +23,8 @@ YOUTUBE_FEEDS = [
     # Add ScreenCrush & similar breakdown channels once you grab their UC... channel_id
      {"channel_id": "UCgMJGv4cQl8-q71AyFeFmtg", "source": "ScreenCrush", "category": "Marvel"},
 ]
+{"channel_id": "UCFN4JkGP_bVhAdBsoV9xftA", "source": "AEW Wrestling", "category": "Wrestling"},
+{"channel_id": "UC7yRILFFJ2QZCykymr8LPwA", "source": "New Rockstars", "category": "Marvel"},
 
 ATOM_NS = {"atom": "http://www.w3.org/2005/Atom"}
 
