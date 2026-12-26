@@ -144,6 +144,7 @@
     const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
     const cleanTitle = s => String(s || "").replace(/<[^>]*>/g,"").replace(/^NEW VIDEO:\s*/i,"").trim();
     const ytId = u => (String(u||"").match(/(?:v=|\/embed\/|youtu\.be\/|\/shorts\/)([a-zA-Z0-9_-]{11})/) || [])[1] || null;
+    const isVideoItem = i => i.type === "video" || Boolean(ytId(i.link));
     const thumbOf = i => i.image || (ytId(i.link) ? `https://i.ytimg.com/vi/${ytId(i.link)}/hqdefault.jpg` : "");
     const snippetOf = i => {
       const s = String(i.summary || "").replace(/<[^>]*>/g,"").replace(/https?:\/\/\S+/g,"").trim();
@@ -170,7 +171,7 @@
     function setTab(t) { tab = t; newsCat = "All"; ticketCat = "All"; document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("active", b.dataset.tab === t)); window.scrollTo({ top: 0, behavior: "instant" }); render(); }
     function toggleSave(enc) { const u = decodeURIComponent(enc); saved.has(u) ? saved.delete(u) : saved.add(u); try { localStorage.setItem("gw_saved", JSON.stringify([...saved])); } catch (_) {} render(); }
     function toggleEmbed(enc) { const u = decodeURIComponent(enc); openEmbeds.has(u) ? openEmbeds.delete(u) : openEmbeds.add(u); render(); }
-    function onMediaClick(enc, isVid) { const u = decodeURIComponent(enc); if (isVid) toggleEmbed(enc); else if (u && u !== "#") window.open(u, "_blank", "noopener"); }
+    function onMediaClick(enc, isVid) { const u = decodeURIComponent(enc); if (isVid && ytId(u)) toggleEmbed(enc); else if (u && u !== "#") window.open(u, "_blank", "noopener"); }
 
     async function loadFeed(manual = false) {
       const btn = document.getElementById("syncBtn");
@@ -211,8 +212,8 @@
       return `<article class="row-item"><div class="row-main"><div class="row-top"><span class="${pillClass(i.category)}">${esc(i.category || "News")}</span><span>${esc(i.source || "")}</span>${ago ? `<span>• ${esc(ago)}</span>` : ""}</div><a class="row-title" href="${esc(link)}" target="_blank" rel="noopener">${esc(cleanTitle(i.title))}</a><div class="row-actions"><button class="ghost ${isSaved ? "saved" : ""}" onclick="toggleSave('${enc}')">${isSaved ? "★ Saved" : "☆ Save"}</button><a class="ext" href="${esc(link)}" target="_blank" rel="noopener">Read ↗</a></div></div>${img ? `<div class="row-thumb" onclick="onMediaClick('${enc}', false)"><img src="${esc(img)}" loading="lazy" alt="" onerror="this.parentElement.remove()" /></div>` : ""}</article>`;
     }
     function cardHTML(i) {
-      const link = i.link || "#", enc = encodeURIComponent(link), vid = ytId(link), img = thumbOf(i), isEmbed = vid && openEmbeds.has(link), isSaved = saved.has(link), ago = timeAgo(i.pubDate);
-      return `<article class="card">${isEmbed ? `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" allowfullscreen></iframe></div>` : `<div class="media" onclick="onMediaClick('${enc}', ${Boolean(vid)})">${img ? `<img src="${esc(img)}" loading="lazy" alt="" onerror="this.remove()" />` : ""}<span class="media-fallback">${esc(i.category || "Wire")}</span>${vid ? `<span class="play">▶ Watch</span>` : ""}</div>`}<div class="body"><div class="row-top"><span class="${pillClass(i.category)}">${esc(i.category || "News")}</span><span>${esc(i.source || "")}</span>${ago ? `<span>• ${esc(ago)}</span>` : ""}</div><a class="headline" href="${esc(link)}" target="_blank" rel="noopener">${esc(cleanTitle(i.title))}</a><p class="snippet">${esc(snippetOf(i))}</p><div class="foot"><div><button class="ghost ${isSaved ? "saved" : ""}" onclick="toggleSave('${enc}')">${isSaved ? "★ Saved" : "☆ Save"}</button>${vid ? `<button class="ghost" onclick="toggleEmbed('${enc}')">${isEmbed ? "Close" : "Embed"}</button>` : ""}</div><a class="ext" href="${esc(link)}" target="_blank" rel="noopener">${vid ? "YouTube ↗" : "Read ↗"}</a></div></div></article>`;
+      const link = i.link || "#", enc = encodeURIComponent(link), vid = ytId(link), isVid = isVideoItem(i), img = thumbOf(i), isEmbed = vid && openEmbeds.has(link), isSaved = saved.has(link), ago = timeAgo(i.pubDate);
+      return `<article class="card">${isEmbed ? `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" allowfullscreen></iframe></div>` : `<div class="media" onclick="onMediaClick('${enc}', ${Boolean(vid)})">${img ? `<img src="${esc(img)}" loading="lazy" alt="" onerror="this.remove()" />` : ""}<span class="media-fallback">${esc(i.category || "Wire")}</span>${isVid ? `<span class="play">▶ Watch</span>` : ""}</div>`}<div class="body"><div class="row-top"><span class="${pillClass(i.category)}">${esc(i.category || "News")}</span><span>${esc(i.source || "")}</span>${ago ? `<span>• ${esc(ago)}</span>` : ""}</div><a class="headline" href="${esc(link)}" target="_blank" rel="noopener">${esc(cleanTitle(i.title))}</a><p class="snippet">${esc(snippetOf(i))}</p><div class="foot"><div><button class="ghost ${isSaved ? "saved" : ""}" onclick="toggleSave('${enc}')">${isSaved ? "★ Saved" : "☆ Save"}</button>${vid ? `<button class="ghost" onclick="toggleEmbed('${enc}')">${isEmbed ? "Close" : "Embed"}</button>` : ""}</div><a class="ext" href="${esc(link)}" target="_blank" rel="noopener">${isVid ? "YouTube ↗" : "Read ↗"}</a></div></div></article>`;
     }
     function gridSection(title, list, limit, moreTab) {
       if (!list.length) return "";
@@ -238,9 +239,9 @@
           return;
         }
         if (tab === "Home") {
-          const news = safe.filter(i => !ytId(i.link) && !["Tickets","Business"].includes(i.category));
+          const news = safe.filter(i => !isVideoItem(i) && !["Tickets","Business"].includes(i.category));
           const tickets = safe.filter(i => i.category === "Tickets");
-          const videos = safe.filter(i => ytId(i.link));
+          const videos = safe.filter(isVideoItem);
           document.getElementById("count").textContent = `${safe.length} live items`;
           view.innerHTML =
             heroListSection("Top News", news, 5, "News") +
@@ -254,15 +255,19 @@
             ? `<a class="web-link" href="https://news.google.com/search?q=Marvel%20MCU%20Avengers%20Doomsday%20Secret%20Wars" target="_blank" rel="noopener">Search Web for Marvel ↗</a>`
             : "";
           chips.innerHTML = cats.map(c => `<button class="chip ${newsCat===c?"active":""}" onclick="newsCat='${c}';render()">${c}</button>`).join("") + marvelLink;
-          const pool = safe.filter(i => !ytId(i.link) && !["Tickets","Business"].includes(i.category) && (newsCat === "All" || i.category === newsCat));
+          const pool = safe.filter(i => !isVideoItem(i) && !["Tickets","Business"].includes(i.category) && (newsCat === "All" || i.category === newsCat));
           document.getElementById("count").textContent = `${pool.length} stories`;
           view.innerHTML = pool.length ? heroListSection(`${newsCat} Headlines`, pool, 5, "") + (pool.length > 6 ? gridSection("More Coverage", pool.slice(6), 6, "") : "") : `<div class="empty">No stories in ${esc(newsCat)}.</div>`;
           return;
         }
         if (tab === "YouTube") {
-          const vids = safe.filter(i => ytId(i.link));
+          const vids = safe.filter(isVideoItem);
           document.getElementById("count").textContent = `${vids.length} videos`;
-          view.innerHTML = vids.length ? gridSection("Wrestling", vids.filter(i => /aew|wwe/i.test((i.source||"")+(i.title||""))), 6, "") + gridSection("Smosh", vids.filter(i => /smosh/i.test(i.source||"")), 6, "") + gridSection("Marvel & Film", vids.filter(i => /screencrush|marvel|avengers/i.test((i.source||"")+(i.title||""))), 6, "") : `<div class="empty">No videos in the latest feed — YouTube RSS feeds returned 0 items in the last sync.</div>`;
+          view.innerHTML = vids.length
+            ? gridSection("Wrestling", vids.filter(i => /aew|wwe|wrestletix|dynamite|collision/i.test((i.source||"")+(i.title||""))), 6, "") +
+              gridSection("Smosh", vids.filter(i => /smosh/i.test((i.source||"")+(i.title||""))), 6, "") +
+              gridSection("Marvel & Film", vids.filter(i => /screencrush|marvel|avengers|doomsday|secret wars|mcu/i.test((i.source||"")+(i.title||""))), 6, "")
+            : `<div class="empty">No videos in the latest feed — YouTube RSS feeds returned 0 items in the last sync.</div>`;
           return;
         }
         if (tab === "Tickets") {
