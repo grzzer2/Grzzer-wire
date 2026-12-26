@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/4.1)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWire/4.2)"
 
 def gn_rss(query, window="when:7d"):
     q = f"{query} {window}".strip()
@@ -41,63 +41,19 @@ BUSINESS_FEEDS = [
     ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership", "when:7d"), "Business"),
 ]
 
-FEEDS = [
+# Direct YouTube Atom feeds (ONLY these give real yt:videoId thumbnails + playable embeds)
+YOUTUBE_ATOM_FEEDS = [
     ("YouTube • Smosh", "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
     ("YouTube • Smosh Pit", "https://www.youtube.com/feeds/videos.xml?channel_id=UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
     ("YouTube • Smosh Games", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
-    ("YouTube • ScreenCrush", "https://www.youtube.com/feeds/videos.xml?channel_id=UCgMJDy6N7Q2LQQDYr9bCHhA", "Marvel"),
-    ("YouTube • AEW Wrestling", "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA", "AEW"),
+    ("YouTube • ScreenCrush", "https://www.youtube.com/feeds/videos.xml?channel_id=UCgMJDy6N7Q2LQQDYr9bCHhA", "YouTube"),
+    ("YouTube • AEW Wrestling", "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA", "YouTube"),
+    ("YouTube • WWE", "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg", "YouTube"),
+]
+
+NEWS_RSS_FEEDS = [
     ("F4WOnline", "https://www.f4wonline.com/feed/", "AEW"),
     ("Fightful", "https://www.fightful.com/wrestling/feed", "WWE"),
-]
-
-YOUTUBE_FALLBACK_FEEDS = [
-    ("YouTube • AEW Clips", gn_rss("AEW highlight video OR promo OR clip", "when:30d"), "YouTube"),
-    ("YouTube • WWE Clips", gn_rss("WWE highlight video OR Raw OR SmackDown clip", "when:30d"), "YouTube"),
-    ("YouTube • Marvel Trailers", gn_rss("Marvel trailer OR Doomsday OR Secret Wars breakdown", "when:30d"), "YouTube"),
-]
-
-CURATED_YOUTUBE_CARDS = [
-    {
-        "title": "AEW — Official YouTube Videos",
-        "link": "https://www.youtube.com/@AEW/videos",
-        "source": "YouTube • AEW",
-        "category": "YouTube",
-        "summary": "Open AEW's official YouTube videos hub.",
-        "image": "",
-        "type": "video",
-        "spoiler": False,
-    },
-    {
-        "title": "WWE — Official YouTube Videos",
-        "link": "https://www.youtube.com/@WWE/videos",
-        "source": "YouTube • WWE",
-        "category": "YouTube",
-        "summary": "Open WWE's official YouTube videos hub.",
-        "image": "",
-        "type": "video",
-        "spoiler": False,
-    },
-    {
-        "title": "ScreenCrush — MCU, Doomsday & Secret Wars Videos",
-        "link": "https://www.youtube.com/@ScreenCrush/videos",
-        "source": "YouTube • ScreenCrush",
-        "category": "YouTube",
-        "summary": "Open ScreenCrush's Marvel breakdown videos.",
-        "image": "",
-        "type": "video",
-        "spoiler": False,
-    },
-    {
-        "title": "Marvel Entertainment — Official YouTube Videos",
-        "link": "https://www.youtube.com/@marvel/videos",
-        "source": "YouTube • Marvel",
-        "category": "YouTube",
-        "summary": "Open Marvel Entertainment's official YouTube videos.",
-        "image": "",
-        "type": "video",
-        "spoiler": False,
-    },
 ]
 
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
@@ -173,14 +129,14 @@ def fetch_xml(url):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": USER_AGENT,
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
             "Accept": "application/atom+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8",
         },
     )
     with urllib.request.urlopen(req, timeout=15) as resp:
         return resp.read()
 
-def parse_feed(source, url, default_cat, limit=12, force_video=False):
+def parse_feed(source, url, default_cat, limit=12):
     results = []
     try:
         raw = fetch_xml(url)
@@ -205,12 +161,17 @@ def parse_feed(source, url, default_cat, limit=12, force_video=False):
             link = link_el.attrib.get("href", "") if link_el is not None else ""
             pub = (entry.findtext("atom:published", "", ns) or "").strip()
             vid_id = (entry.findtext("yt:videoId", "", ns) or "").strip()
+            if not vid_id:
+                m = re.search(r"v=([a-zA-Z0-9_-]{11})", link)
+                vid_id = m.group(1) if m else ""
             thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg" if vid_id else ""
+            if vid_id and not link:
+                link = f"https://www.youtube.com/watch?v={vid_id}"
             results.append({
                 "title": title,
                 "link": link,
                 "source": source,
-                "category": default_cat,
+                "category": "YouTube",
                 "pubDate": pub,
                 "summary": f"New video from {source.replace('YouTube • ', '')}.",
                 "image": thumb,
@@ -236,7 +197,7 @@ def parse_feed(source, url, default_cat, limit=12, force_video=False):
             "pubDate": pub,
             "summary": clean_summary(desc, title, source),
             "image": img,
-            "type": "video" if force_video else "article",
+            "type": "article",
             "spoiler": bool(SPOILER_RE.search(title)),
         })
     return results
@@ -248,7 +209,7 @@ def main():
     source_counts = {}
     now_iso = datetime.now(timezone.utc).isoformat()
 
-    for group in (AEW_FEEDS, WWE_FEEDS, TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, FEEDS):
+    for group in (AEW_FEEDS, WWE_FEEDS, TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, NEWS_RSS_FEEDS):
         for source, url, cat in group:
             limit = 16 if source in ("F4WOnline", "Fightful") else 10
             got = parse_feed(source, url, cat, limit=limit)
@@ -267,53 +228,36 @@ def main():
                     })
                 items.append(entry)
 
-    for source, url, cat in YOUTUBE_FALLBACK_FEEDS:
-        got = parse_feed(source, url, cat, limit=6, force_video=True)
+    # Pull real, playable YouTube videos with thumbnails only
+    videos = []
+    for source, url, cat in YOUTUBE_ATOM_FEEDS:
+        got = parse_feed(source, url, cat, limit=10)
         source_counts[source] = len(got)
         for entry in got:
-            key = entry["title"].lower()
-            if key in seen or not entry["link"]:
+            key = entry["link"] or entry["title"].lower()
+            if key in seen or not entry["image"]:
                 continue
             seen.add(key)
-            items.append(entry)
-
-    videos = [i for i in items if i.get("type") == "video"]
-    has_wrestling = any(re.search(r"aew|wwe|wrestletix|dynamite|collision", (i.get("source", "") + i.get("title", "")), re.I) for i in videos)
-    has_marvel = any(re.search(r"screencrush|marvel|avengers|doomsday|secret wars|mcu", (i.get("source", "") + i.get("title", "")), re.I) for i in videos)
-
-    if not has_wrestling or not has_marvel:
-        for card in CURATED_YOUTUBE_CARDS:
-            if card["link"] not in seen:
-                seen.add(card["link"])
-                items.append({**card, "pubDate": now_iso})
+            videos.append(entry)
 
     ticker.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
+    videos.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
-    videos = [i for i in items if i.get("type") == "video"]
-    articles = [i for i in items if i.get("type") != "video"]
-    merged = videos[:40] + articles[:150]
+    merged = videos[:48] + items[:150]
     merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
-
-    breakdown = {
-        "smosh": sum(1 for i in videos if "smosh" in (i.get("source", "") + i.get("title", "")).lower()),
-        "wrestling": sum(1 for i in videos if re.search(r"aew|wwe|wrestletix|dynamite|collision", (i.get("source", "") + i.get("title", "")), re.I)),
-        "marvel": sum(1 for i in videos if re.search(r"screencrush|marvel|avengers|doomsday|secret wars|mcu", (i.get("source", "") + i.get("title", "")), re.I)),
-    }
 
     out = {
         "updatedAt": now_iso,
         "count": len(merged),
         "stats": source_counts,
-        "videoBreakdown": breakdown,
         "ticker": ticker[:24],
         "items": merged,
     }
 
     with open("feed.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)
-    print(f"Wrote feed.json with {len(merged)} items and {len(ticker[:24])} ticker items.")
-    print("VIDEO_BREAKDOWN:", json.dumps(breakdown))
+    print(f"Wrote feed.json with {len(videos)} playable videos and {len(items)} articles.")
     print("Source counts:", json.dumps(source_counts))
 
 if __name__ == "__main__":
