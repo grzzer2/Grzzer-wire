@@ -100,7 +100,7 @@ FEEDS = [
             "&hl=en-US&gl=US&ceid=US:en"
         ),
     },
-    # --- YouTube Channels ---
+    # --- YouTube Channels (All Existing + Verified Additions) ---
     {
         "source": "YouTube • AEW Wrestling",
         "category": "AEW",
@@ -125,18 +125,35 @@ FEEDS = [
         "type": "video",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg",
     },
-    # --- Wrestling Business Video Feeds ---
+    {
+        "source": "YouTube • NY Jets",
+        "category": "Jets",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCROj9vBjc4ZW3AL4cd_BjHg",
+    },
+    {
+        "source": "YouTube • NY Jets 2",
+        "category": "Jets",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL_OEjsHTwsHK6WKWs7s7Uw",
+    },
+    {
+        "source": "YouTube • NY Giants",
+        "category": "Giants",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk2FqoG8dN5EAz5WU3A0D7A",
+    },
     {
         "source": "YouTube • Wrestlenomics",
         "category": "Business",
         "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4y0N5R7C8l6sN1e_qM6-6Q",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCD_WfonwdEwz91hcv3Mhsog",
     },
     {
         "source": "YouTube • POST Wrestling",
         "category": "Business",
         "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC333mC-w2g62hW_J-g4R-8g",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChHKLv3oQQT4hwWtZjXbfyg",
     },
     {
         "source": "YouTube • Wrestling Observer",
