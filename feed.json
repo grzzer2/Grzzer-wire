@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:50:27.484799+00:00",
+  "updatedAt": "2026-12-27T13:52:05.215453+00:00",
   "count": 76,
   "stats": {
     "F4WOnline": {
@@ -97,12 +97,6 @@
     "delta": "+699"
   },
   "ticker": [
-    {
-      "title": "Liv Morgan Reacts To WWE Women's World Title Match With Bayley Being Changed To A Six Woman Tag At Madison Square Garden",
-      "link": "https://www.fightful.com/wrestling-news/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden",
-      "source": "Fightful",
-      "pubDate": "Sun, 27 Dec 2026 13:31:28 +0000"
-    },
     {
       "title": "WWE Wilkes-Barre house show results: Cody Rhodes vs. Baron Corbin in a steel cage",
       "link": "https://www.f4wonline.com/news/wwe/wwe-wilkes-barre-house-show-results/",
@@ -216,23 +210,15 @@
       "link": "https://www.fightful.com/wrestling-news/eric-bischoff-calls-mjfs-comment-about-aew-surpassing-wcw-nitro-cute-says-they-havent-even-scratched-the-surface-of-what-nitro-and-wcw-achieved",
       "source": "Fightful",
       "pubDate": "Sun, 27 Dec 2026 03:17:26 +0000"
+    },
+    {
+      "title": "Rusev, Rey Mysterio To Appear On 1/2 AAA On FOX",
+      "link": "https://www.fightful.com/wrestling-news/rusev-rey-mysterio-to-appear-on-1-2-aaa-on-fox",
+      "source": "Fightful",
+      "pubDate": "Sun, 27 Dec 2026 03:15:21 +0000"
     }
   ],
   "items": [
-    {
-      "title": "Liv Morgan Reacts To WWE Women's World Title Match With Bayley Being Changed To A Six Woman Tag At Madison Square Garden",
-      "link": "https://www.fightful.com/wrestling-news/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden",
-      "source": "Fightful",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 13:31:28 +0000",
-      "summary": "Liv Morgan has reacted to her WWE Women's World Title match with Bayley being changed at Madison Square Garden this weekend. On December 26th, Morgan was originally scheduled to defend the W",
-      "content": [
-        "Liv Morgan has reacted to her WWE Women's World Title match with Bayley being changed at Madison Square Garden this weekend. On December 26th, Morgan was originally scheduled to defend the WWE Women's World Championship in a singles match against Bayley, who earned her number one contendership earlier this month. However, the match would not\u2026"
-      ],
-      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21115558/Liv-Bayley-e1797872177200.jpg?v=20261227133128",
-      "type": "article",
-      "spoiler": false
-    },
     {
       "title": "WWE Wilkes-Barre house show results: Cody Rhodes vs. Baron Corbin in a steel cage",
       "link": "https://www.f4wonline.com/news/wwe/wwe-wilkes-barre-house-show-results/",
@@ -671,6 +657,20 @@
       "content": [],
       "image": "https://i.ytimg.com/vi/k_2MuADfG3o/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Masked Man Lays Out Pagano, El Carnicero & Psycho Circus; Shakes Hands With Psycho Clown At AAA Guerra de Titanes",
+      "link": "https://www.fightful.com/wrestling-news/masked-man-lays-out-pagano-el-carnicero-psycho-circus-shakes-hands-with-psycho-clown-at-aaa-guerra-de-titanes",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 02:54:55 +0000",
+      "summary": "A masked man showed up to assist Psycho Clown. There was a Handicap match during week two of Lucha Libre AAA Guerra de Titanes. El Carnicero and Pagano faced Psycho Clown. Before the match, ",
+      "content": [
+        "A masked man showed up to assist Psycho Clown. There was a Handicap match during week two of Lucha Libre AAA Guerra de Titanes. El Carnicero and Pagano faced Psycho Clown. Before the match, Psycho Clown told members of Psycho Circus to stay backstage and that he'd handle the situation on his own. During week\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26215358/Hagy-EoWAAA1lVJ.jpg?v=20261227025455",
+      "type": "article",
       "spoiler": false
     },
     {
