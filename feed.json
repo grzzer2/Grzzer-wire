@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T22:33:32.046729+00:00",
+  "updatedAt": "2026-12-27T22:37:32.824380+00:00",
   "countsByCategory": {
     "Marvel": 24,
-    "WWE": 31,
+    "WWE": 32,
     "AEW": 36,
     "Jets": 23,
     "Giants": 24,
-    "Business": 67
+    "Business": 66
   },
   "trending": [
     {
@@ -15,14 +15,14 @@
       "count": 23
     },
     {
-      "label": "Tickets / Gate",
-      "query": "Tickets",
-      "count": 22
-    },
-    {
       "label": "GCW / Indie",
       "query": "GCW",
       "count": 22
+    },
+    {
+      "label": "Tickets / Gate",
+      "query": "Tickets",
+      "count": 21
     },
     {
       "label": "Jets",
@@ -37,7 +37,7 @@
     {
       "label": "Revolution",
       "query": "Revolution",
-      "count": 14
+      "count": 12
     },
     {
       "label": "Contracts",
@@ -50,11 +50,11 @@
     "label": "AEW Rev",
     "event": "AEW Revolution 2027 • SoFi Stadium",
     "date": "Apr 10, 2027",
-    "distributed": "17,643",
+    "distributed": "12,000",
     "setup": "25,358",
     "available": "7,715",
     "getIn": "$78.95",
-    "delta": "+699"
+    "delta": "-5,643"
   },
   "ticketEvents": [
     {
@@ -62,11 +62,11 @@
       "label": "AEW Rev",
       "event": "AEW Revolution 2027 • SoFi Stadium",
       "date": "Apr 10, 2027",
-      "distributed": "17,643",
+      "distributed": "12,000",
       "setup": "25,358",
       "available": "7,715",
       "getIn": "$78.95",
-      "delta": "+699"
+      "delta": "-5,643"
     },
     {
       "id": "wm43",
@@ -78,17 +78,129 @@
       "available": "—",
       "getIn": "—",
       "delta": "Tracking"
+    },
+    {
+      "id": "royalrumble2027",
+      "promo": "WWE",
+      "label": "Rumble 27",
+      "event": "WWE Royal Rumble 2027",
+      "date": "Jan 2027",
+      "distributed": "—",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "Tracking"
+    },
+    {
+      "id": "chamber2027",
+      "promo": "WWE",
+      "label": "Chamber 27",
+      "event": "WWE Elimination Chamber 2027",
+      "date": "Early 2027",
+      "distributed": "—",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "Tracking"
+    },
+    {
+      "id": "dynasty2027",
+      "promo": "AEW",
+      "label": "Dynasty 27",
+      "event": "AEW Dynasty 2027",
+      "date": "Spring 2027",
+      "distributed": "—",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "Tracking"
+    },
+    {
+      "id": "don2027",
+      "promo": "AEW",
+      "label": "DoN 27",
+      "event": "AEW Double or Nothing 2027",
+      "date": "May 2027",
+      "distributed": "—",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "Tracking"
+    },
+    {
+      "id": "summerslam2027",
+      "promo": "WWE",
+      "label": "S'Slam 27",
+      "event": "WWE SummerSlam 2027",
+      "date": "Aug 2027",
+      "distributed": "—",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "Tracking"
+    },
+    {
+      "id": "allin2027",
+      "promo": "AEW",
+      "label": "All In 27",
+      "event": "AEW All In 2027",
+      "date": "Late 2027",
+      "distributed": "—",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "Tracking"
+    },
+    {
+      "id": "wwe-aaa-sacramento",
+      "promo": "WWE",
+      "label": "AAA Sacramento",
+      "event": "AAA Sacramento house show results: La Parka vs. Angel Garza, Kia",
+      "date": "Upcoming",
+      "distributed": "3,081",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "New"
+    },
+    {
+      "id": "wwe-titus-o-neil-t",
+      "promo": "WWE",
+      "label": "Titus O’Neil T",
+      "event": "Titus O’Neil Talks About 2016 WWE Suspension, Relationship With ",
+      "date": "Upcoming",
+      "distributed": "2,016",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "New"
     }
   ],
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-27T22:33Z",
-        "v": 17643
+        "t": "2026-12-27T22:37Z",
+        "v": 12000
+      }
+    ],
+    "wwe-aaa-sacramento": [
+      {
+        "t": "2026-12-27T22:37Z",
+        "v": 3081
+      }
+    ],
+    "wwe-titus-o-neil-t": [
+      {
+        "t": "2026-12-27T22:37Z",
+        "v": 2016
       }
     ]
   },
   "ticker": [
+    {
+      "title": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark - Entertainment Weekly",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5"
+    },
     {
       "title": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. - KSAT",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb284WEhUNlpMNF9MTWlXVWFKWTRzNjROUGJwaFJDQl9fd0U4WXpMOHNzclRCN3ZOYmszS0ZxN1cwS1hDREgzRkZVYzFrUGh2dF9hMXJSMG5sdzJRZmdHVVRFUWRvcVVtejNKRG8tZmtBNGdNNFp3aXNqcWxqRjNfUWZtai1HR291VUt0OVFMYnZkVVhuNUxGQ1I4OGtuLU9mUkRvTmp3bWRfTjBCcnE3XzdjclBqZmdOTS1OZ3kya1NqQ25NWUdDVFN1R2Z1SWM?oc=5"
@@ -142,19 +254,29 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanpScE5FYkJIenAwU2xCR0lETjI1M2xJQnZOVTdTVHBCUE51blp6SG85TUpxbkM3bUJnYkE0Q0d1Q3RnWG1EOXd2MWVXZXV3V1lXNUVuREtnQWhfdlhCdllFMHBsZjlOQXBqX0lFVm9rNDZDMjBabHpKcktta1lwLXhJSEthLXVTckpOenBDSHNGN2s?oc=5"
     },
     {
+      "title": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVktCR2JQbTlaODhCVWtBeVFXaW5QYWs2RVpYZDNvYWRPdTFGQnV1V2ZxRkRHamVGNlpHSDFzMWFLRWQwUzNtU21mQWUzLVlJSFpqdmI0ZkdkLTl3b0xGX1pSNHZGS0tZWmw3dURtbjB6Wi14ai00UEgxemFDQnduV1dxUTJRVDV0NGhuWnRhUnR4V0NwOC1lZXVZcXFJNUNXbWNQZjVxZmVIcTVL?oc=5"
+    },
+    {
       "title": "Tommy DeVito benched during Jets blowout six days after Patriots heroics - New York Post",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnRUZ3ktVGE3dzdmOC16ZUd1UW9GVTg4S1lsLXRfT0ZQN0k5QzJvTFJEU05lVkRZQWs1MWNGWWRvX21fM1FyR2NQNWNKUjNKUEw1Vmh5TGlCQk5sSWFQckhsdGhpRzVuTnhjbnFEaXdaZWRCSnVWYm1TVm96TzU4dnlXN0x0b3Ayd0lZXzVnUGZpQXpQYjA3NndyM0YwLVFyekFWOWl2cnRfM0JuaUxV?oc=5"
-    },
-    {
-      "title": "5 takeaways as Patriots suffer embarrassing blowout loss to New York Jets - MassLive",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTFBUSHFXZjdrVG1NclRha1RXMDRZYXVRNHlTUVdwcHJ6bE0zbVZ3SEZ4VGFSUm5fYktoY05FU09zY0M4U1FJdk9FZGlCMWpkdE42bWhnTDRkUm9COGUxcnpDWGJBc2t2aU9IMEN1TXVoRUhaS21uQnVpbHlIeTZzVGJVYkVkdk80UzdyelFlcUR5eUNMNUMzcE9kUHBOei1La25IQ1J5V1VreDBBendNbDFxVEljRHFMOThzMg?oc=5"
-    },
-    {
-      "title": "Rams’ improbable playoff path now requires help from their biggest rival - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXU3eTRYQ28ydi1Yd2ZvejRqTjNVQk5CeUxkRmc1UVp6NUo2dVNvckhQZ0pBaHJxZkV0dXhNOVV1RlN2T0tseU5JazlVS05WZHVSTFJwcG1LTzVWd0tGUEpNNXdqSFF6XzBlTnNVZDJaNHY2M0tFZ3hwRC04dldKbnpVY21mZ25LM25lYWt1bEMzREtwRUU4a0hjN2RCRHBfMXNF?oc=5"
     }
   ],
   "items": [
+    {
+      "title": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark - Entertainment Weekly",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 22:31:49 GMT",
+      "summary": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark Entertainment Weekly",
+      "content": [
+        "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark Entertainment Weekly"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. - KSAT",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb284WEhUNlpMNF9MTWlXVWFKWTRzNjROUGJwaFJDQl9fd0U4WXpMOHNzclRCN3ZOYmszS0ZxN1cwS1hDREgzRkZVYzFrUGh2dF9hMXJSMG5sdzJRZmdHVVRFUWRvcVVtejNKRG8tZmtBNGdNNFp3aXNqcWxqRjNfUWZtai1HR291VUt0OVFMYnZkVVhuNUxGQ1I4OGtuLU9mUkRvTmp3bWRfTjBCcnE3XzdjclBqZmdOTS1OZ3kya1NqQ25NWUdDVFN1R2Z1SWM?oc=5",
@@ -450,6 +572,20 @@
       "spoiler": false
     },
     {
+      "title": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVktCR2JQbTlaODhCVWtBeVFXaW5QYWs2RVpYZDNvYWRPdTFGQnV1V2ZxRkRHamVGNlpHSDFzMWFLRWQwUzNtU21mQWUzLVlJSFpqdmI0ZkdkLTl3b0xGX1pSNHZGS0tZWmw3dURtbjB6Wi14ai00UEgxemFDQnduV1dxUTJRVDV0NGhuWnRhUnR4V0NwOC1lZXVZcXFJNUNXbWNQZjVxZmVIcTVL?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 20:58:56 GMT",
+      "summary": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? Sports Illustrated",
+      "content": [
+        "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Tommy DeVito benched during Jets blowout six days after Patriots heroics - New York Post",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnRUZ3ktVGE3dzdmOC16ZUd1UW9GVTg4S1lsLXRfT0ZQN0k5QzJvTFJEU05lVkRZQWs1MWNGWWRvX21fM1FyR2NQNWNKUjNKUEw1Vmh5TGlCQk5sSWFQckhsdGhpRzVuTnhjbnFEaXdaZWRCSnVWYm1TVm96TzU4dnlXN0x0b3Ayd0lZXzVnUGZpQXpQYjA3NndyM0YwLVFyekFWOWl2cnRfM0JuaUxV?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -653,20 +789,6 @@
         "Bryan Alvarez’s AEW Collision December 26 report for subscribers"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/0cd77dc5-e1ba-4883-84ab-7ef028989371.webp",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "'Avengers: Doomsday' Pummels Competition At N. America Box Office - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjV3M083WV8ydUwtQ3BVUzh6SUktX09YY0pfaEQ1VXNXd0dyZXkzZS14a3lSZ1pnc25ma2E0RHVFRDNxeTJVX1lFLW1nV0UtRGtiVVhiUS1oWm5BaTNPamY4U0M0MV80V3FBM0s5TVhNZDRFMVlVbW9Vc2otT2lBNXNoWWVnNVgwU0lFRkNlXzc2MXBEX1JGV055aHd1d0JY?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 19:27:17 GMT",
-      "summary": "'Avengers: Doomsday' Pummels Competition At N. America Box Office Barron's",
-      "content": [
-        "'Avengers: Doomsday' Pummels Competition At N. America Box Office Barron's"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -886,20 +1008,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Raw Has Rollins And Bloodline Chasing The 946 - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjlNSGwtZU5xMWlTX0pOZk0wbWUzU1Q1VHV0Ykp2bk5FdURTdGdKbzJMekR6WDJ3ZEd4MVpweVA3aFdvQmxmdTRmUmhEZTc5aUNZQlhreWl0b0JlUzlQYmJOdDlxSzhTamZudDdQdFVCS20xSHFvV05vWWowM0lVNFR4b3ZpNFk2ZGhQM3VaVE93WXQ4MWpRSlEwSUt6cUMtT1QwT0RWR1ZTOFFW?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 17:58:36 GMT",
-      "summary": "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts",
-      "content": [
-        "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots - SportsLogos.Net News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTllfZ3Q0ZnpGc0pnRktSOF9rU2lreV9Hd2l5YXRWeTF4T3Z2R3pydlowVHdqeW1hMUxENFk5Z2g3aUprelNnbW9VSHZXTHgwRUFpTnNzWjBrLWdscElnZnppUGFFQzVoLTdPNkdHd180V1NfS3JIY2I5NVB2anhHZC1fX0M4TTI2R3RyZENDbEduY2JRbGhaWGU5MEtRblJ0RXMzTWtxaGM4OEFuQmRYV3d0bjVsUnkzOFdyYXY3NGFxd3llZncyYjZkN2R6Nl9tY3pZWGJsSQ?oc=5",
       "source": "Jets Web Wire",
@@ -956,24 +1064,10 @@
       "spoiler": false
     },
     {
-      "title": "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWWlBSUxSZHF2NzRUN0RKN3J4OWNPeDIyMS1WdC1qY21hTlk4WmgyanY1eHJodjlMSnk4dlpaQWpLYmJUbFFUdUtvLVlHQTFQS0pKMXQ0NFV6ejZFVTQwY1R1RUxMX1BzWlpvbzUtZnhpaTY0V2V5ZldyVmlLeXJtcGhoNm4tWTlERVpBZW5Oa04wamNfM21tSERySmhQUGV6cUN2NUVGcHhMV3NrSkd4dUxydEpnQ01NVjNDZmFSTWlIMjJoU1hFUHVrcnh5SzhwQkFLWHVVcVZkNjQ?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 17:02:22 GMT",
-      "summary": "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA Wrestlenomics",
-      "content": [
-        "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA Wrestlenomics"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "AAA Live Tour | Sat • Dec 26 | Sacramento Memorial Auditorium at Sacramento, CA - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaFFXa3k1TllOMDR0M19VUEFwdlc3LTNJVi1ETDB0dENmTUxJb20xOVczeHZEajdUc2YyX0pxRmRCQ0h1YUZfd25nTXBweGI1Z2RmZ0MzakxGS2dkQVNTVWh3NHJCMFU5Q1VuSVZRRDRPNHh6cy1VcEpCTTFnNDFWeWRzak54UHpVZWNya21xNWxxVjFkR1c3OHNHNFFoLTRiOHo0cy1NOVFKLTlzYko4ZEJoeUxVRDF4QzNfWDVxMzBpQ2kydVVYelNQZ2xBYjY3?oc=5",
-      "source": "Contracts & Gates",
-      "category": "Business",
+      "source": "WWE Web Wire",
+      "category": "WWE",
       "pubDate": "Sun, 27 Dec 2026 17:02:20 GMT",
       "summary": "AAA Live Tour | Sat • Dec 26 | Sacramento Memorial Auditorium at Sacramento, CA Wrestlenomics",
       "content": [
@@ -1009,6 +1103,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/TRfooVjAtu0/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Stock Report: One of the last men who pinned Oba Femi is now a comedy jobber in WWE - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMTlGRUJfck1NWG1lSGV0N1l0YXdjd2c5bU1SeENROVFxcll1NFFLSVo3VlMxNXN5VXFpclN6OTk5TjdtWG92U2FFME9ZTG1HdkwxeHBhSkh2bG9SNzVCaEZWX2QxOHlRNUhaZUlGV3Jab0xSNU1aVlc2S3V4NTlCREJfX0hKV3pyN1ZKTWxfbkVXQ0oxMFdPSEVCXzdEeGlMN0ItLWF2elViN1c5NWlFVEJETnF5RkpDa09sbTVBeUplYTEtNTFyS0xTZw?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
+      "summary": "WWE Stock Report: One of the last men who pinned Oba Femi is now a comedy jobber in WWE Cageside Seats",
+      "content": [
+        "WWE Stock Report: One of the last men who pinned Oba Femi is now a comedy jobber in WWE Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -1048,20 +1156,6 @@
       "summary": "Bully Ray Pitches WWE Raw Storyline Involving 946 & Adam Pearce Wrestling Inc.",
       "content": [
         "Bully Ray Pitches WWE Raw Storyline Involving 946 & Adam Pearce Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets List 6 Players Inactive Against New England Patriots - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmhkRWJxYTRKUzBUY1V6eThWZE82ZC12MEVFOV9VMjB6U2tDNWxYTGVYSjlJQTkxSWdUaFNJSEhVbmRJY2Nha28yS1RqVlhrZjBQZlNRT0d6ekE5TUdIX2hxbm95Z1h1cF90Smgzb2FNYzZUSWhuTXh5eFo3MmpYU1hJWURlQQ?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 16:30:33 GMT",
-      "summary": "Jets List 6 Players Inactive Against New England Patriots New York Jets",
-      "content": [
-        "Jets List 6 Players Inactive Against New England Patriots New York Jets"
       ],
       "image": "",
       "type": "article",
@@ -1348,6 +1442,20 @@
         "No it’s not me but you’re all very very close lol https://t.co/9XFhsbmfYp"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Screenshot-2026-12-27-at-9.15.34-AM-scaled.png",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Kazuchika Okada, Stay Away From WWE - TheSportster",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNjJ4c2UtZmhwMVF6c1lfNnplVm95VVJRT01rT3lsT0ZwSm9EWHRXMjQzTng0NEtvTmZkUWhCYW9fZEJRVFNWenlhb19hem1RMU00RFlzVE5pakFEV3VEbTU0eHhza0hvbXRTZm9lOHhoUkVNWU1qcHFSaFllbnBCMHZ2OHFvZw?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 14:24:41 GMT",
+      "summary": "Kazuchika Okada, Stay Away From WWE TheSportster",
+      "content": [
+        "Kazuchika Okada, Stay Away From WWE TheSportster"
+      ],
+      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1749,6 +1857,20 @@
       "summary": "AEW updates injury status of Swerve Strickland Cageside Seats",
       "content": [
         "AEW updates injury status of Swerve Strickland Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWWlBSUxSZHF2NzRUN0RKN3J4OWNPeDIyMS1WdC1qY21hTlk4WmgyanY1eHJodjlMSnk4dlpaQWpLYmJUbFFUdUtvLVlHQTFQS0pKMXQ0NFV6ejZFVTQwY1R1RUxMX1BzWlpvbzUtZnhpaTY0V2V5ZldyVmlLeXJtcGhoNm4tWTlERVpBZW5Oa04wamNfM21tSERySmhQUGV6cUN2NUVGcHhMV3NrSkd4dUxydEpnQ01NVjNDZmFSTWlIMjJoU1hFUHVrcnh5SzhwQkFLWHVVcVZkNjQ?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Sun, 27 Dec 2026 05:00:00 GMT",
+      "summary": "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA Wrestlenomics",
+      "content": [
+        "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA Wrestlenomics"
       ],
       "image": "",
       "type": "article",
@@ -2185,20 +2307,6 @@
       ],
       "image": "https://i1.ytimg.com/vi/DA3Dns9SO48/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdjc1bVBWdDBrYlZGYnJmbjRvZ084WW9MMWdIWjlWcFh1Nm56STF4OUlleTh6WGxpYnl0QktiRzR2TDNENk9idExmdlZsMVRncnRqVEtIangySVh5TDEzd0FqSk5xOHl5aC04NG16U2ZWMU5kdU1QMEl5Mm5hNkctd1BNN0REN3RXUmZxN1FmQS1QRnI5RXFhTVJsakZpUnhERE52RGwyYUROTmV3bkVuSmtXV0Nrb0FlTnBRNkxCZTUyV2JKZGYtWWo5TnI5N0Jrd0RtdlZ3MExTTW55OTFDalRjRjI4UlBMLTkxdENYMUszWDRN?oc=5",
-      "source": "WrestleTix Wire",
-      "category": "Business",
-      "pubDate": "Sat, 26 Dec 2026 20:16:06 GMT",
-      "summary": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down NewsBreak: Local News & Alerts",
-      "content": [
-        "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -3080,20 +3188,6 @@
       "spoiler": false
     },
     {
-      "title": "AEW Reportedly 'Pleased' With Revolution Ticket Sales, Views 35K As Goal - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3AtMnJvWGtxcEd4b0xSNWZTdUtObGhNb0trT2dsZ3puN2lmZEFGY3V1dUJNT1RBX00zQ0w2RXZUTDl6UlBBeTJhNDRmMm1wY2xXLTRjNHNiR0V2TUJjVmJaM2l3LXNkdWQ0U00yTWVPbzdVeGg0Szd0ZW9VcHZlZEF4eHkwNmlVX00tbHl2ZFU?oc=5",
-      "source": "WrestleTix Wire",
-      "category": "Business",
-      "pubDate": "Thu, 24 Dec 2026 14:00:00 GMT",
-      "summary": "AEW Reportedly 'Pleased' With Revolution Ticket Sales, Views 35K As Goal Wrestling Inc.",
-      "content": [
-        "AEW Reportedly 'Pleased' With Revolution Ticket Sales, Views 35K As Goal Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "How J.J. McCarthy is learning the full intent of every Giants play call - Giants Wire",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSEc2LXdaQzVNZFAzc2ZiaU9pY2ZDRlhyeFJFSXNaSGNfVDliZmZjczVZQ2h5T1hTU2FVUTNMRXpiWjlsLU4wRUhzcExxOFJIdm5ueG41OFpONXl6eTdDcm9fXzBOVkVWNGhIelBzNDJYZzJQTTFBR0piam5KTi1SSDIwQlVkNDRmUDNtZHZpQXFrX2xRWHRqVWRLSGFyNlRPRHdEN0tjUWhpZEIwald5emdRYVdtdkNWWlNCNDdZanI5MVpZbllhajRDUWZ1TmFOdC1PZ0d3?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -3636,6 +3730,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Revolution Tops 12,000 Tickets Sold After SoFi Rally - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzhpOEZud1otUmt3NXhnN3hQX09VdkhOd2VLeFNaWnhiX0ZmZUNySXdCNGhtbll6bm5jMVdCelQyMlJSMFhHcWlUcy1YMjJrNlZBWjFLWU01dm1LakpZQzRMNFlUb3ZEbHkzUTdiLUFOaWtEZVZfLXdvRGUxbkF5TF9Md3p4YmQ5YmJLWUFSUVlObjdmdDZ3aGZ5X2lJdWRIVEk2OGpBU1BEeDRtQ1I1aVlrRWszQQ?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 15:42:17 GMT",
+      "summary": "AEW Revolution Tops 12,000 Tickets Sold After SoFi Rally NewsBreak: Local News & Alerts",
+      "content": [
+        "AEW Revolution Tops 12,000 Tickets Sold After SoFi Rally NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Bayley Files New Trademark as WWE Contract Reportedly Weeks From Expiring - Sports Illustrated",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWUJVRWZCZlEzQVlveFdva2RkZDM4YkgxbTBVMEhkQ2RVSHN4YjRPM1Q4WlVsRm1ES0llVld0VVBIY3hlbXVrOHZ1UHhYVzNZaHphbWU5ZWNLNnZmTlZ3dVNmTTZfSFlUVkpuZWpDa0w2RjBaamQyNzFvQTBsdVowd0lSY2dmM0ZWVFNXTkdMbkVuQ1d3Y3pSTDdDUHU3ZC1icGdFQ2RwbXFDQ3Azc2JWQ3VhRGpYTnc?oc=5",
       "source": "Contracts & Gates",
@@ -3717,34 +3825,6 @@
       ],
       "image": "https://i1.ytimg.com/vi/pbKn2So17w8/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "WWE Raw | Mon • Dec 21 | Capital One Arena at Washington, DC - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY1ek9wNTRyMC02SzZJTG0zTkhUWXBLYi1fTGJ0SW0tUDJnOENxOFR2ekhYMzRwQzQxVWNISWNPemZYRU1Tekt3bjlMbmtHZzZ6aXJ4S2E1Rjg2a2hEdzd2MldGOG9zTnVhOFpnT1BxdG5iemVPU2R3MmNENngxeHFwamd4eGVQemNxWWgtS2VFVmxUWFY3Z0lpRzU2TUUwQUg2ckgwa3BMUEUwYXViMkhFeFdMaXM?oc=5",
-      "source": "WrestleTix Wire",
-      "category": "Business",
-      "pubDate": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "summary": "WWE Raw | Mon • Dec 21 | Capital One Arena at Washington, DC Wrestlenomics",
-      "content": [
-        "WWE Raw | Mon • Dec 21 | Capital One Arena at Washington, DC Wrestlenomics"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Report: 12,100+ Tickets Currently Distributed For AEW Revolution 2027 - Fightful",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdU9yUnpyX3AtLVJ5LWNpUW1nckFoajVmSUpXcUJiVTF1bFFuUjlPOGlWZVk4dFBlcDZ0dzRnYlNWeXp0TkNQOTB3VUVic0dPZVVEbEQ1OUpKMjhETWEycF8tcTlpbmIzOVprUmo5alZCZHVydk96WGdsQ1pGcXJNdHZyNGpBRVpGbndUNVlBeFYtcmN4aU1lQjdfeGJXSXdrdFNxZQ?oc=5",
-      "source": "WrestleTix Wire",
-      "category": "Business",
-      "pubDate": "Tue, 22 Dec 2026 03:16:57 GMT",
-      "summary": "Report: 12,100+ Tickets Currently Distributed For AEW Revolution 2027 Fightful",
-      "content": [
-        "Report: 12,100+ Tickets Currently Distributed For AEW Revolution 2027 Fightful"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -3954,6 +4034,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Worlds End | Sat • Dec 19 | Target Center at Minneapolis, MN - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHlUc3ZlWjVnTUpwLUhNMkgxZm04RWtMRWZiTHpoNHZTS0xFVnNOWHA1NjhiRy1VTV9YZFNXR3RyUkhIbXhHNWtpRDlBZVhTRDlRV0FPZTFSYnNyZFBVNHR6VjV2dnhaSFJ4TnVncWZaWTRzVGRIQ1YtbkxKTGU0bWo2aVlHRWFaSzlzdHhsUFFUSTJNUW1CN1ZSeHpya3lYNGZoWWxISERPZ1V3cklWLXJBNTN5djhTbEw3YQ?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Sun, 20 Dec 2026 05:00:00 GMT",
+      "summary": "AEW Worlds End | Sat • Dec 19 | Target Center at Minneapolis, MN Wrestlenomics",
+      "content": [
+        "AEW Worlds End | Sat • Dec 19 | Target Center at Minneapolis, MN Wrestlenomics"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "All hail Doom. Avengers: Doomsday is the #1 movie in the world.",
       "link": "https://www.youtube.com/shorts/y8vFyRJViVQ",
       "source": "YouTube • Marvel Entertainment",
@@ -4024,6 +4118,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Revolution 2027 Ticket Sales Off to a Huge Start, Says Tony Khan - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDBkX1ZNb2UwZVJUVzdMb2d0N3JlWWE5LTFWRW5TX3JEMEQ4SDlLS2xqSExUUGltTUE5NTBJVk1vV1ZvOHRvNzkwNmlXUGZQZVYzRDF4eXAzUGxXTlhSQWMyRFVSMDFDNGMtbFJzdGlrajhwc3ZldHlNYjRWc2FKckJUYkZKV3RLdnJCd0J2bXE5VlRRbnc?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "summary": "AEW Revolution 2027 Ticket Sales Off to a Huge Start, Says Tony Khan Yahoo Sports",
+      "content": [
+        "AEW Revolution 2027 Ticket Sales Off to a Huge Start, Says Tony Khan Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Major Update Emerges on Leon Slater Making 2027 Jump From TNA to WWE - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR09nSldLaGYzc0QydDNEUUpuLWw5aXR5b3h3d3ZDa3otbmNHdVJNNGNvdjJLN3EzRnVXeVlPTUZZd3hmR3NwaEM1cVV6TElzeWZmMkhkYTF4Rk5WSXVvWHZ3OHEtOEprVXNrVHZWYkM4S29BYXpOclk3eUZfaWZsSzdKX2o0OXd3RE5VQ1AxUUE5VElkVmc?oc=5",
       "source": "Indie Biz Wire",
@@ -4068,7 +4176,7 @@
     {
       "title": "GCW Promoter Provides Update On Ticket Sales For AEW Revolution Weekend Indie Shows - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHpjNGVMdV9XdUZRay1wcWdDQjJNMGJJZDBlU0lzbGdCN3NwZDRSSHdwUkNoT1RDUGlkRTBud3Rjdk56ZzFIUUlvUWZEVVlrQTA1MUk1VjEwWFpUb0lkWjc1Yzh3SUJPS3U4d0M2d1hUWXpxMVJHeUJpX3FkaERySExrLXNLRWdoYVViWC15OTdndG5WMEJ2Wg?oc=5",
-      "source": "Collective & Indie Week",
+      "source": "WrestleTix Wire",
       "category": "Business",
       "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
       "summary": "GCW Promoter Provides Update On Ticket Sales For AEW Revolution Weekend Indie Shows Yahoo Sports",
@@ -4304,20 +4412,6 @@
       "spoiler": false
     },
     {
-      "title": "Indie Promotion Adds Show to AEW Revolution 2027 Weekend - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGJIZUNzUjVBdk0tSjJyTGxLX2tTcm5FalVwM2lOb0hyUTZKSXJ6UGRwNnV6QVlqaHdCeTdwcTExSDVkMG9BSjFlNXJ0OEQ4bUMyOGhOTmtTLUFWcVVKQkhJb0pIMUN0OXNDLXBCOWYxZXhuQ2tsb3FTdk1seXNfN25ueTZhLUloaVY3MnUyWDlpZw?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "summary": "Indie Promotion Adds Show to AEW Revolution 2027 Weekend Yahoo Sports",
-      "content": [
-        "Indie Promotion Adds Show to AEW Revolution 2027 Weekend Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Kitsune Women’s Wrestling Announces Show For 2027 AEW Revolution Weekend - Fightful",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGpURkpBd0JSTEZUSzh4TEdOd082ZHZSLXB4ZWFEVDdYSGhreWlHQUdtaDNEM040cTVNMTZzYUY4X2FxU2lkS09BY3BTWjZ3UVo4bzVwQ3pVa2RYX18wTnlYdTBvaklCQXdwYmpVaUtNNjRXU0JVZzEwbVo0Ui0wQkR5YjVuYk5idzVVdG90M2tYM2dnS29xNEFPREVQWkVxa2NIWTFkRzZLb3c?oc=5",
       "source": "Collective & Indie Week",
@@ -4458,6 +4552,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVZWaktrWHFkQkNWaXUyNDBISUt0LTdBb0M0SGxsM3N0SXAzeGk0dGh2S2JDRXNNVnB4OXc3cmJaSURuNUJoWXk3aFdlc3U2dGVNOGs5MVd4QTUwLWdpdF9PZGFJaVFKRmRWUjd5MUJOQ0J6UVdUZjBobEdEZGlPMTRZbDZaeFhmSVBz?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
+      "summary": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley Yahoo Sports",
+      "content": [
+        "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Crown Jewel 2019 Revisited | Location change in Saudi | Pollock & Thurston",
       "link": "https://www.youtube.com/watch?v=Ld1ULdPYE7s",
       "source": "YouTube • Wrestlenomics",
@@ -4528,6 +4636,20 @@
       "spoiler": false
     },
     {
+      "title": "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVV6QmRHcUFOQ1hScmp4aWp5SUQ0RGRRbjJGdnppdHp1VUVsRzNKeU03ZGZDUVlHbVJJNlp5cUtDdlI0UVB5czNYdjBISlRGLXFKVHJQUmYzZkx5NUVXVmpoUW5BZVNqay1ZSXhzT1FDRVBRSldQZThpMTJPN0tYYi00LWk4ZkU0am5DVl9QLVdzVDh0N3A5aWtLV3VDWmFzM3B4blZCRFRib2s4Q0EteFhPMWNGUmZLbkZqXw?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "summary": "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says Fox News",
+      "content": [
+        "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says Fox News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Maple Leaf Pro title changes hands with Gisele Shaw signing ‘exclusive’ NWA deal - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWRvZ0VveHBJd3dWUEZUeWxVeTF6TGFWYmRFZy01Q2JLSWhnYkJnUVJzeUo1SHpCMFo4X19kQ1g0YXpiYUxGUTAyajA2Z0MwY002ZnBaNENrcVdNbF9FeGpaeFV5S3dJanM4Y1VUNTF3ZUhha2hsb0J0MjRBY24zWW5XWkoyRFM1eDVQZlpVYkRXNnM1WUQyRXF0Z3h3VmJjWUtBcTdzRFFYZDZyOEgtRkN3ck1PS0k4YTJsWmJyalhNeS1a?oc=5",
       "source": "Collective & Indie Week",
@@ -4550,20 +4672,6 @@
       "summary": "From Bret Hart to the next big thing: How Maple Leaf Pro Wrestling is building a new generation of Canadian stars Toronto Star",
       "content": [
         "From Bret Hart to the next big thing: How Maple Leaf Pro Wrestling is building a new generation of Canadian stars Toronto Star"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 - POST Wrestling",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0V1X09xMFc5TS1xdWR6MXJEZUg2UkM4TFRQMkFXVFZiUDZwa0RUbXIwQWdocUNhdHZILWl6ZGZoUWNxN1Iwam5yMnQwdjN5dEQtVTRXMm9XbWlqdzQwdlJtTkhpUWRnRE16M2hWUC00alU5TlJqSWVPdDVRTWFPdUhBU2hvR1h4NkUyYW1LVFBsVDFiNmJHWWZ2U0lLMmgxMHo3T0htQXhkUkVUaVBqOTdKWXVaVlVrNnlyWXdtNA?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
-      "summary": "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 POST Wrestling",
-      "content": [
-        "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 POST Wrestling"
       ],
       "image": "",
       "type": "article",
