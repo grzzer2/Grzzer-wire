@@ -372,10 +372,20 @@
         if (hideSpoilers && it.spoiler) return false;
         if (view === "YouTube") return false;
         if (isVideo(it)) return false;
+
+        const cat = String(it.category || "").toLowerCase();
+
         if (view === "Saved") return saved.has(it.link) && matchesQuery(it, q);
-        if (view === "NFL" && !["Jets","Giants"].includes(it.category)) return false;
-        if (view !== "Home" && view !== "NFL" && it.category !== view) return false;
-        if (view === "Home" && filter !== "All" && it.category !== filter) return false;
+        if (view === "AEW") return cat === "aew" && matchesQuery(it, q);
+        if (view === "WWE") return cat === "wwe" && matchesQuery(it, q);
+        if (view === "NFL") return (cat === "jets" || cat === "giants") && matchesQuery(it, q);
+        if (view === "Marvel") return cat === "marvel" && matchesQuery(it, q);
+        if (view === "Business") return cat === "business" && matchesQuery(it, q);
+
+        // Home view respects the left-sidebar Desk filter
+        if (view === "Home" && filter !== "All") {
+          return cat === filter.toLowerCase() && matchesQuery(it, q);
+        }
         return matchesQuery(it, q);
       });
     }
