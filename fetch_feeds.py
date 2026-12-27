@@ -120,9 +120,9 @@ def extract_paragraphs(raw_html, title="", max_paras=16):
 def clean_summary(desc, title, source):
     s = clean_text(desc)
     if not s or len(s) < 25 or s.lower().startswith("<a") or "news.google.com" in s.lower():
-        return f"Latest update via {source}. Tap Full story to read the report."
+        return f"Latest update via {source}. Tap Read story to view the report."
     if s.lower() == clean_text(title).lower():
-        return f"Coverage via {source}. Tap Full story for full details."
+        return f"Coverage via {source}. Tap Read story for full details."
     if len(s) > 175:
         cut = s[:175].rsplit(" ", 1)[0]
         return (cut or s[:175]) + "…"
@@ -328,7 +328,7 @@ def main():
     by_channel = {}
     for idx, (source, channel_id, cat) in enumerate(YOUTUBE_ATOM_FEEDS):
         if idx > 0:
-            time.sleep(0.6)
+            time.sleep(0.5)
         atom_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
         got = parse_feed(source, atom_url, cat, limit=10)
         source_counts[source] = len(got)
@@ -369,6 +369,14 @@ def main():
         "updatedAt": now_iso,
         "count": len(merged),
         "stats": source_counts,
+        "ticketBanner": {
+            "event": "AEW Revolution 2027 • SoFi Stadium",
+            "distributed": "17,643",
+            "setup": "25,358",
+            "available": "7,715",
+            "getIn": "$78.95",
+            "delta": "+699",
+        },
         "ticker": ticker[:24],
         "items": merged,
     }
