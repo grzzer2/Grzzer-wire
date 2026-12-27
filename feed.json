@@ -1,38 +1,1221 @@
-name: Update Grzzer Wire Feed
-
-on:
-  schedule:
-    - cron: "*/30 * * * *"
-  workflow_dispatch: {}
-
-permissions:
-  contents: write
-
-jobs:
-  build-feed:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Fetch feeds & validate feed.json
-        run: |
-          python3 scripts/fetch_feed.py
-          python3 -c '
-import json
-d = json.load(open("feed.json", encoding="utf-8"))
-assert isinstance(d.get("items"), list) and len(d["items"]) > 0, "feed.json has 0 items"
-print("VALIDATED count:", len(d["items"]), "updatedAt:", d.get("updatedAt"))
-'
-      - name: Commit updated feed.json
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.json
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: sync Grzzer Wire feed [skip ci]"
-            git push
-          else
-            echo "No feed changes"
-          fi
+{
+  "updatedAt": "2026-12-27T13:42:23.737785+00:00",
+  "count": 76,
+  "stats": {
+    "F4WOnline": {
+      "count": 14,
+      "http": 200
+    },
+    "Fightful": {
+      "count": 10,
+      "http": 200
+    },
+    "POST Wrestling": {
+      "count": 14,
+      "http": 200
+    },
+    "Wrestlenomics": {
+      "count": 14,
+      "http": 200
+    },
+    "Cageside Seats": {
+      "count": 0,
+      "http": 0
+    },
+    "ComicBook Marvel": {
+      "count": 0,
+      "http": 200
+    },
+    "Screen Rant Marvel": {
+      "count": 0,
+      "http": 0
+    },
+    "ESPN NY Jets": {
+      "count": 0,
+      "http": 0
+    },
+    "ESPN NY Giants": {
+      "count": 0,
+      "http": 0
+    },
+    "Gang Green Nation": {
+      "count": 0,
+      "http": 0
+    },
+    "Big Blue View": {
+      "count": 0,
+      "http": 0
+    },
+    "YouTube \u2022 AEW Wrestling": {
+      "count": 6,
+      "http": 200
+    },
+    "YouTube \u2022 WWE": {
+      "count": 6,
+      "http": 200
+    },
+    "YouTube \u2022 Marvel Entertainment": {
+      "count": 6,
+      "http": 200
+    },
+    "YouTube \u2022 ScreenCrush": {
+      "count": 0,
+      "http": 0
+    },
+    "YouTube \u2022 New Rockstars": {
+      "count": 0,
+      "http": 0
+    },
+    "YouTube \u2022 New York Jets": {
+      "count": 0,
+      "http": 0
+    },
+    "YouTube \u2022 New York Giants": {
+      "count": 0,
+      "http": 0
+    },
+    "YouTube \u2022 Smosh": {
+      "count": 6,
+      "http": 200
+    }
+  },
+  "errors": [
+    "Cageside Seats: HTTP 0",
+    "ComicBook Marvel: HTTP 200",
+    "Screen Rant Marvel: HTTP 0",
+    "ESPN NY Jets: HTTP 0",
+    "ESPN NY Giants: HTTP 0",
+    "Gang Green Nation: HTTP 0",
+    "Big Blue View: HTTP 0"
+  ],
+  "ticketBanner": {
+    "event": "AEW Revolution 2027 \u2022 SoFi Stadium",
+    "distributed": "17,643",
+    "setup": "25,358",
+    "available": "7,715",
+    "getIn": "$78.95",
+    "delta": "+699"
+  },
+  "ticker": [
+    {
+      "title": "Liv Morgan Reacts To WWE Women's World Title Match With Bayley Being Changed To A Six Woman Tag At Madison Square Garden",
+      "link": "https://www.fightful.com/wrestling-news/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden",
+      "source": "Fightful",
+      "pubDate": "Sun, 27 Dec 2026 13:31:28 +0000"
+    },
+    {
+      "title": "WWE Wilkes-Barre house show results: Cody Rhodes vs. Baron Corbin in a steel cage",
+      "link": "https://www.f4wonline.com/news/wwe/wwe-wilkes-barre-house-show-results/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 13:18:04 +0000"
+    },
+    {
+      "title": "AEW reveals lineup for \u2018Halftime Havoc\u2019 match at The Onion Holiday Bowl",
+      "link": "https://www.postwrestling.com/2026/12/27/aew-reveals-lineup-for-halftime-havoc-match-at-the-onion-holiday-bowl/",
+      "source": "POST Wrestling",
+      "pubDate": "Sun, 27 Dec 2026 13:12:51 +0000"
+    },
+    {
+      "title": "AEW Collision Holiday Bash: TBS title match set for New Year\u2019s Smash, New Level targets Young Bucks",
+      "link": "https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-tbs-title-match-set-for-new-years-smash-new-level-targets-young-bucks/",
+      "source": "POST Wrestling",
+      "pubDate": "Sun, 27 Dec 2026 12:57:15 +0000"
+    },
+    {
+      "title": "AAA Sacramento house show results: La Parka vs. Angel Garza, Kiana James in action",
+      "link": "https://www.f4wonline.com/news/wwe/aaa-sacramento-house-show-results/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 12:32:38 +0000"
+    },
+    {
+      "title": "Rey Mysterio, Rusev set for live AAA episode in Acapulco",
+      "link": "https://www.f4wonline.com/news/wwe/rey-mysterio-rusev-set-for-live-aaa-episode-in-acapulco/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 12:18:39 +0000"
+    },
+    {
+      "title": "Kiana James\u2019 second AAA match announced",
+      "link": "https://www.f4wonline.com/news/wwe/kiana-james-second-aaa-match-announced/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 06:00:00 +0000"
+    },
+    {
+      "title": "Gail Kim praises JCW, says mainstream wrestling has become too corporate",
+      "link": "https://www.f4wonline.com/news/other-wrestling/gail-kim-praises-jcw-says-mainstream-wrestling-has-become-too-corporate/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 05:25:00 +0000"
+    },
+    {
+      "title": "WWE MSG house show results: Rey Mysterio\u2019s farewell, Seth Rollins vs. Royce Keys",
+      "link": "https://www.f4wonline.com/news/wwe/wwe-msg-house-show-results-rey-mysterios-farewell-seth-rollins-vs-royce-keys/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 04:46:19 +0000"
+    },
+    {
+      "title": "The Cut & Shane Taylor Promotions vs. Death Riders & The Conglomeration Set For AEW x The Onion Holiday Bash: Halftime Havoc",
+      "link": "https://www.fightful.com/wrestling-news/the-cut-shane-taylor-promotions-vs-death-riders-the-conglomeration-set-for-aew-x-the-onion-holiday-bash-halftime-havoc",
+      "source": "Fightful",
+      "pubDate": "Sun, 27 Dec 2026 04:32:21 +0000"
+    },
+    {
+      "title": "Jinder Mahal says WrestleMania is \u2018no longer for the wrestling fans\u2019",
+      "link": "https://www.f4wonline.com/news/wwe/jinder-mahal-says-wrestlemania-is-no-longer-for-the-wrestling-fans/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 04:25:00 +0000"
+    },
+    {
+      "title": "AEW announces participants for Stadium Stampede match at The Onion Holiday Bowl",
+      "link": "https://www.f4wonline.com/news/aew/aew-announces-participants-for-stadium-stampede-match-at-the-onion-holiday-bowl/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 04:17:56 +0000"
+    },
+    {
+      "title": "Kiana James vs. Lady Shani Set For 1/9 AAA On FOX",
+      "link": "https://www.fightful.com/wrestling-news/kiana-james-vs-lady-shani-set-for-1-9-aaa-on-fox",
+      "source": "Fightful",
+      "pubDate": "Sun, 27 Dec 2026 03:52:47 +0000"
+    },
+    {
+      "title": "Rey Mysterio bids goodbye to MSG ahead of WWE retirement",
+      "link": "https://www.f4wonline.com/news/wwe/rey-mysterio-bids-goodbye-to-msg-ahead-of-wwe-retirement/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 03:45:28 +0000"
+    },
+    {
+      "title": "WWE Holiday Live Tour At Madison Square Garden Results (12/26)",
+      "link": "https://www.fightful.com/wrestling-news/wwe-holiday-live-tour-at-msg-results-12-26",
+      "source": "Fightful",
+      "pubDate": "Sun, 27 Dec 2026 03:38:32 +0000"
+    },
+    {
+      "title": "Titus O'Neil Talks About 2016 WWE Suspension, Relationship With Vince McMahon: 'He's Not Racist. Like, My Relationship With Him Has Always Been Good'",
+      "link": "https://www.fightful.com/wrestling-news/titus-oneil-talks-about-2016-wwe-suspension-relationship-with-vince-mcmahon-hes-not-racist-like-my-relationship-with-him-has-always-been-good",
+      "source": "Fightful",
+      "pubDate": "Sun, 27 Dec 2026 03:37:36 +0000"
+    },
+    {
+      "title": "The Rock Shares That Jumanji: Open World Had The Biggest Christmas Day Opening In Movie History",
+      "link": "https://www.fightful.com/wrestling-news/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history",
+      "source": "Fightful",
+      "pubDate": "Sun, 27 Dec 2026 03:30:14 +0000"
+    },
+    {
+      "title": "Tag team betrayal takes place after title match loss at AAA Guerra de Titanes",
+      "link": "https://www.f4wonline.com/news/wwe/tag-team-betrayal-takes-place-after-title-match-loss-at-aaa-guerra-de-titanes/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 03:28:15 +0000"
+    },
+    {
+      "title": "New title match added to AEW Dynamite New Year\u2019s Smash",
+      "link": "https://www.f4wonline.com/news/aew/new-title-match-added-to-aew-dynamite-new-years-smash/",
+      "source": "F4WOnline",
+      "pubDate": "Sun, 27 Dec 2026 03:27:02 +0000"
+    },
+    {
+      "title": "Eric Bischoff Calls MJF's Comment About AEW Surpassing WCW Nitro 'Cute,' Says 'They Haven't Even Scratched The Surface Of What Nitro And WCW Achieved'",
+      "link": "https://www.fightful.com/wrestling-news/eric-bischoff-calls-mjfs-comment-about-aew-surpassing-wcw-nitro-cute-says-they-havent-even-scratched-the-surface-of-what-nitro-and-wcw-achieved",
+      "source": "Fightful",
+      "pubDate": "Sun, 27 Dec 2026 03:17:26 +0000"
+    }
+  ],
+  "items": [
+    {
+      "title": "Liv Morgan Reacts To WWE Women's World Title Match With Bayley Being Changed To A Six Woman Tag At Madison Square Garden",
+      "link": "https://www.fightful.com/wrestling-news/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 13:31:28 +0000",
+      "summary": "Liv Morgan has reacted to her WWE Women's World Title match with Bayley being changed at Madison Square Garden this weekend. On December 26th, Morgan was originally scheduled to defend the W",
+      "content": [
+        "Liv Morgan has reacted to her WWE Women's World Title match with Bayley being changed at Madison Square Garden this weekend. On December 26th, Morgan was originally scheduled to defend the WWE Women's World Championship in a singles match against Bayley, who earned her number one contendership earlier this month. However, the match would not\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21115558/Liv-Bayley-e1797872177200.jpg?v=20261227133128",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Wilkes-Barre house show results: Cody Rhodes vs. Baron Corbin in a steel cage",
+      "link": "https://www.f4wonline.com/news/wwe/wwe-wilkes-barre-house-show-results/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 13:18:04 +0000",
+      "summary": "WWE held a live event on Saturday, December 26, at the Mohegan Arena at Casey Plaza in Wilkes-Barre, Pennsylvania. According to a report from WrestleTix just hours before bell time, 5,007 ti",
+      "content": [
+        "WWE held a live event on Saturday, December 26, at the Mohegan Arena at Casey Plaza in Wilkes-Barre, Pennsylvania. According to a report from WrestleTix just hours before bell time, 5,007 tickets had been distributed for the show, with the cheapest available standard admission ticket listed at $51.10. The results below come courtesy of Wrestling [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/CS-067148_WWE_Holiday_Live_Tour_Wilkes_Barre_1920x1080.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW reveals lineup for \u2018Halftime Havoc\u2019 match at The Onion Holiday Bowl",
+      "link": "https://www.postwrestling.com/2026/12/27/aew-reveals-lineup-for-halftime-havoc-match-at-the-onion-holiday-bowl/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Sun, 27 Dec 2026 13:12:51 +0000",
+      "summary": "The Death Riders & The Conglomeration will join forces for a \u2018Halftime Havoc\u2019 match against The Cut & Shane Taylor Promotions at Monday\u2019s college football Holiday Bowl. The post AEW reveals ",
+      "content": [
+        "The Death Riders & The Conglomeration will join forces for a \u2018Halftime Havoc\u2019 match against The Cut & Shane Taylor Promotions at Monday\u2019s college football Holiday Bowl. The post AEW reveals lineup for \u2018Halftime Havoc\u2019 match at The Onion Holiday Bowl appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "25 most shocking moments of 2026: WWE Top 10 special edition, Dec. 27, 2026",
+      "link": "https://www.youtube.com/watch?v=JFJQz8f6ksY",
+      "source": "YouTube \u2022 WWE",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T13:00:28+00:00",
+      "summary": "Latest upload from WWE.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/JFJQz8f6ksY/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "FULL MATCH: Megan Bayne vs Thunder Rosa | AEW Worlds End 2026 Buy In",
+      "link": "https://www.youtube.com/watch?v=v2DCvUrHnpo",
+      "source": "YouTube \u2022 AEW Wrestling",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T13:00:18+00:00",
+      "summary": "Latest upload from AEW Wrestling.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/v2DCvUrHnpo/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Collision Holiday Bash: TBS title match set for New Year\u2019s Smash, New Level targets Young Bucks",
+      "link": "https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-tbs-title-match-set-for-new-years-smash-new-level-targets-young-bucks/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Sun, 27 Dec 2026 12:57:15 +0000",
+      "summary": "Megan Bayne will challenge Queen Aminata for the TBS Championship at AEW Dynamite New Year\u2019s Smash after pinning the champion on Saturday\u2019s episode of Collision. The post AEW Collision Holid",
+      "content": [
+        "Megan Bayne will challenge Queen Aminata for the TBS Championship at AEW Dynamite New Year\u2019s Smash after pinning the champion on Saturday\u2019s episode of Collision. The post AEW Collision Holiday Bash: TBS title match set for New Year\u2019s Smash, New Level targets Young Bucks appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AAA Sacramento house show results: La Parka vs. Angel Garza, Kiana James in action",
+      "link": "https://www.f4wonline.com/news/wwe/aaa-sacramento-house-show-results/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 12:32:38 +0000",
+      "summary": "WWE presented an AAA house show at the Sacramento Memorial Auditorium in Sacramento, California, on Saturday. There were reportedly 3,081 tickets distributed for the show, according to an up",
+      "content": [
+        "WWE presented an AAA house show at the Sacramento Memorial Auditorium in Sacramento, California, on Saturday. There were reportedly 3,081 tickets distributed for the show, according to an update from WrestleTix on Saturday morning. The results of the show below are courtesy of PWInsider: AAA Live Tour results from Saturday, December 26, 2026 in Sacramento [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/HWNX5-zbMAAXg_t.webp",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Rey Mysterio, Rusev set for live AAA episode in Acapulco",
+      "link": "https://www.f4wonline.com/news/wwe/rey-mysterio-rusev-set-for-live-aaa-episode-in-acapulco/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 12:18:39 +0000",
+      "summary": "AAA has announced the lineup for next week\u2019s episode of AAA on Fox, which will take place live from Arena GNP Seguros in Acapulco, Mexico. Rey Fenix will defend the AAA World Cruiserweight C",
+      "content": [
+        "AAA has announced the lineup for next week\u2019s episode of AAA on Fox, which will take place live from Arena GNP Seguros in Acapulco, Mexico. Rey Fenix will defend the AAA World Cruiserweight Championship against Jack Cartwheel on the show. Cartwheel won a tournament to earn the title shot, defeating Decibel, Takuma, and Hipers\u00f3nico in [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/07/AAA-Lucha-Libre-Logo.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Kiana James\u2019 second AAA match announced",
+      "link": "https://www.f4wonline.com/news/wwe/kiana-james-second-aaa-match-announced/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 06:00:00 +0000",
+      "summary": "Kiana James is now all geared up for her second AAA match. Just weeks after making her AAA on Fox debut in Puebla, Mexico, and defeating Faby Apache, James is now set to have her second matc",
+      "content": [
+        "Kiana James is now all geared up for her second AAA match. Just weeks after making her AAA on Fox debut in Puebla, Mexico, and defeating Faby Apache, James is now set to have her second match. On Dec. 26, 2026, during AAA Guerra de Titanes Week Two, it was announced that James would be [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Kiana-James-WWE-AAA-1280x720-1.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Gail Kim praises JCW, says mainstream wrestling has become too corporate",
+      "link": "https://www.f4wonline.com/news/other-wrestling/gail-kim-praises-jcw-says-mainstream-wrestling-has-become-too-corporate/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 05:25:00 +0000",
+      "summary": "TNA legend Gail Kim has nothing but praise for JCW [Juggalo Championship Wrestling] as she believes mainstream wrestling has become too corporate. Speaking on Getting Over With Gail Kim, the",
+      "content": [
+        "TNA legend Gail Kim has nothing but praise for JCW [Juggalo Championship Wrestling] as she believes mainstream wrestling has become too corporate. Speaking on Getting Over With Gail Kim, the veteran criticized the current state of modern wrestling before talking about the variety of characters in JCW and founder Violent J\u2019s passion for the sport. [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/11/JCW_Logo.webp",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE MSG house show results: Rey Mysterio\u2019s farewell, Seth Rollins vs. Royce Keys",
+      "link": "https://www.f4wonline.com/news/wwe/wwe-msg-house-show-results-rey-mysterios-farewell-seth-rollins-vs-royce-keys/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 04:46:19 +0000",
+      "summary": "WWE returned to Madison Square Garden on Saturday for their traditional post-Christmas house show. The show was headlined by Royce Keys defeating Seth Rollins in a steel cage match. It also ",
+      "content": [
+        "WWE returned to Madison Square Garden on Saturday for their traditional post-Christmas house show. The show was headlined by Royce Keys defeating Seth Rollins in a steel cage match. It also marked the final time Rey Mysterio wrestled at Madison Square Garden as part of his ongoing retirement tour. Mysterio was presented with a custom [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/WWE-Holiday-Live-Tour-2026-MSG-Rey-Mysterio.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The Cut & Shane Taylor Promotions vs. Death Riders & The Conglomeration Set For AEW x The Onion Holiday Bash: Halftime Havoc",
+      "link": "https://www.fightful.com/wrestling-news/the-cut-shane-taylor-promotions-vs-death-riders-the-conglomeration-set-for-aew-x-the-onion-holiday-bash-halftime-havoc",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 04:32:21 +0000",
+      "summary": "The Cut and Shane Taylor Promotions versus Death Riders and Conglomeration. All Elite Wrestling and The Onion are presenting Holiday Bash: Havoc Havoc on December 28th. It will be a seven-on",
+      "content": [
+        "The Cut and Shane Taylor Promotions versus Death Riders and Conglomeration. All Elite Wrestling and The Onion are presenting Holiday Bash: Havoc Havoc on December 28th. It will be a seven-on-seven tag team match featuring Shane Taylor Promotions (Shane Taylor, Carlie Bravo, Shawn Dean & Trish Adora) and The Cut (David Finlay, Clark Connors &\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26230306/HahCfrCXcAAjyBH.jpg?v=20261227043221",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Jinder Mahal says WrestleMania is \u2018no longer for the wrestling fans\u2019",
+      "link": "https://www.f4wonline.com/news/wwe/jinder-mahal-says-wrestlemania-is-no-longer-for-the-wrestling-fans/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 04:25:00 +0000",
+      "summary": "Former WWE Champion Jinder Mahal has shared his brutal opinion that WrestleMania is no longer for wrestling fans. During his latest appearance with former WWE wrestler David Otunga, Mahal wa",
+      "content": [
+        "Former WWE Champion Jinder Mahal has shared his brutal opinion that WrestleMania is no longer for wrestling fans. During his latest appearance with former WWE wrestler David Otunga, Mahal was asked whether WWE is now leaning too heavily on celebrities at WrestleMania. The former champion answered that it\u2019s a sound business idea. \u201cSo to me, [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/11/Jinder-Mahal-explains-why-he-supports-content-creators-entering-pro-wrestling-1280x720-1.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW announces participants for Stadium Stampede match at The Onion Holiday Bowl",
+      "link": "https://www.f4wonline.com/news/aew/aew-announces-participants-for-stadium-stampede-match-at-the-onion-holiday-bowl/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 04:17:56 +0000",
+      "summary": "The participants have been revealed for Monday\u2019s Stadium Stampede match. AEW announced following Saturday\u2019s Collision that Shane Taylor Promotions & The Cut will take on the Death Riders & T",
+      "content": [
+        "The participants have been revealed for Monday\u2019s Stadium Stampede match. AEW announced following Saturday\u2019s Collision that Shane Taylor Promotions & The Cut will take on the Death Riders & The Conglomeration as part of Halftime Havoc during The Onion Holiday Bowl at Snapdragon Stadium in San Diego, California on December 28. David Finlay, Clark Connors, [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/AEW-to-hold-a-match-at-The-Onion-Holiday-Bowl.jpeg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Kiana James vs. Lady Shani Set For 1/9 AAA On FOX",
+      "link": "https://www.fightful.com/wrestling-news/kiana-james-vs-lady-shani-set-for-1-9-aaa-on-fox",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 03:52:47 +0000",
+      "summary": "Kiana James will be back in action. During week two of Lucha Libre AAA Guerra de Titanes, it was announced that Kiana James would be back in action. She'll be facing Lady Shani in a singles ",
+      "content": [
+        "Kiana James will be back in action. During week two of Lucha Libre AAA Guerra de Titanes, it was announced that Kiana James would be back in action. She'll be facing Lady Shani in a singles match on the January 9th episode of AAA. James made her AAA debut by defeating Faby Apache in a\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26221855/Kiana-James.jpg?v=20261227035247",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Death Riders get LAID OUT by Shane Taylor Promotions! | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=d-uhoJQYLY4",
+      "source": "YouTube \u2022 AEW Wrestling",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:50:24+00:00",
+      "summary": "Latest upload from AEW Wrestling.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/d-uhoJQYLY4/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Rey Mysterio bids goodbye to MSG ahead of WWE retirement",
+      "link": "https://www.f4wonline.com/news/wwe/rey-mysterio-bids-goodbye-to-msg-ahead-of-wwe-retirement/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 03:45:28 +0000",
+      "summary": "Rey Mysterio has competed for the final time at Madison Square Garden [MSG] in New York City ahead of his WWE retirement. In the ongoing WWE Holiday Live Tour, Mysterio took part in his fina",
+      "content": [
+        "Rey Mysterio has competed for the final time at Madison Square Garden [MSG] in New York City ahead of his WWE retirement. In the ongoing WWE Holiday Live Tour, Mysterio took part in his final-ever match at MSG on Saturday, Dec. 26, 2026. At the event, he teamed up with LA Knight to defeat the [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/WWE-Holiday-Live-Tour-2026-MSG-Rey-Mysterio.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Jon Moxley, Claudio Castagnoli & Wheeler Yuta vs The Cut | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=3gRSgqeR_Ok",
+      "source": "YouTube \u2022 AEW Wrestling",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:45:09+00:00",
+      "summary": "Latest upload from AEW Wrestling.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/3gRSgqeR_Ok/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Jon Moxley, Claudio Castagnoli & Wheeler Yuta vs The Cut | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=YgXKoKoWBTk",
+      "source": "YouTube \u2022 AEW Wrestling",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:45:00+00:00",
+      "summary": "Latest upload from AEW Wrestling.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/YgXKoKoWBTk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Divine Dominion vs Queen Aminata & Thunder Rosa | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=i_OUOpSy1kk",
+      "source": "YouTube \u2022 AEW Wrestling",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:40:23+00:00",
+      "summary": "Latest upload from AEW Wrestling.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/i_OUOpSy1kk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Divine Dominion vs Queen Aminata & Thunder Rosa | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=zIXfI5LxzZg",
+      "source": "YouTube \u2022 AEW Wrestling",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:40:19+00:00",
+      "summary": "Latest upload from AEW Wrestling.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/zIXfI5LxzZg/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Holiday Live Tour At Madison Square Garden Results (12/26)",
+      "link": "https://www.fightful.com/wrestling-news/wwe-holiday-live-tour-at-msg-results-12-26",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 03:38:32 +0000",
+      "summary": "WWE held a live event on December 26 from Madison Square Garden in New York City, New York. Full results (courtesy of Wrestling Bodyslam) are below. WWE Holiday Live Tour At MSG Results (12/",
+      "content": [
+        "WWE held a live event on December 26 from Madison Square Garden in New York City, New York. Full results (courtesy of Wrestling Bodyslam) are below. WWE Holiday Live Tour At MSG Results (12/26) WWE Intercontinental Championship: Chad Gable def. Ethan Page WWE World Tag Team Championships: Penta & Je'Von Evans (c) def. The Usos\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26223809/Hag_5usX0AANsJu.jpeg?v=20261227033855",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Titus O'Neil Talks About 2016 WWE Suspension, Relationship With Vince McMahon: 'He's Not Racist. Like, My Relationship With Him Has Always Been Good'",
+      "link": "https://www.fightful.com/wrestling-news/titus-oneil-talks-about-2016-wwe-suspension-relationship-with-vince-mcmahon-hes-not-racist-like-my-relationship-with-him-has-always-been-good",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 03:37:36 +0000",
+      "summary": "Titus O\u2019Neil comments on Vince McMahon. Back in February 2016, Titus O\u2019Neil was suspended by WWE for 90 days after an incident with Vince McMahon on camera on the night Daniel Bryan bid fare",
+      "content": [
+        "Titus O\u2019Neil comments on Vince McMahon. Back in February 2016, Titus O\u2019Neil was suspended by WWE for 90 days after an incident with Vince McMahon on camera on the night Daniel Bryan bid farewell to the fans. His suspension was later reduced to 60 days. Speaking on the What\u2019s Your Story with Steph McMahon podcast,\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/03222807/20210406_HOF_Titus-43a4d3dffd29937189c546c45a6a82e1.jpg?v=20261227033736",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The Rock Shares That Jumanji: Open World Had The Biggest Christmas Day Opening In Movie History",
+      "link": "https://www.fightful.com/wrestling-news/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 03:30:14 +0000",
+      "summary": "Dwayne \u2018The Rock\u2019 Johnson shares a message with his fans. Johnson\u2019s latest movie, Jumanji: Open World, opened in theaters on Christmas Day, December 25, in the United States. On social media",
+      "content": [
+        "Dwayne \u2018The Rock\u2019 Johnson shares a message with his fans. Johnson\u2019s latest movie, Jumanji: Open World, opened in theaters on Christmas Day, December 25, in the United States. On social media, The Rock shared that the movie had the biggest Christmas Day opening in movie history along with the biggest day in the franchise\u2019s history.\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/11/19140904/G6H3of3W8AAuTlK-e1763579357406.jpg?v=20261227033014",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Tag team betrayal takes place after title match loss at AAA Guerra de Titanes",
+      "link": "https://www.f4wonline.com/news/wwe/tag-team-betrayal-takes-place-after-title-match-loss-at-aaa-guerra-de-titanes/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 03:28:15 +0000",
+      "summary": "The future of Las T\u00f3xicas now hangs by a thread following the conclusion of AAA Guerra de Titanes 2026. In the opening match of the night on AAA Guerra de Titanes 2026 Week 2, La Catalina su",
+      "content": [
+        "The future of Las T\u00f3xicas now hangs by a thread following the conclusion of AAA Guerra de Titanes 2026. In the opening match of the night on AAA Guerra de Titanes 2026 Week 2, La Catalina successfully defended her AAA Reina de Reinas Championship against Las Toxicas\u2019 Lady Flammer and La Hiedra. However, the match [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Hipersonico-mades-AAA-debut-advances-to-Guerra-de-Titanes-touranment-final-1280x720-1.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New title match added to AEW Dynamite New Year\u2019s Smash",
+      "link": "https://www.f4wonline.com/news/aew/new-title-match-added-to-aew-dynamite-new-years-smash/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 03:27:02 +0000",
+      "summary": "A fourth title match is set for the first AEW Dynamite of 2027. Queen Aminata will defend the TBS title against Megan Bayne next Friday afternoon at New Year\u2019s Smash in Atlanta, Georgia. The",
+      "content": [
+        "A fourth title match is set for the first AEW Dynamite of 2027. Queen Aminata will defend the TBS title against Megan Bayne next Friday afternoon at New Year\u2019s Smash in Atlanta, Georgia. The two were on opposite sides of a tag team match on Saturday\u2019s Collision, with Bayne & Lena Kross of Divine Dominion [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/10/08_AMINATA_VS_PERSEPHONE___10_28_2026_037_large.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Eric Bischoff Calls MJF's Comment About AEW Surpassing WCW Nitro 'Cute,' Says 'They Haven't Even Scratched The Surface Of What Nitro And WCW Achieved'",
+      "link": "https://www.fightful.com/wrestling-news/eric-bischoff-calls-mjfs-comment-about-aew-surpassing-wcw-nitro-cute-says-they-havent-even-scratched-the-surface-of-what-nitro-and-wcw-achieved",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 03:17:26 +0000",
+      "summary": "Eric Bischoff reacts to MJF\u2019s comments. In an interview with Dan Soder, MJF called AEW surpassing WCW Nitro \u201ckind of a bitter pill to swallow\u201d for Eric Bischoff, who\u2019s been critical of the p",
+      "content": [
+        "Eric Bischoff reacts to MJF\u2019s comments. In an interview with Dan Soder, MJF called AEW surpassing WCW Nitro \u201ckind of a bitter pill to swallow\u201d for Eric Bischoff, who\u2019s been critical of the promotion in the past. \u201cEric\u2019s been really cool to me every time I met him. He\u2019s a nice guy. He\u2019s got some\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/18212258/HXdDDvjXIAAthcQ.jpg?v=20261227031726",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Rusev, Rey Mysterio To Appear On 1/2 AAA On FOX",
+      "link": "https://www.fightful.com/wrestling-news/rusev-rey-mysterio-to-appear-on-1-2-aaa-on-fox",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 03:15:21 +0000",
+      "summary": "Rusev is set to appear following his arrival at Guerra de Titanes. Headlining week one of Lucha Libre AAA's Guerra de Titanes was a Lumberjack Match between Dominik Mysterio and AAA Mega Cha",
+      "content": [
+        "Rusev is set to appear following his arrival at Guerra de Titanes. Headlining week one of Lucha Libre AAA's Guerra de Titanes was a Lumberjack Match between Dominik Mysterio and AAA Mega Champion El Grande Americano. After Americano retained the title, he was ambushed by Rusev, who last wrestled on WWE television in July. He\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/19220737/HZ82Mi5XgAARdFL-scaled.jpeg?v=20261227031521",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Wrestlers React To Tamyra Mensah Stock Claiming The Wrestling Industry 'Prioritizes Megalomaniacal Thots'",
+      "link": "https://www.fightful.com/wrestling-news/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 03:08:44 +0000",
+      "summary": "Wrestlers react to Tamyra Mensah Stock recent claims. In a recent social media post, Tamyra Mensah Stock (known in WWE as Tyra Mae Steele) shared her reaction to her departure from pro-wrest",
+      "content": [
+        "Wrestlers react to Tamyra Mensah Stock recent claims. In a recent social media post, Tamyra Mensah Stock (known in WWE as Tyra Mae Steele) shared her reaction to her departure from pro-wrestling. In her post, Stock claimed that \u201cthe industry prioritizes megalomaniacal thots,\u201d which led to numerous wrestlers sharing their reactions. Her full comments are\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/09/07222523/Tyra-Mae-Steele.jpg?v=20261227030844",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AAA Guerra de Titanes: December 26, 2026",
+      "link": "https://www.youtube.com/watch?v=HTQi0VHuCjU",
+      "source": "YouTube \u2022 WWE",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:03:11+00:00",
+      "summary": "Latest upload from WWE.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/HTQi0VHuCjU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Psycho Clown vs. Pagano & El Carnicero | Handicap Match: AAA Guerra de Titanes 2026 highlights",
+      "link": "https://www.youtube.com/watch?v=bep3uNITWT4",
+      "source": "YouTube \u2022 WWE",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:00:37+00:00",
+      "summary": "Latest upload from WWE.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/bep3uNITWT4/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "La Catalina vs. Flammer vs. La Hiedra | Title Match: AAA Guerra de Titanes 2026 highlights",
+      "link": "https://www.youtube.com/watch?v=me-Zlv88wKc",
+      "source": "YouTube \u2022 WWE",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:00:31+00:00",
+      "summary": "Latest upload from WWE.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/me-Zlv88wKc/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AEW TBS Title Match, Mercedes Mone Appearance Added To AEW Dynamite New Year\u2019s Smash",
+      "link": "https://www.fightful.com/wrestling-news/aew-tbs-title-match-mercedes-mone-appearance-added-to-aew-dynamite-new-years-smash",
+      "source": "Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 03:00:29 +0000",
+      "summary": "Mercedes Mon\u00e9 appearance and more added to AEW Dynamite New Year\u2019s Smash. The first AEW Dynamite of 2027 takes place on Friday, January 1. This show will have a special start time of 3:45 PM",
+      "content": [
+        "Mercedes Mon\u00e9 appearance and more added to AEW Dynamite New Year\u2019s Smash. The first AEW Dynamite of 2027 takes place on Friday, January 1. This show will have a special start time of 3:45 PM ET. On AEW Collision Holiday Bash, it was announced that AEW Women\u2019s World Champion Mercedes Mon\u00e9 will be appearing on\u2026"
+      ],
+      "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26215903/Hag3tGya0AAZW8R.jpg?v=20261227030029",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "La Parka vs. Daga | AAA Latin American Title Match: AAA Guerra de Titanes 2026 highlights",
+      "link": "https://www.youtube.com/watch?v=k_2MuADfG3o",
+      "source": "YouTube \u2022 WWE",
+      "category": "YouTube",
+      "pubDate": "2026-12-27T03:00:07+00:00",
+      "summary": "Latest upload from WWE.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/k_2MuADfG3o/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "The Rock\u2019s latest Jumanji film sets Christmas Day box office record",
+      "link": "https://www.f4wonline.com/news/wwe/the-rocks-latest-jumanji-film-sets-christmas-day-box-office-record/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 02:06:45 +0000",
+      "summary": "The Rock\u2019s latest movie has set a box office record. According to The Numbers, Jumanji: Open World grossed $25.85 million domestically on Friday, the biggest opening day ever for a film rele",
+      "content": [
+        "The Rock\u2019s latest movie has set a box office record. According to The Numbers, Jumanji: Open World grossed $25.85 million domestically on Friday, the biggest opening day ever for a film released on Christmas Day. That number includes $5.6 million from Christmas Eve previews. The previous record was held by Sherlock Holmes, which grossed $24.6 [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/11/HYQij61XcAAaufM.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AAA Guerra de Titanes live results: La Parka vs. Daga, La Catalina defends title",
+      "link": "https://www.f4wonline.com/news/wwe/results/aaa-guerra-de-titanes-live-results-la-parka-vs-daga-la-catalina-defends-title/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 01:15:00 +0000",
+      "summary": "AAA on Fox returns tonight with week two of Guerra de Titanes 2026. This week\u2019s episode was taped on December 19 at Arena Guadalajara in Guadalajara, Jalisco, Mexico. Two title matches are s",
+      "content": [
+        "AAA on Fox returns tonight with week two of Guerra de Titanes 2026. This week\u2019s episode was taped on December 19 at Arena Guadalajara in Guadalajara, Jalisco, Mexico. Two title matches are scheduled to air tonight. AAA Reina de Reinas Champion La Catalina will defend against Lady Flammer and La Hiedra of Las Toxicas in [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/HaVhHQAaoAAdFhn.jpeg",
+      "type": "article",
+      "spoiler": true
+    },
+    {
+      "title": "AEW Collision Holiday Bash live results: Death Riders vs. The Cut",
+      "link": "https://www.f4wonline.com/news/aew/aew-results/aew-collision-holiday-bash-live-results-death-riders-vs-the-cut/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 00:15:00 +0000",
+      "summary": "AEW Collision Holiday Bash airs tonight on TNT and HBO Max. The show was taped following Wednesday\u2019s Dynamite at the Wintrust Arena in Chicago, Illinois. In trios action, AEW Continental Cha",
+      "content": [
+        "AEW Collision Holiday Bash airs tonight on TNT and HBO Max. The show was taped following Wednesday\u2019s Dynamite at the Wintrust Arena in Chicago, Illinois. In trios action, AEW Continental Champion Jon Moxley will team with Claudio Castagnoli and Wheeler Yuta against The Cut\u2019s Ace Austin and The Gunns. The Conglomeration\u2019s Kyle O\u2019Reilly and Roderick [\u2026]"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/0cd77dc5-e1ba-4883-84ab-7ef028989371.webp",
+      "type": "article",
+      "spoiler": true
+    },
+    {
+      "title": "Top 10 SmackDown moments: WWE Top 10, Dec. 25, 2026",
+      "link": "https://www.youtube.com/watch?v=e8_IRhk-QJc",
+      "source": "YouTube \u2022 WWE",
+      "category": "YouTube",
+      "pubDate": "2026-12-26T20:00:20+00:00",
+      "summary": "Latest upload from WWE.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/e8_IRhk-QJc/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Avengers: Doomsday is the #1 movie in the world 2 weeks in a row.",
+      "link": "https://www.youtube.com/watch?v=MZGapaVVriE",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-26T18:56:02+00:00",
+      "summary": "Latest upload from Marvel Entertainment.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/MZGapaVVriE/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Two title matches, Cody Rhodes vs. Baron Corbin set for New Year\u2019s Day SmackDown",
+      "link": "https://www.postwrestling.com/2026/12/26/two-title-matches-cody-rhodes-vs-baron-corbin-set-for-new-years-day-smackdown/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Sat, 26 Dec 2026 15:37:03 +0000",
+      "summary": "WWE will kick off the new year with two championship matches and a rematch between Cody Rhodes and Baron Corbin. The post Two title matches, Cody Rhodes vs. Baron Corbin set for New Year\u2019s D",
+      "content": [
+        "WWE will kick off the new year with two championship matches and a rematch between Cody Rhodes and Baron Corbin. The post Two title matches, Cody Rhodes vs. Baron Corbin set for New Year\u2019s Day SmackDown appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Oba Femi & John Cena to appear on WWE Raw in Chicago next month",
+      "link": "https://www.postwrestling.com/2026/12/25/oba-femi-john-cena-to-appear-on-wwe-raw-in-chicago-next-month/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Fri, 25 Dec 2026 19:59:19 +0000",
+      "summary": "Oba Femi will return to WWE programming on the second episode of Raw in the new year along with John Cena. WWE has announced Femi\u2019s The post Oba Femi & John Cena to appear on WWE Raw in Chic",
+      "content": [
+        "Oba Femi will return to WWE programming on the second episode of Raw in the new year along with John Cena. WWE has announced Femi\u2019s The post Oba Femi & John Cena to appear on WWE Raw in Chicago next month appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Avengers: Doomsday | Cast Answers Holiday Questions",
+      "link": "https://www.youtube.com/watch?v=wln18pioLss",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-25T17:00:21+00:00",
+      "summary": "Latest upload from Marvel Entertainment.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/wln18pioLss/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "The POST Wrestling Christmas Show 2026",
+      "link": "https://www.postwrestling.com/2026/12/25/the-post-wrestling-christmas-show-2026/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Fri, 25 Dec 2026 13:00:19 +0000",
+      "summary": "Many special guests stop by the POST Office to chat with John Pollock and Wai Ting for the 2026 POST Wrestling Christmas Show! Plus, your Christmas Jingles! Available now on all feeds. The p",
+      "content": [
+        "Many special guests stop by the POST Office to chat with John Pollock and Wai Ting for the 2026 POST Wrestling Christmas Show! Plus, your Christmas Jingles! Available now on all feeds. The post The POST Wrestling Christmas Show 2026 appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WrestleTix: AEW Dynamite | Wed \u2022 Dec 23 | Wintrust Arena at Chicago, IL",
+      "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-aew-dynamite-wed-dec-23-wintrust-arena-at-chicago-il/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "POST NEWS: Mustafa Ali in AEW, KAIRI appears & Chelsea Green has surgery",
+      "link": "https://www.postwrestling.com/2026/12/24/post-news-mustafa-ali-in-aew-kairi-appears-chelsea-green-has-surgery/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 22:57:52 +0000",
+      "summary": "John Pollock recaps the news for December 24, including Mustafa Ali\u2019s AEW debut, KAIRI's return to Stardom, and Chelsea Green has surgery. Available for Double Double & Espresso members at P",
+      "content": [
+        "John Pollock recaps the news for December 24, including Mustafa Ali\u2019s AEW debut, KAIRI's return to Stardom, and Chelsea Green has surgery. Available for Double Double & Espresso members at POSTWrestlingCafe.com. The post POST NEWS: Mustafa Ali in AEW, KAIRI appears & Chelsea Green has surgery appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "https://www.postwrestling.com/wp-content/uploads/2023/02/POST-CAFE_CLICK-TO-UNLOCK-THIS-SHOW.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "More videos about this please",
+      "link": "https://www.youtube.com/watch?v=VJy61oUQVnQ",
+      "source": "YouTube \u2022 Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-24T20:00:31+00:00",
+      "summary": "Latest upload from Smosh.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/VJy61oUQVnQ/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Chelsea Green comments after ankle surgery and reflects on her year",
+      "link": "https://www.postwrestling.com/2026/12/24/chelsea-green-comments-after-ankle-surgery-and-reflects-on-her-year/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 19:05:16 +0000",
+      "summary": "Chelsea Green commented on the health setbacks she endured this year after her ankle surgery this week. The post Chelsea Green comments after ankle surgery and reflects on her year appeared ",
+      "content": [
+        "Chelsea Green commented on the health setbacks she endured this year after her ankle surgery this week. The post Chelsea Green comments after ankle surgery and reflects on her year appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "BIG STEPPIN\u2019 - Theyo",
+      "link": "https://www.youtube.com/watch?v=njOQLN1aFGU",
+      "source": "YouTube \u2022 Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-24T17:00:28+00:00",
+      "summary": "Latest upload from Smosh.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/njOQLN1aFGU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Celebrate the holidays with Marvel \u2603\ufe0f\ud83c\udf81\ud83e\udd8c",
+      "link": "https://www.youtube.com/watch?v=BTY6_-Rr_z0",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-24T17:00:20+00:00",
+      "summary": "Latest upload from Marvel Entertainment.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/BTY6_-Rr_z0/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Stardom \u2013 Year-End Xmas Night Results: KAIRI returns, Marina Shafir challenges Syuri, new Future of Stardom champ",
+      "link": "https://www.postwrestling.com/2026/12/24/stardom-year-end-xmas-night-results-kairi-returns-marina-shafir-challenges-syuri-new-future-of-stardom-champ/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 15:52:24 +0000",
+      "summary": "Stardom\u2019s Year-End Xmas show featured the return of KAIRI to set up a match in two weeks. The post Stardom \u2013 Year-End Xmas Night Results: KAIRI returns, Marina Shafir challenges Syuri, new F",
+      "content": [
+        "Stardom\u2019s Year-End Xmas show featured the return of KAIRI to set up a match in two weeks. The post Stardom \u2013 Year-End Xmas Night Results: KAIRI returns, Marina Shafir challenges Syuri, new Future of Stardom champ appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Darby Allin vs. Kyle Fletcher & AEW title eliminator added to New Year\u2019s Smash Dynamite",
+      "link": "https://www.postwrestling.com/2026/12/23/darby-allin-vs-kyle-fletcher-aew-title-eliminator-added-to-new-years-smash-dynamite/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 03:41:13 +0000",
+      "summary": "AEW's first event of 2027 will feature three championship showdowns, it was confirmed on this week's epsiode of Dynamite. The post Darby Allin vs. Kyle Fletcher & AEW title eliminator added ",
+      "content": [
+        "AEW's first event of 2027 will feature three championship showdowns, it was confirmed on this week's epsiode of Dynamite. The post Darby Allin vs. Kyle Fletcher & AEW title eliminator added to New Year\u2019s Smash Dynamite appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Dynamite: Holiday Bash Review 12/23/26",
+      "link": "https://www.postwrestling.com/2026/12/23/aew-dynamite-holiday-bash-review-12-23-26-live-1035pm-et/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 03:35:37 +0000",
+      "summary": "John Pollock & Wai Ting review AEW Dynamite: Holiday Bash w/ Mustafa Ali's debut, Takeshita vs. Wardlow vs. Nick Wayne and Andrade attacked. XL: Centella passes away, Ospreay to miss Wrestle",
+      "content": [
+        "John Pollock & Wai Ting review AEW Dynamite: Holiday Bash w/ Mustafa Ali's debut, Takeshita vs. Wardlow vs. Nick Wayne and Andrade attacked. XL: Centella passes away, Ospreay to miss Wrestle Kingdom 21, Wai's Avengers: Doomsday review The post AEW Dynamite: Holiday Bash Review 12/23/26 appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "https://www.postwrestling.com/wp-content/uploads/2023/02/POST-CAFE_CLICK-TO-UNLOCK-THIS-SHOW.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mustafa Ali makes AEW debut on Dynamite, signs with company",
+      "link": "https://www.postwrestling.com/2026/12/23/mustafa-ali-makes-aew-debut-on-dynamite-signs-with-company/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 03:19:11 +0000",
+      "summary": "Ex-TNA talent Mustafa Ali made his AEW debut on Wednesday night, joining forces with FTR in six-man tag team action. The post Mustafa Ali makes AEW debut on Dynamite, signs with company appe",
+      "content": [
+        "Ex-TNA talent Mustafa Ali made his AEW debut on Wednesday night, joining forces with FTR in six-man tag team action. The post Mustafa Ali makes AEW debut on Dynamite, signs with company appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Avengers: Doomsday | Now Playing In Theaters",
+      "link": "https://www.youtube.com/watch?v=dr8e-Ow48Cw",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-24T00:53:12+00:00",
+      "summary": "Latest upload from Marvel Entertainment.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/dr8e-Ow48Cw/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Revolution [SoFi Stadium, Inglewood, CA] update",
+      "link": "https://wrestlenomics.com/wrestletix/2026/aew-revolution-sofi-stadium-inglewood-ca-update/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 00:27:32 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "A heartfelt exchange between Professor X and Magneto \u2764\ufe0f\u200d\ud83e\ude79",
+      "link": "https://www.youtube.com/watch?v=GNnzPFLxbIA",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-23T22:00:20+00:00",
+      "summary": "Latest upload from Marvel Entertainment.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/GNnzPFLxbIA/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "POST NEWS: Centella dies in bus accident, Revolution tickets & GLEAT suspending operations",
+      "link": "https://www.postwrestling.com/2026/12/23/post-news-centella-dies-in-bus-accident-revolution-tickets-gleat-suspending-operations/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 19:27:44 +0000",
+      "summary": "John Pollock recaps the news, including the death of Centella in Mexico, an updated estimate for Revolution, and GLEAT suspending operations. Available for Double Double & Espresso members a",
+      "content": [
+        "John Pollock recaps the news, including the death of Centella in Mexico, an updated estimate for Revolution, and GLEAT suspending operations. Available for Double Double & Espresso members at POSTWrestlingCafe.com. The post POST NEWS: Centella dies in bus accident, Revolution tickets & GLEAT suspending operations appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "https://www.postwrestling.com/wp-content/uploads/2023/02/POST-CAFE_CLICK-TO-UNLOCK-THIS-SHOW.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Franklin Revives Sue \ud83e\udd2f The Fantastic Four: First Steps",
+      "link": "https://www.youtube.com/watch?v=Xp0jO3NJPhU",
+      "source": "YouTube \u2022 Marvel Entertainment",
+      "category": "YouTube",
+      "pubDate": "2026-12-23T18:00:07+00:00",
+      "summary": "Latest upload from Marvel Entertainment.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/Xp0jO3NJPhU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "GCW was already planning to host The Collective in a different location before AEW announcement",
+      "link": "https://www.postwrestling.com/2026/12/23/gcw-was-already-planning-to-host-the-collective-in-a-different-location-before-aew-announcement/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 17:54:20 +0000",
+      "summary": "Game Changer Wrestling was already planning to host The Collective in 2027 before the announcement of AEW Revolution in Los Angeles. The post GCW was already planning to host The Collective ",
+      "content": [
+        "Game Changer Wrestling was already planning to host The Collective in 2027 before the announcement of AEW Revolution in Los Angeles. The post GCW was already planning to host The Collective in a different location before AEW announcement appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cody Rhodes to team with Zilla Fatu on first NXT of 2027, Elio LeFleur returns",
+      "link": "https://www.postwrestling.com/2026/12/23/cody-rhodes-to-team-with-zilla-fatu-on-first-nxt-of-2027-elio-lefleur-returns/",
+      "source": "POST Wrestling",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 16:53:21 +0000",
+      "summary": "Cody Rhodes will wrestle on the first NXT episode of 2027, teaming with Zilla Fatu in a tag match. The post Cody Rhodes to team with Zilla Fatu on first NXT of 2027, Elio LeFleur returns app",
+      "content": [
+        "Cody Rhodes will wrestle on the first NXT episode of 2027, teaming with Zilla Fatu in a tag match. The post Cody Rhodes to team with Zilla Fatu on first NXT of 2027, Elio LeFleur returns appeared first on POST Wrestling | Podcasts, News, Reviews | WWE AEW NXT NJPW ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Smackdown, Dec 18 on USA Network: 1,080,000 viewers; 0.21 P18-49 rating | TV ratings analysis",
+      "link": "https://wrestlenomics.com/articles/2026/wwe-smackdown-dec-18-2026-tv-ratings/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "summary": "WWE Smackdown on USA Network Fri, Dec. 18, 2026: 8:00 to 10:00 pm 1,080,000 viewers (P2+) P18-49 rating: 0.21 (~285k viewers)",
+      "content": [
+        "WWE Smackdown on USA Network Fri, Dec. 18, 2026: 8:00 to 10:00 pm 1,080,000 viewers (P2+) P18-49 rating: 0.21 (~285k viewers)"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WrestleTix: WWE Raw | Mon \u2022 Dec 21 | Capital One Arena at Washington, DC",
+      "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-wwe-raw-mon-dec-21-capital-one-arena-at-washington-dc/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The truth finally COMES OUT",
+      "link": "https://www.youtube.com/watch?v=i2t8klak04k",
+      "source": "YouTube \u2022 Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-22T20:00:39+00:00",
+      "summary": "Latest upload from Smosh.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/i2t8klak04k/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Monday Night Raw John Cena Classic 2026",
+      "link": "https://wrestlenomics.com/articles/2026/wwe-monday-night-raw-john-cena-classic-2026/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "summary": "WWE Raw: John Cena Classic on Netflix Mon, Dec. 14, 2026 Did not rank, <=1.8M global views through 7 days",
+      "content": [
+        "WWE Raw: John Cena Classic on Netflix Mon, Dec. 14, 2026 Did not rank, <=1.8M global views through 7 days"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Raw, Dec 14 on Netflix: 1,800,000 global views | TV ratings analysis",
+      "link": "https://wrestlenomics.com/articles/2026/wwe-raw-dec-14-2026-tv-ratings/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "summary": "WWE Raw on Netflix Mon, Dec. 14, 2026 1,800,000 global views through 7 days",
+      "content": [
+        "WWE Raw on Netflix Mon, Dec. 14, 2026 1,800,000 global views through 7 days"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Collision, Dec 16 on TBS: 484,000 viewers; 0.11 P18-49 rating | TV ratings analysis",
+      "link": "https://wrestlenomics.com/articles/2026/aew-collision-dec-16-2026-tv-ratings/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
+      "summary": "AEW Collision on TBS Wed, Dec. 16, 2026: 10:17 to 11:50 pm 484,000 viewers (P2+) P18-49 rating: 0.11 (~150k viewers)",
+      "content": [
+        "AEW Collision on TBS Wed, Dec. 16, 2026: 10:17 to 11:50 pm 484,000 viewers (P2+) P18-49 rating: 0.11 (~150k viewers)"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Dynamite, Dec 16 on TBS: 726,000 viewers; 0.17 P18-49 rating | TV ratings analysis",
+      "link": "https://wrestlenomics.com/articles/2026/aew-dynamite-dec-16-2026-tv-ratings/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
+      "summary": "AEW Dynamite on TBS Wed, Dec. 16, 2026: 8:00 to 10:17 pm 726,000 viewers (P2+) P18-49 rating: 0.17 (~230k viewers)",
+      "content": [
+        "AEW Dynamite on TBS Wed, Dec. 16, 2026: 8:00 to 10:17 pm 726,000 viewers (P2+) P18-49 rating: 0.17 (~230k viewers)"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "FIRST COUNT: AEW Dynamite [UW - Milwaukee Panther Arena , Milwaukee, WI]",
+      "link": "https://wrestlenomics.com/wrestletix/2026/first-count-aew-dynamite-uw-milwaukee-panther-arena-milwaukee-wi/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Sun, 20 Dec 2026 15:00:04 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WrestleTix: AEW Worlds End | Sat \u2022 Dec 19 | Target Center at Minneapolis, MN",
+      "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-aew-worlds-end-sat-dec-19-target-center-at-minneapolis-mn/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WrestleTix: RAF Real American Freestyle | Sat \u2022 Dec 19 | Nassau Veterans Memorial Coliseum at Uniondale, NY",
+      "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-raf-real-american-freestyle-sat-dec-19-nassau-veterans-memorial-coliseum-at-uniondale-ny/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WrestleTix: TNA iMPACT! on AMC | Sat \u2022 Dec 19 | El Paso County Coliseum at El Paso, TX",
+      "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-tna-impact-on-amc-sat-dec-19-el-paso-county-coliseum-at-el-paso-tx/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WrestleTix: WWE Wrestlepalooza | Sat \u2022 Dec 12 | RAC Arena at Perth, WA",
+      "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-wwe-wrestlepalooza-sat-dec-12-rac-arena-at-perth-wa/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Dynamite/Collision: Holiday Bash [Wintrust Arena, Chicago, IL] update",
+      "link": "https://wrestlenomics.com/wrestletix/2026/aew-dynamite-collision-holiday-bash-wintrust-arena-chicago-il-update-2/",
+      "source": "Wrestlenomics",
+      "category": "Business",
+      "pubDate": "Sat, 19 Dec 2026 21:06:59 +0000",
+      "summary": "Latest update via Wrestlenomics.",
+      "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Smosh Winter Games 2026: The Competitions",
+      "link": "https://www.youtube.com/watch?v=ZKHcxYy81zM",
+      "source": "YouTube \u2022 Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-18T17:00:01+00:00",
+      "summary": "Latest upload from Smosh.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/ZKHcxYy81zM/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Everyone needs a SHUT UP button!",
+      "link": "https://www.youtube.com/watch?v=_hFc7Ze3DX0",
+      "source": "YouTube \u2022 Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-17T20:00:38+00:00",
+      "summary": "Latest upload from Smosh.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/_hFc7Ze3DX0/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "When you and bestie link up",
+      "link": "https://www.youtube.com/watch?v=zh0cGMyJYNo",
+      "source": "YouTube \u2022 Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-15T20:00:06+00:00",
+      "summary": "Latest upload from Smosh.",
+      "content": [],
+      "image": "https://i.ytimg.com/vi/zh0cGMyJYNo/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    }
+  ]
+}
