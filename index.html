@@ -113,7 +113,7 @@
     }
     .wire-pill { background: var(--accent); color: #fff; font-size: 10px; font-weight: 800; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; flex: 0 0 auto; }
     .wire-track { overflow: hidden; white-space: nowrap; flex: 1; }
-    .wire-inner { display: inline-flex; gap: 28px; animation: marquee 140s linear infinite; }
+    .wire-inner { display: inline-flex; gap: 28px; padding-left: 6px; animation: marquee 140s linear infinite; }
     .wire-inner:hover { animation-play-state: paused; }
     .wire-inner a { color: #e2e8f0; text-decoration: none; font-size: 12px; font-weight: 600; cursor: pointer; }
     .wire-inner a:hover { color: var(--gold); }
@@ -140,8 +140,8 @@
     .desk-count { font-size: 10px; background: rgba(255,255,255,.07); padding: 1px 6px; border-radius: 99px; color: #cbd5e1; }
     .mute-row { display: flex; flex-wrap: wrap; gap: 6px; }
     .chip {
-      font-size: 10.5px; font-weight: 700; line-height: 1.25; padding: 4px 8px; border-radius: 99px;
-      background: var(--panel-2); border: 1px solid var(--line); color: var(--muted); cursor: pointer;
+      font-size: 10.5px; font-weight: 700; line-height: 1.25; padding: 5px 9px; border-radius: 99px;
+      background: var(--panel-2); border: 1px solid var(--line); color: var(--muted); cursor: pointer; white-space: nowrap;
     }
     .chip.muted { background: rgba(225,29,46,.2); border-color: rgba(225,29,46,.55); color: #fca5a5; text-decoration: line-through; }
 
@@ -509,7 +509,7 @@
       view = v;
       if (v === "NFL") filter = "All";
       else if (["AEW","WWE","Marvel","Business"].includes(v)) filter = v;
-      else if (v === "Home") filter = "All";
+      else if (v === "Home" || v === "YouTube") filter = "All";
       document.querySelectorAll("#topNav button").forEach(b => b.classList.toggle("active", b.dataset.v === v));
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b.dataset.f === filter));
       applyDeskAccent();
@@ -624,22 +624,26 @@
         seen.add(key);
 
         const src = String(it.source || "").toLowerCase();
+        const cat = String(it.category || "").toLowerCase();
         const title = String(it.title || "").toLowerCase();
 
-        if (view === "Business" || (view === "Home" && filter === "Business")) {
+        const topic = (view === "Home" || view === "YouTube") ? filter : view;
+
+        if (topic === "Business") {
           return (
+            cat === "business" ||
             src.includes("wrestlenomics") ||
             src.includes("post wrestling") ||
             src.includes("wrestling observer") ||
             BIZ_VID_RE.test(title)
           ) && matchesQuery(it, q);
         }
-        if (view === "AEW" || (view === "Home" && filter === "AEW")) return src.includes("aew") || title.includes("aew");
-        if (view === "WWE" || (view === "Home" && filter === "WWE")) return src.includes("wwe") || title.includes("wwe");
-        if (view === "Marvel" || (view === "Home" && filter === "Marvel")) return src.includes("marvel") || title.includes("marvel") || title.includes("avengers");
-        if (view === "NFL" || (view === "Home" && (filter === "Jets" || filter === "Giants"))) {
-          return src.includes("jets") || src.includes("giants") || title.includes("jets") || title.includes("giants");
-        }
+        if (topic === "AEW") return (cat === "aew" || src.includes("aew") || title.includes("aew")) && matchesQuery(it, q);
+        if (topic === "WWE") return (cat === "wwe" || src.includes("wwe") || title.includes("wwe")) && matchesQuery(it, q);
+        if (topic === "Marvel") return (cat === "marvel" || src.includes("marvel") || title.includes("marvel") || title.includes("avengers")) && matchesQuery(it, q);
+        if (topic === "NFL") return (cat === "jets" || cat === "giants" || src.includes("jets") || src.includes("giants") || title.includes("jets") || title.includes("giants")) && matchesQuery(it, q);
+        if (topic === "Jets") return (cat === "jets" || src.includes("jets") || title.includes("jets")) && matchesQuery(it, q);
+        if (topic === "Giants") return (cat === "giants" || src.includes("giants") || title.includes("giants")) && matchesQuery(it, q);
         return matchesQuery(it, q);
       });
     }
@@ -759,9 +763,10 @@
       const main = document.getElementById("mainView");
 
       if (view === "YouTube") {
+        const ytLabel = filter === "All" ? "Latest YouTube Videos" : `${filter} YouTube Videos`;
         main.innerHTML = videos.length
-          ? `<div class="sec-hdr">Latest YouTube Videos</div><div class="grid">${renderVideoCards(videos)}</div>`
-          : `<div class="empty">No video items match this filter yet.</div>`;
+          ? `<div class="sec-hdr">${esc(ytLabel)}</div><div class="grid">${renderVideoCards(videos)}</div>`
+          : `<div class="empty">No YouTube videos for <strong>${esc(filter)}</strong> yet. Add a ${esc(filter)} channel feed in <code>fetch_feeds.py</code> or click <strong>All Latest News</strong>.</div>`;
         return;
       }
 
