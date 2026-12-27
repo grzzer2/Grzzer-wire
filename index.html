@@ -3,383 +3,366 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grzzer Wire — Live Broadcast Terminal</title>
+  <title>Grzzer Wire — Live Broadcast Desk</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #06090e;
-      --panel: rgba(15, 21, 33, 0.86);
-      --panel-solid: #0f1521;
-      --panel-2: #161f31;
-      --line: rgba(255,255,255,.08);
-      --line-hi: rgba(255,255,255,.18);
+      --bg: #05070b;
+      --surface: #0c1018;
+      --surface-2: #121826;
+      --surface-3: #192235;
+      --line: rgba(255,255,255,.075);
+      --line-hi: rgba(255,255,255,.16);
       --text: #f8fafc;
-      --muted: #93a4bc;
+      --muted: #8fa1ba;
       --accent: #e11d2e;
-      --accent-glow: rgba(225,29,46,.16);
-      --aew: #e11d2e;
-      --wwe: #f59e0b;
-      --nfl: #38bdf8;
-      --marvel: #a855f7;
-      --biz: #10b981;
+      --accent-soft: rgba(225,29,46,.16);
       --gold: #f59e0b;
+      --green: #10b981;
+      --sky: #38bdf8;
     }
-    body[data-desk="AEW"] { --accent: var(--aew); --accent-glow: rgba(225,29,46,.18); }
-    body[data-desk="WWE"] { --accent: var(--wwe); --accent-glow: rgba(245,158,11,.16); }
-    body[data-desk="NFL"], body[data-desk="Jets"], body[data-desk="Giants"] { --accent: var(--nfl); --accent-glow: rgba(56,189,248,.16); }
-    body[data-desk="Marvel"] { --accent: var(--marvel); --accent-glow: rgba(168,85,247,.18); }
-    body[data-desk="Business"] { --accent: var(--biz); --accent-glow: rgba(16,185,129,.17); }
+    body[data-desk="AEW"] { --accent: #e11d2e; --accent-soft: rgba(225,29,46,.18); }
+    body[data-desk="WWE"] { --accent: #f59e0b; --accent-soft: rgba(245,158,11,.17); }
+    body[data-desk="NFL"], body[data-desk="Jets"], body[data-desk="Giants"] { --accent: #0ea5e9; --accent-soft: rgba(14,165,233,.18); }
+    body[data-desk="Marvel"] { --accent: #a855f7; --accent-soft: rgba(168,85,247,.18); }
+    body[data-desk="Business"] { --accent: #10b981; --accent-soft: rgba(16,185,129,.18); }
 
     * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
     body {
-      margin: 0;
       background:
-        radial-gradient(1100px 440px at 14% -8%, var(--accent-glow), transparent 62%),
-        radial-gradient(900px 360px at 88% -8%, rgba(56,189,248,.08), transparent 60%),
+        radial-gradient(1200px 420px at 18% -10%, var(--accent-soft), transparent 62%),
+        radial-gradient(900px 360px at 90% -10%, rgba(14,165,233,.10), transparent 58%),
         var(--bg);
       color: var(--text);
       font-family: "Inter", system-ui, sans-serif;
       min-height: 100vh;
-      transition: background 0.35s ease;
+      -webkit-font-smoothing: antialiased;
     }
-    .container { max-width: 1440px; margin: 0 auto; padding: 0 18px; }
+    .wrap { max-width: 1460px; margin: 0 auto; padding: 0 18px; }
+    .num { font-variant-numeric: tabular-nums; }
 
-    /* Glass Broadcast Masthead */
+    /* Broadcast Masthead */
     .masthead {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(8, 12, 20, 0.84);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 2px solid var(--accent);
-      transition: border-color .25s ease;
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(6, 9, 14, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line-hi);
+      box-shadow: 0 8px 30px rgba(0,0,0,.45);
     }
-    .masthead-inner {
+    .masthead::before {
+      content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--accent) 35%, rgba(255,255,255,.22) 100%);
+    }
+    .mast-inner {
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      min-height: 58px; flex-wrap: wrap;
+      min-height: 60px; flex-wrap: wrap;
     }
-    .logo { display: flex; align-items: center; gap: 10px; cursor: pointer; }
-    .logo-badge {
-      background: linear-gradient(135deg, var(--accent), #7f1d1d);
-      color: #fff; font-family: "Barlow Condensed", sans-serif; font-style: italic;
-      font-weight: 800; font-size: 22px; padding: 2px 10px; border-radius: 5px;
-      letter-spacing: .04em; box-shadow: 0 4px 16px rgba(0,0,0,.45);
+    .brand { display: flex; align-items: center; gap: 11px; cursor: pointer; }
+    .brand-mark {
+      background: var(--accent);
+      color: #fff;
+      font-family: "Barlow Condensed", sans-serif;
+      font-style: italic; font-weight: 800; font-size: 23px;
+      padding: 2px 11px; border-radius: 3px; letter-spacing: .04em;
+      transform: skewX(-10deg);
+      box-shadow: 0 0 20px var(--accent-soft);
     }
-    .logo-sub { font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+    .brand-mark span { display: inline-block; transform: skewX(10deg); }
+    .brand-text strong {
+      display: block; font-family: "Barlow Condensed", sans-serif;
+      font-size: 22px; font-weight: 800; letter-spacing: .03em; line-height: 1;
+    }
+    .brand-text small {
+      display: block; font-size: 9.5px; font-weight: 800; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--muted); margin-top: 2px;
+    }
+
     .nav { display: flex; gap: 2px; flex-wrap: wrap; }
     .nav button {
       background: none; border: none; color: #cbd5e1;
-      font-family: "Barlow Condensed", sans-serif; font-size: 16px; font-weight: 800;
-      letter-spacing: .05em; text-transform: uppercase; padding: 9px 12px; cursor: pointer;
-      border-bottom: 2px solid transparent; transition: color .15s, border-color .15s;
+      font-family: "Barlow Condensed", sans-serif; font-size: 17px; font-weight: 800;
+      letter-spacing: .05em; text-transform: uppercase; padding: 10px 13px; cursor: pointer;
+      position: relative; transition: color .15s ease;
     }
-    .nav button.active, .nav button:hover { color: #fff; border-bottom-color: var(--accent); }
-    .actions { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
+    .nav button:hover, .nav button.active { color: #fff; }
+    .nav button.active::after {
+      content: ""; position: absolute; left: 10px; right: 10px; bottom: 0; height: 3px;
+      background: var(--accent); border-radius: 2px 2px 0 0;
+    }
+
+    .mast-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
     .btn {
-      background: var(--panel-2); color: #fff; border: 1px solid var(--line-hi);
-      border-radius: 5px; padding: 6px 10px; font-size: 11px; font-weight: 700;
-      text-transform: uppercase; letter-spacing: .03em; cursor: pointer;
-      transition: background .15s, border-color .15s, transform .12s;
+      background: var(--surface-2); color: #f1f5f9; border: 1px solid var(--line-hi);
+      border-radius: 4px; padding: 6px 10px; font-size: 10.5px; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .05em; cursor: pointer;
+      transition: background .15s, border-color .15s;
     }
-    .btn:hover { background: #202c44; border-color: rgba(255,255,255,.32); }
-    .btn.shield-on { border-color: rgba(16,185,129,.55); color: #6ee7b7; }
-    .kbd-hint { font-size: 10px; color: var(--muted); border: 1px solid var(--line-hi); padding: 1px 5px; border-radius: 3px; margin-left: 4px; white-space: nowrap; }
+    .btn:hover { background: var(--surface-3); border-color: rgba(255,255,255,.32); }
+    .btn.on { border-color: rgba(16,185,129,.6); color: #6ee7b7; }
+    .kbd { font-size: 9.5px; color: var(--muted); border: 1px solid var(--line-hi); padding: 1px 4px; border-radius: 3px; margin-left: 4px; }
 
-    /* Top Leaderboard */
-    .ad-leaderboard {
-      margin: 12px 0;
-      background: linear-gradient(90deg, rgba(20,27,41,.92) 0%, rgba(28,17,24,.9) 55%, rgba(15,32,28,.92) 100%);
-      border: 1px solid var(--line-hi); border-radius: 9px; padding: 10px 16px;
-      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    /* Sky Sports / ESPN Breaking Ticker Strip */
+    .ticker-strip {
+      display: flex; align-items: stretch; margin: 12px 0 14px;
+      background: var(--surface); border: 1px solid var(--line-hi); border-radius: 5px; overflow: hidden;
     }
-    .ad-tag { font-size: 9px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line-hi); padding: 2px 6px; border-radius: 3px; }
-    .ad-copy strong { font-family: "Barlow Condensed", sans-serif; font-size: 19px; letter-spacing: .02em; text-transform: uppercase; display: block; margin-top: 2px; }
-    .ad-copy span { display: block; font-size: 12px; color: var(--muted); }
-    .ad-cta { background: var(--gold); color: #090b0f; text-decoration: none; font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 8px 14px; border-radius: 5px; }
+    .ticker-flag {
+      display: flex; align-items: center; gap: 7px;
+      background: var(--accent); color: #fff;
+      font-family: "Barlow Condensed", sans-serif; font-style: italic;
+      font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+      padding: 0 14px; flex: 0 0 auto;
+    }
+    .pulse { width: 7px; height: 7px; border-radius: 50%; background: #fff; animation: pulse 1.4s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    .ticker-viewport { overflow: hidden; white-space: nowrap; flex: 1; padding: 8px 0; }
+    .ticker-track { display: inline-flex; gap: 34px; padding-left: 16px; animation: scrollWire 125s linear infinite; }
+    .ticker-track:hover { animation-play-state: paused; }
+    .ticker-track a { color: #e2e8f0; text-decoration: none; font-size: 12.5px; font-weight: 600; }
+    .ticker-track a:hover { color: var(--gold); }
+    @keyframes scrollWire { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
-    /* Wire Ticker with Live Dot */
-    .wire-bar {
-      display: flex; align-items: center; gap: 10px;
-      background: var(--panel); border: 1px solid var(--line); border-radius: 7px;
-      padding: 7px 12px; margin-bottom: 14px; overflow: hidden;
+    /* Sub-bar: Desks + Search + Quick Controls */
+    .control-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      flex-wrap: wrap; margin-bottom: 14px;
     }
-    .wire-pill {
+    .desk-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+    .pill {
       display: inline-flex; align-items: center; gap: 6px;
-      background: var(--accent); color: #fff; font-size: 10px; font-weight: 800;
-      text-transform: uppercase; padding: 3px 9px; border-radius: 4px; flex: 0 0 auto;
+      background: var(--surface); border: 1px solid var(--line); color: var(--muted);
+      padding: 6px 11px; border-radius: 4px; font-size: 11px; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .04em; cursor: pointer;
+      transition: all .14s ease;
     }
-    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: #fff; animation: pulseDot 1.6s infinite; }
-    @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.75); } }
-    .wire-track { overflow: hidden; white-space: nowrap; flex: 1; }
-    .wire-inner { display: inline-flex; gap: 28px; padding-left: 6px; animation: marquee 140s linear infinite; }
-    .wire-inner:hover { animation-play-state: paused; }
-    .wire-inner a { color: #e2e8f0; text-decoration: none; font-size: 12px; font-weight: 600; }
-    .wire-inner a:hover { color: var(--gold); }
-    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .pill:hover { border-color: var(--line-hi); color: #fff; }
+    .pill.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .pill .cnt { font-size: 10px; opacity: .8; background: rgba(0,0,0,.28); padding: 1px 5px; border-radius: 3px; }
+    .pill.muted { background: rgba(225,29,46,.18); border-color: rgba(225,29,46,.55); color: #fca5a5; text-decoration: line-through; }
 
-    /* 3-Column Layout */
-    .layout { display: grid; grid-template-columns: 224px minmax(0, 1fr) 324px; gap: 18px; align-items: start; padding-bottom: 64px; }
-    .side-box { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 13px; margin-bottom: 14px; }
-    .side-title {
-      font-family: "Barlow Condensed", sans-serif; font-size: 15px; font-weight: 800;
-      text-transform: uppercase; letter-spacing: .05em; margin: 0 0 10px;
-      padding-bottom: 6px; border-bottom: 2px solid var(--accent);
-      display: flex; justify-content: space-between; align-items: center;
+    .search-input {
+      background: var(--surface); border: 1px solid var(--line-hi); border-radius: 4px;
+      padding: 7px 12px; color: #fff; font-size: 12.5px; width: min(320px, 100%); outline: none;
     }
-    .filter-btn {
-      display: flex; justify-content: space-between; align-items: center;
-      width: 100%; text-align: left; background: none; border: none;
-      color: var(--muted); padding: 7px 9px; border-radius: 5px; font-size: 12.5px; font-weight: 700; cursor: pointer;
-    }
-    .filter-btn.active, .filter-btn:hover { background: var(--panel-2); color: #fff; }
-    .desk-count { font-size: 10px; background: rgba(255,255,255,.07); padding: 1px 6px; border-radius: 99px; color: #cbd5e1; }
-    .mute-row { display: flex; flex-wrap: wrap; gap: 6px; }
-    .chip {
-      font-size: 10.5px; font-weight: 700; line-height: 1.25; padding: 5px 9px; border-radius: 99px;
-      background: var(--panel-2); border: 1px solid var(--line); color: var(--muted); cursor: pointer; white-space: nowrap;
-      transition: border-color .15s, color .15s, background .15s;
-    }
-    .chip:hover { border-color: var(--line-hi); color: #fff; }
-    .chip.active { background: rgba(255,255,255,.1); border-color: var(--accent); color: #fff; }
-    .chip.muted { background: rgba(225,29,46,.2); border-color: rgba(225,29,46,.55); color: #fca5a5; text-decoration: line-through; }
+    .search-input:focus { border-color: var(--accent); }
 
-    /* Search, Trending & Source Pills */
-    .search-row { display: flex; gap: 8px; margin-bottom: 10px; }
-    .search-box { flex: 1; background: var(--panel); border: 1px solid var(--line-hi); border-radius: 7px; padding: 9px 12px; color: #fff; font-size: 13px; outline: none; }
-    .search-box:focus { border-color: var(--accent); }
-    .trend-bar, .source-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
-    .bar-label { font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 2px; }
-
-    /* Center News & Videos */
-    .hero {
-      display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px;
-      background: var(--panel); border: 1px solid var(--line-hi);
-      border-radius: 10px; overflow: hidden; margin-bottom: 18px;
-      animation: fadeUp .22s ease;
+    /* Broadcast Bento Top Row */
+    .bento {
+      display: grid;
+      grid-template-columns: minmax(0, 1.85fr) minmax(300px, 0.95fr);
+      gap: 14px;
+      margin-bottom: 18px;
     }
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-    .hero-media { position: relative; min-height: 270px; background: #0e1420; display: flex; align-items: center; justify-content: center; }
-    .hero-media img { width: 100%; height: 100%; min-height: 270px; object-fit: cover; display: block; }
-    .hero-body { padding: 18px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
-    .hero-body h2 { margin: 0; font-size: 24px; line-height: 1.15; cursor: pointer; }
-    .hero-body h2:hover { color: var(--gold); }
-    .hero-body p { margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
-    .meta { font-size: 10.5px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-    .new-pill { background: var(--accent); color: #fff; font-size: 9px; font-weight: 800; padding: 1px 5px; border-radius: 3px; }
-    .sec-hdr {
-      display: flex; align-items: center; justify-content: space-between;
-      font-family: "Barlow Condensed", sans-serif; font-size: 21px; font-weight: 800;
-      text-transform: uppercase; letter-spacing: .04em; margin: 18px 0 10px;
-      padding-left: 10px; border-left: 4px solid var(--accent);
-    }
-    .sec-hdr button { background: var(--panel-2); border: 1px solid var(--line-hi); color: #fff; font-family: "Inter", sans-serif; font-size: 10.5px; font-weight: 700; padding: 4px 10px; border-radius: 4px; cursor: pointer; }
-
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; align-items: stretch; }
-    body.compact .grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 9px; }
-    body.compact .card-fallback, body.compact .card-media { display: none; }
-    .card {
-      background: var(--panel); border: 1px solid var(--line); border-radius: 9px;
-      overflow: hidden; display: flex; flex-direction: column; height: 100%;
-      transition: transform .15s ease, border-color .15s ease;
-      animation: fadeUp .2s ease;
-    }
-    .card:hover { transform: translateY(-2px); border-color: var(--line-hi); }
-    .card-media { width: 100%; aspect-ratio: 16/9; overflow: hidden; background: #0e1420; position: relative; }
-    .card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .card-fallback {
-      width: 100%; aspect-ratio: 16/9;
+    .lead-card {
+      position: relative; min-height: 360px; border-radius: 8px; overflow: hidden;
       background:
-        radial-gradient(circle at 80% 20%, var(--accent-glow), transparent 58%),
-        linear-gradient(135deg, #141d2f 0%, #0b1019 100%);
-      display: flex; align-items: center; justify-content: center;
-      font-family: "Barlow Condensed", sans-serif; font-size: 18px; font-weight: 800;
-      letter-spacing: .14em; color: rgba(255,255,255,.35); text-transform: uppercase;
-      border-bottom: 1px solid var(--line);
+        radial-gradient(circle at 82% 18%, var(--accent-soft), transparent 55%),
+        linear-gradient(135deg, #131b2d 0%, #090d14 100%);
+      border: 1px solid var(--line-hi);
+      display: flex; flex-direction: column; justify-content: flex-end;
+      cursor: pointer;
     }
-    .card-body { padding: 12px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
-    .card-title { margin: 0; font-size: 14.5px; font-weight: 800; line-height: 1.3; cursor: pointer; }
-    .card-title:hover { color: var(--gold); }
-    .card-foot { margin-top: auto; padding-top: 6px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--muted); }
-    .link-btn { background: none; border: none; color: #38bdf8; font-weight: 800; cursor: pointer; padding: 0; text-decoration: none; font-size: 11.5px; }
+    .lead-card img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      transition: transform .4s ease;
+    }
+    .lead-card:hover img { transform: scale(1.03); }
+    .lead-scrim {
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(5,7,11,.15) 0%, rgba(5,7,11,.72) 55%, rgba(5,7,11,.96) 100%);
+    }
+    .lead-content { position: relative; z-index: 2; padding: 24px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .tag-solid { background: var(--accent); color: #fff; padding: 3px 8px; border-radius: 3px; }
+    .tag-dim { background: rgba(255,255,255,.1); color: #e2e8f0; padding: 3px 8px; border-radius: 3px; }
+    .lead-content h1 {
+      margin: 0 0 8px;
+      font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-style: italic;
+      font-size: clamp(28px, 3.2vw, 42px); line-height: 1.02; letter-spacing: .01em;
+    }
+    .lead-content p { margin: 0 0 14px; color: #cbd5e1; font-size: 13.5px; line-height: 1.48; max-width: 68ch; }
+    .lead-foot { display: flex; align-items: center; gap: 10px; }
 
-    .vid-thumb { position: relative; display: block; aspect-ratio: 16/9; width: 100%; background: #121722; overflow: hidden; }
-    .vid-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .15s ease; }
-    .vid-thumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,0) 42%, rgba(0,0,0,.52) 100%); pointer-events: none; }
-    .vid-badge { position: absolute; top: 8px; left: 8px; z-index: 2; background: rgba(225,29,46,.92); color: #fff; font-size: 10px; font-weight: 800; letter-spacing: .04em; padding: 3px 8px; border-radius: 3px; box-shadow: 0 2px 6px rgba(0,0,0,.45); }
+    /* Right Bento Telemetry Panel: Gate & Velocity */
+    .telemetry {
+      background: var(--surface); border: 1px solid var(--line-hi); border-radius: 8px;
+      padding: 16px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .tele-head {
+      display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 2px solid var(--accent); padding-bottom: 8px; margin-bottom: 12px;
+    }
+    .tele-head h3 {
+      margin: 0; font-family: "Barlow Condensed", sans-serif; font-style: italic;
+      font-size: 19px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
+    }
+    .tix-tabs { display: flex; gap: 5px; }
+    .tix-tab {
+      background: var(--surface-2); border: 1px solid var(--line); color: var(--muted);
+      font-size: 10px; font-weight: 800; text-transform: uppercase; padding: 4px 8px; border-radius: 3px; cursor: pointer;
+    }
+    .tix-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .tele-event { font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+    .tele-big { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
+    .tele-big strong { font-family: "Barlow Condensed", sans-serif; font-size: 40px; font-weight: 800; line-height: 1; }
+    .tele-delta { font-size: 12px; font-weight: 800; color: #34d399; background: rgba(16,185,129,.14); border: 1px solid rgba(16,185,129,.35); padding: 3px 8px; border-radius: 3px; }
+    .cap-track { height: 8px; border-radius: 99px; background: rgba(255,255,255,.08); overflow: hidden; margin: 6px 0 4px; }
+    .cap-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--gold)); border-radius: 99px; transition: width .4s ease; }
+    .cap-meta { display: flex; justify-content: space-between; font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-bottom: 12px; }
+    .spark-wrap { background: rgba(5,7,11,.7); border: 1px solid var(--line); border-radius: 5px; padding: 8px; margin-bottom: 12px; }
+    .tele-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .tstat { background: var(--surface-2); border: 1px solid var(--line); border-radius: 5px; padding: 8px; }
+    .tstat strong { display: block; font-size: 15px; }
+    .tstat span { font-size: 9.5px; color: var(--muted); text-transform: uppercase; font-weight: 800; }
 
-    /* Ticket Tracker + Capacity Bar + SVG Sparkline */
-    .tix-tabs { display: flex; gap: 6px; margin-bottom: 8px; }
-    .tix-tab { flex: 1; background: var(--panel-2); border: 1px solid var(--line); color: var(--muted); font-size: 10.5px; font-weight: 800; text-transform: uppercase; padding: 5px 6px; border-radius: 5px; cursor: pointer; }
-    .tix-tab.active { border-color: var(--accent); color: #fff; }
-    .cap-wrap { margin: 8px 0 10px; }
-    .cap-meta { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
-    .cap-bar { height: 7px; border-radius: 99px; background: rgba(255,255,255,.08); overflow: hidden; }
-    .cap-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--accent), var(--gold)); transition: width .4s ease; }
-    .spark-box { background: rgba(8,12,20,.65); border: 1px solid var(--line); border-radius: 6px; padding: 7px 8px; margin-bottom: 9px; }
-    .spark-lbl { font-size: 9.5px; color: var(--muted); text-transform: uppercase; font-weight: 700; display: flex; justify-content: space-between; margin-bottom: 4px; }
-    .tix-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .tix-cell { background: var(--panel-2); padding: 9px; border-radius: 6px; border: 1px solid var(--line); }
-    .tix-cell strong { display: block; font-size: 16px; }
-    .tix-cell span { font-size: 10px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
+    /* Section Headings */
+    .sec-head {
+      display: flex; align-items: center; justify-content: space-between;
+      margin: 20px 0 11px; padding-bottom: 6px; border-bottom: 1px solid var(--line);
+    }
+    .sec-head h2 {
+      margin: 0; font-family: "Barlow Condensed", sans-serif; font-style: italic;
+      font-size: 22px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
+      display: flex; align-items: center; gap: 9px;
+    }
+    .sec-head h2::before { content: ""; width: 5px; height: 18px; background: var(--accent); transform: skewX(-12deg); display: inline-block; }
 
-    .ad-rail { background: linear-gradient(180deg, rgba(27,34,52,.9) 0%, rgba(16,21,32,.95) 100%); border: 1px solid var(--line-hi); border-radius: 10px; padding: 14px; margin-bottom: 14px; }
-    .ad-rail h4 { margin: 6px 0 4px; font-family: "Barlow Condensed", sans-serif; font-size: 20px; text-transform: uppercase; }
-    .ad-rail p { margin: 0 0 10px; font-size: 12px; color: var(--muted); line-height: 1.45; }
+    /* Horizontal Broadcast Video Rail */
+    .vid-rail {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+      margin-bottom: 20px;
+    }
+    .vcard {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 7px; overflow: hidden;
+      display: flex; flex-direction: column; transition: transform .15s, border-color .15s;
+    }
+    .vcard:hover { transform: translateY(-2px); border-color: var(--line-hi); }
+    .vthumb { position: relative; aspect-ratio: 16/9; background: #0d1320; overflow: hidden; cursor: pointer; }
+    .vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .vthumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, transparent 45%, rgba(0,0,0,.6) 100%); }
+    .vplay {
+      position: absolute; left: 9px; bottom: 9px; z-index: 2;
+      background: var(--accent); color: #fff; font-size: 10px; font-weight: 800;
+      padding: 3px 8px; border-radius: 3px; letter-spacing: .06em;
+    }
+    .vbody { padding: 11px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .vtitle { margin: 0; font-size: 13.5px; font-weight: 800; line-height: 1.3; cursor: pointer; }
+    .vtitle:hover { color: var(--gold); }
 
-    /* Drawers & Modals */
-    .backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.72); backdrop-filter: blur(4px); display: none; z-index: 60; }
+    /* Lower Split: Wire Stack + Show Mute / Sync */
+    .lower-split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; padding-bottom: 64px; }
+    .wire-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 10px; }
+    .wrow {
+      background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+      border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px;
+      transition: background .15s, border-color .15s;
+    }
+    .wrow:hover { background: var(--surface-2); border-color: var(--line-hi); border-left-color: var(--accent); }
+    .wrow-top { display: flex; justify-content: space-between; align-items: center; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .wrow-title { margin: 0; font-size: 14.5px; font-weight: 800; line-height: 1.32; cursor: pointer; }
+    .wrow-title:hover { color: var(--gold); }
+    .wrow-foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 4px; }
+
+    .rail-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 14px; }
+    .rail-card h4 { margin: 0 0 10px; font-family: "Barlow Condensed", sans-serif; font-size: 16px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+    .mute-grid { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .trend-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+    .trend-lbl { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+
+    .link-btn { background: none; border: none; color: var(--sky); font-size: 11px; font-weight: 800; cursor: pointer; padding: 0; text-decoration: none; }
+    .empty { background: var(--surface); border: 1px dashed var(--line-hi); border-radius: 8px; padding: 30px; text-align: center; color: var(--muted); }
+
+    /* Drawer & Modals */
+    .backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.74); backdrop-filter: blur(5px); display: none; z-index: 60; }
     .backdrop.open { display: block; }
     .drawer {
       position: fixed; top: 0; right: 0; bottom: 0; width: min(580px, 100vw);
-      background: rgba(14, 20, 32, 0.96); backdrop-filter: blur(14px);
-      border-left: 1px solid var(--line-hi); z-index: 70;
+      background: #0c111b; border-left: 1px solid var(--line-hi); z-index: 70;
       transform: translateX(100%); transition: transform .2s ease; display: flex; flex-direction: column;
     }
     .drawer.open { transform: translateX(0); }
-    .drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--line); gap: 8px; }
+    .drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--line); }
     .drawer-body { padding: 18px; overflow-y: auto; flex: 1; line-height: 1.65; }
     .drawer-body img { width: 100%; border-radius: 6px; margin-bottom: 14px; }
 
-    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.82); backdrop-filter: blur(6px); display: none; z-index: 80; align-items: center; justify-content: center; padding: 16px; }
-    .modal-backdrop.open { display: flex; }
-    .modal-box { width: min(900px, 100%); background: var(--panel-solid); border: 1px solid var(--line-hi); border-radius: 10px; overflow: hidden; }
+    .modal-bg { position: fixed; inset: 0; background: rgba(0,0,0,.84); backdrop-filter: blur(6px); display: none; z-index: 80; align-items: center; justify-content: center; padding: 16px; }
+    .modal-bg.open { display: flex; }
+    .modal-box { width: min(920px, 100%); background: var(--surface); border: 1px solid var(--line-hi); border-radius: 9px; overflow: hidden; }
     .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
-    .modal-frame { position: relative; aspect-ratio: 16/9; width: 100%; background: #000; }
+    .modal-frame { position: relative; aspect-ratio: 16/9; background: #000; }
     .modal-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
-    .cmd-box { width: min(520px, 100%); background: var(--panel-solid); border: 1px solid var(--line-hi); border-radius: 10px; overflow: hidden; }
+    .cmd-box { width: min(520px, 100%); background: var(--surface); border: 1px solid var(--line-hi); border-radius: 9px; overflow: hidden; }
     .cmd-input { width: 100%; background: transparent; border: none; border-bottom: 1px solid var(--line); padding: 14px 16px; color: #fff; font-size: 14px; outline: none; }
     .cmd-list { max-height: 300px; overflow-y: auto; padding: 6px; }
-    .cmd-item { display: flex; justify-content: space-between; width: 100%; background: none; border: none; color: #e2e8f0; padding: 9px 12px; border-radius: 6px; cursor: pointer; text-align: left; font-size: 13px; }
-    .cmd-item:hover { background: var(--panel-2); color: #fff; }
-
-    /* Loading Shimmer */
-    .shimmer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; }
-    .shimmer-card { height: 240px; border-radius: 9px; background: linear-gradient(90deg, rgba(255,255,255,.04) 25%, rgba(255,255,255,.09) 50%, rgba(255,255,255,.04) 75%); background-size: 200% 100%; animation: sh 1.2s infinite; }
-    @keyframes sh { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
-
-    .empty { background: var(--panel); border: 1px dashed var(--line-hi); border-radius: 10px; padding: 28px; text-align: center; color: var(--muted); }
+    .cmd-item { display: flex; justify-content: space-between; width: 100%; background: none; border: none; color: #e2e8f0; padding: 9px 12px; border-radius: 5px; cursor: pointer; font-size: 13px; text-align: left; }
+    .cmd-item:hover { background: var(--surface-2); color: #fff; }
 
     @media (max-width: 1080px) {
-      .layout { grid-template-columns: 1fr; }
-      .hero { grid-template-columns: 1fr; }
+      .bento, .lower-split { grid-template-columns: 1fr; }
+      .wire-list { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body data-desk="Home">
   <header class="masthead">
-    <div class="container masthead-inner">
-      <div class="logo" onclick="setView('Home')">
-        <span class="logo-badge">GW</span>
-        <div>
-          <div style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;line-height:1;">GRZZER WIRE</div>
-          <div class="logo-sub">Live Broadcast Terminal v3</div>
+    <div class="wrap mast-inner">
+      <div class="brand" onclick="setView('Home')">
+        <div class="brand-mark"><span>GW</span></div>
+        <div class="brand-text">
+          <strong>GRZZER WIRE</strong>
+          <small>Live Broadcast Desk</small>
         </div>
       </div>
+
       <nav class="nav" id="topNav">
         <button class="active" data-v="Home" onclick="setView('Home')">Home</button>
         <button data-v="AEW" onclick="setView('AEW')">AEW</button>
         <button data-v="WWE" onclick="setView('WWE')">WWE</button>
         <button data-v="NFL" onclick="setView('NFL')">NFL</button>
         <button data-v="Marvel" onclick="setView('Marvel')">Marvel</button>
-        <button data-v="YouTube" onclick="setView('YouTube')">YouTube</button>
         <button data-v="Business" onclick="setView('Business')">Business</button>
+        <button data-v="YouTube" onclick="setView('YouTube')">YouTube</button>
         <button data-v="Saved" onclick="setView('Saved')">Saved</button>
       </nav>
-      <div class="actions">
-        <button class="btn" onclick="openCmd()">Jump <span class="kbd-hint">Ctrl+K</span></button>
-        <button id="densityBtn" class="btn" onclick="toggleDensity()">Compact: Off</button>
-        <button id="shieldBtn" class="btn shield-on" onclick="toggleShield()">Spoilers: Hidden</button>
+
+      <div class="mast-actions">
+        <button class="btn" onclick="openCmd()">Jump <span class="kbd">Ctrl+K</span></button>
+        <button id="shieldBtn" class="btn on" onclick="toggleShield()">Spoilers: Hidden</button>
         <button id="syncBtn" class="btn" onclick="loadFeed()">↻ Sync</button>
       </div>
     </div>
   </header>
 
-  <div class="container">
-    <div class="ad-leaderboard">
-      <div class="ad-copy">
-        <span class="ad-tag">Sponsor Partner</span>
-        <strong>DraftKings &amp; BetMGM NFL Prop Center</strong>
-        <span>Compare Sunday spreads, SGPs, and round-robin markets. 21+ • Play responsibly.</span>
-      </div>
-      <a class="ad-cta" href="https://sportsbook.draftkings.com" target="_blank" rel="noopener">View Odds ↗</a>
+  <div class="wrap">
+    <div class="ticker-strip">
+      <div class="ticker-flag"><span class="pulse"></span>Breaking</div>
+      <div class="ticker-viewport"><div class="ticker-track" id="tickerTrack"></div></div>
     </div>
 
-    <div class="wire-bar">
-      <span class="wire-pill"><span class="live-dot"></span>Live Wire</span>
-      <div class="wire-track"><div class="wire-inner" id="wireInner"></div></div>
+    <div class="control-bar">
+      <div class="desk-pills" id="deskPills"></div>
+      <input id="search" class="search-input" type="search" placeholder="Filter headlines, Wrestlenomics, Jets, Giants… (/)" oninput="render()" />
     </div>
 
-    <div class="layout">
-      <aside>
-        <div class="side-box">
-          <div class="side-title">Desks</div>
-          <button class="filter-btn active" data-f="All" onclick="setFilter('All')">All Latest News <span class="desk-count" id="cnt-All">0</span></button>
-          <button class="filter-btn" data-f="AEW" onclick="setFilter('AEW')">AEW <span class="desk-count" id="cnt-AEW">0</span></button>
-          <button class="filter-btn" data-f="WWE" onclick="setFilter('WWE')">WWE <span class="desk-count" id="cnt-WWE">0</span></button>
-          <button class="filter-btn" data-f="Jets" onclick="setFilter('Jets')">NY Jets <span class="desk-count" id="cnt-Jets">0</span></button>
-          <button class="filter-btn" data-f="Giants" onclick="setFilter('Giants')">NY Giants <span class="desk-count" id="cnt-Giants">0</span></button>
-          <button class="filter-btn" data-f="Marvel" onclick="setFilter('Marvel')">Marvel / MCU <span class="desk-count" id="cnt-Marvel">0</span></button>
-          <button class="filter-btn" data-f="Business" onclick="setFilter('Business')">Wrestling Biz <span class="desk-count" id="cnt-Business">0</span></button>
-        </div>
-
-        <div class="side-box">
-          <div class="side-title">Show Mute</div>
-          <div class="mute-row" id="muteChips"></div>
-        </div>
-
-        <div class="side-box">
-          <div class="side-title">Sync Status</div>
-          <div id="statusText" style="font-size:12px;color:var(--muted);line-height:1.6;">Connecting…</div>
-        </div>
-      </aside>
-
-      <main>
-        <div class="search-row">
-          <input id="search" class="search-box" type="search" placeholder="Search headlines, Wrestlenomics, GCW, Jets, Giants, Marvel… (press / to focus)" oninput="render()" />
-        </div>
-        <div id="trendBar" class="trend-bar"></div>
-        <div id="sourceBar" class="source-bar"></div>
-        <div id="mainView">
-          <div class="shimmer-grid">
-            <div class="shimmer-card"></div><div class="shimmer-card"></div><div class="shimmer-card"></div>
-          </div>
-        </div>
-      </main>
-
-      <aside>
-        <div class="side-box">
-          <div class="side-title">Ticket Tracker</div>
-          <div class="tix-tabs" id="tixTabs"></div>
-          <div style="font-size:12px;font-weight:700;margin-bottom:4px;" id="tixEvent">AEW Revolution 2027 • SoFi Stadium</div>
-          <div id="tixCapWrap" class="cap-wrap"></div>
-          <div id="tixSparkWrap" class="spark-box"></div>
-          <div class="tix-grid" id="tixGrid"></div>
-        </div>
-
-        <div class="ad-rail">
-          <span class="ad-tag">House Promo</span>
-          <h4>Hickman Omnibus Reading Order</h4>
-          <p>Track Fantastic Four, Avengers, and Secret Wars hardcovers chronologically.</p>
-          <button class="btn" onclick="setFilter('Marvel');setView('Marvel')">Browse Marvel →</button>
-        </div>
-
-        <div class="ad-rail">
-          <span class="ad-tag">Partner Slot</span>
-          <h4>Delay-Free Replay Hub</h4>
-          <p>Use Show Mute or Spoiler Shield until you finish Dynamite, Collision, or PPV replays.</p>
-          <button class="btn" onclick="toggleShield()">Toggle Spoiler Shield</button>
-        </div>
-      </aside>
-    </div>
+    <div id="trendRow" class="trend-row"></div>
+    <div id="app"></div>
   </div>
 
   <!-- Reader Drawer -->
   <div id="backdrop" class="backdrop" onclick="closeDrawer()"></div>
   <aside id="drawer" class="drawer">
     <div class="drawer-head">
-      <strong id="drawerSource" style="font-size:12px;text-transform:uppercase;letter-spacing:.08em;"></strong>
+      <strong id="drawerMeta" style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);"></strong>
       <div style="display:flex;gap:6px;">
         <button class="btn" onclick="stepDrawer(-1)">←</button>
         <button class="btn" onclick="stepDrawer(1)">→</button>
@@ -389,30 +372,30 @@
     <div id="drawerBody" class="drawer-body"></div>
   </aside>
 
-  <!-- Inline Video Player Modal -->
-  <div id="videoModal" class="modal-backdrop" onclick="if(event.target===this)closeVideoModal()">
+  <!-- Video Modal -->
+  <div id="videoModal" class="modal-bg" onclick="if(event.target===this)closeVideoModal()">
     <div class="modal-box">
       <div class="modal-head">
-        <strong id="videoModalTitle" style="font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"></strong>
-        <div style="display:flex;gap:8px;flex:0 0 auto;">
-          <a id="videoModalExt" class="btn" href="#" target="_blank" rel="noopener" style="text-decoration:none;">YouTube ↗</a>
+        <strong id="videoTitle" style="font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"></strong>
+        <div style="display:flex;gap:8px;">
+          <a id="videoExt" class="btn" href="#" target="_blank" rel="noopener" style="text-decoration:none;">YouTube ↗</a>
           <button class="btn" onclick="closeVideoModal()">✕</button>
         </div>
       </div>
-      <div class="modal-frame" id="videoModalFrame"></div>
+      <div class="modal-frame" id="videoFrame"></div>
     </div>
   </div>
 
-  <!-- Command Palette (Ctrl/Cmd + K) -->
-  <div id="cmdModal" class="modal-backdrop" onclick="if(event.target===this)closeCmd()">
+  <!-- Command Palette -->
+  <div id="cmdModal" class="modal-bg" onclick="if(event.target===this)closeCmd()">
     <div class="cmd-box">
-      <input id="cmdInput" class="cmd-input" type="text" placeholder="Jump to desk, toggle compact, mute show..." oninput="renderCmd()" />
+      <input id="cmdInput" class="cmd-input" type="text" placeholder="Jump to desk, toggle spoilers, sync feeds…" oninput="renderCmd()" />
       <div class="cmd-list" id="cmdList"></div>
     </div>
   </div>
 
   <script>
-    const FALLBACK_FEED = {
+    const FALLBACK = {
       updatedAt: new Date().toISOString(),
       trending: [],
       ticketHistory: {},
@@ -420,74 +403,47 @@
         { id: "rev2027", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
         { id: "wm43", label: "WM 43", event: "WWE WrestleMania 43 • Night One", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
       ],
-      items: [
-        { title: "Run GitHub Actions → Update Grzzer Wire Feeds to populate live RSS", link: "#", source: "System", category: "Business", pubDate: new Date().toISOString(), summary: "Fallback preview shown because feed.json returned 0 items or failed to fetch.", content: ["Verify feed.json exists in your repo root next to index.html and check the GitHub Actions run log."], image: "", type: "article", spoiler: false }
-      ],
+      items: [],
       ticker: []
     };
 
-    const BIZ_VID_RE = /\b(ratings?|demo|viewers?|wrestlenomics|wrestletix|ticket|gate|sellout|attendance|media\s*rights|rights\s*deal|wbd|warner|skydance|tko|netflix|valuation|revenue|earnings|stock|ppv\s*buys|buyrate|contract|expir\w*|re-sign\w*|business|deal|streaming|merger|acquisition|triller|collective)\b/i;
+    const DESKS = [
+      { id: "All", label: "All Desks" },
+      { id: "AEW", label: "AEW" },
+      { id: "WWE", label: "WWE" },
+      { id: "Jets", label: "NY Jets" },
+      { id: "Giants", label: "NY Giants" },
+      { id: "Marvel", label: "Marvel" },
+      { id: "Business", label: "Wrestling Biz" }
+    ];
     const MUTE_SHOWS = ["Dynamite", "Collision", "Raw", "SmackDown", "NXT", "Worlds End"];
+    const BIZ_RE = /\b(ratings?|demo|viewers?|wrestlenomics|wrestletix|ticket|gate|sellout|attendance|media\s*rights|wbd|warner|skydance|tko|netflix|valuation|revenue|contract|deal|streaming|triller|collective)\b/i;
 
-    let feed = FALLBACK_FEED;
-    let view = "Home", filter = "All", sourceFilter = "All", hideSpoilers = true, compact = false, tixIdx = 0, drawerIdx = -1;
+    let feed = FALLBACK;
+    let view = "Home", filter = "All", hideSpoilers = true, tixIdx = 0, drawerIdx = -1;
     let saved = new Set(), mutedShows = new Set();
-    let lastVisitMs = 0;
 
     try {
       saved = new Set(JSON.parse(localStorage.getItem("gw_saved_v2") || "[]"));
       mutedShows = new Set(JSON.parse(localStorage.getItem("gw_muted_v2") || "[]"));
-      compact = localStorage.getItem("gw_compact_v2") === "1";
-      lastVisitMs = Number(localStorage.getItem("gw_last_visit") || "0");
-      localStorage.setItem("gw_last_visit", String(Date.now()));
     } catch (_) {}
-
-    if (compact) document.body.classList.add("compact");
 
     const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
     const isVideo = it => it && (it.type === "video" || /youtube\.com|youtu\.be/i.test(it.link || ""));
-    const isNew = it => {
-      if (!lastVisitMs || !it?.pubDate) return false;
-      const t = Date.parse(it.pubDate);
-      return Number.isFinite(t) && t > lastVisitMs;
-    };
-    const isMuted = it => {
-      if (!mutedShows.size) return false;
-      const t = String(it?.title || "").toLowerCase();
-      return [...mutedShows].some(s => t.includes(s.toLowerCase()));
-    };
-
-    function ytId(url) {
-      const m = String(url || "").match(/[?&]v=([^&]+)/) || String(url || "").match(/youtu\.be\/([^?&]+)/) || String(url || "").match(/\/shorts\/([^?&]+)/);
-      return m ? m[1] : "";
-    }
-
-    function ytThumb(v) {
-      const id = ytId(v?.link);
-      if (id) return `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
-      return v?.image || "";
-    }
+    const isMuted = it => mutedShows.size && [...mutedShows].some(s => String(it?.title || "").toLowerCase().includes(s.toLowerCase()));
+    const ytId = u => (String(u || "").match(/[?&]v=([^&]+)/) || String(u || "").match(/youtu\.be\/([^?&]+)/) || [])[1] || "";
 
     function openVideoModal(url, title) {
       const id = ytId(url);
       if (!id) { window.open(url, "_blank", "noopener"); return; }
-      document.getElementById("videoModalTitle").textContent = title || "Video";
-      document.getElementById("videoModalExt").href = url;
-      document.getElementById("videoModalFrame").innerHTML =
-        `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      document.getElementById("videoTitle").textContent = title || "Video";
+      document.getElementById("videoExt").href = url;
+      document.getElementById("videoFrame").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
       document.getElementById("videoModal").classList.add("open");
     }
-
     function closeVideoModal() {
       document.getElementById("videoModal").classList.remove("open");
-      document.getElementById("videoModalFrame").innerHTML = "";
-    }
-
-    function onThumbError(img, id) {
-      const step = Number(img.dataset.step || "0");
-      if (id && step === 0) { img.dataset.step = "1"; img.src = `https://i.ytimg.com/vi/${id}/mqdefault.jpg`; return; }
-      if (id && step === 1) { img.dataset.step = "2"; img.src = `https://i.ytimg.com/vi/${id}/0.jpg`; return; }
-      img.style.opacity = "0";
+      document.getElementById("videoFrame").innerHTML = "";
     }
 
     async function loadFeed() {
@@ -496,52 +452,31 @@
       try {
         const res = await fetch(`./feed.json?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error("HTTP " + res.status);
-        const data = await res.json();
-        if (Array.isArray(data.items) && data.items.length) {
-          feed = data;
-        } else {
-          feed = { ...FALLBACK_FEED, ...data, items: FALLBACK_FEED.items, loadError: "feed.json contained 0 items" };
-        }
-      } catch (err) {
-        feed = { ...FALLBACK_FEED, loadError: err.message };
+        feed = await res.json();
+      } catch (e) {
+        feed = { ...FALLBACK, loadError: e.message };
       } finally {
         btn.textContent = "↻ Sync";
         render();
       }
     }
 
-    function applyDeskAccent() {
-      document.body.dataset.desk = (view === "Home" && filter !== "All") ? filter : view;
+    function setDeskAccent() {
+      document.body.dataset.desk = (view === "Home" || view === "YouTube") && filter !== "All" ? filter : view;
     }
 
     function setView(v) {
       view = v;
-      sourceFilter = "All";
-      if (v === "NFL") filter = "All";
-      else if (["AEW","WWE","Marvel","Business"].includes(v)) filter = v;
-      else if (v === "Home" || v === "YouTube") filter = "All";
+      if (["AEW","WWE","Marvel","Business"].includes(v)) filter = v;
+      else if (v === "Home" || v === "YouTube" || v === "NFL") filter = "All";
       document.querySelectorAll("#topNav button").forEach(b => b.classList.toggle("active", b.dataset.v === v));
-      document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b.dataset.f === filter));
-      applyDeskAccent();
+      setDeskAccent();
       render();
     }
 
     function setFilter(f) {
       filter = f;
-      sourceFilter = "All";
-      document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b.dataset.f === f));
-      applyDeskAccent();
-      render();
-    }
-
-    function setSourceFilter(s) {
-      sourceFilter = sourceFilter === s ? "All" : s;
-      render();
-    }
-
-    function applyTrend(q) {
-      const box = document.getElementById("search");
-      box.value = box.value.trim().toLowerCase() === q.toLowerCase() ? "" : q;
+      setDeskAccent();
       render();
     }
 
@@ -549,19 +484,12 @@
       hideSpoilers = !hideSpoilers;
       const b = document.getElementById("shieldBtn");
       b.textContent = hideSpoilers ? "Spoilers: Hidden" : "Spoilers: Shown";
-      b.classList.toggle("shield-on", hideSpoilers);
+      b.classList.toggle("on", hideSpoilers);
       render();
     }
 
-    function toggleDensity() {
-      compact = !compact;
-      document.body.classList.toggle("compact", compact);
-      document.getElementById("densityBtn").textContent = compact ? "Compact: On" : "Compact: Off";
-      try { localStorage.setItem("gw_compact_v2", compact ? "1" : "0"); } catch (_) {}
-    }
-
-    function toggleMute(show) {
-      mutedShows.has(show) ? mutedShows.delete(show) : mutedShows.add(show);
+    function toggleMute(s) {
+      mutedShows.has(s) ? mutedShows.delete(s) : mutedShows.add(s);
       try { localStorage.setItem("gw_muted_v2", JSON.stringify([...mutedShows])); } catch (_) {}
       render();
     }
@@ -573,193 +501,114 @@
       render();
     }
 
-    function copyLink(url) {
-      if (!url || url === "#") return;
-      navigator.clipboard?.writeText(url).catch(() => {});
+    function matchesQ(it, q) {
+      return !q || `${it.title || ""} ${it.source || ""} ${it.category || ""}`.toLowerCase().includes(q);
+    }
+
+    function getArticles() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      return (feed.items || []).filter(it => {
+        if (isVideo(it) || view === "YouTube" || (hideSpoilers && it.spoiler) || isMuted(it)) return false;
+        const cat = String(it.category || "").toLowerCase();
+        if (view === "Saved") return saved.has(it.link) && matchesQ(it, q);
+        if (view === "NFL") return (cat === "jets" || cat === "giants") && (filter === "All" || cat === filter.toLowerCase()) && matchesQ(it, q);
+        if (["AEW","WWE","Marvel","Business"].includes(view)) return cat === view.toLowerCase() && matchesQ(it, q);
+        if (filter !== "All") return cat === filter.toLowerCase() && matchesQ(it, q);
+        return matchesQ(it, q);
+      });
+    }
+
+    function getVideos() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const seen = new Set();
+      const topic = (view === "Home" || view === "YouTube") ? filter : view;
+      return (feed.items || []).filter(it => {
+        if (!isVideo(it) || isMuted(it)) return false;
+        const key = String(it.title || "").trim().toLowerCase();
+        if (!key || seen.has(key)) return false;
+        seen.add(key);
+        const cat = String(it.category || "").toLowerCase();
+        const src = String(it.source || "").toLowerCase();
+        const title = String(it.title || "").toLowerCase();
+        if (topic === "Business") return (cat === "business" || src.includes("wrestlenomics") || src.includes("post wrestling") || BIZ_RE.test(title)) && matchesQ(it, q);
+        if (topic === "NFL") return (cat === "jets" || cat === "giants") && matchesQ(it, q);
+        if (topic !== "All" && topic !== "YouTube" && topic !== "Home" && topic !== "Saved") {
+          return (cat === topic.toLowerCase() || src.includes(topic.toLowerCase())) && matchesQ(it, q);
+        }
+        return matchesQ(it, q);
+      });
     }
 
     function openItem(idx) {
-      const list = currentArticles();
+      const list = getArticles();
       const it = list[idx];
       if (!it) return;
       drawerIdx = idx;
-      document.getElementById("drawerSource").textContent = `${it.source || "Wire"} • ${it.category || "News"}`;
+      document.getElementById("drawerMeta").textContent = `${it.category || "Wire"} • ${it.source || "Desk"}`;
       const paras = (it.content && it.content.length ? it.content : [it.summary || ""]).map(p => `<p>${esc(p)}</p>`).join("");
-      const safeUrl = esc(it.link);
       document.getElementById("drawerBody").innerHTML =
         (it.image ? `<img src="${esc(it.image)}" alt="" onerror="this.remove()" />` : "") +
-        `<h2 style="margin:0 0 10px;">${esc(it.title)}</h2>` +
+        `<h2 style="margin:0 0 10px;font-family:'Barlow Condensed',sans-serif;font-size:30px;line-height:1.05;">${esc(it.title)}</h2>` +
         paras +
-        `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;">` +
-        (it.link && it.link !== "#" ? `<a class="ad-cta" href="${safeUrl}" target="_blank" rel="noopener">Open Original ↗</a>` : "") +
-        (it.link && it.link !== "#" ? `<button class="btn" onclick="copyLink('${safeUrl}')">Copy Link</button>` : "") +
-        `</div>`;
+        (it.link && it.link !== "#" ? `<p><a class="btn" style="text-decoration:none;background:var(--accent);border-color:var(--accent);" href="${esc(it.link)}" target="_blank" rel="noopener">Open Full Story ↗</a></p>` : "");
       document.getElementById("backdrop").classList.add("open");
       document.getElementById("drawer").classList.add("open");
     }
-
-    function stepDrawer(delta) {
-      if (drawerIdx < 0) return;
-      const list = currentArticles();
-      if (!list.length) return;
-      openItem((drawerIdx + delta + list.length) % list.length);
+    function stepDrawer(d) {
+      const list = getArticles();
+      if (drawerIdx < 0 || !list.length) return;
+      openItem((drawerIdx + d + list.length) % list.length);
     }
-
     function closeDrawer() {
       drawerIdx = -1;
       document.getElementById("backdrop").classList.remove("open");
       document.getElementById("drawer").classList.remove("open");
     }
 
-    function matchesQuery(it, q) {
-      return !q || `${it.title || ""} ${it.source || ""} ${it.category || ""}`.toLowerCase().includes(q);
-    }
-
-    function baseArticles() {
-      const q = document.getElementById("search").value.trim().toLowerCase();
-      return (feed.items || []).filter(it => {
-        if (hideSpoilers && it.spoiler) return false;
-        if (isMuted(it)) return false;
-        if (view === "YouTube") return false;
-        if (isVideo(it)) return false;
-
-        const cat = String(it.category || "").toLowerCase();
-        if (view === "Saved") return saved.has(it.link) && matchesQuery(it, q);
-        if (view === "AEW") return cat === "aew" && matchesQuery(it, q);
-        if (view === "WWE") return cat === "wwe" && matchesQuery(it, q);
-        if (view === "NFL") return (cat === "jets" || cat === "giants") && matchesQuery(it, q);
-        if (view === "Marvel") return cat === "marvel" && matchesQuery(it, q);
-        if (view === "Business") return cat === "business" && matchesQuery(it, q);
-        if (view === "Home" && filter !== "All") return cat === filter.toLowerCase() && matchesQuery(it, q);
-        return matchesQuery(it, q);
-      });
-    }
-
-    function currentArticles() {
-      const list = baseArticles();
-      if (sourceFilter === "All") return list;
-      return list.filter(it => (it.source || "") === sourceFilter);
-    }
-
-    function currentVideos() {
-      const q = document.getElementById("search").value.trim().toLowerCase();
-      const seen = new Set();
-      return (feed.items || []).filter(it => {
-        if (!isVideo(it)) return false;
-        if (isMuted(it)) return false;
-        const key = String(it.title || "").trim().toLowerCase();
-        if (!key || seen.has(key)) return false;
-        seen.add(key);
-
-        const src = String(it.source || "").toLowerCase();
-        const cat = String(it.category || "").toLowerCase();
-        const title = String(it.title || "").toLowerCase();
-
-        const topic = (view === "Home" || view === "YouTube") ? filter : view;
-
-        if (topic === "Business") {
-          return (cat === "business" || src.includes("wrestlenomics") || src.includes("post wrestling") || BIZ_VID_RE.test(title)) && matchesQuery(it, q);
-        }
-        if (topic === "AEW") return (cat === "aew" || src.includes("aew") || title.includes("aew")) && matchesQuery(it, q);
-        if (topic === "WWE") return (cat === "wwe" || src.includes("wwe") || title.includes("wwe")) && matchesQuery(it, q);
-        if (topic === "Marvel") return (cat === "marvel" || src.includes("marvel") || title.includes("marvel") || title.includes("avengers")) && matchesQuery(it, q);
-        if (topic === "NFL") return (cat === "jets" || cat === "giants" || src.includes("jets") || src.includes("giants") || title.includes("jets") || title.includes("giants")) && matchesQuery(it, q);
-        if (topic === "Jets") return (cat === "jets" || src.includes("jets") || title.includes("jets")) && matchesQuery(it, q);
-        if (topic === "Giants") return (cat === "giants" || src.includes("giants") || title.includes("giants")) && matchesQuery(it, q);
-        return matchesQuery(it, q);
-      });
-    }
-
-    function renderVideoCards(videos) {
-      return videos.map(v => {
-        const id = ytId(v.link);
-        const thumb = ytThumb(v);
-        const safeTitle = esc(v.title);
-        const safeUrl = esc(v.link);
-        const jsTitle = JSON.stringify(v.title || "Video").replace(/"/g, "&quot;");
-        return `
-        <article class="card">
-          <div class="vid-thumb" onclick="openVideoModal('${safeUrl}', ${jsTitle})" style="cursor:pointer;">
-            ${thumb ? `<img src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-step="0" onerror="onThumbError(this, '${esc(id)}')" />` : ""}
-            <span class="vid-badge">▶ WATCH</span>
-          </div>
-          <div class="card-body">
-            <div class="meta">VIDEO • ${esc(v.source || "YouTube")}${isNew(v) ? ` <span class="new-pill">NEW</span>` : ""}</div>
-            <h3 class="card-title" onclick="openVideoModal('${safeUrl}', ${jsTitle})">${safeTitle}</h3>
-            <div class="card-foot">
-              <button class="btn" onclick="toggleSave('${safeUrl}')">${saved.has(v.link) ? "★ Saved" : "☆ Save"}</button>
-              <a class="link-btn" href="${safeUrl}" target="_blank" rel="noopener">YouTube ↗</a>
-            </div>
-          </div>
-        </article>`;
-      }).join("");
-    }
-
-    function renderCounts() {
-      const counts = { All: 0, AEW: 0, WWE: 0, Jets: 0, Giants: 0, Marvel: 0, Business: 0 };
-      (feed.items || []).forEach(it => {
-        if (isVideo(it)) return;
-        counts.All++;
-        if (counts[it.category] !== undefined) counts[it.category]++;
-      });
-      Object.keys(counts).forEach(k => {
-        const el = document.getElementById(`cnt-${k}`);
-        if (el) el.textContent = counts[k];
-      });
-    }
-
-    function buildSparklineSvg(points) {
-      if (!points || points.length < 2) {
-        return `<div style="font-size:10px;color:var(--muted);">Collecting 12h snapshots… (1 point logged)</div>`;
-      }
-      const w = 260, h = 44, pad = 4;
+    function sparkSvg(points) {
+      if (!points || points.length < 2) return `<div style="font-size:10px;color:var(--muted);">Logging 12h snapshots… (${points ? points.length : 0} pt)</div>`;
+      const w = 280, h = 42, pad = 3;
       const vals = points.map(p => p.v);
-      const min = Math.min(...vals), max = Math.max(...vals);
-      const span = Math.max(max - min, 1);
-      const coords = vals.map((v, i) => {
-        const x = pad + (i / (vals.length - 1)) * (w - pad * 2);
-        const y = h - pad - ((v - min) / span) * (h - pad * 2);
-        return `${x.toFixed(1)},${y.toFixed(1)}`;
-      }).join(" ");
-      return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" preserveAspectRatio="none">
-        <polyline fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" points="${coords}" />
-      </svg>`;
+      const min = Math.min(...vals), max = Math.max(...vals), span = Math.max(max - min, 1);
+      const pts = vals.map((v, i) => `${(pad + (i / (vals.length - 1)) * (w - pad * 2)).toFixed(1)},${(h - pad - ((v - min) / span) * (h - pad * 2)).toFixed(1)}`).join(" ");
+      return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" preserveAspectRatio="none"><polyline fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" points="${pts}" /></svg>`;
     }
 
-    function renderTicketTracker() {
-      const events = (feed.ticketEvents && feed.ticketEvents.length)
-        ? feed.ticketEvents
-        : FALLBACK_FEED.ticketEvents;
+    function renderTelemetry() {
+      const events = (feed.ticketEvents && feed.ticketEvents.length) ? feed.ticketEvents : FALLBACK.ticketEvents;
       if (tixIdx >= events.length) tixIdx = 0;
       const t = events[tixIdx];
+      const dist = parseInt(String(t.distributed || "").replace(/,/g, ""), 10);
+      const setup = parseInt(String(t.setup || "").replace(/,/g, ""), 10);
+      const pct = (Number.isFinite(dist) && Number.isFinite(setup) && setup > 0) ? Math.min(100, (dist / setup) * 100).toFixed(1) : null;
+      const hist = (feed.ticketHistory && feed.ticketHistory[t.id]) || [];
 
-      document.getElementById("tixTabs").innerHTML = events.map((ev, i) =>
-        `<button class="tix-tab ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};renderTicketTracker()">${esc(ev.label || `Event ${i + 1}`)}</button>`
-      ).join("");
-      document.getElementById("tixEvent").textContent = t.event;
-
-      const distNum = parseInt(String(t.distributed || "").replace(/,/g, ""), 10);
-      const setupNum = parseInt(String(t.setup || "").replace(/,/g, ""), 10);
-      const capWrap = document.getElementById("tixCapWrap");
-      if (Number.isFinite(distNum) && Number.isFinite(setupNum) && setupNum > 0) {
-        const pct = Math.min(100, (distNum / setupNum) * 100).toFixed(1);
-        capWrap.innerHTML = `
-          <div class="cap-meta"><span>Capacity Sold</span><span>${pct}%</span></div>
-          <div class="cap-bar"><div class="cap-fill" style="width:${pct}%"></div></div>`;
-      } else {
-        capWrap.innerHTML = "";
-      }
-
-      const history = (feed.ticketHistory && feed.ticketHistory[t.id]) || [];
-      document.getElementById("tixSparkWrap").innerHTML = `
-        <div class="spark-lbl"><span>Distribution Trend</span><span>${history.length} pts</span></div>
-        ${buildSparklineSvg(history)}`;
-
-      document.getElementById("tixGrid").innerHTML = `
-        <div class="tix-cell"><strong>${esc(t.distributed)}</strong><span>Dist (${esc(t.delta)})</span></div>
-        <div class="tix-cell"><strong>${esc(t.setup)}</strong><span>Setup</span></div>
-        <div class="tix-cell"><strong>${esc(t.available)}</strong><span>Avail</span></div>
-        <div class="tix-cell"><strong>${esc(t.getIn)}</strong><span>Get-In</span></div>`;
+      return `
+        <aside class="telemetry">
+          <div>
+            <div class="tele-head">
+              <h3>Gate &amp; Velocity</h3>
+              <div class="tix-tabs">
+                ${events.map((e, i) => `<button class="tix-tab ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};render()">${esc(e.label)}</button>`).join("")}
+              </div>
+            </div>
+            <div class="tele-event">${esc(t.event)}</div>
+            <div class="tele-big">
+              <strong class="num">${esc(t.distributed)}</strong>
+              <span class="tele-delta num">${esc(t.delta)}</span>
+            </div>
+            ${pct ? `
+              <div class="cap-track"><div class="cap-fill" style="width:${pct}%"></div></div>
+              <div class="cap-meta num"><span>${pct}% Capacity Sold</span><span>${esc(t.setup)} Setup</span></div>
+            ` : `<div class="cap-meta"><span>Awaiting initial ticket count</span></div>`}
+            <div class="spark-wrap">${sparkSvg(hist)}</div>
+          </div>
+          <div class="tele-stats num">
+            <div class="tstat"><strong>${esc(t.available)}</strong><span>Available</span></div>
+            <div class="tstat"><strong>${esc(t.getIn)}</strong><span>Get-In</span></div>
+            <div class="tstat"><strong>${hist.length}</strong><span>12h Pts</span></div>
+          </div>
+        </aside>`;
     }
 
     function openCmd() {
@@ -772,163 +621,151 @@
     function renderCmd() {
       const q = document.getElementById("cmdInput").value.trim().toLowerCase();
       const cmds = [
-        { label: "Go to Home Desk", key: "Home", run: () => setView("Home") },
-        { label: "Go to AEW Desk", key: "AEW", run: () => setView("AEW") },
-        { label: "Go to WWE Desk", key: "WWE", run: () => setView("WWE") },
-        { label: "Go to NFL Desk", key: "NFL", run: () => setView("NFL") },
-        { label: "Go to Marvel / MCU Desk", key: "Marvel", run: () => setView("Marvel") },
-        { label: "Go to Wrestling Business Desk", key: "Business", run: () => setView("Business") },
-        { label: "Go to YouTube Hub", key: "Videos", run: () => setView("YouTube") },
-        { label: "Go to Saved Reading List", key: "Saved", run: () => setView("Saved") },
-        { label: "Toggle Spoiler Shield", key: hideSpoilers ? "Hide→Show" : "Show→Hide", run: toggleShield },
-        { label: "Toggle Compact Density", key: compact ? "On→Off" : "Off→On", run: toggleDensity },
-        { label: "Sync Live Feeds Now", key: "Fetch", run: loadFeed }
-      ].filter(c => !q || c.label.toLowerCase().includes(q) || c.key.toLowerCase().includes(q));
-
-      document.getElementById("cmdList").innerHTML = cmds.map((c, i) =>
-        `<button class="cmd-item" data-idx="${i}"><span>${esc(c.label)}</span><span style="color:var(--muted);font-size:11px;">${esc(c.key)}</span></button>`
-      ).join("");
-      document.querySelectorAll("#cmdList .cmd-item").forEach((btn, i) => {
-        btn.onclick = () => { closeCmd(); cmds[i].run(); };
-      });
-    }
-
-    function renderBars() {
-      const trendBar = document.getElementById("trendBar");
-      const trends = feed.trending || [];
-      if (trends.length && view !== "YouTube") {
-        trendBar.innerHTML = `<span class="bar-label">Trending:</span>` + trends.map(t =>
-          `<button class="chip" onclick="applyTrend('${esc(t.query)}')">${esc(t.label)} <span style="opacity:.65;">${t.count}</span></button>`
-        ).join("");
-      } else {
-        trendBar.innerHTML = "";
-      }
-
-      const sourceBar = document.getElementById("sourceBar");
-      if (view === "YouTube") { sourceBar.innerHTML = ""; return; }
-      const sources = [...new Set(baseArticles().map(a => a.source).filter(Boolean))];
-      if (sources.length > 1) {
-        sourceBar.innerHTML = `<span class="bar-label">Sources:</span>` +
-          `<button class="chip ${sourceFilter === "All" ? "active" : ""}" onclick="setSourceFilter('All')">All</button>` +
-          sources.map(s => `<button class="chip ${sourceFilter === s ? "active" : ""}" onclick="setSourceFilter('${esc(s)}')">${esc(s)}</button>`).join("");
-      } else {
-        sourceBar.innerHTML = "";
-      }
+        { l: "Home Broadcast Desk", k: "Home", r: () => setView("Home") },
+        { l: "AEW Desk", k: "AEW", r: () => setView("AEW") },
+        { l: "WWE Desk", k: "WWE", r: () => setView("WWE") },
+        { l: "NFL Desk (Jets / Giants)", k: "NFL", r: () => setView("NFL") },
+        { l: "Marvel / MCU Desk", k: "Marvel", r: () => setView("Marvel") },
+        { l: "Wrestling Business Desk", k: "Biz", r: () => setView("Business") },
+        { l: "YouTube Video Hub", k: "Video", r: () => setView("YouTube") },
+        { l: "Saved Reading List", k: "Saved", r: () => setView("Saved") },
+        { l: "Toggle Spoiler Shield", k: hideSpoilers ? "On" : "Off", r: toggleShield },
+        { l: "Sync Live Feeds", k: "Fetch", r: loadFeed }
+      ].filter(c => !q || c.l.toLowerCase().includes(q) || c.k.toLowerCase().includes(q));
+      document.getElementById("cmdList").innerHTML = cmds.map((c, i) => `<button class="cmd-item" data-i="${i}"><span>${esc(c.l)}</span><span style="color:var(--muted);font-size:11px;">${esc(c.k)}</span></button>`).join("");
+      document.querySelectorAll("#cmdList .cmd-item").forEach((el, i) => { el.onclick = () => { closeCmd(); cmds[i].r(); }; });
     }
 
     function render() {
-      document.getElementById("densityBtn").textContent = compact ? "Compact: On" : "Compact: Off";
-      renderCounts();
-      renderTicketTracker();
-      renderBars();
+      // Counts
+      const counts = { All: 0, AEW: 0, WWE: 0, Jets: 0, Giants: 0, Marvel: 0, Business: 0 };
+      (feed.items || []).forEach(it => {
+        if (isVideo(it)) return;
+        counts.All++;
+        if (counts[it.category] !== undefined) counts[it.category]++;
+      });
 
-      document.getElementById("muteChips").innerHTML = MUTE_SHOWS.map(s =>
-        `<button class="chip ${mutedShows.has(s) ? "muted" : ""}" onclick="toggleMute('${s}')">${esc(s)}</button>`
+      document.getElementById("deskPills").innerHTML = DESKS.map(d =>
+        `<button class="pill ${filter === d.id ? "active" : ""}" onclick="setFilter('${d.id}')">${esc(d.label)} <span class="cnt num">${counts[d.id] ?? 0}</span></button>`
       ).join("");
 
       const wire = (feed.ticker && feed.ticker.length ? feed.ticker : feed.items || []).slice(0, 16);
       const wHtml = wire.map(x => `<a href="${esc(x.link || "#")}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join("");
-      document.getElementById("wireInner").innerHTML = wHtml + wHtml;
+      document.getElementById("tickerTrack").innerHTML = wHtml + wHtml;
 
-      const articles = currentArticles();
-      const videos = currentVideos();
-      const hiddenCount = (feed.items || []).filter(it => (hideSpoilers && it.spoiler) || isMuted(it)).length;
-      const dt = feed.updatedAt ? new Date(feed.updatedAt).toLocaleTimeString() : "—";
+      const trends = feed.trending || [];
+      document.getElementById("trendRow").innerHTML = trends.length && view !== "YouTube"
+        ? `<span class="trend-lbl">Trending Now:</span>` + trends.map(t => `<button class="pill" style="padding:4px 9px;font-size:10px;" onclick="document.getElementById('search').value='${esc(t.query)}';render();">${esc(t.label)} <span class="cnt num">${t.count}</span></button>`).join("")
+        : "";
 
-      document.getElementById("statusText").innerHTML =
-        `Total items: <strong>${(feed.items || []).length}</strong><br>` +
-        `Articles shown: <strong>${articles.length}</strong><br>` +
-        `Videos found: <strong>${videos.length}</strong><br>` +
-        `Filtered out: <strong>${hiddenCount}</strong><br>` +
-        `Updated: <strong>${esc(dt)}</strong>` +
-        (feed.loadError ? `<br><span style="color:#fca5a5;">Error: ${esc(feed.loadError)}</span>` : "");
-
-      const main = document.getElementById("mainView");
+      const articles = getArticles();
+      const videos = getVideos();
+      const hidden = (feed.items || []).filter(it => (hideSpoilers && it.spoiler) || isMuted(it)).length;
+      const app = document.getElementById("app");
 
       if (view === "YouTube") {
-        const ytLabel = filter === "All" ? "Latest YouTube Videos" : `${filter} YouTube Videos`;
-        main.innerHTML = videos.length
-          ? `<div class="sec-hdr">${esc(ytLabel)}</div><div class="grid">${renderVideoCards(videos)}</div>`
-          : `<div class="empty">No YouTube videos for <strong>${esc(filter)}</strong> yet. Add a ${esc(filter)} channel feed in <code>fetch_feeds.py</code> or click <strong>All Latest News</strong>.</div>`;
+        app.innerHTML = videos.length
+          ? `<div class="sec-head"><h2>${esc(filter === "All" ? "Latest YouTube Broadcasts" : filter + " YouTube")}</h2></div>
+             <div class="vid-rail">${videos.map(v => renderVidCard(v)).join("")}</div>`
+          : `<div class="empty">No YouTube broadcasts for <strong>${esc(filter)}</strong> yet.</div>`;
         return;
       }
 
       if (!articles.length && !videos.length) {
-        main.innerHTML = `<div class="empty">No items match this view. Try clearing your search/source filter, toggling <strong>Spoilers: Shown</strong>, or unmuting shows.</div>`;
+        app.innerHTML = `<div class="empty">No items match this view. Try clearing search, disabling Show Mute, or showing spoilers.</div>`;
         return;
       }
 
-      let html = "";
-      if (articles.length) {
-        const [lead, ...rest] = articles;
-        const leadMedia = lead.image
-          ? `<img src="${esc(lead.image)}" alt="" onerror="this.parentElement.innerHTML='<div class=&quot;card-fallback&quot; style=&quot;height:100%;aspect-ratio:auto;&quot;>GW • ${esc(lead.category)}</div>'" />`
-          : `<div class="card-fallback" style="height:100%;aspect-ratio:auto;">GW • ${esc(lead.category)}</div>`;
-        html += `
-          <section class="hero">
-            <div class="hero-media">${leadMedia}</div>
-            <div class="hero-body">
-              <div class="meta">${esc(lead.category)} • ${esc(lead.source)}${isNew(lead) ? ` <span class="new-pill">NEW</span>` : ""}</div>
-              <h2 onclick="openItem(0)">${esc(lead.title)}</h2>
-              <p>${esc(lead.summary || "")}</p>
-              <div class="card-foot">
-                <button class="btn" onclick="toggleSave('${esc(lead.link)}')">${saved.has(lead.link) ? "★ Saved" : "☆ Save"}</button>
-                <button class="link-btn" onclick="openItem(0)">Read Story →</button>
+      const lead = articles[0];
+      const rest = articles.slice(1, 37);
+
+      const leadHtml = lead ? `
+        <section class="lead-card" onclick="openItem(0)">
+          ${lead.image ? `<img src="${esc(lead.image)}" alt="" onerror="this.remove()" />` : ""}
+          <div class="lead-scrim"></div>
+          <div class="lead-content">
+            <div class="eyebrow"><span class="tag-solid">${esc(lead.category)}</span><span class="tag-dim">${esc(lead.source)}</span></div>
+            <h1>${esc(lead.title)}</h1>
+            <p>${esc(lead.summary || "")}</p>
+            <div class="lead-foot">
+              <button class="btn" style="background:var(--accent);border-color:var(--accent);" onclick="event.stopPropagation();openItem(0)">Read Lead Story →</button>
+              <button class="btn" onclick="event.stopPropagation();toggleSave('${esc(lead.link)}')">${saved.has(lead.link) ? "★ Saved" : "☆ Save"}</button>
+            </div>
+          </div>
+        </section>` : `<div class="empty">No lead article found for this filter.</div>`;
+
+      const vidSection = videos.length ? `
+        <div class="sec-head">
+          <h2>${esc(filter === "All" && view === "Home" ? "Broadcast Video Feed" : (view === "Home" ? filter : view) + " Videos")}</h2>
+          <button class="btn" onclick="setView('YouTube')">Full Video Hub →</button>
+        </div>
+        <div class="vid-rail">${videos.slice(0, 4).map(v => renderVidCard(v)).join("")}</div>` : "";
+
+      const wireCards = rest.map((it, i) => `
+        <article class="wrow">
+          <div class="wrow-top"><span>${esc(it.category)} • ${esc(it.source)}</span><span>#${i + 2}</span></div>
+          <h3 class="wrow-title" onclick="openItem(${i + 1})">${esc(it.title)}</h3>
+          <div class="wrow-foot">
+            <button class="btn" style="padding:3px 7px;font-size:9.5px;" onclick="toggleSave('${esc(it.link)}')">${saved.has(it.link) ? "★ Saved" : "☆ Save"}</button>
+            <button class="link-btn" onclick="openItem(${i + 1})">Read →</button>
+          </div>
+        </article>`).join("");
+
+      const dt = feed.updatedAt ? new Date(feed.updatedAt).toLocaleTimeString() : "—";
+
+      app.innerHTML = `
+        <div class="bento">
+          ${leadHtml}
+          ${renderTelemetry()}
+        </div>
+        ${vidSection}
+        <div class="lower-split">
+          <section>
+            <div class="sec-head"><h2>Latest Wire</h2><span style="font-size:11px;color:var(--muted);font-weight:700;" class="num">${rest.length} Headlines</span></div>
+            <div class="wire-list">${wireCards || `<div class="empty">No additional headlines.</div>`}</div>
+          </section>
+          <aside>
+            <div class="rail-card">
+              <h4>Show Mute (No Spoilers)</h4>
+              <div class="mute-grid">${MUTE_SHOWS.map(s => `<button class="pill ${mutedShows.has(s) ? "muted" : ""}" style="padding:4px 8px;font-size:10px;" onclick="toggleMute('${s}')">${esc(s)}</button>`).join("")}</div>
+            </div>
+            <div class="rail-card">
+              <h4>Feed Status</h4>
+              <div class="num" style="font-size:12px;color:var(--muted);line-height:1.7;">
+                Total Items: <strong style="color:#fff;">${(feed.items || []).length}</strong><br>
+                Articles Shown: <strong style="color:#fff;">${articles.length}</strong><br>
+                Videos Matched: <strong style="color:#fff;">${videos.length}</strong><br>
+                Filtered Out: <strong style="color:#fff;">${hidden}</strong><br>
+                Last Sync: <strong style="color:#fff;">${esc(dt)}</strong>
               </div>
             </div>
-          </section>`;
+          </aside>
+        </div>`;
+    }
 
-        if (videos.length) {
-          const heading = (view === "Home" && filter === "All") ? "Latest Videos" : `${view === "Home" ? filter : view} Videos`;
-          html += `<div class="sec-hdr">${esc(heading)} <button onclick="setView('YouTube')">See All →</button></div><div class="grid" style="margin-bottom:18px;">${renderVideoCards(videos.slice(0, 6))}</div>`;
-        }
-
-        const cardsHtml = rest.slice(0, 36).map((it, i) => {
-          const media = it.image
-            ? `<div class="card-media"><img src="${esc(it.image)}" alt="" loading="lazy" onerror="this.parentElement.outerHTML='<div class=&quot;card-fallback&quot;>GW • ${esc(it.category)}</div>'" /></div>`
-            : `<div class="card-fallback">GW • ${esc(it.category)}</div>`;
-          return `
-          <article class="card">
-            ${media}
-            <div class="card-body">
-              <div class="meta">${esc(it.category)} • ${esc(it.source)}${isNew(it) ? ` <span class="new-pill">NEW</span>` : ""}</div>
-              <h3 class="card-title" onclick="openItem(${i + 1})">${esc(it.title)}</h3>
-              <div class="card-foot">
-                <button class="btn" onclick="toggleSave('${esc(it.link)}')">${saved.has(it.link) ? "★ Saved" : "☆ Save"}</button>
-                <button class="link-btn" onclick="openItem(${i + 1})">Read →</button>
-              </div>
-            </div>
-          </article>`;
-        }).join("");
-
-        html += `<div class="sec-hdr">Latest News</div><div class="grid">${cardsHtml}</div>`;
-      } else if (videos.length) {
-        html += `<div class="sec-hdr">Latest Videos</div><div class="grid">${renderVideoCards(videos.slice(0, 12))}</div>`;
-      }
-
-      main.innerHTML = html;
+    function renderVidCard(v) {
+      const id = ytId(v.link);
+      const thumb = id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : (v.image || "");
+      const jsTitle = JSON.stringify(v.title || "Video").replace(/"/g, "&quot;");
+      return `
+        <article class="vcard">
+          <div class="vthumb" onclick="openVideoModal('${esc(v.link)}', ${jsTitle})">
+            ${thumb ? `<img src="${esc(thumb)}" alt="" loading="lazy" />` : ""}
+            <span class="vplay">▶ WATCH</span>
+          </div>
+          <div class="vbody">
+            <div style="font-size:10px;font-weight:800;text-transform:uppercase;color:var(--muted);">${esc(v.source || "YouTube")}</div>
+            <h3 class="vtitle" onclick="openVideoModal('${esc(v.link)}', ${jsTitle})">${esc(v.title)}</h3>
+          </div>
+        </article>`;
     }
 
     document.addEventListener("keydown", e => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
-        e.preventDefault();
-        openCmd();
-        return;
-      }
-      if (e.key === "/" && document.activeElement.tagName !== "INPUT") {
-        e.preventDefault();
-        document.getElementById("search").focus();
-        return;
-      }
-      if (e.key === "Escape") {
-        closeVideoModal();
-        closeDrawer();
-        closeCmd();
-      } else if (drawerIdx >= 0 && (e.key === "ArrowRight" || e.key.toLowerCase() === "j")) {
-        stepDrawer(1);
-      } else if (drawerIdx >= 0 && (e.key === "ArrowLeft" || e.key.toLowerCase() === "k")) {
-        stepDrawer(-1);
-      }
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openCmd(); return; }
+      if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); document.getElementById("search").focus(); return; }
+      if (e.key === "Escape") { closeVideoModal(); closeDrawer(); closeCmd(); }
+      else if (drawerIdx >= 0 && (e.key === "ArrowRight" || e.key.toLowerCase() === "j")) stepDrawer(1);
+      else if (drawerIdx >= 0 && (e.key === "ArrowLeft" || e.key.toLowerCase() === "k")) stepDrawer(-1);
     });
 
     loadFeed();
