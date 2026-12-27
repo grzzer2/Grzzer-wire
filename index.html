@@ -102,7 +102,6 @@
       transition: background .15s, border-color .15s;
     }
     .btn:hover { background: var(--surface-3); border-color: rgba(255,255,255,.32); }
-    .btn.on { border-color: rgba(16,185,129,.6); color: #6ee7b7; }
     .kbd { font-size: 9.5px; color: var(--muted); border: 1px solid var(--line-hi); padding: 1px 4px; border-radius: 3px; margin-left: 4px; }
 
     /* Sky Sports / ESPN Breaking Ticker Strip */
@@ -126,7 +125,7 @@
     .ticker-track a:hover { color: var(--gold); }
     @keyframes scrollWire { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
-    /* Sub-bar: Desks + Search + Quick Controls */
+    /* Sub-bar: Desks + Search */
     .control-bar {
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       flex-wrap: wrap; margin-bottom: 14px;
@@ -142,7 +141,6 @@
     .pill:hover { border-color: var(--line-hi); color: #fff; }
     .pill.active { background: var(--accent); border-color: var(--accent); color: #fff; }
     .pill .cnt { font-size: 10px; opacity: .8; background: rgba(0,0,0,.28); padding: 1px 5px; border-radius: 3px; }
-    .pill.muted { background: rgba(225,29,46,.18); border-color: rgba(225,29,46,.55); color: #fca5a5; text-decoration: line-through; }
 
     .search-input {
       background: var(--surface); border: 1px solid var(--line-hi); border-radius: 4px;
@@ -257,7 +255,7 @@
     .vtitle { margin: 0; font-size: 13.5px; font-weight: 800; line-height: 1.3; cursor: pointer; }
     .vtitle:hover { color: var(--gold); }
 
-    /* Lower Split: Wire Stack + Show Mute / Sync */
+    /* Lower Split: Wire Stack + Feed Status */
     .lower-split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; padding-bottom: 64px; }
     .wire-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 10px; }
     .wrow {
@@ -273,7 +271,6 @@
 
     .rail-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 14px; }
     .rail-card h4 { margin: 0 0 10px; font-family: "Barlow Condensed", sans-serif; font-size: 16px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
-    .mute-grid { display: flex; flex-wrap: wrap; gap: 6px; }
 
     .trend-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
     .trend-lbl { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
@@ -337,7 +334,6 @@
 
       <div class="mast-actions">
         <button class="btn" onclick="openCmd()">Jump <span class="kbd">Ctrl+K</span></button>
-        <button id="shieldBtn" class="btn on" onclick="toggleShield()">Spoilers: Hidden</button>
         <button id="syncBtn" class="btn" onclick="loadFeed()">↻ Sync</button>
       </div>
     </div>
@@ -389,7 +385,7 @@
   <!-- Command Palette -->
   <div id="cmdModal" class="modal-bg" onclick="if(event.target===this)closeCmd()">
     <div class="cmd-box">
-      <input id="cmdInput" class="cmd-input" type="text" placeholder="Jump to desk, toggle spoilers, sync feeds…" oninput="renderCmd()" />
+      <input id="cmdInput" class="cmd-input" type="text" placeholder="Jump to desk, sync feeds…" oninput="renderCmd()" />
       <div class="cmd-list" id="cmdList"></div>
     </div>
   </div>
@@ -416,21 +412,18 @@
       { id: "Marvel", label: "Marvel" },
       { id: "Business", label: "Wrestling Biz" }
     ];
-    const MUTE_SHOWS = ["Dynamite", "Collision", "Raw", "SmackDown", "NXT", "Worlds End"];
     const BIZ_RE = /\b(ratings?|demo|viewers?|wrestlenomics|wrestletix|ticket|gate|sellout|attendance|media\s*rights|wbd|warner|skydance|tko|netflix|valuation|revenue|contract|deal|streaming|triller|collective)\b/i;
 
     let feed = FALLBACK;
-    let view = "Home", filter = "All", hideSpoilers = true, tixIdx = 0, drawerIdx = -1;
-    let saved = new Set(), mutedShows = new Set();
+    let view = "Home", filter = "All", tixIdx = 0, drawerIdx = -1;
+    let saved = new Set();
 
     try {
       saved = new Set(JSON.parse(localStorage.getItem("gw_saved_v2") || "[]"));
-      mutedShows = new Set(JSON.parse(localStorage.getItem("gw_muted_v2") || "[]"));
     } catch (_) {}
 
     const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
     const isVideo = it => it && (it.type === "video" || /youtube\.com|youtu\.be/i.test(it.link || ""));
-    const isMuted = it => mutedShows.size && [...mutedShows].some(s => String(it?.title || "").toLowerCase().includes(s.toLowerCase()));
     const ytId = u => (String(u || "").match(/[?&]v=([^&]+)/) || String(u || "").match(/youtu\.be\/([^?&]+)/) || [])[1] || "";
 
     function openVideoModal(url, title) {
@@ -480,20 +473,6 @@
       render();
     }
 
-    function toggleShield() {
-      hideSpoilers = !hideSpoilers;
-      const b = document.getElementById("shieldBtn");
-      b.textContent = hideSpoilers ? "Spoilers: Hidden" : "Spoilers: Shown";
-      b.classList.toggle("on", hideSpoilers);
-      render();
-    }
-
-    function toggleMute(s) {
-      mutedShows.has(s) ? mutedShows.delete(s) : mutedShows.add(s);
-      try { localStorage.setItem("gw_muted_v2", JSON.stringify([...mutedShows])); } catch (_) {}
-      render();
-    }
-
     function toggleSave(url) {
       if (!url || url === "#") return;
       saved.has(url) ? saved.delete(url) : saved.add(url);
@@ -508,7 +487,7 @@
     function getArticles() {
       const q = document.getElementById("search").value.trim().toLowerCase();
       return (feed.items || []).filter(it => {
-        if (isVideo(it) || view === "YouTube" || (hideSpoilers && it.spoiler) || isMuted(it)) return false;
+        if (isVideo(it) || view === "YouTube") return false;
         const cat = String(it.category || "").toLowerCase();
         if (view === "Saved") return saved.has(it.link) && matchesQ(it, q);
         if (view === "NFL") return (cat === "jets" || cat === "giants") && (filter === "All" || cat === filter.toLowerCase()) && matchesQ(it, q);
@@ -523,7 +502,7 @@
       const seen = new Set();
       const topic = (view === "Home" || view === "YouTube") ? filter : view;
       return (feed.items || []).filter(it => {
-        if (!isVideo(it) || isMuted(it)) return false;
+        if (!isVideo(it)) return false;
         const key = String(it.title || "").trim().toLowerCase();
         if (!key || seen.has(key)) return false;
         seen.add(key);
@@ -629,7 +608,6 @@
         { l: "Wrestling Business Desk", k: "Biz", r: () => setView("Business") },
         { l: "YouTube Video Hub", k: "Video", r: () => setView("YouTube") },
         { l: "Saved Reading List", k: "Saved", r: () => setView("Saved") },
-        { l: "Toggle Spoiler Shield", k: hideSpoilers ? "On" : "Off", r: toggleShield },
         { l: "Sync Live Feeds", k: "Fetch", r: loadFeed }
       ].filter(c => !q || c.l.toLowerCase().includes(q) || c.k.toLowerCase().includes(q));
       document.getElementById("cmdList").innerHTML = cmds.map((c, i) => `<button class="cmd-item" data-i="${i}"><span>${esc(c.l)}</span><span style="color:var(--muted);font-size:11px;">${esc(c.k)}</span></button>`).join("");
@@ -637,7 +615,6 @@
     }
 
     function render() {
-      // Counts
       const counts = { All: 0, AEW: 0, WWE: 0, Jets: 0, Giants: 0, Marvel: 0, Business: 0 };
       (feed.items || []).forEach(it => {
         if (isVideo(it)) return;
@@ -660,7 +637,6 @@
 
       const articles = getArticles();
       const videos = getVideos();
-      const hidden = (feed.items || []).filter(it => (hideSpoilers && it.spoiler) || isMuted(it)).length;
       const app = document.getElementById("app");
 
       if (view === "YouTube") {
@@ -672,7 +648,7 @@
       }
 
       if (!articles.length && !videos.length) {
-        app.innerHTML = `<div class="empty">No items match this view. Try clearing search, disabling Show Mute, or showing spoilers.</div>`;
+        app.innerHTML = `<div class="empty">No items match this view. Try clearing your search filter.</div>`;
         return;
       }
 
@@ -726,16 +702,11 @@
           </section>
           <aside>
             <div class="rail-card">
-              <h4>Show Mute (No Spoilers)</h4>
-              <div class="mute-grid">${MUTE_SHOWS.map(s => `<button class="pill ${mutedShows.has(s) ? "muted" : ""}" style="padding:4px 8px;font-size:10px;" onclick="toggleMute('${s}')">${esc(s)}</button>`).join("")}</div>
-            </div>
-            <div class="rail-card">
               <h4>Feed Status</h4>
               <div class="num" style="font-size:12px;color:var(--muted);line-height:1.7;">
                 Total Items: <strong style="color:#fff;">${(feed.items || []).length}</strong><br>
                 Articles Shown: <strong style="color:#fff;">${articles.length}</strong><br>
                 Videos Matched: <strong style="color:#fff;">${videos.length}</strong><br>
-                Filtered Out: <strong style="color:#fff;">${hidden}</strong><br>
                 Last Sync: <strong style="color:#fff;">${esc(dt)}</strong>
               </div>
             </div>
