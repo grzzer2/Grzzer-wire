@@ -13,7 +13,6 @@ OUT_FILE = Path("feed.json")
 USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/1.0)"
 TIMEOUT = 15
 
-# --- Feed Definitions ---
 FEEDS = [
     # Major Wrestling News
     {
@@ -99,7 +98,7 @@ FEEDS = [
             "&hl=en-US&gl=US&ceid=US:en"
         ),
     },
-    # YouTube Channels (replace channel_id values if you customized yours)
+    # --- YouTube Channels ---
     {
         "source": "YouTube • AEW Wrestling",
         "category": "AEW",
@@ -107,10 +106,41 @@ FEEDS = [
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA",
     },
     {
+        "source": "YouTube • WWE",
+        "category": "WWE",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg",
+    },
+    {
         "source": "YouTube • Marvel Entertainment",
         "category": "Marvel",
         "type": "video",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA",
+    },
+    {
+        "source": "YouTube • Smosh",
+        "category": "YouTube",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg",
+    },
+    # --- Wrestling Business Video Feeds ---
+    {
+        "source": "YouTube • Wrestlenomics",
+        "category": "Business",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4y0N5R7C8l6sN1e_qM6-6Q",
+    },
+    {
+        "source": "YouTube • POST Wrestling",
+        "category": "Business",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC333mC-w2g62hW_J-g4R-8g",
+    },
+    {
+        "source": "YouTube • Wrestling Observer",
+        "category": "Business",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjW1bV1S_jL2aG_f7m4u1dA",
     },
 ]
 
@@ -161,7 +191,6 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
     items = []
     root = fetch_xml(cfg["url"])
 
-    # Atom (YouTube)
     if local_name(root.tag) == "feed":
         entries = [el for el in root if local_name(el.tag) == "entry"]
         for entry in entries[:limit]:
@@ -196,7 +225,6 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
                 })
         return items
 
-    # RSS 2.0
     channel_items = [el for el in root.iter() if local_name(el.tag) == "item"]
     for it in channel_items[:limit]:
         title = link = pub = raw_desc = ""
