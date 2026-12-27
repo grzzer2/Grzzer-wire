@@ -3,200 +3,262 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grzzer Wire — Sports &amp; Culture</title>
+  <title>Grzzer Wire — Broadcast Sports &amp; Culture</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0a0d12;
-      --panel: #121722;
-      --panel-2: #182030;
-      --line: rgba(255,255,255,.10);
-      --line-hi: rgba(255,255,255,.22);
+      --bg: #070a0f;
+      --panel: rgba(16, 22, 34, 0.88);
+      --panel-solid: #101622;
+      --panel-2: #172032;
+      --line: rgba(255,255,255,.08);
+      --line-hi: rgba(255,255,255,.18);
       --text: #f8fafc;
-      --muted: #98a8be;
-      --espn-red: #d00;
+      --muted: #93a4bc;
+      --accent: #e11d2e;
+      --aew: #e11d2e;
+      --wwe: #f59e0b;
+      --nfl: #38bdf8;
+      --marvel: #a855f7;
+      --biz: #10b981;
       --gold: #f59e0b;
       --green: #10b981;
-      --blue: #38bdf8;
-      --purple: #a855f7;
     }
+    body[data-desk="AEW"] { --accent: var(--aew); }
+    body[data-desk="WWE"] { --accent: var(--wwe); }
+    body[data-desk="NFL"], body[data-desk="Jets"], body[data-desk="Giants"] { --accent: var(--nfl); }
+    body[data-desk="Marvel"] { --accent: var(--marvel); }
+    body[data-desk="Business"] { --accent: var(--biz); }
+
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: var(--bg);
+      background:
+        radial-gradient(1200px 420px at 12% -6%, rgba(225,29,46,.12), transparent 60%),
+        radial-gradient(900px 360px at 88% -8%, rgba(56,189,248,.09), transparent 60%),
+        var(--bg);
       color: var(--text);
       font-family: "Inter", system-ui, sans-serif;
+      min-height: 100vh;
     }
-    .container { max-width: 1400px; margin: 0 auto; padding: 0 18px; }
+    .container { max-width: 1440px; margin: 0 auto; padding: 0 18px; }
 
-    /* Broadcast Masthead */
+    /* Glass Broadcast Masthead */
     .masthead {
       position: sticky; top: 0; z-index: 40;
-      background: #0d1118;
-      border-bottom: 3px solid var(--espn-red);
+      background: rgba(10, 14, 22, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 2px solid var(--accent);
+      transition: border-color .2s ease;
     }
     .masthead-inner {
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      min-height: 56px; flex-wrap: wrap;
+      min-height: 58px; flex-wrap: wrap;
     }
     .logo { display: flex; align-items: center; gap: 10px; cursor: pointer; }
     .logo-badge {
-      background: var(--espn-red); color: #fff;
-      font-family: "Barlow Condensed", sans-serif; font-style: italic;
-      font-weight: 800; font-size: 22px; padding: 2px 9px; border-radius: 3px;
-      letter-spacing: .04em;
+      background: linear-gradient(135deg, var(--accent), #991b1b);
+      color: #fff; font-family: "Barlow Condensed", sans-serif; font-style: italic;
+      font-weight: 800; font-size: 22px; padding: 2px 10px; border-radius: 4px;
+      letter-spacing: .04em; box-shadow: 0 4px 14px rgba(0,0,0,.35);
     }
     .logo-sub { font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-    .nav { display: flex; gap: 4px; flex-wrap: wrap; }
+    .nav { display: flex; gap: 2px; flex-wrap: wrap; }
     .nav button {
       background: none; border: none; color: #cbd5e1;
       font-family: "Barlow Condensed", sans-serif; font-size: 16px; font-weight: 800;
-      letter-spacing: .05em; text-transform: uppercase; padding: 8px 12px; cursor: pointer;
-      border-bottom: 3px solid transparent;
+      letter-spacing: .05em; text-transform: uppercase; padding: 9px 12px; cursor: pointer;
+      border-bottom: 2px solid transparent; transition: color .15s, border-color .15s;
     }
-    .nav button.active, .nav button:hover { color: #fff; border-bottom-color: var(--espn-red); }
-    .actions { display: flex; gap: 8px; align-items: center; }
+    .nav button.active, .nav button:hover { color: #fff; border-bottom-color: var(--accent); }
+    .actions { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
     .btn {
       background: var(--panel-2); color: #fff; border: 1px solid var(--line-hi);
-      border-radius: 4px; padding: 6px 11px; font-size: 11px; font-weight: 800;
-      text-transform: uppercase; cursor: pointer;
+      border-radius: 5px; padding: 6px 10px; font-size: 11px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: .03em; cursor: pointer;
+      transition: background .15s, border-color .15s;
     }
-    .btn.shield-on { border-color: var(--green); color: #6ee7b7; }
+    .btn:hover { background: #202c44; border-color: rgba(255,255,255,.32); }
+    .btn.shield-on { border-color: rgba(16,185,129,.55); color: #6ee7b7; }
+    .kbd-hint { font-size: 10px; color: var(--muted); border: 1px solid var(--line-hi); padding: 1px 5px; border-radius: 3px; margin-left: 4px; }
 
-    /* Top Leaderboard Sponsor Slot */
+    /* Top Leaderboard */
     .ad-leaderboard {
       margin: 12px 0;
-      background: linear-gradient(90deg, #161d2b 0%, #1d1219 55%, #11221e 100%);
+      background: linear-gradient(90deg, rgba(22,29,43,.92) 0%, rgba(29,18,25,.9) 55%, rgba(17,34,30,.92) 100%);
       border: 1px solid var(--line-hi);
-      border-radius: 6px;
+      border-radius: 8px;
       padding: 10px 16px;
       display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
     }
     .ad-tag {
       font-size: 9px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
-      color: var(--muted); border: 1px solid var(--line); padding: 2px 6px; border-radius: 3px;
+      color: var(--muted); border: 1px solid var(--line-hi); padding: 2px 6px; border-radius: 3px;
     }
-    .ad-copy strong { font-family: "Barlow Condensed", sans-serif; font-size: 19px; letter-spacing: .02em; text-transform: uppercase; }
+    .ad-copy strong { font-family: "Barlow Condensed", sans-serif; font-size: 19px; letter-spacing: .02em; text-transform: uppercase; display: block; margin-top: 2px; }
     .ad-copy span { display: block; font-size: 12px; color: var(--muted); }
     .ad-cta {
       background: var(--gold); color: #090b0f; text-decoration: none;
-      font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 8px 14px; border-radius: 4px;
+      font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 8px 14px; border-radius: 5px;
     }
 
     /* Wire Ticker */
     .wire-bar {
       display: flex; align-items: center; gap: 10px;
-      background: var(--panel); border: 1px solid var(--line); border-radius: 6px;
+      background: var(--panel); border: 1px solid var(--line); border-radius: 7px;
       padding: 7px 12px; margin-bottom: 14px; overflow: hidden;
     }
-    .wire-pill { background: var(--espn-red); color: #fff; font-size: 10px; font-weight: 800; text-transform: uppercase; padding: 3px 7px; border-radius: 3px; flex: 0 0 auto; }
+    .wire-pill { background: var(--accent); color: #fff; font-size: 10px; font-weight: 800; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; flex: 0 0 auto; }
     .wire-track { overflow: hidden; white-space: nowrap; flex: 1; }
     .wire-inner { display: inline-flex; gap: 28px; animation: marquee 140s linear infinite; }
+    .wire-inner:hover { animation-play-state: paused; }
     .wire-inner a { color: #e2e8f0; text-decoration: none; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .wire-inner a:hover { color: var(--gold); }
     @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
     /* 3-Column Layout */
-    .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr) 310px; gap: 18px; align-items: start; padding-bottom: 64px; }
-    .side-box { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px; margin-bottom: 14px; }
+    .layout { display: grid; grid-template-columns: 224px minmax(0, 1fr) 316px; gap: 18px; align-items: start; padding-bottom: 64px; }
+    .side-box {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: 10px; padding: 13px; margin-bottom: 14px;
+    }
     .side-title {
       font-family: "Barlow Condensed", sans-serif; font-size: 15px; font-weight: 800;
       text-transform: uppercase; letter-spacing: .05em; margin: 0 0 10px;
-      padding-bottom: 6px; border-bottom: 2px solid var(--espn-red);
+      padding-bottom: 6px; border-bottom: 2px solid var(--accent);
+      display: flex; justify-content: space-between; align-items: center;
     }
     .filter-btn {
-      display: block; width: 100%; text-align: left; background: none; border: none;
-      color: var(--muted); padding: 7px 8px; border-radius: 4px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center;
+      width: 100%; text-align: left; background: none; border: none;
+      color: var(--muted); padding: 7px 9px; border-radius: 5px; font-size: 12.5px; font-weight: 700; cursor: pointer;
     }
     .filter-btn.active, .filter-btn:hover { background: var(--panel-2); color: #fff; }
-    .search-box { width: 100%; background: var(--panel); border: 1px solid var(--line-hi); border-radius: 6px; padding: 9px 12px; color: #fff; font-size: 13px; margin-bottom: 14px; }
+    .desk-count { font-size: 10px; background: rgba(255,255,255,.07); padding: 1px 6px; border-radius: 99px; color: #cbd5e1; }
+    .mute-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      font-size: 10.5px; font-weight: 700; padding: 4px 8px; border-radius: 99px;
+      background: var(--panel-2); border: 1px solid var(--line); color: var(--muted); cursor: pointer;
+    }
+    .chip.muted { background: rgba(225,29,46,.2); border-color: rgba(225,29,46,.55); color: #fca5a5; text-decoration: line-through; }
+
+    .search-row { display: flex; gap: 8px; margin-bottom: 14px; }
+    .search-box { flex: 1; background: var(--panel); border: 1px solid var(--line-hi); border-radius: 7px; padding: 9px 12px; color: #fff; font-size: 13px; }
 
     /* Center News & Videos */
-    .hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 18px; }
-    .hero img { width: 100%; height: 100%; min-height: 250px; object-fit: cover; display: block; background: #000; }
+    .hero {
+      display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px;
+      background: var(--panel); border: 1px solid var(--line-hi);
+      border-radius: 10px; overflow: hidden; margin-bottom: 18px;
+    }
+    .hero-media { position: relative; min-height: 250px; background: #0e1420; display: flex; align-items: center; justify-content: center; }
+    .hero-media img { width: 100%; height: 100%; min-height: 250px; object-fit: cover; display: block; }
     .hero-body { padding: 18px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
     .hero-body h2 { margin: 0; font-size: 24px; line-height: 1.15; cursor: pointer; }
+    .hero-body h2:hover { color: var(--gold); }
     .hero-body p { margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
-    .meta { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+    .meta { font-size: 10.5px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .new-pill { background: var(--accent); color: #fff; font-size: 9px; font-weight: 800; padding: 1px 5px; border-radius: 3px; }
     .sec-hdr {
       display: flex; align-items: center; justify-content: space-between;
       font-family: "Barlow Condensed", sans-serif; font-size: 21px; font-weight: 800;
       text-transform: uppercase; letter-spacing: .04em; margin: 18px 0 10px;
-      padding-left: 10px; border-left: 4px solid var(--espn-red);
+      padding-left: 10px; border-left: 4px solid var(--accent);
     }
     .sec-hdr button {
       background: var(--panel-2); border: 1px solid var(--line-hi); color: #fff;
       font-family: "Inter", sans-serif; font-size: 10.5px; font-weight: 700;
       padding: 4px 10px; border-radius: 4px; cursor: pointer;
     }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; align-items: stretch; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; align-items: stretch; }
+    body.compact .grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 9px; }
+    body.compact .card-fallback, body.compact .card-media { display: none; }
     .card {
-      background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+      background: var(--panel); border: 1px solid var(--line); border-radius: 9px;
       overflow: hidden; display: flex; flex-direction: column; height: 100%;
+      transition: transform .15s ease, border-color .15s ease;
     }
-    .card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: #000; }
+    .card:hover { transform: translateY(-2px); border-color: var(--line-hi); }
+    .card-media { width: 100%; aspect-ratio: 16/9; overflow: hidden; background: #0e1420; position: relative; }
+    .card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .card-fallback {
+      width: 100%; aspect-ratio: 16/9;
+      background: linear-gradient(135deg, #131b2c 0%, #0d121d 100%);
+      display: flex; align-items: center; justify-content: center;
+      font-family: "Barlow Condensed", sans-serif; font-size: 20px; font-weight: 800;
+      letter-spacing: .08em; color: rgba(255,255,255,.28); text-transform: uppercase;
+      border-bottom: 1px solid var(--line);
+    }
     .card-body { padding: 12px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
     .card-title { margin: 0; font-size: 14.5px; font-weight: 800; line-height: 1.3; cursor: pointer; }
-    .card-title a { color: inherit; text-decoration: none; }
-    .card-title a:hover { color: var(--gold); }
+    .card-title:hover { color: var(--gold); }
     .card-foot { margin-top: auto; padding-top: 6px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--muted); }
-    .link-btn { background: none; border: none; color: var(--blue); font-weight: 800; cursor: pointer; padding: 0; text-decoration: none; font-size: 11.5px; }
-    .vid-thumb {
-      position: relative; display: block; aspect-ratio: 16/9; width: 100%;
-      background: #121722; overflow: hidden;
-    }
-    .vid-thumb img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-      transition: opacity .15s ease;
-    }
+    .link-btn { background: none; border: none; color: #38bdf8; font-weight: 800; cursor: pointer; padding: 0; text-decoration: none; font-size: 11.5px; }
+
+    .vid-thumb { position: relative; display: block; aspect-ratio: 16/9; width: 100%; background: #121722; overflow: hidden; }
+    .vid-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .15s ease; }
     .vid-thumb::after {
       content: ""; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.52) 100%);
+      background: linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,0) 42%, rgba(0,0,0,.52) 100%);
       pointer-events: none;
     }
     .vid-badge {
       position: absolute; top: 8px; left: 8px; z-index: 2;
-      background: rgba(221, 0, 0, 0.92); color: #fff;
+      background: rgba(225,29,46,.92); color: #fff;
       font-size: 10px; font-weight: 800; letter-spacing: .04em;
-      padding: 3px 8px; border-radius: 3px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.45);
+      padding: 3px 8px; border-radius: 3px; box-shadow: 0 2px 6px rgba(0,0,0,.45);
     }
 
-    /* Right Rail Ad & Tracker */
+    /* Right Rail Ticket Switcher & Promos */
+    .tix-tabs { display: flex; gap: 6px; margin-bottom: 8px; }
+    .tix-tab {
+      flex: 1; background: var(--panel-2); border: 1px solid var(--line); color: var(--muted);
+      font-size: 10.5px; font-weight: 800; text-transform: uppercase; padding: 5px 6px; border-radius: 5px; cursor: pointer;
+    }
+    .tix-tab.active { border-color: var(--accent); color: #fff; }
+    .tix-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .tix-cell { background: var(--panel-2); padding: 9px; border-radius: 6px; border: 1px solid var(--line); }
+    .tix-cell strong { display: block; font-size: 16px; }
+    .tix-cell span { font-size: 10px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
     .ad-rail {
-      background: linear-gradient(180deg, #1b2234 0%, #101520 100%);
-      border: 1px solid var(--line-hi); border-radius: 8px; padding: 14px; margin-bottom: 14px;
+      background: linear-gradient(180deg, rgba(27,34,52,.9) 0%, rgba(16,21,32,.95) 100%);
+      border: 1px solid var(--line-hi); border-radius: 10px; padding: 14px; margin-bottom: 14px;
     }
     .ad-rail h4 { margin: 6px 0 4px; font-family: "Barlow Condensed", sans-serif; font-size: 20px; text-transform: uppercase; }
     .ad-rail p { margin: 0 0 10px; font-size: 12px; color: var(--muted); line-height: 1.45; }
-    .tix-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .tix-cell { background: var(--panel-2); padding: 8px; border-radius: 6px; }
-    .tix-cell strong { display: block; font-size: 16px; }
-    .tix-cell span { font-size: 10px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
 
-    /* Reader Drawer */
-    .backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.72); display: none; z-index: 60; }
+    /* Drawers & Modals */
+    .backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.72); backdrop-filter: blur(4px); display: none; z-index: 60; }
     .backdrop.open { display: block; }
     .drawer {
-      position: fixed; top: 0; right: 0; bottom: 0; width: min(560px, 100vw);
-      background: #101622; border-left: 1px solid var(--line-hi); z-index: 70;
+      position: fixed; top: 0; right: 0; bottom: 0; width: min(580px, 100vw);
+      background: rgba(14, 20, 32, 0.96); backdrop-filter: blur(14px);
+      border-left: 1px solid var(--line-hi); z-index: 70;
       transform: translateX(100%); transition: transform .2s ease; display: flex; flex-direction: column;
     }
     .drawer.open { transform: translateX(0); }
-    .drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+    .drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--line); gap: 8px; }
     .drawer-body { padding: 18px; overflow-y: auto; flex: 1; line-height: 1.65; }
     .drawer-body img { width: 100%; border-radius: 6px; margin-bottom: 14px; }
 
-    /* Inline Video Player Modal */
-    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.82); display: none; z-index: 80; align-items: center; justify-content: center; padding: 16px; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.82); backdrop-filter: blur(6px); display: none; z-index: 80; align-items: center; justify-content: center; padding: 16px; }
     .modal-backdrop.open { display: flex; }
-    .modal-box { width: min(900px, 100%); background: #101622; border: 1px solid var(--line-hi); border-radius: 8px; overflow: hidden; }
+    .modal-box { width: min(900px, 100%); background: var(--panel-solid); border: 1px solid var(--line-hi); border-radius: 10px; overflow: hidden; }
     .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
     .modal-frame { position: relative; aspect-ratio: 16/9; width: 100%; background: #000; }
     .modal-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
-    .empty { background: var(--panel); border: 1px dashed var(--line-hi); border-radius: 8px; padding: 28px; text-align: center; color: var(--muted); }
+    .cmd-box { width: min(520px, 100%); background: var(--panel-solid); border: 1px solid var(--line-hi); border-radius: 10px; overflow: hidden; }
+    .cmd-input { width: 100%; background: transparent; border: none; border-bottom: 1px solid var(--line); padding: 14px 16px; color: #fff; font-size: 14px; outline: none; }
+    .cmd-list { max-height: 300px; overflow-y: auto; padding: 6px; }
+    .cmd-item { display: flex; justify-content: space-between; width: 100%; background: none; border: none; color: #e2e8f0; padding: 9px 12px; border-radius: 6px; cursor: pointer; text-align: left; font-size: 13px; }
+    .cmd-item:hover { background: var(--panel-2); color: #fff; }
+
+    .empty { background: var(--panel); border: 1px dashed var(--line-hi); border-radius: 10px; padding: 28px; text-align: center; color: var(--muted); }
 
     @media (max-width: 1080px) {
       .layout { grid-template-columns: 1fr; }
@@ -204,12 +266,15 @@
     }
   </style>
 </head>
-<body>
+<body data-desk="Home">
   <header class="masthead">
     <div class="container masthead-inner">
       <div class="logo" onclick="setView('Home')">
         <span class="logo-badge">GW</span>
-        <div><div style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;line-height:1;">GRZZER WIRE</div><div class="logo-sub">Broadcast Sports &amp; Culture</div></div>
+        <div>
+          <div style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;line-height:1;">GRZZER WIRE</div>
+          <div class="logo-sub">Broadcast Sports &amp; Culture</div>
+        </div>
       </div>
       <nav class="nav" id="topNav">
         <button class="active" data-v="Home" onclick="setView('Home')">Home</button>
@@ -222,6 +287,8 @@
         <button data-v="Saved" onclick="setView('Saved')">Saved</button>
       </nav>
       <div class="actions">
+        <button class="btn" onclick="openCmd()">Jump <span class="kbd-hint">Ctrl+K</span></button>
+        <button id="densityBtn" class="btn" onclick="toggleDensity()">Compact: Off</button>
         <button id="shieldBtn" class="btn shield-on" onclick="toggleShield()">Spoilers: Hidden</button>
         <button id="syncBtn" class="btn" onclick="loadFeed()">↻ Sync</button>
       </div>
@@ -247,14 +314,20 @@
       <aside>
         <div class="side-box">
           <div class="side-title">Desks</div>
-          <button class="filter-btn active" data-f="All" onclick="setFilter('All')">All Latest News</button>
-          <button class="filter-btn" data-f="AEW" onclick="setFilter('AEW')">AEW</button>
-          <button class="filter-btn" data-f="WWE" onclick="setFilter('WWE')">WWE</button>
-          <button class="filter-btn" data-f="Jets" onclick="setFilter('Jets')">NY Jets</button>
-          <button class="filter-btn" data-f="Giants" onclick="setFilter('Giants')">NY Giants</button>
-          <button class="filter-btn" data-f="Marvel" onclick="setFilter('Marvel')">Marvel / MCU</button>
-          <button class="filter-btn" data-f="Business" onclick="setFilter('Business')">Media &amp; Business</button>
+          <button class="filter-btn active" data-f="All" onclick="setFilter('All')">All Latest News <span class="desk-count" id="cnt-All">0</span></button>
+          <button class="filter-btn" data-f="AEW" onclick="setFilter('AEW')">AEW <span class="desk-count" id="cnt-AEW">0</span></button>
+          <button class="filter-btn" data-f="WWE" onclick="setFilter('WWE')">WWE <span class="desk-count" id="cnt-WWE">0</span></button>
+          <button class="filter-btn" data-f="Jets" onclick="setFilter('Jets')">NY Jets <span class="desk-count" id="cnt-Jets">0</span></button>
+          <button class="filter-btn" data-f="Giants" onclick="setFilter('Giants')">NY Giants <span class="desk-count" id="cnt-Giants">0</span></button>
+          <button class="filter-btn" data-f="Marvel" onclick="setFilter('Marvel')">Marvel / MCU <span class="desk-count" id="cnt-Marvel">0</span></button>
+          <button class="filter-btn" data-f="Business" onclick="setFilter('Business')">Wrestling Biz <span class="desk-count" id="cnt-Business">0</span></button>
         </div>
+
+        <div class="side-box">
+          <div class="side-title">Show Mute</div>
+          <div class="mute-row" id="muteChips"></div>
+        </div>
+
         <div class="side-box">
           <div class="side-title">Sync Status</div>
           <div id="statusText" style="font-size:12px;color:var(--muted);line-height:1.6;">Connecting…</div>
@@ -262,13 +335,16 @@
       </aside>
 
       <main>
-        <input id="search" class="search-box" type="search" placeholder="Search headlines, rosters, Jets, Giants, Marvel, YouTube..." oninput="render()" />
+        <div class="search-row">
+          <input id="search" class="search-box" type="search" placeholder="Search headlines, Wrestlenomics, GCW, Jets, Giants, Marvel, YouTube..." oninput="render()" />
+        </div>
         <div id="mainView"></div>
       </main>
 
       <aside>
         <div class="side-box">
           <div class="side-title">Ticket Tracker</div>
+          <div class="tix-tabs" id="tixTabs"></div>
           <div style="font-size:12px;font-weight:700;margin-bottom:8px;" id="tixEvent">AEW Revolution 2027 • SoFi Stadium</div>
           <div class="tix-grid" id="tixGrid"></div>
         </div>
@@ -283,22 +359,28 @@
         <div class="ad-rail">
           <span class="ad-tag">Partner Slot</span>
           <h4>Delay-Free Replay Hub</h4>
-          <p>Keep Spoiler Shield enabled until you finish Dynamite, Collision, or PPV replays.</p>
+          <p>Use Show Mute or Spoiler Shield until you finish Dynamite, Collision, or PPV replays.</p>
           <button class="btn" onclick="toggleShield()">Toggle Spoiler Shield</button>
         </div>
       </aside>
     </div>
   </div>
 
+  <!-- Reader Drawer -->
   <div id="backdrop" class="backdrop" onclick="closeDrawer()"></div>
   <aside id="drawer" class="drawer">
     <div class="drawer-head">
       <strong id="drawerSource" style="font-size:12px;text-transform:uppercase;letter-spacing:.08em;"></strong>
-      <button class="btn" onclick="closeDrawer()">✕</button>
+      <div style="display:flex;gap:6px;">
+        <button class="btn" onclick="stepDrawer(-1)">←</button>
+        <button class="btn" onclick="stepDrawer(1)">→</button>
+        <button class="btn" onclick="closeDrawer()">✕</button>
+      </div>
     </div>
     <div id="drawerBody" class="drawer-body"></div>
   </aside>
 
+  <!-- Inline Video Player Modal -->
   <div id="videoModal" class="modal-backdrop" onclick="if(event.target===this)closeVideoModal()">
     <div class="modal-box">
       <div class="modal-head">
@@ -312,10 +394,21 @@
     </div>
   </div>
 
+  <!-- Command Palette (Ctrl/Cmd + K) -->
+  <div id="cmdModal" class="modal-backdrop" onclick="if(event.target===this)closeCmd()">
+    <div class="cmd-box">
+      <input id="cmdInput" class="cmd-input" type="text" placeholder="Jump to desk, toggle compact, mute show..." oninput="renderCmd()" />
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
   <script>
     const FALLBACK_FEED = {
       updatedAt: new Date().toISOString(),
-      ticketBanner: { event: "AEW Revolution 2027 • SoFi Stadium", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
+      ticketEvents: [
+        { id: "rev2027", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
+        { id: "wm43", label: "WM 43", event: "WWE WrestleMania 43 • Night One", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
+      ],
       items: [
         { title: "Run GitHub Actions → Update Grzzer Wire Feeds to populate live RSS", link: "#", source: "System", category: "Business", pubDate: new Date().toISOString(), summary: "Fallback preview shown because feed.json returned 0 items or failed to fetch.", content: ["Verify feed.json exists in your repo root next to index.html and check the GitHub Actions run log."], image: "", type: "article", spoiler: false }
       ],
@@ -323,14 +416,35 @@
     };
 
     const BIZ_VID_RE = /\b(ratings?|demo|viewers?|wrestlenomics|wrestletix|ticket|gate|sellout|attendance|media\s*rights|rights\s*deal|wbd|warner|skydance|tko|netflix|valuation|revenue|earnings|stock|ppv\s*buys|buyrate|contract|expir\w*|re-sign\w*|business|deal|streaming|merger|acquisition|triller|collective)\b/i;
+    const MUTE_SHOWS = ["Dynamite", "Collision", "Raw", "SmackDown", "NXT", "Worlds End"];
 
     let feed = FALLBACK_FEED;
-    let view = "Home", filter = "All", hideSpoilers = true;
-    let saved = new Set();
-    try { saved = new Set(JSON.parse(localStorage.getItem("gw_saved_v2") || "[]")); } catch (_) {}
+    let view = "Home", filter = "All", hideSpoilers = true, compact = false, tixIdx = 0, drawerIdx = -1;
+    let saved = new Set(), mutedShows = new Set();
+    let lastVisitMs = 0;
+
+    try {
+      saved = new Set(JSON.parse(localStorage.getItem("gw_saved_v2") || "[]"));
+      mutedShows = new Set(JSON.parse(localStorage.getItem("gw_muted_v2") || "[]"));
+      compact = localStorage.getItem("gw_compact_v2") === "1";
+      lastVisitMs = Number(localStorage.getItem("gw_last_visit") || "0");
+      localStorage.setItem("gw_last_visit", String(Date.now()));
+    } catch (_) {}
+
+    if (compact) document.body.classList.add("compact");
 
     const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
     const isVideo = it => it && (it.type === "video" || /youtube\.com|youtu\.be/i.test(it.link || ""));
+    const isNew = it => {
+      if (!lastVisitMs || !it?.pubDate) return false;
+      const t = Date.parse(it.pubDate);
+      return Number.isFinite(t) && t > lastVisitMs;
+    };
+    const isMuted = it => {
+      if (!mutedShows.size) return false;
+      const t = String(it?.title || "").toLowerCase();
+      return [...mutedShows].some(s => t.includes(s.toLowerCase()));
+    };
 
     function ytId(url) {
       const m = String(url || "").match(/[?&]v=([^&]+)/) || String(url || "").match(/youtu\.be\/([^?&]+)/) || String(url || "").match(/\/shorts\/([^?&]+)/);
@@ -385,6 +499,10 @@
       }
     }
 
+    function applyDeskAccent() {
+      document.body.dataset.desk = (view === "Home" && filter !== "All") ? filter : view;
+    }
+
     function setView(v) {
       view = v;
       if (v === "NFL") filter = "All";
@@ -392,12 +510,14 @@
       else if (v === "Home") filter = "All";
       document.querySelectorAll("#topNav button").forEach(b => b.classList.toggle("active", b.dataset.v === v));
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b.dataset.f === filter));
+      applyDeskAccent();
       render();
     }
 
     function setFilter(f) {
       filter = f;
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b.dataset.f === f));
+      applyDeskAccent();
       render();
     }
 
@@ -409,6 +529,19 @@
       render();
     }
 
+    function toggleDensity() {
+      compact = !compact;
+      document.body.classList.toggle("compact", compact);
+      document.getElementById("densityBtn").textContent = compact ? "Compact: On" : "Compact: Off";
+      try { localStorage.setItem("gw_compact_v2", compact ? "1" : "0"); } catch (_) {}
+    }
+
+    function toggleMute(show) {
+      mutedShows.has(show) ? mutedShows.delete(show) : mutedShows.add(show);
+      try { localStorage.setItem("gw_muted_v2", JSON.stringify([...mutedShows])); } catch (_) {}
+      render();
+    }
+
     function toggleSave(url) {
       if (!url || url === "#") return;
       saved.has(url) ? saved.delete(url) : saved.add(url);
@@ -416,22 +549,40 @@
       render();
     }
 
+    function copyLink(url) {
+      if (!url || url === "#") return;
+      navigator.clipboard?.writeText(url).catch(() => {});
+    }
+
     function openItem(idx) {
       const list = currentArticles();
       const it = list[idx];
       if (!it) return;
+      drawerIdx = idx;
       document.getElementById("drawerSource").textContent = `${it.source || "Wire"} • ${it.category || "News"}`;
       const paras = (it.content && it.content.length ? it.content : [it.summary || ""]).map(p => `<p>${esc(p)}</p>`).join("");
+      const safeUrl = esc(it.link);
       document.getElementById("drawerBody").innerHTML =
         (it.image ? `<img src="${esc(it.image)}" alt="" onerror="this.remove()" />` : "") +
         `<h2 style="margin:0 0 10px;">${esc(it.title)}</h2>` +
         paras +
-        (it.link && it.link !== "#" ? `<p><a class="ad-cta" href="${esc(it.link)}" target="_blank" rel="noopener">Open Original ↗</a></p>` : "");
+        `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;">` +
+        (it.link && it.link !== "#" ? `<a class="ad-cta" href="${safeUrl}" target="_blank" rel="noopener">Open Original ↗</a>` : "") +
+        (it.link && it.link !== "#" ? `<button class="btn" onclick="copyLink('${safeUrl}')">Copy Link</button>` : "") +
+        `</div>`;
       document.getElementById("backdrop").classList.add("open");
       document.getElementById("drawer").classList.add("open");
     }
 
+    function stepDrawer(delta) {
+      if (drawerIdx < 0) return;
+      const list = currentArticles();
+      if (!list.length) return;
+      openItem((drawerIdx + delta + list.length) % list.length);
+    }
+
     function closeDrawer() {
+      drawerIdx = -1;
       document.getElementById("backdrop").classList.remove("open");
       document.getElementById("drawer").classList.remove("open");
     }
@@ -444,21 +595,18 @@
       const q = document.getElementById("search").value.trim().toLowerCase();
       return (feed.items || []).filter(it => {
         if (hideSpoilers && it.spoiler) return false;
+        if (isMuted(it)) return false;
         if (view === "YouTube") return false;
         if (isVideo(it)) return false;
 
         const cat = String(it.category || "").toLowerCase();
-
         if (view === "Saved") return saved.has(it.link) && matchesQuery(it, q);
         if (view === "AEW") return cat === "aew" && matchesQuery(it, q);
         if (view === "WWE") return cat === "wwe" && matchesQuery(it, q);
         if (view === "NFL") return (cat === "jets" || cat === "giants") && matchesQuery(it, q);
         if (view === "Marvel") return cat === "marvel" && matchesQuery(it, q);
         if (view === "Business") return cat === "business" && matchesQuery(it, q);
-
-        if (view === "Home" && filter !== "All") {
-          return cat === filter.toLowerCase() && matchesQuery(it, q);
-        }
+        if (view === "Home" && filter !== "All") return cat === filter.toLowerCase() && matchesQuery(it, q);
         return matchesQuery(it, q);
       });
     }
@@ -468,6 +616,7 @@
       const seen = new Set();
       return (feed.items || []).filter(it => {
         if (!isVideo(it)) return false;
+        if (isMuted(it)) return false;
         const key = String(it.title || "").trim().toLowerCase();
         if (!key || seen.has(key)) return false;
         seen.add(key);
@@ -507,7 +656,7 @@
             <span class="vid-badge">▶ WATCH</span>
           </div>
           <div class="card-body">
-            <div class="meta">VIDEO • ${esc(v.source || "YouTube")}</div>
+            <div class="meta">VIDEO • ${esc(v.source || "YouTube")}${isNew(v) ? ` <span class="new-pill">NEW</span>` : ""}</div>
             <h3 class="card-title" onclick="openVideoModal('${safeUrl}', ${jsTitle})">${safeTitle}</h3>
             <div class="card-foot">
               <button class="btn" onclick="toggleSave('${safeUrl}')">${saved.has(v.link) ? "★ Saved" : "☆ Save"}</button>
@@ -518,14 +667,75 @@
       }).join("");
     }
 
-    function render() {
-      const t = feed.ticketBanner || FALLBACK_FEED.ticketBanner;
+    function renderCounts() {
+      const counts = { All: 0, AEW: 0, WWE: 0, Jets: 0, Giants: 0, Marvel: 0, Business: 0 };
+      (feed.items || []).forEach(it => {
+        if (isVideo(it)) return;
+        counts.All++;
+        if (counts[it.category] !== undefined) counts[it.category]++;
+      });
+      Object.keys(counts).forEach(k => {
+        const el = document.getElementById(`cnt-${k}`);
+        if (el) el.textContent = counts[k];
+      });
+    }
+
+    function renderTicketTracker() {
+      const events = (feed.ticketEvents && feed.ticketEvents.length)
+        ? feed.ticketEvents
+        : (feed.ticketBanner ? [{ label: "Main", ...feed.ticketBanner }] : FALLBACK_FEED.ticketEvents);
+      if (tixIdx >= events.length) tixIdx = 0;
+      const t = events[tixIdx];
+      document.getElementById("tixTabs").innerHTML = events.map((ev, i) =>
+        `<button class="tix-tab ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};renderTicketTracker()">${esc(ev.label || `Event ${i + 1}`)}</button>`
+      ).join("");
       document.getElementById("tixEvent").textContent = t.event;
       document.getElementById("tixGrid").innerHTML = `
         <div class="tix-cell"><strong>${esc(t.distributed)}</strong><span>Dist (${esc(t.delta)})</span></div>
         <div class="tix-cell"><strong>${esc(t.setup)}</strong><span>Setup</span></div>
         <div class="tix-cell"><strong>${esc(t.available)}</strong><span>Avail</span></div>
         <div class="tix-cell"><strong>${esc(t.getIn)}</strong><span>Get-In</span></div>`;
+    }
+
+    function openCmd() {
+      document.getElementById("cmdInput").value = "";
+      renderCmd();
+      document.getElementById("cmdModal").classList.add("open");
+      setTimeout(() => document.getElementById("cmdInput").focus(), 20);
+    }
+    function closeCmd() { document.getElementById("cmdModal").classList.remove("open"); }
+    function renderCmd() {
+      const q = document.getElementById("cmdInput").value.trim().toLowerCase();
+      const cmds = [
+        { label: "Go to Home Desk", key: "Home", run: () => setView("Home") },
+        { label: "Go to AEW Desk", key: "AEW", run: () => setView("AEW") },
+        { label: "Go to WWE Desk", key: "WWE", run: () => setView("WWE") },
+        { label: "Go to NFL Desk", key: "NFL", run: () => setView("NFL") },
+        { label: "Go to Marvel / MCU Desk", key: "Marvel", run: () => setView("Marvel") },
+        { label: "Go to Wrestling Business Desk", key: "Business", run: () => setView("Business") },
+        { label: "Go to YouTube Hub", key: "Videos", run: () => setView("YouTube") },
+        { label: "Go to Saved Reading List", key: "Saved", run: () => setView("Saved") },
+        { label: "Toggle Spoiler Shield", key: hideSpoilers ? "Hide→Show" : "Show→Hide", run: toggleShield },
+        { label: "Toggle Compact Density", key: compact ? "On→Off" : "Off→On", run: toggleDensity },
+        { label: "Sync Live Feeds Now", key: "Fetch", run: loadFeed }
+      ].filter(c => !q || c.label.toLowerCase().includes(q) || c.key.toLowerCase().includes(q));
+
+      document.getElementById("cmdList").innerHTML = cmds.map((c, i) =>
+        `<button class="cmd-item" data-idx="${i}"><span>${esc(c.label)}</span><span style="color:var(--muted);font-size:11px;">${esc(c.key)}</span></button>`
+      ).join("");
+      document.querySelectorAll("#cmdList .cmd-item").forEach((btn, i) => {
+        btn.onclick = () => { closeCmd(); cmds[i].run(); };
+      });
+    }
+
+    function render() {
+      document.getElementById("densityBtn").textContent = compact ? "Compact: On" : "Compact: Off";
+      renderCounts();
+      renderTicketTracker();
+
+      document.getElementById("muteChips").innerHTML = MUTE_SHOWS.map(s =>
+        `<button class="chip ${mutedShows.has(s) ? "muted" : ""}" onclick="toggleMute('${s}')">${esc(s)}</button>`
+      ).join("");
 
       const wire = (feed.ticker && feed.ticker.length ? feed.ticker : feed.items || []).slice(0, 16);
       const wHtml = wire.map(x => `<a href="${esc(x.link || "#")}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join("");
@@ -533,14 +743,14 @@
 
       const articles = currentArticles();
       const videos = currentVideos();
-      const hiddenCount = (feed.items || []).filter(it => hideSpoilers && it.spoiler).length;
+      const hiddenCount = (feed.items || []).filter(it => (hideSpoilers && it.spoiler) || isMuted(it)).length;
       const dt = feed.updatedAt ? new Date(feed.updatedAt).toLocaleTimeString() : "—";
 
       document.getElementById("statusText").innerHTML =
         `Total items: <strong>${(feed.items || []).length}</strong><br>` +
         `Articles shown: <strong>${articles.length}</strong><br>` +
         `Videos found: <strong>${videos.length}</strong><br>` +
-        `Spoilers hidden: <strong>${hiddenCount}</strong><br>` +
+        `Filtered out: <strong>${hiddenCount}</strong><br>` +
         `Updated: <strong>${esc(dt)}</strong>` +
         (feed.loadError ? `<br><span style="color:#fca5a5;">Error: ${esc(feed.loadError)}</span>` : "");
 
@@ -554,18 +764,21 @@
       }
 
       if (!articles.length && !videos.length) {
-        main.innerHTML = `<div class="empty">No items match this view. Try toggling <strong>Spoilers: Shown</strong> or clearing search.</div>`;
+        main.innerHTML = `<div class="empty">No items match this view. Try toggling <strong>Spoilers: Shown</strong>, unmuting shows, or clearing search.</div>`;
         return;
       }
 
       let html = "";
       if (articles.length) {
         const [lead, ...rest] = articles;
+        const leadMedia = lead.image
+          ? `<img src="${esc(lead.image)}" alt="" onerror="this.parentElement.innerHTML='<div class=&quot;card-fallback&quot; style=&quot;height:100%;aspect-ratio:auto;&quot;>GW • ${esc(lead.category)}</div>'" />`
+          : `<div class="card-fallback" style="height:100%;aspect-ratio:auto;">GW • ${esc(lead.category)}</div>`;
         html += `
           <section class="hero">
-            ${lead.image ? `<img src="${esc(lead.image)}" alt="" onerror="this.style.display='none'" />` : `<div style="background:#182030;min-height:220px;"></div>`}
+            <div class="hero-media">${leadMedia}</div>
             <div class="hero-body">
-              <div class="meta">${esc(lead.category)} • ${esc(lead.source)}</div>
+              <div class="meta">${esc(lead.category)} • ${esc(lead.source)}${isNew(lead) ? ` <span class="new-pill">NEW</span>` : ""}</div>
               <h2 onclick="openItem(0)">${esc(lead.title)}</h2>
               <p>${esc(lead.summary || "")}</p>
               <div class="card-foot">
@@ -580,18 +793,23 @@
           html += `<div class="sec-hdr">${esc(heading)} <button onclick="setView('YouTube')">See All →</button></div><div class="grid" style="margin-bottom:18px;">${renderVideoCards(videos.slice(0, 6))}</div>`;
         }
 
-        const cardsHtml = rest.slice(0, 30).map((it, i) => `
+        const cardsHtml = rest.slice(0, 36).map((it, i) => {
+          const media = it.image
+            ? `<div class="card-media"><img src="${esc(it.image)}" alt="" loading="lazy" onerror="this.parentElement.outerHTML='<div class=&quot;card-fallback&quot;>GW • ${esc(it.category)}</div>'" /></div>`
+            : `<div class="card-fallback">GW • ${esc(it.category)}</div>`;
+          return `
           <article class="card">
-            ${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ""}
+            ${media}
             <div class="card-body">
-              <div class="meta">${esc(it.category)} • ${esc(it.source)}</div>
+              <div class="meta">${esc(it.category)} • ${esc(it.source)}${isNew(it) ? ` <span class="new-pill">NEW</span>` : ""}</div>
               <h3 class="card-title" onclick="openItem(${i + 1})">${esc(it.title)}</h3>
               <div class="card-foot">
                 <button class="btn" onclick="toggleSave('${esc(it.link)}')">${saved.has(it.link) ? "★ Saved" : "☆ Save"}</button>
                 <button class="link-btn" onclick="openItem(${i + 1})">Read →</button>
               </div>
             </div>
-          </article>`).join("");
+          </article>`;
+        }).join("");
 
         html += `<div class="sec-hdr">Latest News</div><div class="grid">${cardsHtml}</div>`;
       } else if (videos.length) {
@@ -602,9 +820,19 @@
     }
 
     document.addEventListener("keydown", e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        openCmd();
+        return;
+      }
       if (e.key === "Escape") {
         closeVideoModal();
         closeDrawer();
+        closeCmd();
+      } else if (drawerIdx >= 0 && (e.key === "ArrowRight" || e.key.toLowerCase() === "j")) {
+        stepDrawer(1);
+      } else if (drawerIdx >= 0 && (e.key === "ArrowLeft" || e.key.toLowerCase() === "k")) {
+        stepDrawer(-1);
       }
     });
 
