@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch RSS & YouTube feeds, auto-parse ticket counts, and write feed.json for Grzzer Wire v2."""
+"""Fetch RSS & YouTube feeds, track ticket history, compute trending topics, and write feed.json for Grzzer Wire v3."""
 
 import copy
 import datetime as dt
@@ -13,7 +13,8 @@ from collections import Counter
 from pathlib import Path
 
 OUT_FILE = Path("feed.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/2.0)"
+HISTORY_FILE = Path("ticket_history.json")
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/3.0)"
 TIMEOUT = 15
 
 FEEDS = [
@@ -101,7 +102,7 @@ FEEDS = [
             "&hl=en-US&gl=US&ceid=US:en"
         ),
     },
-    # --- YouTube Channels (All Existing + Verified Additions) ---
+    # --- YouTube Channels ---
     {
         "source": "YouTube • AEW Wrestling",
         "category": "AEW",
@@ -165,6 +166,20 @@ SPOILER_RE = re.compile(
 TAG_RE = re.compile(r"<[^>]+>")
 IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 
+TREND_KEYWORDS = [
+    ("Revolution", r"\brevolution\b"),
+    ("WrestleMania", r"\bwrestlemania\b"),
+    ("WBD / Skydance", r"\b(?:wbd|warner|skydance)\b"),
+    ("TKO / Netflix", r"\b(?:tko|netflix)\b"),
+    ("Ratings", r"\b(?:ratings?|viewers?|demo)\b"),
+    ("Tickets / Gate", r"\b(?:wrestletix|ticket|gate|sellout|attendance)\b"),
+    ("GCW / Indie", r"\b(?:gcw|triller|collective|roh|tna|njpw|cmll)\b"),
+    ("Doomsday / MCU", r"\b(?:doomsday|avengers|secret wars|mcu)\b"),
+    ("Jets", r"\bjets\b"),
+    ("Giants", r"\bgiants\b"),
+    ("Contracts", r"\b(?:contract|expir\w*|re-sign\w*)\b"),
+]
+
 DEFAULT_TICKET_EVENTS = [
     {
         "id": "rev2027",
@@ -203,7 +218,6 @@ def load_previous_tickets() -> list[dict]:
 
 
 def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict]:
-    """Scan incoming Wrestlenomics/Business items for updated ticket figures."""
     patterns = {
         "distributed": re.compile(r"(?:tickets\s+)?distributed[:\s]+([\d,]+)", re.I),
         "setup": re.compile(r"(?:current\s+)?setup[:\s]+([\d,]+)", re.I),
@@ -239,6 +253,42 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
                 if m:
                     ev[field] = m.group(1)
     return events
+
+
+def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
+    history: dict[str, list[dict]] = {}
+    if HISTORY_FILE.exists():
+        try:
+            history = json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            history = {}
+
+    now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    for ev in events:
+        dist_raw = str(ev.get("distributed", "")).replace(",", "")
+        if not dist_raw.isdigit():
+            continue
+        dist_val = int(dist_raw)
+        series = history.setdefault(ev["id"], [])
+        if not series or series[-1].get("t", "")[:13] != now_iso[:13] or series[-1].get("v") != dist_val:
+            series.append({"t": now_iso, "v": dist_val})
+        history[ev["id"]] = series[-28:]  # Keep last ~14 days of 12h snapshots
+
+    HISTORY_FILE.write_text(json.dumps(history, indent=2), encoding="utf-8")
+    return history
+
+
+def compute_trending(all_items: list[dict]) -> list[dict]:
+    articles = [x for x in all_items if x["type"] == "article"]
+    results = []
+    for label, regex in TREND_KEYWORDS:
+        pat = re.compile(regex, re.I)
+        count = sum(1 for a in articles if pat.search(f"{a.get('title', '')} {a.get('summary', '')}"))
+        if count >= 2:
+            query_term = label.split("/")[0].strip()
+            results.append({"label": label, "query": query_term, "count": count})
+    results.sort(key=lambda x: x["count"], reverse=True)
+    return results[:7]
 
 
 def clean_text(raw: str) -> str:
@@ -346,7 +396,7 @@ def write_summary(health_rows: list[str], total: int, ticket_events: list[dict])
         for ev in ticket_events
     ]
     lines = [
-        "### Grzzer Wire Feed & Ticket Sync",
+        "### Grzzer Wire v3 Feed & Ticket Sync",
         f"Total unique items written: **{total}**",
         "",
         "#### Ticket Tracker",
@@ -383,12 +433,16 @@ def main() -> None:
 
     counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
     ticket_events = parse_ticket_updates(all_items, load_previous_tickets())
+    ticket_history = update_ticket_history(ticket_events)
+    trending = compute_trending(all_items)
 
     output = {
         "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
         "countsByCategory": counts_by_cat,
+        "trending": trending,
         "ticketBanner": ticket_events[0],
         "ticketEvents": ticket_events,
+        "ticketHistory": ticket_history,
         "ticker": [
             {"title": x["title"], "link": x["link"]}
             for x in all_items
