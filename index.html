@@ -3,56 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grzzer Wire — Broadcast Sports &amp; Culture</title>
+  <title>Grzzer Wire — Live Broadcast Terminal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #070a0f;
-      --panel: rgba(16, 22, 34, 0.88);
-      --panel-solid: #101622;
-      --panel-2: #172032;
+      --bg: #06090e;
+      --panel: rgba(15, 21, 33, 0.86);
+      --panel-solid: #0f1521;
+      --panel-2: #161f31;
       --line: rgba(255,255,255,.08);
       --line-hi: rgba(255,255,255,.18);
       --text: #f8fafc;
       --muted: #93a4bc;
       --accent: #e11d2e;
+      --accent-glow: rgba(225,29,46,.16);
       --aew: #e11d2e;
       --wwe: #f59e0b;
       --nfl: #38bdf8;
       --marvel: #a855f7;
       --biz: #10b981;
       --gold: #f59e0b;
-      --green: #10b981;
     }
-    body[data-desk="AEW"] { --accent: var(--aew); }
-    body[data-desk="WWE"] { --accent: var(--wwe); }
-    body[data-desk="NFL"], body[data-desk="Jets"], body[data-desk="Giants"] { --accent: var(--nfl); }
-    body[data-desk="Marvel"] { --accent: var(--marvel); }
-    body[data-desk="Business"] { --accent: var(--biz); }
+    body[data-desk="AEW"] { --accent: var(--aew); --accent-glow: rgba(225,29,46,.18); }
+    body[data-desk="WWE"] { --accent: var(--wwe); --accent-glow: rgba(245,158,11,.16); }
+    body[data-desk="NFL"], body[data-desk="Jets"], body[data-desk="Giants"] { --accent: var(--nfl); --accent-glow: rgba(56,189,248,.16); }
+    body[data-desk="Marvel"] { --accent: var(--marvel); --accent-glow: rgba(168,85,247,.18); }
+    body[data-desk="Business"] { --accent: var(--biz); --accent-glow: rgba(16,185,129,.17); }
 
     * { box-sizing: border-box; }
     body {
       margin: 0;
       background:
-        radial-gradient(1200px 420px at 12% -6%, rgba(225,29,46,.12), transparent 60%),
-        radial-gradient(900px 360px at 88% -8%, rgba(56,189,248,.09), transparent 60%),
+        radial-gradient(1100px 440px at 14% -8%, var(--accent-glow), transparent 62%),
+        radial-gradient(900px 360px at 88% -8%, rgba(56,189,248,.08), transparent 60%),
         var(--bg);
       color: var(--text);
       font-family: "Inter", system-ui, sans-serif;
       min-height: 100vh;
+      transition: background 0.35s ease;
     }
     .container { max-width: 1440px; margin: 0 auto; padding: 0 18px; }
 
     /* Glass Broadcast Masthead */
     .masthead {
       position: sticky; top: 0; z-index: 40;
-      background: rgba(10, 14, 22, 0.82);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      background: rgba(8, 12, 20, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       border-bottom: 2px solid var(--accent);
-      transition: border-color .2s ease;
+      transition: border-color .25s ease;
     }
     .masthead-inner {
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
@@ -60,10 +61,10 @@
     }
     .logo { display: flex; align-items: center; gap: 10px; cursor: pointer; }
     .logo-badge {
-      background: linear-gradient(135deg, var(--accent), #991b1b);
+      background: linear-gradient(135deg, var(--accent), #7f1d1d);
       color: #fff; font-family: "Barlow Condensed", sans-serif; font-style: italic;
-      font-weight: 800; font-size: 22px; padding: 2px 10px; border-radius: 4px;
-      letter-spacing: .04em; box-shadow: 0 4px 14px rgba(0,0,0,.35);
+      font-weight: 800; font-size: 22px; padding: 2px 10px; border-radius: 5px;
+      letter-spacing: .04em; box-shadow: 0 4px 16px rgba(0,0,0,.45);
     }
     .logo-sub { font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
     .nav { display: flex; gap: 2px; flex-wrap: wrap; }
@@ -79,7 +80,7 @@
       background: var(--panel-2); color: #fff; border: 1px solid var(--line-hi);
       border-radius: 5px; padding: 6px 10px; font-size: 11px; font-weight: 700;
       text-transform: uppercase; letter-spacing: .03em; cursor: pointer;
-      transition: background .15s, border-color .15s;
+      transition: background .15s, border-color .15s, transform .12s;
     }
     .btn:hover { background: #202c44; border-color: rgba(255,255,255,.32); }
     .btn.shield-on { border-color: rgba(16,185,129,.55); color: #6ee7b7; }
@@ -88,43 +89,38 @@
     /* Top Leaderboard */
     .ad-leaderboard {
       margin: 12px 0;
-      background: linear-gradient(90deg, rgba(22,29,43,.92) 0%, rgba(29,18,25,.9) 55%, rgba(17,34,30,.92) 100%);
-      border: 1px solid var(--line-hi);
-      border-radius: 8px;
-      padding: 10px 16px;
+      background: linear-gradient(90deg, rgba(20,27,41,.92) 0%, rgba(28,17,24,.9) 55%, rgba(15,32,28,.92) 100%);
+      border: 1px solid var(--line-hi); border-radius: 9px; padding: 10px 16px;
       display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
     }
-    .ad-tag {
-      font-size: 9px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
-      color: var(--muted); border: 1px solid var(--line-hi); padding: 2px 6px; border-radius: 3px;
-    }
+    .ad-tag { font-size: 9px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line-hi); padding: 2px 6px; border-radius: 3px; }
     .ad-copy strong { font-family: "Barlow Condensed", sans-serif; font-size: 19px; letter-spacing: .02em; text-transform: uppercase; display: block; margin-top: 2px; }
     .ad-copy span { display: block; font-size: 12px; color: var(--muted); }
-    .ad-cta {
-      background: var(--gold); color: #090b0f; text-decoration: none;
-      font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 8px 14px; border-radius: 5px;
-    }
+    .ad-cta { background: var(--gold); color: #090b0f; text-decoration: none; font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 8px 14px; border-radius: 5px; }
 
-    /* Wire Ticker */
+    /* Wire Ticker with Live Dot */
     .wire-bar {
       display: flex; align-items: center; gap: 10px;
       background: var(--panel); border: 1px solid var(--line); border-radius: 7px;
       padding: 7px 12px; margin-bottom: 14px; overflow: hidden;
     }
-    .wire-pill { background: var(--accent); color: #fff; font-size: 10px; font-weight: 800; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; flex: 0 0 auto; }
+    .wire-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--accent); color: #fff; font-size: 10px; font-weight: 800;
+      text-transform: uppercase; padding: 3px 9px; border-radius: 4px; flex: 0 0 auto;
+    }
+    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: #fff; animation: pulseDot 1.6s infinite; }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.75); } }
     .wire-track { overflow: hidden; white-space: nowrap; flex: 1; }
     .wire-inner { display: inline-flex; gap: 28px; padding-left: 6px; animation: marquee 140s linear infinite; }
     .wire-inner:hover { animation-play-state: paused; }
-    .wire-inner a { color: #e2e8f0; text-decoration: none; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .wire-inner a { color: #e2e8f0; text-decoration: none; font-size: 12px; font-weight: 600; }
     .wire-inner a:hover { color: var(--gold); }
     @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
     /* 3-Column Layout */
-    .layout { display: grid; grid-template-columns: 224px minmax(0, 1fr) 316px; gap: 18px; align-items: start; padding-bottom: 64px; }
-    .side-box {
-      background: var(--panel); border: 1px solid var(--line);
-      border-radius: 10px; padding: 13px; margin-bottom: 14px;
-    }
+    .layout { display: grid; grid-template-columns: 224px minmax(0, 1fr) 324px; gap: 18px; align-items: start; padding-bottom: 64px; }
+    .side-box { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 13px; margin-bottom: 14px; }
     .side-title {
       font-family: "Barlow Condensed", sans-serif; font-size: 15px; font-weight: 800;
       text-transform: uppercase; letter-spacing: .05em; margin: 0 0 10px;
@@ -142,18 +138,27 @@
     .chip {
       font-size: 10.5px; font-weight: 700; line-height: 1.25; padding: 5px 9px; border-radius: 99px;
       background: var(--panel-2); border: 1px solid var(--line); color: var(--muted); cursor: pointer; white-space: nowrap;
+      transition: border-color .15s, color .15s, background .15s;
     }
+    .chip:hover { border-color: var(--line-hi); color: #fff; }
+    .chip.active { background: rgba(255,255,255,.1); border-color: var(--accent); color: #fff; }
     .chip.muted { background: rgba(225,29,46,.2); border-color: rgba(225,29,46,.55); color: #fca5a5; text-decoration: line-through; }
 
-    .search-row { display: flex; gap: 8px; margin-bottom: 14px; }
-    .search-box { flex: 1; background: var(--panel); border: 1px solid var(--line-hi); border-radius: 7px; padding: 9px 12px; color: #fff; font-size: 13px; }
+    /* Search, Trending & Source Pills */
+    .search-row { display: flex; gap: 8px; margin-bottom: 10px; }
+    .search-box { flex: 1; background: var(--panel); border: 1px solid var(--line-hi); border-radius: 7px; padding: 9px 12px; color: #fff; font-size: 13px; outline: none; }
+    .search-box:focus { border-color: var(--accent); }
+    .trend-bar, .source-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+    .bar-label { font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 2px; }
 
     /* Center News & Videos */
     .hero {
       display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px;
       background: var(--panel); border: 1px solid var(--line-hi);
       border-radius: 10px; overflow: hidden; margin-bottom: 18px;
+      animation: fadeUp .22s ease;
     }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
     .hero-media { position: relative; min-height: 270px; background: #0e1420; display: flex; align-items: center; justify-content: center; }
     .hero-media img { width: 100%; height: 100%; min-height: 270px; object-fit: cover; display: block; }
     .hero-body { padding: 18px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
@@ -168,11 +173,7 @@
       text-transform: uppercase; letter-spacing: .04em; margin: 18px 0 10px;
       padding-left: 10px; border-left: 4px solid var(--accent);
     }
-    .sec-hdr button {
-      background: var(--panel-2); border: 1px solid var(--line-hi); color: #fff;
-      font-family: "Inter", sans-serif; font-size: 10.5px; font-weight: 700;
-      padding: 4px 10px; border-radius: 4px; cursor: pointer;
-    }
+    .sec-hdr button { background: var(--panel-2); border: 1px solid var(--line-hi); color: #fff; font-family: "Inter", sans-serif; font-size: 10.5px; font-weight: 700; padding: 4px 10px; border-radius: 4px; cursor: pointer; }
 
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; align-items: stretch; }
     body.compact .grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 9px; }
@@ -181,6 +182,7 @@
       background: var(--panel); border: 1px solid var(--line); border-radius: 9px;
       overflow: hidden; display: flex; flex-direction: column; height: 100%;
       transition: transform .15s ease, border-color .15s ease;
+      animation: fadeUp .2s ease;
     }
     .card:hover { transform: translateY(-2px); border-color: var(--line-hi); }
     .card-media { width: 100%; aspect-ratio: 16/9; overflow: hidden; background: #0e1420; position: relative; }
@@ -188,11 +190,11 @@
     .card-fallback {
       width: 100%; aspect-ratio: 16/9;
       background:
-        radial-gradient(circle at 80% 20%, rgba(255,255,255,.06), transparent 55%),
+        radial-gradient(circle at 80% 20%, var(--accent-glow), transparent 58%),
         linear-gradient(135deg, #141d2f 0%, #0b1019 100%);
       display: flex; align-items: center; justify-content: center;
       font-family: "Barlow Condensed", sans-serif; font-size: 18px; font-weight: 800;
-      letter-spacing: .14em; color: rgba(255,255,255,.32); text-transform: uppercase;
+      letter-spacing: .14em; color: rgba(255,255,255,.35); text-transform: uppercase;
       border-bottom: 1px solid var(--line);
     }
     .card-body { padding: 12px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
@@ -203,33 +205,25 @@
 
     .vid-thumb { position: relative; display: block; aspect-ratio: 16/9; width: 100%; background: #121722; overflow: hidden; }
     .vid-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .15s ease; }
-    .vid-thumb::after {
-      content: ""; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,0) 42%, rgba(0,0,0,.52) 100%);
-      pointer-events: none;
-    }
-    .vid-badge {
-      position: absolute; top: 8px; left: 8px; z-index: 2;
-      background: rgba(225,29,46,.92); color: #fff;
-      font-size: 10px; font-weight: 800; letter-spacing: .04em;
-      padding: 3px 8px; border-radius: 3px; box-shadow: 0 2px 6px rgba(0,0,0,.45);
-    }
+    .vid-thumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,0) 42%, rgba(0,0,0,.52) 100%); pointer-events: none; }
+    .vid-badge { position: absolute; top: 8px; left: 8px; z-index: 2; background: rgba(225,29,46,.92); color: #fff; font-size: 10px; font-weight: 800; letter-spacing: .04em; padding: 3px 8px; border-radius: 3px; box-shadow: 0 2px 6px rgba(0,0,0,.45); }
 
-    /* Right Rail Ticket Switcher & Promos */
+    /* Ticket Tracker + Capacity Bar + SVG Sparkline */
     .tix-tabs { display: flex; gap: 6px; margin-bottom: 8px; }
-    .tix-tab {
-      flex: 1; background: var(--panel-2); border: 1px solid var(--line); color: var(--muted);
-      font-size: 10.5px; font-weight: 800; text-transform: uppercase; padding: 5px 6px; border-radius: 5px; cursor: pointer;
-    }
+    .tix-tab { flex: 1; background: var(--panel-2); border: 1px solid var(--line); color: var(--muted); font-size: 10.5px; font-weight: 800; text-transform: uppercase; padding: 5px 6px; border-radius: 5px; cursor: pointer; }
     .tix-tab.active { border-color: var(--accent); color: #fff; }
+    .cap-wrap { margin: 8px 0 10px; }
+    .cap-meta { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
+    .cap-bar { height: 7px; border-radius: 99px; background: rgba(255,255,255,.08); overflow: hidden; }
+    .cap-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--accent), var(--gold)); transition: width .4s ease; }
+    .spark-box { background: rgba(8,12,20,.65); border: 1px solid var(--line); border-radius: 6px; padding: 7px 8px; margin-bottom: 9px; }
+    .spark-lbl { font-size: 9.5px; color: var(--muted); text-transform: uppercase; font-weight: 700; display: flex; justify-content: space-between; margin-bottom: 4px; }
     .tix-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .tix-cell { background: var(--panel-2); padding: 9px; border-radius: 6px; border: 1px solid var(--line); }
     .tix-cell strong { display: block; font-size: 16px; }
     .tix-cell span { font-size: 10px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
-    .ad-rail {
-      background: linear-gradient(180deg, rgba(27,34,52,.9) 0%, rgba(16,21,32,.95) 100%);
-      border: 1px solid var(--line-hi); border-radius: 10px; padding: 14px; margin-bottom: 14px;
-    }
+
+    .ad-rail { background: linear-gradient(180deg, rgba(27,34,52,.9) 0%, rgba(16,21,32,.95) 100%); border: 1px solid var(--line-hi); border-radius: 10px; padding: 14px; margin-bottom: 14px; }
     .ad-rail h4 { margin: 6px 0 4px; font-family: "Barlow Condensed", sans-serif; font-size: 20px; text-transform: uppercase; }
     .ad-rail p { margin: 0 0 10px; font-size: 12px; color: var(--muted); line-height: 1.45; }
 
@@ -260,6 +254,11 @@
     .cmd-item { display: flex; justify-content: space-between; width: 100%; background: none; border: none; color: #e2e8f0; padding: 9px 12px; border-radius: 6px; cursor: pointer; text-align: left; font-size: 13px; }
     .cmd-item:hover { background: var(--panel-2); color: #fff; }
 
+    /* Loading Shimmer */
+    .shimmer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; }
+    .shimmer-card { height: 240px; border-radius: 9px; background: linear-gradient(90deg, rgba(255,255,255,.04) 25%, rgba(255,255,255,.09) 50%, rgba(255,255,255,.04) 75%); background-size: 200% 100%; animation: sh 1.2s infinite; }
+    @keyframes sh { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
     .empty { background: var(--panel); border: 1px dashed var(--line-hi); border-radius: 10px; padding: 28px; text-align: center; color: var(--muted); }
 
     @media (max-width: 1080px) {
@@ -275,7 +274,7 @@
         <span class="logo-badge">GW</span>
         <div>
           <div style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;line-height:1;">GRZZER WIRE</div>
-          <div class="logo-sub">Broadcast Sports &amp; Culture</div>
+          <div class="logo-sub">Live Broadcast Terminal v3</div>
         </div>
       </div>
       <nav class="nav" id="topNav">
@@ -308,7 +307,7 @@
     </div>
 
     <div class="wire-bar">
-      <span class="wire-pill">Live Wire</span>
+      <span class="wire-pill"><span class="live-dot"></span>Live Wire</span>
       <div class="wire-track"><div class="wire-inner" id="wireInner"></div></div>
     </div>
 
@@ -338,16 +337,24 @@
 
       <main>
         <div class="search-row">
-          <input id="search" class="search-box" type="search" placeholder="Search headlines, Wrestlenomics, GCW, Jets, Giants, Marvel, YouTube..." oninput="render()" />
+          <input id="search" class="search-box" type="search" placeholder="Search headlines, Wrestlenomics, GCW, Jets, Giants, Marvel… (press / to focus)" oninput="render()" />
         </div>
-        <div id="mainView"></div>
+        <div id="trendBar" class="trend-bar"></div>
+        <div id="sourceBar" class="source-bar"></div>
+        <div id="mainView">
+          <div class="shimmer-grid">
+            <div class="shimmer-card"></div><div class="shimmer-card"></div><div class="shimmer-card"></div>
+          </div>
+        </div>
       </main>
 
       <aside>
         <div class="side-box">
           <div class="side-title">Ticket Tracker</div>
           <div class="tix-tabs" id="tixTabs"></div>
-          <div style="font-size:12px;font-weight:700;margin-bottom:8px;" id="tixEvent">AEW Revolution 2027 • SoFi Stadium</div>
+          <div style="font-size:12px;font-weight:700;margin-bottom:4px;" id="tixEvent">AEW Revolution 2027 • SoFi Stadium</div>
+          <div id="tixCapWrap" class="cap-wrap"></div>
+          <div id="tixSparkWrap" class="spark-box"></div>
           <div class="tix-grid" id="tixGrid"></div>
         </div>
 
@@ -407,6 +414,8 @@
   <script>
     const FALLBACK_FEED = {
       updatedAt: new Date().toISOString(),
+      trending: [],
+      ticketHistory: {},
       ticketEvents: [
         { id: "rev2027", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
         { id: "wm43", label: "WM 43", event: "WWE WrestleMania 43 • Night One", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
@@ -421,7 +430,7 @@
     const MUTE_SHOWS = ["Dynamite", "Collision", "Raw", "SmackDown", "NXT", "Worlds End"];
 
     let feed = FALLBACK_FEED;
-    let view = "Home", filter = "All", hideSpoilers = true, compact = false, tixIdx = 0, drawerIdx = -1;
+    let view = "Home", filter = "All", sourceFilter = "All", hideSpoilers = true, compact = false, tixIdx = 0, drawerIdx = -1;
     let saved = new Set(), mutedShows = new Set();
     let lastVisitMs = 0;
 
@@ -507,6 +516,7 @@
 
     function setView(v) {
       view = v;
+      sourceFilter = "All";
       if (v === "NFL") filter = "All";
       else if (["AEW","WWE","Marvel","Business"].includes(v)) filter = v;
       else if (v === "Home" || v === "YouTube") filter = "All";
@@ -518,8 +528,20 @@
 
     function setFilter(f) {
       filter = f;
+      sourceFilter = "All";
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b.dataset.f === f));
       applyDeskAccent();
+      render();
+    }
+
+    function setSourceFilter(s) {
+      sourceFilter = sourceFilter === s ? "All" : s;
+      render();
+    }
+
+    function applyTrend(q) {
+      const box = document.getElementById("search");
+      box.value = box.value.trim().toLowerCase() === q.toLowerCase() ? "" : q;
       render();
     }
 
@@ -593,7 +615,7 @@
       return !q || `${it.title || ""} ${it.source || ""} ${it.category || ""}`.toLowerCase().includes(q);
     }
 
-    function currentArticles() {
+    function baseArticles() {
       const q = document.getElementById("search").value.trim().toLowerCase();
       return (feed.items || []).filter(it => {
         if (hideSpoilers && it.spoiler) return false;
@@ -613,6 +635,12 @@
       });
     }
 
+    function currentArticles() {
+      const list = baseArticles();
+      if (sourceFilter === "All") return list;
+      return list.filter(it => (it.source || "") === sourceFilter);
+    }
+
     function currentVideos() {
       const q = document.getElementById("search").value.trim().toLowerCase();
       const seen = new Set();
@@ -630,13 +658,7 @@
         const topic = (view === "Home" || view === "YouTube") ? filter : view;
 
         if (topic === "Business") {
-          return (
-            cat === "business" ||
-            src.includes("wrestlenomics") ||
-            src.includes("post wrestling") ||
-            src.includes("wrestling observer") ||
-            BIZ_VID_RE.test(title)
-          ) && matchesQuery(it, q);
+          return (cat === "business" || src.includes("wrestlenomics") || src.includes("post wrestling") || BIZ_VID_RE.test(title)) && matchesQuery(it, q);
         }
         if (topic === "AEW") return (cat === "aew" || src.includes("aew") || title.includes("aew")) && matchesQuery(it, q);
         if (topic === "WWE") return (cat === "wwe" || src.includes("wwe") || title.includes("wwe")) && matchesQuery(it, q);
@@ -686,16 +708,53 @@
       });
     }
 
+    function buildSparklineSvg(points) {
+      if (!points || points.length < 2) {
+        return `<div style="font-size:10px;color:var(--muted);">Collecting 12h snapshots… (1 point logged)</div>`;
+      }
+      const w = 260, h = 44, pad = 4;
+      const vals = points.map(p => p.v);
+      const min = Math.min(...vals), max = Math.max(...vals);
+      const span = Math.max(max - min, 1);
+      const coords = vals.map((v, i) => {
+        const x = pad + (i / (vals.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((v - min) / span) * (h - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(" ");
+      return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" preserveAspectRatio="none">
+        <polyline fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" points="${coords}" />
+      </svg>`;
+    }
+
     function renderTicketTracker() {
       const events = (feed.ticketEvents && feed.ticketEvents.length)
         ? feed.ticketEvents
-        : (feed.ticketBanner ? [{ label: "Main", ...feed.ticketBanner }] : FALLBACK_FEED.ticketEvents);
+        : FALLBACK_FEED.ticketEvents;
       if (tixIdx >= events.length) tixIdx = 0;
       const t = events[tixIdx];
+
       document.getElementById("tixTabs").innerHTML = events.map((ev, i) =>
         `<button class="tix-tab ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};renderTicketTracker()">${esc(ev.label || `Event ${i + 1}`)}</button>`
       ).join("");
       document.getElementById("tixEvent").textContent = t.event;
+
+      const distNum = parseInt(String(t.distributed || "").replace(/,/g, ""), 10);
+      const setupNum = parseInt(String(t.setup || "").replace(/,/g, ""), 10);
+      const capWrap = document.getElementById("tixCapWrap");
+      if (Number.isFinite(distNum) && Number.isFinite(setupNum) && setupNum > 0) {
+        const pct = Math.min(100, (distNum / setupNum) * 100).toFixed(1);
+        capWrap.innerHTML = `
+          <div class="cap-meta"><span>Capacity Sold</span><span>${pct}%</span></div>
+          <div class="cap-bar"><div class="cap-fill" style="width:${pct}%"></div></div>`;
+      } else {
+        capWrap.innerHTML = "";
+      }
+
+      const history = (feed.ticketHistory && feed.ticketHistory[t.id]) || [];
+      document.getElementById("tixSparkWrap").innerHTML = `
+        <div class="spark-lbl"><span>Distribution Trend</span><span>${history.length} pts</span></div>
+        ${buildSparklineSvg(history)}`;
+
       document.getElementById("tixGrid").innerHTML = `
         <div class="tix-cell"><strong>${esc(t.distributed)}</strong><span>Dist (${esc(t.delta)})</span></div>
         <div class="tix-cell"><strong>${esc(t.setup)}</strong><span>Setup</span></div>
@@ -734,10 +793,34 @@
       });
     }
 
+    function renderBars() {
+      const trendBar = document.getElementById("trendBar");
+      const trends = feed.trending || [];
+      if (trends.length && view !== "YouTube") {
+        trendBar.innerHTML = `<span class="bar-label">Trending:</span>` + trends.map(t =>
+          `<button class="chip" onclick="applyTrend('${esc(t.query)}')">${esc(t.label)} <span style="opacity:.65;">${t.count}</span></button>`
+        ).join("");
+      } else {
+        trendBar.innerHTML = "";
+      }
+
+      const sourceBar = document.getElementById("sourceBar");
+      if (view === "YouTube") { sourceBar.innerHTML = ""; return; }
+      const sources = [...new Set(baseArticles().map(a => a.source).filter(Boolean))];
+      if (sources.length > 1) {
+        sourceBar.innerHTML = `<span class="bar-label">Sources:</span>` +
+          `<button class="chip ${sourceFilter === "All" ? "active" : ""}" onclick="setSourceFilter('All')">All</button>` +
+          sources.map(s => `<button class="chip ${sourceFilter === s ? "active" : ""}" onclick="setSourceFilter('${esc(s)}')">${esc(s)}</button>`).join("");
+      } else {
+        sourceBar.innerHTML = "";
+      }
+    }
+
     function render() {
       document.getElementById("densityBtn").textContent = compact ? "Compact: On" : "Compact: Off";
       renderCounts();
       renderTicketTracker();
+      renderBars();
 
       document.getElementById("muteChips").innerHTML = MUTE_SHOWS.map(s =>
         `<button class="chip ${mutedShows.has(s) ? "muted" : ""}" onclick="toggleMute('${s}')">${esc(s)}</button>`
@@ -771,7 +854,7 @@
       }
 
       if (!articles.length && !videos.length) {
-        main.innerHTML = `<div class="empty">No items match this view. Try toggling <strong>Spoilers: Shown</strong>, unmuting shows, or clearing search.</div>`;
+        main.innerHTML = `<div class="empty">No items match this view. Try clearing your search/source filter, toggling <strong>Spoilers: Shown</strong>, or unmuting shows.</div>`;
         return;
       }
 
@@ -830,6 +913,11 @@
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
         openCmd();
+        return;
+      }
+      if (e.key === "/" && document.activeElement.tagName !== "INPUT") {
+        e.preventDefault();
+        document.getElementById("search").focus();
         return;
       }
       if (e.key === "Escape") {
