@@ -1,18 +1,23 @@
 {
-  "updatedAt": "2026-12-27T23:12:51.940069+00:00",
+  "updatedAt": "2026-12-27T23:40:33.050213+00:00",
   "countsByCategory": {
-    "Business": 67,
     "Marvel": 24,
-    "WWE": 30,
+    "AEW": 36,
+    "Business": 67,
     "Jets": 23,
-    "Giants": 24,
-    "AEW": 36
+    "WWE": 30,
+    "Giants": 23
   },
   "trending": [
     {
       "label": "Giants",
       "query": "Giants",
-      "count": 23
+      "count": 22
+    },
+    {
+      "label": "GCW / Indie",
+      "query": "GCW",
+      "count": 21
     },
     {
       "label": "Jets",
@@ -25,19 +30,14 @@
       "count": 20
     },
     {
-      "label": "GCW / Indie",
-      "query": "GCW",
-      "count": 20
-    },
-    {
       "label": "Doomsday / MCU",
       "query": "Doomsday",
-      "count": 18
+      "count": 20
     },
     {
       "label": "Contracts",
       "query": "Contracts",
-      "count": 12
+      "count": 13
     },
     {
       "label": "Revolution",
@@ -434,27 +434,43 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-27T23:12Z",
+        "t": "2026-12-27T23:40Z",
         "v": 12000
       }
     ],
     "wwe-aaa-sacramento": [
       {
-        "t": "2026-12-27T23:12Z",
+        "t": "2026-12-27T23:40Z",
         "v": 3081
       }
     ],
     "wwe-titus-o-neil-t": [
       {
-        "t": "2026-12-27T23:12Z",
+        "t": "2026-12-27T23:40Z",
         "v": 2016
       }
     ]
   },
   "ticker": [
     {
+      "title": "Marvel Has Destroyed What’s Great About the Multiverse - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvaUMwSWo2TzlOV0ZFWkowN0NhRWhlWkUyTE5ONVV1TVhORXNSclVHekFudEZSNGtGNzF1cnhCRmo0Yzh6dGxDZy1GMUhKOWFFSDlmMmNSNkJ1TlQtbVNIN0N4bmxKTXZocFJSdVVCMDJaWW5iZWtnMmxRdm40UQ?oc=5"
+    },
+    {
+      "title": "Daily Update: Tessa Blanchard & Esfinge marry, WWE MSG & AAA house show notes",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-tessa-blanchard-esfinge-marry-wwe-msg-aaa-house-show-notes/"
+    },
+    {
+      "title": "WOL Sunday: A deep dive into the first six months of the pro wrestling year",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-2026-pro-wrestling-year-review-aew-wwe-tna-japan-mexico/"
+    },
+    {
       "title": "AEW Dynamite: New Year's Smash [Gateway Center Arena, College Park, GA] update",
       "link": "https://wrestlenomics.com/wrestletix/2026/aew-dynamite-new-year-s-smash-gateway-center-arena-college-park-ga-update/"
+    },
+    {
+      "title": "Game Observations: seven takeaways from the Patriots loss to the Jets in Week 16 - New England Patriots",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTEdZR21CQlJjRU8xQkxxY3lTTkZDZXFrOEUzQVpjd19QMk1fYWVWWE01OEFJQURCUVl0M1VWb2Y0cHEwRzFjVklvN1RscUpsUHhER3FVSEt0Q1ZlZF9tNUFtWFVuRW9sUmlxSjJaSmtPUzRiNC1VU3N3eUV6Nno0UWpEbnNsTFJ6MEl5YUdubWRyMDBQUHU0TG1JaGpab0FmNXprUWQ5ZDFpSW1QQnc?oc=5"
     },
     {
       "title": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark - Entertainment Weekly",
@@ -477,8 +493,8 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekY5d2dBV2Zid0JlZld5UjJJZDVFUng2UkZDQ3JnN3E4RVA3Z3h5VWZYdnpHS3hYYi1FVFp4enpybVhuZ19hMG1GWXE1SWd2TEFUbjVBcnJpZnNCQkhMeEozcTRqdzN6dUVtbExPX3lxbXJqZTlQaXJVazk0eUtSdFh2cEJNc2doQlVFSUNDSFZNdkhEWmMxVm1TNnROZEVDRFlLbW5ZY18?oc=5"
     },
     {
-      "title": "NFL playoff picture: How the Giants can clinch the NFC East in Week 16 - SB Nation",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXVDMUNPOGdsUVo4dzRBbzJfandGQWh4WGQzMU5URWZaSHdTR1QyX0o0THg0clQtNVlyZlBIdHF6bVEwX1ViUlpERWliMjhuTG9EcnNGTFlqNDhJZ3ZBSElLUzh0dm9xZWY1aEtQNlNvNG8zQ1loVU5kSFlfMTVCV1Q3aWc2NlpnQlBNUkt4VXVMODBBa19ETGRJZHRwbU9U?oc=5"
+      "title": "HC Aaron Glenn Postgame Press Conference (12/27) | Week 16 - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVcxa0xxU2Z5aG1zZFAyVEFZRmhsTDY2bHhtQ2lvaDIxQXE2NldaNWlTM0ppNXQxVG9lVFFTTXRNZmJudHRFYVNSTHJfbDhPallETmt3Yy1CNEZyMW5td3VKMndrTHJqcVJueEdKLTdDb2xJRGtHYVhfZ1hFWVF0cl9kOUlGaG1fX3F3WDk0a1hVTXVhQ3AzZFJLVQ?oc=5"
     },
     {
       "title": "Woody Johnson doesn’t commit to Aaron Glenn return after Jets blow out Patriots - New York Post",
@@ -493,31 +509,113 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdGlLLUtHSjVJQ0tLY0IwdU1wd2hReWZuSGZTR2doT3NSTFNrMUxzR0dtYmt2YlVrNU5KOFd1SDJmRm1oWVRFU2FvaUZuVnpfYUU0TkJ3SHhKQm8?oc=5"
     },
     {
-      "title": "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0 - New York Jets",
+      "title": "Jets-Patriots Game Recap | Green & White Dominate Patriots, 34-0 - New York Jets",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcjVOMEdldFBFZ0ZaRmZPTHRKTXh4cXRtTWZrckxTbUxiQUEzamtYTlR6TjdreG1SdjdWaGlCNlJFSENjV3hWNEwweFFsczN4ellNTWJHMV9ReC1VVXdPMUNnOWltX1ZQZFpBUEZ1Z3VFXzlWc0V6Qmltc2s?oc=5"
     },
     {
-      "title": "Geno Smith vents frustration at Patriots players after injury - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2RsSHNFX2E2dEh5UkNuQmYxc3QyVkhGenh0ZkI5RXVpcGUzRUNvdk4zSXZ6ZjlsMmhJQ0RzTDlDMjFzeDlSYkxuV2VWTkg1QnhzaTlGRFVPVkwxVkpiMk96Yi1jeVp5UEJVV2gzNzBRdExCbVNocmFpY3Vod3hSUk9PYnVZSlJoTU45MlpUZmlUX0dieDNpM3d3aUlSUEJMSHdEREs4MV9oaktwTVJZdzdiNjU?oc=5"
-    },
-    {
-      "title": "Jets lose Geno Smith but Cade Klubnik leads them to most dominant win over Patriots in decades - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTU5vN21nN2NmRHJfZ3dBazFjaWtHRTRVVmQteVRpMWlSNHZCS1I0YzJLWWlwYlowbjFycVlPUnFiUjE5TlRicFV2blFkWVFfbTEyMDQwNm5QZzNhVlI5WDlBOW56MVAxOWVTdzdaUklnbGxUU09YR3pTWGtwUUZETXJFRnY2eV80dVNJMG1zZkNtTmVuMmJfQg?oc=5"
-    },
-    {
-      "title": "Titans CB Alontae Taylor sustains concussion in pregame collision - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXFEdHRMMmxLN01HQVJqMDAwUFFvcU96NVJadF84WFhiTVVTNE96cXFITk1QUG8zYnhoU3lTUlNOaWFKeHpYNXd0dXI1ZWxkOWlCSUJCbFRBUHpTSE5hRjFjZWhHYjc0UDFzZXJvR0hZb0RLZ1ltZ2lEWnpzOS1uOFJ1SGFsZjBjVlFvdXZaYVlPdjVnY3pIVDFIeXI1bEZMZHBMa2dpRHZQM00?oc=5"
-    },
-    {
-      "title": "Disney's Overindulgence Dooms 'Doomsday' - spyglass.org",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FaVZrS3N5VmNSdGJhSE9mYXgxek8wN1BYNVZkNmlHbVVLRWN3Y2t3dGczMlJYWk1ZT0ZqX3c5M1FFM2xQSUlaakwwTTdhNTh5SDJ6OGppa2NvZGhm?oc=5"
-    },
-    {
-      "title": "Jets crush Patriots 34-0 - NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaERDczgwVkhKWVJGbFQ2MG16eHYyLVoySUxPNk80QWRoTFUyTHpmRk5zRkd3SjlFNm5HMWRtWXJsTUJ5djl1Rml5V0RfZFRVOEdxelR0MC1FTUNqWUZoTG1vZ3VwNXRoeFJRUXFSMzByLW44UXh5M3hHQjR2N0psb0NfZC0ycDJIU2xYTFd3RQ?oc=5"
+      "title": "'Avengers: Doomsday' second weekend box office – How did it hold up? - The Daily Telegram",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0w1MldDMVU3eXZPTDZ3bk13VkNQdUxGR0U2OTlTVF9ETUdaQUpkVHRQSnJHeTdYdzlOeDZKckxWNmgzZ2xPMVJZRHpsQVBqOUE0MzlGalBFbXJjVmFEQmllelJGSFFMS29uQXZJWVkwRHdRV2hGVjFBYnVzdGFhZEE1RkNacmt0UkR5SmFMQnNVcmk3MndIOENVMjFMV3RUNHEtVExWWmRRd1RFTW9MV3N0SGhQTGhCYWZfRHJ3?oc=5"
     }
   ],
   "items": [
+    {
+      "title": "Marvel Has Destroyed What’s Great About the Multiverse - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvaUMwSWo2TzlOV0ZFWkowN0NhRWhlWkUyTE5ONVV1TVhORXNSclVHekFudEZSNGtGNzF1cnhCRmo0Yzh6dGxDZy1GMUhKOWFFSDlmMmNSNkJ1TlQtbVNIN0N4bmxKTXZocFJSdVVCMDJaWW5iZWtnMmxRdm40UQ?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 23:28:19 GMT",
+      "summary": "Marvel Has Destroyed What’s Great About the Multiverse The New York Times",
+      "content": [
+        "Marvel Has Destroyed What’s Great About the Multiverse The New York Times"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Daily Update: Tessa Blanchard & Esfinge marry, WWE MSG & AAA house show notes",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-tessa-blanchard-esfinge-marry-wwe-msg-aaa-house-show-notes/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 23:22:02 +0000",
+      "summary": "Queen Aminata reveals she learned of grandmother’s death hours before AEW Collision match Bryan Alvarez’s AEW Collision Holiday Bash report for subscribers AEW, CMLL wrestler Persephone files to trademark ring name Two matches added to final WWE Raw of 2026 Potential update on identity of mystery masked wrestler at AAA",
+      "content": [
+        "Queen Aminata reveals she learned of grandmother’s death hours before AEW Collision match",
+        "Bryan Alvarez’s AEW Collision Holiday Bash report for subscribers",
+        "AEW, CMLL wrestler Persephone files to trademark ring name",
+        "Two matches added to final WWE Raw of 2026",
+        "Potential update on identity of mystery masked wrestler at AAA Guerra de Titanes",
+        "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG",
+        "WWE Wilkes-Barre house show results: Cody Rhodes vs. Baron Corbin in a steel cage",
+        "AAA Sacramento house show results: La Parka vs. Angel Garza, Kiana James in action",
+        "WOL: Is the Christmas night Smackdown WWE canon?",
+        "B&V: THE ALMIGHTY 2026 BRYAN & VINNY CHRISTMAS SHOW",
+        "This Week’s Wrestling Observer Newsletter",
+        "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down",
+        "The most complete look at ticket sales for AEW Revolution, comparisons with other major non-WWE shows including biggest gates adjusted for inflation in U.S. history, biggest AEW gates and projections for this show.",
+        "A look at the biggest non-WWE crowds in history",
+        "Full coverage of AEW Worlds End as well as business notes on the show.",
+        "Tokyo Dome preview for this week",
+        "AAA Guerra de Titanes coverage",
+        "Death of the GLEAT promotion",
+        "The bus crash that killed Centella/Candy Swing",
+        "A look at the life of Maple Leaf Pro administrator Jeff Kavanaugh and those whose careers he helped make",
+        "The most complete look at last week’s TV ratings, including two Raws on the same day,…"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/CS-067148_WWE_Holiday_Live_Tour_Wilkes_Barre_1920x1080.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Braelon Allen calls 1,000+ yard rushing season 'a blessing' after 34-0 domination of Patriots",
+      "link": "https://www.youtube.com/watch?v=6p68VYHxrYY",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-27T23:19:55+00:00",
+      "summary": "SNY Jets reporter Chelsea Sherrod caught up with running back Braelon Allen following the team's 34-0 win over the New England Patriots. Allen said it was \"a blessing\" to pass the 1,000 rushing yards mark for the first time in his career. S",
+      "content": [
+        "SNY Jets reporter Chelsea Sherrod caught up with running back Braelon Allen following the team's 34-0 win over the New England Patriots. Allen said it was \"a blessing\" to pass the 1,000 rushing yards mark for the first time in his career. S"
+      ],
+      "image": "https://i3.ytimg.com/vi/6p68VYHxrYY/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WOL Sunday: A deep dive into the first six months of the pro wrestling year",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-2026-pro-wrestling-year-review-aew-wwe-tna-japan-mexico/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 23:15:21 +0000",
+      "summary": "It’s a special extended play Sunday edition of Wrestling Observer Live, ad-free for our subscribers. Josh Nason returns to his year in review roots with an 90-minute deep dive into the first six months of the pro wrestling year. Among the many topics covered: WWE WrestleMania 42, the first-ever Royal Rumble in Saudi Ar",
+      "content": [
+        "It’s a special extended play Sunday edition of Wrestling Observer Live, ad-free for our subscribers.",
+        "Josh Nason returns to his year in review roots with an 90-minute deep dive into the first six months of the pro wrestling year.",
+        "Among the many topics covered:",
+        "WWE WrestleMania 42, the first-ever Royal Rumble in Saudi Arabia, and continued concerns about Night of Champions",
+        "The bizarre retirement teases/situations around AJ Styles and Brock Lesnar",
+        "AEW Revolution, Dynasty, Double or Nothing and Forbidden Door",
+        "A TNA year that started out positive with their debut on AMC but saw their creative lead fired along with several top wrestlers departing",
+        "All the other big news from WWE, AEW, NJPW, TNA, CMLL, AAA, the indies and more.",
+        "Click here to listen | Spotify | Apple Podcasts | YouTube (Sunday night) | SportsByline"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/04/20260413_Raw_FC.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cade Klubnik on his TD Celebration 😂🕺 #nyjets #nfl #touchdown #celebration",
+      "link": "https://www.youtube.com/shorts/Ll_XjojLaj0",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T23:14:01+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i1.ytimg.com/vi/Ll_XjojLaj0/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
     {
       "title": "AEW Dynamite: New Year's Smash [Gateway Center Arena, College Park, GA] update",
       "link": "https://wrestlenomics.com/wrestletix/2026/aew-dynamite-new-year-s-smash-gateway-center-arena-college-park-ga-update/",
@@ -528,6 +626,34 @@
       "content": [],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "This was SO sneaky 😭",
+      "link": "https://www.youtube.com/shorts/T9wssldyqEs",
+      "source": "YouTube • WWE",
+      "category": "WWE",
+      "pubDate": "2026-12-27T23:04:17+00:00",
+      "summary": "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------",
+      "content": [
+        "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
+      ],
+      "image": "https://i1.ytimg.com/vi/T9wssldyqEs/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Don't sleep on Shiloh Hill! 💪",
+      "link": "https://www.youtube.com/shorts/50IQ_Sm9w4Y",
+      "source": "YouTube • WWE",
+      "category": "WWE",
+      "pubDate": "2026-12-27T23:03:25+00:00",
+      "summary": "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------",
+      "content": [
+        "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
+      ],
+      "image": "https://i2.ytimg.com/vi/50IQ_Sm9w4Y/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -542,6 +668,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/lWfCFjHrREI/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Game Observations: seven takeaways from the Patriots loss to the Jets in Week 16 - New England Patriots",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTEdZR21CQlJjRU8xQkxxY3lTTkZDZXFrOEUzQVpjd19QMk1fYWVWWE01OEFJQURCUVl0M1VWb2Y0cHEwRzFjVklvN1RscUpsUHhER3FVSEt0Q1ZlZF9tNUFtWFVuRW9sUmlxSjJaSmtPUzRiNC1VU3N3eUV6Nno0UWpEbnNsTFJ6MEl5YUdubWRyMDBQUHU0TG1JaGpab0FmNXprUWQ5ZDFpSW1QQnc?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 22:50:21 GMT",
+      "summary": "Game Observations: seven takeaways from the Patriots loss to the Jets in Week 16 New England Patriots",
+      "content": [
+        "Game Observations: seven takeaways from the Patriots loss to the Jets in Week 16 New England Patriots"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -699,14 +839,14 @@
       "spoiler": false
     },
     {
-      "title": "NFL playoff picture: How the Giants can clinch the NFC East in Week 16 - SB Nation",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXVDMUNPOGdsUVo4dzRBbzJfandGQWh4WGQzMU5URWZaSHdTR1QyX0o0THg0clQtNVlyZlBIdHF6bVEwX1ViUlpERWliMjhuTG9EcnNGTFlqNDhJZ3ZBSElLUzh0dm9xZWY1aEtQNlNvNG8zQ1loVU5kSFlfMTVCV1Q3aWc2NlpnQlBNUkt4VXVMODBBa19ETGRJZHRwbU9U?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 21:56:15 GMT",
-      "summary": "NFL playoff picture: How the Giants can clinch the NFC East in Week 16 SB Nation",
+      "title": "HC Aaron Glenn Postgame Press Conference (12/27) | Week 16 - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVcxa0xxU2Z5aG1zZFAyVEFZRmhsTDY2bHhtQ2lvaDIxQXE2NldaNWlTM0ppNXQxVG9lVFFTTXRNZmJudHRFYVNSTHJfbDhPallETmt3Yy1CNEZyMW5td3VKMndrTHJqcVJueEdKLTdDb2xJRGtHYVhfZ1hFWVF0cl9kOUlGaG1fX3F3WDk0a1hVTXVhQ3AzZFJLVQ?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 21:55:33 GMT",
+      "summary": "HC Aaron Glenn Postgame Press Conference (12/27) | Week 16 New York Jets",
       "content": [
-        "NFL playoff picture: How the Giants can clinch the NFC East in Week 16 SB Nation"
+        "HC Aaron Glenn Postgame Press Conference (12/27) | Week 16 New York Jets"
       ],
       "image": "",
       "type": "article",
@@ -853,14 +993,28 @@
       "spoiler": false
     },
     {
-      "title": "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0 - New York Jets",
+      "title": "Jets-Patriots Game Recap | Green & White Dominate Patriots, 34-0 - New York Jets",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcjVOMEdldFBFZ0ZaRmZPTHRKTXh4cXRtTWZrckxTbUxiQUEzamtYTlR6TjdreG1SdjdWaGlCNlJFSENjV3hWNEwweFFsczN4ellNTWJHMV9ReC1VVXdPMUNnOWltX1ZQZFpBUEZ1Z3VFXzlWc0V6Qmltc2s?oc=5",
       "source": "Jets Web Wire",
       "category": "Jets",
       "pubDate": "Sun, 27 Dec 2026 21:20:57 GMT",
-      "summary": "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0 New York Jets",
+      "summary": "Jets-Patriots Game Recap | Green & White Dominate Patriots, 34-0 New York Jets",
       "content": [
-        "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0 New York Jets"
+        "Jets-Patriots Game Recap | Green & White Dominate Patriots, 34-0 New York Jets"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "'Avengers: Doomsday' second weekend box office – How did it hold up? - The Daily Telegram",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0w1MldDMVU3eXZPTDZ3bk13VkNQdUxGR0U2OTlTVF9ETUdaQUpkVHRQSnJHeTdYdzlOeDZKckxWNmgzZ2xPMVJZRHpsQVBqOUE0MzlGalBFbXJjVmFEQmllelJGSFFMS29uQXZJWVkwRHdRV2hGVjFBYnVzdGFhZEE1RkNacmt0UkR5SmFMQnNVcmk3MndIOENVMjFMV3RUNHEtVExWWmRRd1RFTW9MV3N0SGhQTGhCYWZfRHJ3?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 21:20:00 GMT",
+      "summary": "'Avengers: Doomsday' second weekend box office – How did it hold up? The Daily Telegram",
+      "content": [
+        "'Avengers: Doomsday' second weekend box office – How did it hold up? The Daily Telegram"
       ],
       "image": "",
       "type": "article",
@@ -875,20 +1029,6 @@
       "summary": "Geno Smith vents frustration at Patriots players after injury USA Today",
       "content": [
         "Geno Smith vents frustration at Patriots players after injury USA Today"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets lose Geno Smith but Cade Klubnik leads them to most dominant win over Patriots in decades - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTU5vN21nN2NmRHJfZ3dBazFjaWtHRTRVVmQteVRpMWlSNHZCS1I0YzJLWWlwYlowbjFycVlPUnFiUjE5TlRicFV2blFkWVFfbTEyMDQwNm5QZzNhVlI5WDlBOW56MVAxOWVTdzdaUklnbGxUU09YR3pTWGtwUUZETXJFRnY2eV80dVNJMG1zZkNtTmVuMmJfQg?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 21:16:11 GMT",
-      "summary": "Jets lose Geno Smith but Cade Klubnik leads them to most dominant win over Patriots in decades The New York Times",
-      "content": [
-        "Jets lose Geno Smith but Cade Klubnik leads them to most dominant win over Patriots in decades The New York Times"
       ],
       "image": "",
       "type": "article",
@@ -937,14 +1077,14 @@
       "spoiler": false
     },
     {
-      "title": "I Showed My Kids Napoleon Dynamite. The Response Was Mixed - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcUx2N3RPTWF4bTczQlNST016S3hBYVVWdnpzUmlKSjV4R0tranNUaXR1MTFwUnZ3MDZ1X01hN1drUXVOaTlMRjNwemFZLWtVaWcwekpCRW5hZC1SR0VPOEpOR0NPZlRrSnFVY2lWM1czOUczUzBQa3ZoaXp6LUhLZXhpVmhLTkJta0Nwb1UxOEJ3YXF5NWFiUE5ydnhBdjZTejlPcWZqX1g?oc=5",
+      "title": "I Showed My Kids Napoleon Dynamite. The Response Was Mixed - Cinemablend",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM2JUX0xyY1lVN0ZRckk2WVNYbVpWYjE2SGxUWGFOTjFvWGlYNTdpdmZoeTMzdEdXSGhVdEh6V3E1cG1mRDJPUG9zOEstOWRfcEtzN3ZGdnh6X2Q1SDl6bmdsMzl5LXlaSEswbGpEbGh4VkZOVjR5SXI1UHo5T1NmMDhNNGdmeUs3bDVLQ2lYZw?oc=5",
       "source": "AEW Web Wire",
       "category": "AEW",
       "pubDate": "Sun, 27 Dec 2026 21:05:00 GMT",
-      "summary": "I Showed My Kids Napoleon Dynamite. The Response Was Mixed Yahoo",
+      "summary": "I Showed My Kids Napoleon Dynamite. The Response Was Mixed Cinemablend",
       "content": [
-        "I Showed My Kids Napoleon Dynamite. The Response Was Mixed Yahoo"
+        "I Showed My Kids Napoleon Dynamite. The Response Was Mixed Cinemablend"
       ],
       "image": "",
       "type": "article",
@@ -973,6 +1113,20 @@
       "summary": "Jets shockingly destroy Patriots as rookie Cade Klubnik shines after Geno Smith injury New York Post",
       "content": [
         "Jets shockingly destroy Patriots as rookie Cade Klubnik shines after Geno Smith injury New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Two dead in wrong-way collision on Interstate-91 in Enfield - Hartford Courant",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWw4Z096UFFxYjNhTk5uYnJGcEFrR1ZxZC1DUEYwb25aVl9vaWpDR2xFY0N3LXQ5cjZ5bWh3bFZrWk9uMkZqZ1BEblZTM29JSTNab0QzbnBUUlhmeDBWR3F6SzhLYm04ZmxSR3U1T2VOVEJieEJCU3dPbnl1Q1ZsaWpxQWg3MDgzOGd0Yko4d2xkcXpVLWxPTg?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 21:02:57 GMT",
+      "summary": "Two dead in wrong-way collision on Interstate-91 in Enfield Hartford Courant",
+      "content": [
+        "Two dead in wrong-way collision on Interstate-91 in Enfield Hartford Courant"
       ],
       "image": "",
       "type": "article",
@@ -1077,20 +1231,6 @@
       "spoiler": false
     },
     {
-      "title": "3 injured in vehicle collision with a bus in Waianae - Honolulu Star-Advertiser",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHRiOTc5VVcyLVgxVzNWM2JaVVE4ajJmbnV5cFpKeFp0N2dvNmlic0VpWGl6NzlSSEJWSjFJZldVQjRIQWljQ2tucVlMVGZuZ0YtbUVWc29mWi1tWUZkMk9FcGlFYUFMSlJLSlpvZW1RRHNmekZWRXh6bmlUd2k1N0MtNldDNlpRdjdqR2JWcmlsQlI0VWxZcUwtSzR2UDktRVBwSjMwWENoallMWmc?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 20:17:13 GMT",
-      "summary": "3 injured in vehicle collision with a bus in Waianae Honolulu Star-Advertiser",
-      "content": [
-        "3 injured in vehicle collision with a bus in Waianae Honolulu Star-Advertiser"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model - CBS Sports",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkxZMkZHenh1VHgtQm1KRElaYlFFVm5Pc2NVOURyQVU5TGY0cUxpVm1pWldiTTZ5ZHlRZFczOG5OTTl0clZ4cHQyYkV1SUR0dHFwQWkyTUphSnJkZG9aR0U1eWU4Q2ItR2ttZmNGZHUyWTIyWE1zYUFTT1BUMmsyOTNjUzJ5ZlpxU0lBM29JZmVoTksyaElIZHl1MThuUkRqUExyTnhOMnBXWXg1VkZlOGUxUQ?oc=5",
       "source": "Giants Web Wire",
@@ -1099,20 +1239,6 @@
       "summary": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model CBS Sports",
       "content": [
         "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model CBS Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "The Time Iron Man and Doctor Doom Went to War in Marvel Comics - Comic Book Resources",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHUwTGVrQW52c0FKa2piSjN5aXh1NkdpakZsWEJVM1dHZDBXN2dSV2NIdkMwMzFTRHFaNVo2N0VNTGVTNVhBUnBZSExjai1VMlhhRVBLcXhoQW8xRU13QmJ0MnlPUnpjTDQ4cHdPTVZidzRGeWhSLWxQX3hEZnBZY0g0X2hXVHRRY1hv?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 20:00:12 GMT",
-      "summary": "The Time Iron Man and Doctor Doom Went to War in Marvel Comics Comic Book Resources",
-      "content": [
-        "The Time Iron Man and Doctor Doom Went to War in Marvel Comics Comic Book Resources"
       ],
       "image": "",
       "type": "article",
@@ -1157,14 +1283,28 @@
       "spoiler": false
     },
     {
-      "title": "Jets QB Geno Smith suffers knee injury vs. Patriots - NFL.com",
+      "title": "Jets QB Geno Smith suffers knee injury vs. Patriots; Cade Klubnik throws two TDs in shutout win - NFL.com",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaZmVkVUxQcUh2Zjl1XzFfaHMyeXlTSlRxdElkV0kxUnczSFd2Vks2aUxQRmVvaUo0S0xRRDRXTUs1aTE5c1pxb0l5NXlDMXcxek1WMXJoaDgyVUNqV1daNU5tcW9rc0RQSU04X1Zjdlk1UQ?oc=5",
       "source": "Jets Web Wire",
       "category": "Jets",
       "pubDate": "Sun, 27 Dec 2026 19:51:14 GMT",
-      "summary": "Jets QB Geno Smith suffers knee injury vs. Patriots NFL.com",
+      "summary": "Jets QB Geno Smith suffers knee injury vs. Patriots; Cade Klubnik throws two TDs in shutout win NFL.com",
       "content": [
-        "Jets QB Geno Smith suffers knee injury vs. Patriots NFL.com"
+        "Jets QB Geno Smith suffers knee injury vs. Patriots; Cade Klubnik throws two TDs in shutout win NFL.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Detroit Lions Week 16 Preview Against New York Giants - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnQ0bVJKdFB4a1hnVWNReXF2a21Ma2FsN2M3ZzRoT0xJRDZzRDc3c3hKUldDNXU1QUFxWHBxUzMtNzZzYWJkWnctUUVqVUNmNnF1dEwySjFlT0ItLWltRWFxRlZkM0lFQmQ0emhwUVA0NEVOS3BreHZmZUxNNHpocHkzQzVxWkFnbVRkQQ?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 19:42:28 GMT",
+      "summary": "Detroit Lions Week 16 Preview Against New York Giants Yahoo Sports",
+      "content": [
+        "Detroit Lions Week 16 Preview Against New York Giants Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -1359,6 +1499,20 @@
       "spoiler": false
     },
     {
+      "title": "MJF Is Focused On AEW But 'Never Say Never' To WWE Run - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVI4YjlSMm5KQURRQktfd0pVS0tFS2dLWEVjaWNvZmhLS1dtc0o5UG5kTDhUM1lzSWpRbUZLMkxUMDVibEt0RElkOFhzR05Sc0R0dW1pMnVSSmI4LVNFVTFrYW1NSGtJU1J2YlFmNDctc0ZocHRvMWtIeUlEZ0RJYzRVbG95d0pvSi13MkpQYw?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 18:00:00 GMT",
+      "summary": "MJF Is Focused On AEW But 'Never Say Never' To WWE Run Yahoo Sports",
+      "content": [
+        "MJF Is Focused On AEW But 'Never Say Never' To WWE Run Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "MJF Is Focused On AEW But 'Never Say Never' To WWE Run - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwVW5KaUJVUEZ3RHR0cGx3R0RrVU1lQ3gtQVUxZ3JQV0lLRERhUi1MNmZka3JWUkpPSWgtQ3p3QXM3TWJkdi1WLU5QYTVQRDJvUVk1ZllpalJSUHRkdzNmbnpaakdHOE1kMjVybmxTamN3YzZFeUE?oc=5",
       "source": "PWInsider / Fightful",
@@ -1395,20 +1549,6 @@
       "summary": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70 Rolling Stone",
       "content": [
         "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70 Rolling Stone"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Car crashes into Folsom home for second time this year, trapping driver - Sacramento Bee",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91NVZrWHdmVENyekxvbjYwZHg5UFdfRm1SUU5HZzJvajJia2ZDdUE1d2RNdFRNY2NmV1RWQzdmYldMNUF1aWhiRHVMUzNLQkpUU21ESDlMaEhxUlFpbHFvM0tGalpiZ3ZsZ0RBZXp1Nklka1o50gF0QVVfeXFMUDVzYkxTZldOT0hlMl8zS3FRY1dhTFl5eFlTN2JMdEY1eHVvcmJzLWNvRzNZd3ZrRVZwR1RnMU84bHRHZm1BMDMwazdJRmlGLXNTZXFHY2I2ZUtvSHh2RDJ1Q1lRaW5EZER2T1pPOXRvOFNQekk?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 17:50:10 GMT",
-      "summary": "Car crashes into Folsom home for second time this year, trapping driver Sacramento Bee",
-      "content": [
-        "Car crashes into Folsom home for second time this year, trapping driver Sacramento Bee"
       ],
       "image": "",
       "type": "article",
@@ -1569,20 +1709,6 @@
       "spoiler": false
     },
     {
-      "title": "Jets List 6 Players Inactive Against New England Patriots - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmhkRWJxYTRKUzBUY1V6eThWZE82ZC12MEVFOV9VMjB6U2tDNWxYTGVYSjlJQTkxSWdUaFNJSEhVbmRJY2Nha28yS1RqVlhrZjBQZlNRT0d6ekE5TUdIX2hxbm95Z1h1cF90Smgzb2FNYzZUSWhuTXh5eFo3MmpYU1hJWURlQQ?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 16:30:33 GMT",
-      "summary": "Jets List 6 Players Inactive Against New England Patriots New York Jets",
-      "content": [
-        "Jets List 6 Players Inactive Against New England Patriots New York Jets"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Two matches added to final WWE Raw of 2026 - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOckoxMVo5T3BxWl9KUDVqczg4QnM0WWtTdVg0OUt1QVEyeWpkNGJnOFFvOUl4YzZFQXpjYXd1ck5uS2g5TmhpUUlTYVpvVktmbF9VdkwtMTlpVzNTWFUxa3VoMnVVR3JUd3FITkNxN3FETTM3eGcyUXk2dmh5NHdZUzExR2ZuQ2dYNVM5OVRsbnlFMUhXa3NlNHdVN0I1SGtkdjVBUA?oc=5",
       "source": "WWE Web Wire",
@@ -1712,20 +1838,6 @@
       "summary": "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry' Fox News",
       "content": [
         "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry' Fox News"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Marvel Has Destroyed What’s Great About the Multiverse - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvaUMwSWo2TzlOV0ZFWkowN0NhRWhlWkUyTE5ONVV1TVhORXNSclVHekFudEZSNGtGNzF1cnhCRmo0Yzh6dGxDZy1GMUhKOWFFSDlmMmNSNkJ1TlQtbVNIN0N4bmxKTXZocFJSdVVCMDJaWW5iZWtnMmxRdm40UQ?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 15:45:00 GMT",
-      "summary": "Marvel Has Destroyed What’s Great About the Multiverse The New York Times",
-      "content": [
-        "Marvel Has Destroyed What’s Great About the Multiverse The New York Times"
       ],
       "image": "",
       "type": "article",
@@ -1867,20 +1979,6 @@
       "spoiler": false
     },
     {
-      "title": "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeFJSWW5XeU5UdkF5Tm1HSDA0aWQwMGRJbk5jNExuRlJvU1dkQWRrcFk3OEtkVTdXQ2R1RVhkQ00ydXhoSjdqLUhDTGhaUHBGNHhGdi1IQTc1YzFCLVFpN3laTmFLWXdVbXpEd0lzWUF4aXhLUFFVWTNDVTRsNW1NMFJPQzA1eDQwMUhlcnpyOFZUQWtLV2NzbjA3Rmgzb0JmU3hZN1VkeGdtT2lFbEJTSnhKQXk1dHJDcl9PXy1JdGFxVHQtTVNDRmtTWF95NmNDdkFtWA?oc=5",
-      "source": "Contracts & Gates",
-      "category": "Business",
-      "pubDate": "Sun, 27 Dec 2026 14:08:15 GMT",
-      "summary": "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG NewsBreak: Local News & Alerts",
-      "content": [
-        "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG",
       "link": "https://www.f4wonline.com/news/wwe/liv-morgan-bayley-wwe-msg-title-match-change/",
       "source": "F4WOnline",
@@ -1931,28 +2029,28 @@
       "spoiler": false
     },
     {
-      "title": "1 operator dead, another seriously injured in head-on collision, I-91 closed in Enfield - WFSB",
+      "title": "Both drivers killed in head-on collision on I-91 in Enfield - WFSB",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOENXUkdlajhWZTZ1dXpjYXJVbVM0XzNXUFJDSGdJa3JpOUxKOUJNNlZkYW1Bcmt5MDktTGVtcDlhTGVqQm83bWo4bjN4eTN6VS1tQmV1Yi1YQnFEMi1aU0xIRkNYSmdOTkd1c2VMT1JONHpTLWdTSDRiX19uTzZXNXNZS1VYbDk2NkF5UXhjTzdfWkRjMGtGTlpKRGptZ2_SAbMBQVVfeXFMT2g1cjNHbUVjVU84anQ0ZGhkUGJ0dkRIMDliSnRaSWFlSzlLU2JLYlZOTENpdHpxcDZMSjg2TTdVamlSR3JQdEUzc1JBZVJVVmtNUnJqTWM5RVpQVVl0M2RnUmV6Zno3alYwcmthODlYREtIa1BkM3ZJQ29kTUM5dUZSNDBDcDFhVEZYVU5MVmx0VG9Md0Z1NVZzaEhwcklkMXBwUldQeVBCa3JZM2M0a0V1MkE?oc=5",
       "source": "AEW Web Wire",
       "category": "AEW",
       "pubDate": "Sun, 27 Dec 2026 13:47:00 GMT",
-      "summary": "1 operator dead, another seriously injured in head-on collision, I-91 closed in Enfield WFSB",
+      "summary": "Both drivers killed in head-on collision on I-91 in Enfield WFSB",
       "content": [
-        "1 operator dead, another seriously injured in head-on collision, I-91 closed in Enfield WFSB"
+        "Both drivers killed in head-on collision on I-91 in Enfield WFSB"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Both drivers killed in head-on collision on I-91 in Enfield - Western Mass News",
+      "title": "1 operator dead, another seriously injured in head-on collision, I-91 closed in Enfield - Western Mass News",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXdiVHhkWkhMNDJyU1J4aFUtUW1Qa3o1Z2pTVXdXTHlKWlp0UF9LSkxnT09oaE9yVHdNb1pDV092MmNMMnlSZ3pZT3N0OGx5bjR3MzRJTGFocm1EZTlrVHpqTU85YmV1RlNPSEZpZTRxa21ia1Fad2VQVXdsdDZsb2dfWVY5ZFhEcjRjLTlnb3pqZEswcHJtVkJNWWNYdUhoeW9pZWV5RkZQX1VDTlZ5bHJDQnV2emFGYXVIb2NEQTDSAdQBQVVfeXFMTXh2b1c2TmZJRnpMWV9oRnRxbUlkMUF1dlRib1RXSVhic1kyZTNYQXZYc1RoejMweWZwbW1HWld5b1V0UVZSSTduWDY5MThqM2l4QTUtejZGbFJzdkhDQ3g2SkVyQ0pIUS1HNHQ2NW1mNElpU1dYdmtXc1NpZlNIb1VMUVlhR3BTTUU5M3VHN1JDejBKZlh1R3hRMjdKMHhlSW9Cb2ZjQVBuNnRjWW55UF9jSTZ0dXY0eFZKcmIxWFE5RDZneFVQSkM5ZlhTVlNGS0N4Mlg?oc=5",
       "source": "AEW Web Wire",
       "category": "AEW",
       "pubDate": "Sun, 27 Dec 2026 13:47:00 GMT",
-      "summary": "Both drivers killed in head-on collision on I-91 in Enfield Western Mass News",
+      "summary": "1 operator dead, another seriously injured in head-on collision, I-91 closed in Enfield Western Mass News",
       "content": [
-        "Both drivers killed in head-on collision on I-91 in Enfield Western Mass News"
+        "1 operator dead, another seriously injured in head-on collision, I-91 closed in Enfield Western Mass News"
       ],
       "image": "",
       "type": "article",
@@ -2028,6 +2126,20 @@
       ],
       "image": "https://i3.ytimg.com/vi/v2DCvUrHnpo/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Jets vs. Patriots prediction, best bets: Tommy DeVito keeps momentum going in Week 16 - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLW9majRpdFZabHp3Z3FJbV9ZX1Z3SXFEcnZCM09ZR2dDdDBrVlNSRHBXOUsxT2VPVkkwX2lqSFk1MWwzaHdodFVNSnk0cUFpRGlTNVJXZ0Y2UnpfNDFqbnFDWmI1bmxfUkI2ZTZMakMyZmUtcUZseXdlNkhDUkdOVmhMekpqSUZtRHZ1QUtZUG1CTWM?oc=5",
+      "source": "Jets Beat / SNY / Post",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 13:00:00 GMT",
+      "summary": "Jets vs. Patriots prediction, best bets: Tommy DeVito keeps momentum going in Week 16 New York Post",
+      "content": [
+        "Jets vs. Patriots prediction, best bets: Tommy DeVito keeps momentum going in Week 16 New York Post"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -2161,20 +2273,6 @@
       "spoiler": false
     },
     {
-      "title": "Marvel's Next Superhero Team-Up Could Secretly Be a Sequel to One of Its Most Divisive Movies - ComicBook.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSVBlQ3htYklmaUY3UnRwNHgwX3JlSTE1TnlzbE5pdHNYay11R0pkSWFzdzMxblV4N25WbUxTY0NNeTVVcE15RlVabVVtR1hlVjFhZmdLdWVSQ19OTWtKNnFDZUlCMl83SEtVdE93RFFielFLNmRvNktfRXp2dUU2Z0ZTaEpDSkZmLWoyYzFtSVh3ZmpUcGZrenNHbXNXMnZXeW9uaGdUTk5wUkZlRkFVbTFUeXNTMFNabkNJUGdWUWtWWHRUTjktMnRR?oc=5",
-      "source": "Marvel Trades & Comics",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 09:59:00 GMT",
-      "summary": "Marvel's Next Superhero Team-Up Could Secretly Be a Sequel to One of Its Most Divisive Movies ComicBook.com",
-      "content": [
-        "Marvel's Next Superhero Team-Up Could Secretly Be a Sequel to One of Its Most Divisive Movies ComicBook.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Marvel May Have Just Created a Huge Problem for the MCU After Avengers: Secret Wars - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdFJ2djRlaVZKQ3FUQ25ueVY0c2VFcWxGQjNQb0VHNzdzbjdVMUowcVYzdzQ2eVFiSW9QN19QUVlMYUlBMkUweGZ4TTM4dVFGNm04Q2VNTUduY3dXemRwS2I1ajg0ZXVYWGhxTVIzZXRGWW9tdXVlazVpdjdyUnI0bG1DVF9nWkFtWGlWMjlUT3AwNU5YS2U3QW1WbGlGTzJEaXRmOXZjbERmd2JhWFhrUldwaXVEUW5CcVQzWA?oc=5",
       "source": "Marvel Trades & Comics",
@@ -2237,25 +2335,6 @@
       "spoiler": false
     },
     {
-      "title": "Gail Kim praises JCW, says mainstream wrestling has become too corporate",
-      "link": "https://www.f4wonline.com/news/other-wrestling/gail-kim-praises-jcw-says-mainstream-wrestling-has-become-too-corporate/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 05:25:00 +0000",
-      "summary": "TNA legend Gail Kim has nothing but praise for JCW [Juggalo Championship Wrestling] as she believes mainstream wrestling has become too corporate. Speaking on Getting Over With Gail Kim , the veteran criticized the current state of modern wrestling before talking about the variety of characters in JCW and founder Viole",
-      "content": [
-        "TNA legend Gail Kim has nothing but praise for JCW [Juggalo Championship Wrestling] as she believes mainstream wrestling has become too corporate.",
-        "Speaking on Getting Over With Gail Kim , the veteran criticized the current state of modern wrestling before talking about the variety of characters in JCW and founder Violent J’s passion for the sport.",
-        "“ They have all kinds of characters. And I have to say right now, wrestling is missing a product like this, a promotion like this that has so many different characters. It’s like back old school style. I love it ,” she said.",
-        "“ JCW is totally different. Like, character, character, character. All the mainstream ones, they’re more, I don’t know, you know, the typical wrestler. I’m not intrigued by it anymore. Like, I was so intrigued last night. I was saying earlier, I’m like, normally I don’t like, like hokey or like, you know, a little cheesy, it would come across as, but because I miss it so much from the past and everything’s got so corporate and I don’t know, I’m over it ,” she said while speaking to J-Rod about character development.",
-        "“I love what you guys are doing right now because everything feels so corporate. We don’t see the amount of characters that we see like we do in JCW. It’s amazing ,” she recalled saying the above to JCW founder Violent J. Kim added that Violent J believes “Corporate wrestling sucks,” to which she agrees.",
-        "In the closing narration, Kim added that Violent J’s passion for wrestling is infectious, and…"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/11/JCW_Logo.webp",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWWlBSUxSZHF2NzRUN0RKN3J4OWNPeDIyMS1WdC1qY21hTlk4WmgyanY1eHJodjlMSnk4dlpaQWpLYmJUbFFUdUtvLVlHQTFQS0pKMXQ0NFV6ejZFVTQwY1R1RUxMX1BzWlpvbzUtZnhpaTY0V2V5ZldyVmlLeXJtcGhoNm4tWTlERVpBZW5Oa04wamNfM21tSERySmhQUGV6cUN2NUVGcHhMV3NrSkd4dUxydEpnQ01NVjNDZmFSTWlIMjJoU1hFUHVrcnh5SzhwQkFLWHVVcVZkNjQ?oc=5",
       "source": "Contracts & Gates",
@@ -2294,33 +2373,6 @@
         "Commanders’ bizarre play call gets them a win — and keeps them alive in playoff hunt New York Post"
       ],
       "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE MSG house show results: Rey Mysterio’s farewell, Seth Rollins vs. Royce Keys",
-      "link": "https://www.f4wonline.com/news/wwe/wwe-msg-house-show-results-rey-mysterios-farewell-seth-rollins-vs-royce-keys/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 04:46:19 +0000",
-      "summary": "WWE returned to Madison Square Garden on Saturday for their traditional post-Christmas house show. The show was headlined by Royce Keys defeating Seth Rollins in a steel cage match. It also marked the final time Rey Mysterio wrestled at Madison Square Garden as part of his ongoing retirement tour. Mysterio was presente",
-      "content": [
-        "WWE returned to Madison Square Garden on Saturday for their traditional post-Christmas house show.",
-        "The show was headlined by Royce Keys defeating Seth Rollins in a steel cage match. It also marked the final time Rey Mysterio wrestled at Madison Square Garden as part of his ongoing retirement tour.",
-        "Mysterio was presented with a custom mask by Madison Square Garden prior to the show. After teaming with LA Knight to defeat Rusev & JD McDonagh, Mysterio thanked the fans for their support over the years , saying he would return to the venue as a fan.",
-        "Bayley had been advertised to challenge Liv Morgan for the Women’s World Championship. However, Kelani Jordan ended up challenging Morgan instead, winning by disqualification. Bayley later teamed with Jordan and Becky Lynch to defeat Judgment Day in a six-woman tag team match.",
-        "Here are the full results courtesy of Wrestling Bodyslam :",
-        "WWE Holiday Live Tour results | December 26, 2026 | Madison Square Garden",
-        "WWE Intercontinental Champion Chad Gable defeated Ethan Page",
-        "WWE World Tag Team Champions Penta & Je’Von Evans defeated The Usos and The 946 (Cruz Montana & Carmelo Hayes) in a three-way match",
-        "Sol Ruca defeated Lyra Valkyria",
-        "Rey Mysterio defeated Rusev by disqualification",
-        "Rey Mysterio & LA Knight defeated Rusev & JD McDonagh",
-        "Joe Hendry defeated Big Cass",
-        "Kelani Jordan defeated WWE Women’s World Champion Liv Morgan by disqualification",
-        "Kelani Jordan, Becky Lynch & Bayley defeated Judgment Day (Liv Morgan, Raquel Rodriguez & Roxanne…"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/WWE-Holiday-Live-Tour-2026-MSG-Rey-Mysterio.jpg",
       "type": "article",
       "spoiler": false
     },
@@ -2521,34 +2573,6 @@
       "spoiler": false
     },
     {
-      "title": "La Catalina vs. Flammer vs. La Hiedra | Title Match: AAA Guerra de Titanes 2026 highlights",
-      "link": "https://www.youtube.com/watch?v=me-Zlv88wKc",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-27T03:00:31+00:00",
-      "summary": "La Catalina puts her AAA Reina de Reinas Championship on the line against Flammer and La Hiedra in a Triple Threat Match. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. Where to watch WWE: http",
-      "content": [
-        "La Catalina puts her AAA Reina de Reinas Championship on the line against Flammer and La Hiedra in a Triple Threat Match. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. Where to watch WWE: http"
-      ],
-      "image": "https://i2.ytimg.com/vi/me-Zlv88wKc/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "La Parka vs. Daga | AAA Latin American Title Match: AAA Guerra de Titanes 2026 highlights",
-      "link": "https://www.youtube.com/watch?v=k_2MuADfG3o",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-27T03:00:07+00:00",
-      "summary": "La Parka puts his AAA Latin American Championship on the line against Daga of Los Perros del Mal. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. Where to watch WWE: https://wwe.com/wheretowatch",
-      "content": [
-        "La Parka puts his AAA Latin American Championship on the line against Daga of Los Perros del Mal. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. Where to watch WWE: https://wwe.com/wheretowatch"
-      ],
-      "image": "https://i4.ytimg.com/vi/k_2MuADfG3o/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Bengals stay atop AFC North — and help Jets in process - New York Post",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV0ltUEdQTVpQUklJOFZOUWRUTjJTS0lYTUE0NHhOTmN2NDlMNkVCU21FbUVqR19rVjZBVFc4MG14aHlLd1pfRk9vX1FqX3J6OXVlSV8zN2xnUTBFRFhmbEZSZXdlZ0l1RE5wQjJGMkQzaS1wbUxDU3BXVU1teTRrMGZEZjZaUWU5SjJZNWxCdE1jOVgw?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -2619,6 +2643,20 @@
       "spoiler": false
     },
     {
+      "title": "Hyo Wins NJPW Concurso For Second Straight Year - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGJ4QXM3N3N3Ykp3ajByeURNTmJTQ1JNVnlXN0xMX1ltdy1yWTFFS3FsZ3dDOFQyUE9GTF8zNHUtN0ZyR3JDdTl5cDhmNXNJU2duQnk3c3FtZGR0V19ZS0ZIZzhkSVRnRUl0Ni1WQm5JVUpjdTQ0a3ZrcUdlS0l5M1JoSmF5T2hsTHhN?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 00:20:38 GMT",
+      "summary": "Hyo Wins NJPW Concurso For Second Straight Year Fightful",
+      "content": [
+        "Hyo Wins NJPW Concurso For Second Straight Year Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "5 Marvel Villains That Could Take the Spotlight in 2027 - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWZpZkx1V3lPa083SVRXMTJuZ2VJNjNGdlpSWF9CUzdTYUlsZW1DVEhVXzBtQ0xHV2R0ZHRtZGNLTW4tbzhrNzJ0cTdtTFpyN0hIX1Fpb3F1SDU3NE90bHZIa0FFQTFNWklyR2R6aXhTZEFMdE9RaHpqS3VOaERieC1SQ1NTLTJVMUVBUEtaVi1DU2tY?oc=5",
       "source": "Marvel Trades & Comics",
@@ -2633,20 +2671,6 @@
       "spoiler": false
     },
     {
-      "title": "Pair of Jets saw everything they needed from Tommy DeVito long before Patriots rise: ‘Real deal’ - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFhjdGF6bTkzenRSREpDQWFWS2pLRkdjUlRyYWMwSjk5Y2ZjbU1CTDNQRko1ZWd6dDR0OEJZUGtxU1lxQmdjUzJPQ0tSNWFyYkpZV2diRlZVeTZiNG4xWWNlbFpuVEd6dzlNNXV1X0paeXpaV0RmcU5KaXZjTXZXQnlHRi1BbS1NTWloR3M2dVZZbWdmczNOV1ZlMU9ndG16TThkTUtVQTZlVU1VLThUemhCZEJOeEU?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Sat, 26 Dec 2026 21:52:00 GMT",
-      "summary": "Pair of Jets saw everything they needed from Tommy DeVito long before Patriots rise: ‘Real deal’ New York Post",
-      "content": [
-        "Pair of Jets saw everything they needed from Tommy DeVito long before Patriots rise: ‘Real deal’ New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Giants-Lions final injury report: Colton Hood’s time is now at cornerback - Big Blue View",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU3VZM2pMUlNZa0xhYjVUNW1wcExaUUdVcVNiR2F6U2ZJOHVmMmxVNXIzTWZjOG1rNFRjcUJkLTdvbVVwWUEyNUliRUJTSFowQkJfcmx4b0U5X2RrRmFmQ19Mb185a1FvRUFqN0xIeTF1eDlBcThNbzBqWm1vd1EwUFJnckhJeUoxeU9vaV82WlZIZDlQVlBmZmdELVZXalhDN21tUE9ZTS0tNmpSTDY4QjVtb0ljZ2JvLU1XT0NPX2M2M2ZPUEROYWNaVGlIRjFpQTJKYlp3RGtJX21JckE?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -2655,20 +2679,6 @@
       "summary": "Giants-Lions final injury report: Colton Hood’s time is now at cornerback Big Blue View",
       "content": [
         "Giants-Lions final injury report: Colton Hood’s time is now at cornerback Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Big Cass Says This Former WWE Star Drove Him To Rehab, Saved His Life - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNk9XTENtZVFSOTM0bVpPX1MwMFpjMGFKMWFPS0pKbFpab0xfdUlYUzRNTHBqb2tPTU5YeW1TX1c4eFhVSTktSEs3dkpSdmZYMEtHQ29UMU5HQThJdnVfb3VEb1NnUTNBV0JHYTU1S1Yyemc0Ylc0MHpLMDd3V05qdHBUcDJPY3Z3a056YnZnTzk?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "AEW",
-      "pubDate": "Sat, 26 Dec 2026 21:00:00 GMT",
-      "summary": "Big Cass Says This Former WWE Star Drove Him To Rehab, Saved His Life Wrestling Inc.",
-      "content": [
-        "Big Cass Says This Former WWE Star Drove Him To Rehab, Saved His Life Wrestling Inc."
       ],
       "image": "",
       "type": "article",
@@ -2927,34 +2937,6 @@
       "spoiler": false
     },
     {
-      "title": "New York Giants mailbag: NFL draft, Tae Banks’ future, more - Big Blue View",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0xtX1pDSWlqeDc2UTFWa21pTk54cGxHV01JLURheWQ5c0E5OUZ1dEtGSmxjbXAyNHUwaVd3bEx0bThlcjBTckpFcVc1M3RFc2FBRjZNXzZwVDU1R0lQS0xGdlYza1FaQzJ3UHFqd3ZoeVRWT3JZMzFReERwRmNOeDVacHVxY3JDWmxiUjRZampEMXY5TDV2aTFaNHJWX0kzdTVZOTlONGRGV1pxQTFjRjBQeV9DVFZM?oc=5",
-      "source": "Giants Beat / SNY / Post",
-      "category": "Giants",
-      "pubDate": "Sat, 26 Dec 2026 13:00:00 GMT",
-      "summary": "New York Giants mailbag: NFL draft, Tae Banks’ future, more Big Blue View",
-      "content": [
-        "New York Giants mailbag: NFL draft, Tae Banks’ future, more Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Bailey Closes In on NFL RECORD | Jets-Patriots PREVIEW",
-      "link": "https://www.youtube.com/watch?v=tb5DO381FrQ",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-26T12:00:05+00:00",
-      "summary": "Get ready for Jets-Patriots with the Ultimate Preview! Caroline Hendershot and Quincy Enunwa go in-depth on Sunday's AFC East showdown at MetLife Stadium, breaking down the key matchups, the storylines and the players to watch, including Da",
-      "content": [
-        "Get ready for Jets-Patriots with the Ultimate Preview! Caroline Hendershot and Quincy Enunwa go in-depth on Sunday's AFC East showdown at MetLife Stadium, breaking down the key matchups, the storylines and the players to watch, including Da"
-      ],
-      "image": "https://i1.ytimg.com/vi/tb5DO381FrQ/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
       "source": "Giants Web Wire",
@@ -2963,6 +2945,20 @@
       "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
       "content": [
         "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son - ComicBook.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVHVVR3d0TVNPUFVpVkdqZEpUVGJjYXdaejZRNWg4WWNJMkF6ZmQ3MW5oU3AxQ1NYOFBESjF1cjcwSk55czhNT2lVX3BhX3JzelByZUpHUDNha0xaU2llT2xHYlEyT3F6ZlFBUTdaZGhlR05zTTgwQ1Y3OHFUdlBHWUx1aUJEWUVrTUZKOXRhLS1pRjVERDhiQjItRTFzY2NLMlpVNUR6dlVoTVM5SkVadDNJN3lmVFlHTzR4WkJhNk5uZw?oc=5",
+      "source": "Marvel Trades & Comics",
+      "category": "Marvel",
+      "pubDate": "Sat, 26 Dec 2026 03:01:00 GMT",
+      "summary": "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son ComicBook.com",
+      "content": [
+        "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son ComicBook.com"
       ],
       "image": "",
       "type": "article",
@@ -3008,20 +3004,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Mike Brown talks “up & down” Knicks after Christmas Day loss to Spurs, adjusting to foul calls",
-      "link": "https://www.youtube.com/watch?v=FpiHtnp5F1Q",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-25T22:27:24+00:00",
-      "summary": "Mike Brown met the media after the struggling Knicks played better, but still lost to Victor Wembanyama and the San Antonio Spurs on Christmas Day at Madison Square Garden. Brown spoke of positive signs, the team’s continued search for cons",
-      "content": [
-        "Mike Brown met the media after the struggling Knicks played better, but still lost to Victor Wembanyama and the San Antonio Spurs on Christmas Day at Madison Square Garden. Brown spoke of positive signs, the team’s continued search for cons"
-      ],
-      "image": "https://i3.ytimg.com/vi/FpiHtnp5F1Q/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3567,6 +3549,20 @@
       "spoiler": false
     },
     {
+      "title": "Updated Estimate Of First Day Ticket Sales For AEW Revolution 2027 At SoFi Stadium - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFF3LVhFUEVpeUk2QTJkMXVYbTRGc2VtS1NPNXpPU0txVlV3M3FTMHhUdGotQS1BeTZuLXVPdy1lVVdwMVluenhhM3dZSWV4bXFKY3dwYlBSSHRzbldhVGpqLU1Kbm1fMmlnbDhudXBxSUZ5VlJsSWpyclFsQjVlNFdaSUlYek0?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 22:03:03 GMT",
+      "summary": "Updated Estimate Of First Day Ticket Sales For AEW Revolution 2027 At SoFi Stadium Wrestling Inc.",
+      "content": [
+        "Updated Estimate Of First Day Ticket Sales For AEW Revolution 2027 At SoFi Stadium Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "A heartfelt exchange between Professor X and Magneto ❤️‍🩹",
       "link": "https://www.youtube.com/shorts/GNnzPFLxbIA",
       "source": "YouTube • Marvel Entertainment",
@@ -3775,6 +3771,20 @@
       "spoiler": false
     },
     {
+      "title": "New Twist In Bayley WWE Contract Drama (AEW News) - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRllvN1U2eTNvX1pTQXhTR2d5dzc4LWNVVkROTWVXZXdicVhQQVMwQVhtbzVPdkJocDZ5OHVCa1RpVlItXzczNnF0dk5aLU5pME9ZR2hoT0g1U01CenE4bzhCMDdiTldLNFVXb0pMcmhJTEkxRHhDU2xoY2IyeHpObVMyanB3ODJDYWRlLTU5RHYzMmlW?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 09:32:25 GMT",
+      "summary": "New Twist In Bayley WWE Contract Drama (AEW News) Yahoo Sports",
+      "content": [
+        "New Twist In Bayley WWE Contract Drama (AEW News) Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE MSG Holiday Tour ticket sales update for December 26 show - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEEyVzZ2cFV1VG1ZWEZhVDB4M0kyeW50eWw2cnBvZ29lUnJ2ZC12bTVjUWNuWmxoUl9JMG1HNnFkTERxTDhXcmZKWHRteHBIdXd2SDNabFJ4RTVXbXdMUnlka19oMTJaT0g1b3JEUzNjc3Y4NTRZa1NDWXNsZTlLTkQ4cnVSZjh2VFFYTFNEM3l4V3RqWkJhelFELXQ4Zw?oc=5",
       "source": "WrestleTix Wire",
@@ -3965,20 +3975,6 @@
       "summary": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History Variety",
       "content": [
         "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History Variety"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Initial ticket sales for AEW Revolution called ‘okay’, ‘lukewarm’ - Cageside Seats",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGZyRWM0a0h1QU5YN3pQU083OThHSjBfVkxTalFVc01STEVlNlZjNUJ3em9samRMUm9uZEZuOFpOM1hBUWh0NjF3MHFOUkNuYlN4QW9CSWxicjl4M0xsU2VwMmJhU1pMS0ZRNzc4WWZKMWtIbTktYWtfdmhWa0VPVUpxSnF6RGR2bnBNWGl3dThJaVdtektYcHB1Q0dmREpEaFE?oc=5",
-      "source": "WrestleTix Wire",
-      "category": "Business",
-      "pubDate": "Tue, 22 Dec 2026 16:02:13 GMT",
-      "summary": "Initial ticket sales for AEW Revolution called ‘okay’, ‘lukewarm’ Cageside Seats",
-      "content": [
-        "Initial ticket sales for AEW Revolution called ‘okay’, ‘lukewarm’ Cageside Seats"
       ],
       "image": "",
       "type": "article",
