@@ -151,7 +151,7 @@
     /* Broadcast Bento Top Row */
     .bento {
       display: grid;
-      grid-template-columns: minmax(0, 1.85fr) minmax(300px, 0.95fr);
+      grid-template-columns: minmax(0, 1.85fr) minmax(320px, 0.98fr);
       gap: 14px;
       margin-bottom: 18px;
     }
@@ -195,23 +195,28 @@
       padding: 16px; display: flex; flex-direction: column; justify-content: space-between;
     }
     .tele-head {
-      display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
-      border-bottom: 2px solid var(--accent); padding-bottom: 8px; margin-bottom: 12px;
+      display: flex; flex-direction: column; gap: 8px;
+      border-bottom: 2px solid var(--accent); padding-bottom: 9px; margin-bottom: 12px;
     }
     .tele-head h3 {
       margin: 0; font-family: "Barlow Condensed", sans-serif; font-style: italic;
       font-size: 19px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
-      white-space: nowrap;
     }
     .tix-tabs {
-      display: flex; gap: 5px; flex-wrap: wrap; max-width: 220px;
-      max-height: 62px; overflow-y: auto; justify-content: flex-end;
+      display: flex; gap: 5px; flex-wrap: wrap;
+      max-width: none; max-height: none; overflow: visible; justify-content: flex-start;
     }
     .tix-tab {
       background: var(--surface-2); border: 1px solid var(--line); color: var(--muted);
-      font-size: 10px; font-weight: 800; text-transform: uppercase; padding: 4px 8px; border-radius: 3px; cursor: pointer;
+      font-size: 9.5px; font-weight: 800; text-transform: uppercase;
+      padding: 3px 7px; border-radius: 3px; cursor: pointer; white-space: nowrap;
+      transition: all .12s ease;
     }
+    .tix-tab:hover { border-color: var(--line-hi); color: #fff; }
     .tix-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .tix-tab.promo-aew.active { background: #e11d2e; border-color: #e11d2e; }
+    .tix-tab.promo-wwe.active { background: #d97706; border-color: #d97706; }
+
     .tele-event { font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 10px; }
     .tele-big { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
     .tele-big strong { font-family: "Barlow Condensed", sans-serif; font-size: 40px; font-weight: 800; line-height: 1; }
@@ -400,8 +405,8 @@
       trending: [],
       ticketHistory: {},
       ticketEvents: [
-        { id: "rev2027", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "Apr 10, 2027", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
-        { id: "wm43", label: "WM 43", event: "WWE WrestleMania 43 • Night One", date: "Apr 10, 2027", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
+        { id: "rev2027", promo: "AEW", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "Apr 10, 2027", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
+        { id: "wm43", promo: "WWE", label: "WM 43", event: "WWE WrestleMania 43 • Night One", date: "Apr 10, 2027", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
       ],
       items: [],
       ticker: []
@@ -595,7 +600,10 @@
             <div class="tele-head">
               <h3>Gate &amp; Velocity</h3>
               <div class="tix-tabs">
-                ${events.map((e, i) => `<button class="tix-tab ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};render()">${esc(e.label)}</button>`).join("")}
+                ${events.map((e, i) => {
+                  const promoCls = (e.promo || "").toLowerCase() === "wwe" ? "promo-wwe" : "promo-aew";
+                  return `<button class="tix-tab ${promoCls} ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};render()">${esc(e.label)}</button>`;
+                }).join("")}
               </div>
             </div>
             <div class="tele-event">${esc(t.event)}${t.date ? ` <span style="color:var(--muted);font-weight:500;">• ${esc(t.date)}</span>` : ""}</div>
