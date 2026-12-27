@@ -146,6 +146,10 @@
       position: relative; display: block; aspect-ratio: 16/9; width: 100%;
       background: #121722; overflow: hidden;
     }
+    .vid-thumb img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: opacity .15s ease;
+    }
     .vid-thumb::after {
       content: ""; position: absolute; inset: 0;
       background: linear-gradient(180deg, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.52) 100%);
@@ -183,6 +187,15 @@
     .drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--line); }
     .drawer-body { padding: 18px; overflow-y: auto; flex: 1; line-height: 1.65; }
     .drawer-body img { width: 100%; border-radius: 6px; margin-bottom: 14px; }
+
+    /* Inline Video Player Modal */
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.82); display: none; z-index: 80; align-items: center; justify-content: center; padding: 16px; }
+    .modal-backdrop.open { display: flex; }
+    .modal-box { width: min(900px, 100%); background: #101622; border: 1px solid var(--line-hi); border-radius: 8px; overflow: hidden; }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+    .modal-frame { position: relative; aspect-ratio: 16/9; width: 100%; background: #000; }
+    .modal-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
     .empty { background: var(--panel); border: 1px dashed var(--line-hi); border-radius: 8px; padding: 28px; text-align: center; color: var(--muted); }
 
     @media (max-width: 1080px) {
@@ -286,6 +299,19 @@
     <div id="drawerBody" class="drawer-body"></div>
   </aside>
 
+  <div id="videoModal" class="modal-backdrop" onclick="if(event.target===this)closeVideoModal()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <strong id="videoModalTitle" style="font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"></strong>
+        <div style="display:flex;gap:8px;flex:0 0 auto;">
+          <a id="videoModalExt" class="btn" href="#" target="_blank" rel="noopener" style="text-decoration:none;">YouTube ↗</a>
+          <button class="btn" onclick="closeVideoModal()">✕</button>
+        </div>
+      </div>
+      <div class="modal-frame" id="videoModalFrame"></div>
+    </div>
+  </div>
+
   <script>
     const FALLBACK_FEED = {
       updatedAt: new Date().toISOString(),
@@ -304,10 +330,37 @@
     const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
     const isVideo = it => it && (it.type === "video" || /youtube\.com|youtu\.be/i.test(it.link || ""));
 
+    function ytId(url) {
+      const m = String(url || "").match(/[?&]v=([^&]+)/) || String(url || "").match(/youtu\.be\/([^?&]+)/) || String(url || "").match(/\/shorts\/([^?&]+)/);
+      return m ? m[1] : "";
+    }
+
     function ytThumb(v) {
-      const m = String(v?.link || "").match(/[?&]v=([^&]+)/) || String(v?.link || "").match(/youtu\.be\/([^?&]+)/);
-      if (m) return `https://i.ytimg.com/vi/${m[1]}/mqdefault.jpg`;
+      const id = ytId(v?.link);
+      if (id) return `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
       return v?.image || "";
+    }
+
+    function openVideoModal(url, title) {
+      const id = ytId(url);
+      if (!id) { window.open(url, "_blank", "noopener"); return; }
+      document.getElementById("videoModalTitle").textContent = title || "Video";
+      document.getElementById("videoModalExt").href = url;
+      document.getElementById("videoModalFrame").innerHTML =
+        `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      document.getElementById("videoModal").classList.add("open");
+    }
+
+    function closeVideoModal() {
+      document.getElementById("videoModal").classList.remove("open");
+      document.getElementById("videoModalFrame").innerHTML = "";
+    }
+
+    function onThumbError(img, id) {
+      const step = Number(img.dataset.step || "0");
+      if (id && step === 0) { img.dataset.step = "1"; img.src = `https://i.ytimg.com/vi/${id}/mqdefault.jpg`; return; }
+      if (id && step === 1) { img.dataset.step = "2"; img.src = `https://i.ytimg.com/vi/${id}/0.jpg`; return; }
+      img.style.opacity = "0";
     }
 
     async function loadFeed() {
@@ -432,16 +485,23 @@
 
     function renderVideoCards(videos) {
       return videos.map(v => {
+        const id = ytId(v.link);
         const thumb = ytThumb(v);
+        const safeTitle = esc(v.title);
+        const safeUrl = esc(v.link);
+        const jsTitle = JSON.stringify(v.title || "Video").replace(/"/g, "&quot;");
         return `
         <article class="card">
-          ${thumb ? `<a class="vid-thumb" href="${esc(v.link)}" target="_blank" rel="noopener"><img src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.vid-thumb').style.background='#182030';this.remove();" /><span class="vid-badge">▶ WATCH</span></a>` : ""}
+          <div class="vid-thumb" onclick="openVideoModal('${safeUrl}', ${jsTitle})" style="cursor:pointer;">
+            ${thumb ? `<img src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-step="0" onerror="onThumbError(this, '${esc(id)}')" />` : ""}
+            <span class="vid-badge">▶ WATCH</span>
+          </div>
           <div class="card-body">
             <div class="meta">VIDEO • ${esc(v.source || "YouTube")}</div>
-            <h3 class="card-title"><a href="${esc(v.link)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3>
+            <h3 class="card-title" onclick="openVideoModal('${safeUrl}', ${jsTitle})">${safeTitle}</h3>
             <div class="card-foot">
-              <button class="btn" onclick="toggleSave('${esc(v.link)}')">${saved.has(v.link) ? "★ Saved" : "☆ Save"}</button>
-              <a class="link-btn" href="${esc(v.link)}" target="_blank" rel="noopener">YouTube ↗</a>
+              <button class="btn" onclick="toggleSave('${safeUrl}')">${saved.has(v.link) ? "★ Saved" : "☆ Save"}</button>
+              <a class="link-btn" href="${safeUrl}" target="_blank" rel="noopener">YouTube ↗</a>
             </div>
           </div>
         </article>`;
@@ -530,6 +590,13 @@
 
       main.innerHTML = html;
     }
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        closeVideoModal();
+        closeDrawer();
+      }
+    });
 
     loadFeed();
   </script>
