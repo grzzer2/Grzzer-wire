@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:50:33.373237+00:00",
+  "updatedAt": "2026-12-27T21:32:34.244185+00:00",
   "countsByCategory": {
     "AEW": 12,
     "WWE": 12,
@@ -25,14 +25,14 @@
       "count": 12
     },
     {
-      "label": "Jets",
-      "query": "Jets",
-      "count": 12
-    },
-    {
       "label": "Contracts",
       "query": "Contracts",
       "count": 12
+    },
+    {
+      "label": "Jets",
+      "query": "Jets",
+      "count": 11
     },
     {
       "label": "Giants",
@@ -83,7 +83,7 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-27T20:50Z",
+        "t": "2026-12-27T21:32Z",
         "v": 17643
       }
     ]
@@ -130,10 +130,6 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQU40N0hRUjdaZC01SzNydVNuY0FqaG92bHZXQ0VuYTg1NmhIVzd6SFRKbER3ckpCdDByOXIzY1RVSnplZ21jWjdKZi10eXJTUXJ0c0wzeEdwektVT1lLQUlLVWYyMU1JWXFOSm4xTVFaanA5c2Z5VUt1M3pDMHRVcWtpYnEtVXpLWXZtb1VfRm9TSjBMczFJUlpCdnd2ZENB?oc=5"
     },
     {
-      "title": "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnZpU0pEdHFHTzFfWUZuYTBFbHNSS2c0WlItV2JLMHdYekhBaW9saUtyOEMwY2ZHMndJaUNvd0hDXy1HUkxLNWR3RjM3am1Eem5MZkZnX2s5NWljdUVKN1NIeXVYNnliSGpVb1RCMTFtYktXZlVhQTNQYkNmeWlaTE9WSnF5MDY3cDNqVHd6VHJybEVvdXZuSEQyM0dyVWJHMEN6ZThNMjZPMVZwaUNF?oc=5"
-    },
-    {
       "title": "Blake Monroe wants to make WWE women’s wrestling must-see again - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJvR1NnVV84VXNya1JpZ3N4c1l3TXJPZGJnc0hmd081X0M0MzVONE40SVV6aGtUWTRObFlKWWVTOWpNRmlNY09fbWVVdEpQUEdFRGlRaVlrb1pPS1VoVFo2VkJIaF9pNTdDcmV5MFBpQk56a3hSRjltWGljdUoxOGxodlg1aFBWLU5Mc2FGSjF2U0wxRW8wanB1N2l4OHM?oc=5"
     },
@@ -152,6 +148,10 @@
     {
       "title": "The Rock’s latest Jumanji film sets Christmas Day box office record - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcjd1QXZzUTRBU1RNQkdUN0FNZHNDTVFsdmc0WUJRLU9BWUsyWXJsc1ZBbGtJWmgxNU9BOTM2VmtnbFRMZnpybnAyOF9pVHV0X1BTM0FtRlA0dm55NC14emliUFd4S3B5QjFYUmYtZmY5RUliMjctaFdaUGo2dGZSRHcyTGtrOXZJWnJGMngwZm1wZy1pWi0yZFJRNEJfM3FVZmNHbw?oc=5"
+    },
+    {
+      "title": "Gunther praises Finn Balor after WWE Wrestlepalooza 2026 match - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObG5DelJRRkpUbjRTa1NZYzU1UGxoOTVzYTVESGI2bVpXUHRBd1ZxYlNENTVwVEZEU2NLZHVNeDVMQTg1UVc5T3ZjSmQ5RHd5aXN2azdaMXFsWV80VnJlQnp4WTBXeV92Nk1kQW5mRVllT3czMWlHUENoOXpqNjYyTm5UN09fVzViZm5BQ2gzbGtJT29kUVZCTWVvTnYwbE0?oc=5"
     }
   ],
   "items": [
@@ -338,20 +338,6 @@
       "spoiler": false
     },
     {
-      "title": "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnZpU0pEdHFHTzFfWUZuYTBFbHNSS2c0WlItV2JLMHdYekhBaW9saUtyOEMwY2ZHMndJaUNvd0hDXy1HUkxLNWR3RjM3am1Eem5MZkZnX2s5NWljdUVKN1NIeXVYNnliSGpVb1RCMTFtYktXZlVhQTNQYkNmeWlaTE9WSnF5MDY3cDNqVHd6VHJybEVvdXZuSEQyM0dyVWJHMEN6ZThNMjZPMVZwaUNF?oc=5",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 20:36:51 GMT",
-      "summary": "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ F4W/WON",
-      "content": [
-        "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Blake Monroe wants to make WWE women’s wrestling must-see again - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJvR1NnVV84VXNya1JpZ3N4c1l3TXJPZGJnc0hmd081X0M0MzVONE40SVV6aGtUWTRObFlKWWVTOWpNRmlNY09fbWVVdEpQUEdFRGlRaVlrb1pPS1VoVFo2VkJIaF9pNTdDcmV5MFBpQk56a3hSRjltWGljdUoxOGxodlg1aFBWLU5Mc2FGSjF2U0wxRW8wanB1N2l4OHM?oc=5",
       "source": "F4WOnline",
@@ -464,6 +450,20 @@
       "spoiler": false
     },
     {
+      "title": "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnZpU0pEdHFHTzFfWUZuYTBFbHNSS2c0WlItV2JLMHdYekhBaW9saUtyOEMwY2ZHMndJaUNvd0hDXy1HUkxLNWR3RjM3am1Eem5MZkZnX2s5NWljdUVKN1NIeXVYNnliSGpVb1RCMTFtYktXZlVhQTNQYkNmeWlaTE9WSnF5MDY3cDNqVHd6VHJybEVvdXZuSEQyM0dyVWJHMEN6ZThNMjZPMVZwaUNF?oc=5",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Fri, 25 Dec 2026 20:36:51 GMT",
+      "summary": "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ F4W/WON",
+      "content": [
+        "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Blake Monroe explains why she wanted to start in WWE NXT - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQk1qanhqU1I2cHBCS01BSm50QU9JZXJtZmhFWXEyNjF5aFZnbXFvOU1uMmswM0hMVFJ5MFZxM3gydE1Fa2p6cHBacHNNWk9oRDg3ZEFRa0VkVFUtLXI3SzIwejlfblE0WXNwRllzN0VUSk9NbldyNXN0N183Mk5pbF9POEpqaHYzcWE1RHJWb09KZC1aSTI0?oc=5",
       "source": "F4WOnline",
@@ -492,6 +492,20 @@
       "spoiler": false
     },
     {
+      "title": "David Bailey Officially Questionable for New York Jets vs. New England Patriots - Athlon Sports",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1dROWVlOWZtQmliTTlTVG5mbzRwc0t1alkzUTctY0ZhUmt5LWdqTmxWeFphaEc3U1BJd3Rzd1NHOGhEWWE2X0pGcnZWYVJvWEZsSkR5ZFdHVVJxWl9mYTNPRjZHQ0FJOTAxTldCTDI1N05fSkZONlVzUnRIdnlSTjFJS2FDN29nZFQyMnU5cw?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sat, 26 Dec 2026 18:46:38 GMT",
+      "summary": "David Bailey Officially Questionable for New York Jets vs. New England Patriots Athlon Sports",
+      "content": [
+        "David Bailey Officially Questionable for New York Jets vs. New England Patriots Athlon Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record - ESPN",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmxTemdiY0pyR3JOOFdSNHZiMmFYZ1BuSkhoQS15Q0xGSWJRQnRDMzhvT0tIRmxsc3RsZDQzRlpNVkNDaE9NZGRwdll3YldEWkIwRV9qSzZzRllxcTdyZmhvb1AtRjJEQnoyUDljd1BzMWoybDhYaHFTVzd2TjlIVEJETWk4eUQtY3N0UEY1ZlhPVTFBbVNUeU55dnNwZw?oc=5",
       "source": "NY Jets Wire",
@@ -500,34 +514,6 @@
       "summary": "Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record ESPN",
       "content": [
         "Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record ESPN"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time - FOX Sports",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlNTdGlNak1jSWRXc3Jja0dDTURRN01HbFFNeU9vVUprWXVsenBsdXZUajU4LTY3UFF6bFBQTlhEc09mYUZPMXItSjB1UXFuTW9PWTBCcEtNTzVfWF9rcDZ2MDZLVGQ4RFRoNlVHalhydExLT0JpZ2hSc01IbE14bzNnczU4bE5JdXNRVy1uUmNoY0JVUmQ5cmRIN0FQa0F1T0dWbEVYQ2tTSjg?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 13:42:50 GMT",
-      "summary": "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets Yahoo Sports Jets vs. Patriots prediction, best bets: Tommy DeVito keeps momentum going in Week 16 New York Post",
-      "content": [
-        "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets Yahoo Sports Jets vs. Patriots prediction, best bets: Tommy DeVito keeps momentum going in Week 16 New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Klubnik's TD pass to Omar Cooper Jr. boosts Jets' lead to 30-0 against Patriots - NFL.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVXF2VHFPT3hXbm0xbWRKR3hQbmtiNEhrQ2czVWFFTE4xZHJ4eFR2TGZIZEFTc2pQTkpZNHMzdlVNYjFYNlZua1NuMk1SWnc1OVlKY2NVNERyNHhENDBLLW0teFZneFVWRng0ZjE0bDZGTkJ3dGNMUl9VM1RJclpXNHFtdjQ4Nldmb1hadzBqcXo2clZ3VWF0VnZzWnJkOWFFS1ZKcm5XOA?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:41:11 GMT",
-      "summary": "Klubnik's TD pass to Omar Cooper Jr. boosts Jets' lead to 30-0 against Patriots NFL.com",
-      "content": [
-        "Klubnik's TD pass to Omar Cooper Jr. boosts Jets' lead to 30-0 against Patriots NFL.com"
       ],
       "image": "",
       "type": "article",
@@ -576,42 +562,42 @@
       "spoiler": false
     },
     {
-      "title": "Jets’ Geno Smith screams at Patriots defenders while limping off field and into injury tent - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2FRdUJoanQzd1JsUlB5MldtX3BYb1BROUtaQThtYk81TE9vNUpyc1cyY1JyTUpDWXBqeXpCa1hUdGRHR0NUb3JieVpSVy1xWlk3LTBUbkt4amMzRTRXdU1HUWU3SkltV25kOG5tUXhQcWhvMDR6bmRNbDBkNWhpNnNpdVhIVkZHT01ocWd3?oc=5",
+      "title": "Geno Smith vents frustration at Patriots players after injury - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2RsSHNFX2E2dEh5UkNuQmYxc3QyVkhGenh0ZkI5RXVpcGUzRUNvdk4zSXZ6ZjlsMmhJQ0RzTDlDMjFzeDlSYkxuV2VWTkg1QnhzaTlGRFVPVkwxVkpiMk96Yi1jeVp5UEJVV2gzNzBRdExCbVNocmFpY3Vod3hSUk9PYnVZSlJoTU45MlpUZmlUX0dieDNpM3d3aUlSUEJMSHdEREs4MV9oaktwTVJZdzdiNjU?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 19:54:49 GMT",
-      "summary": "Jets’ Geno Smith screams at Patriots defenders while limping off field and into injury tent Yahoo Sports",
+      "pubDate": "Sun, 27 Dec 2026 21:18:00 GMT",
+      "summary": "Geno Smith vents frustration at Patriots players after injury USA Today",
       "content": [
-        "Jets’ Geno Smith screams at Patriots defenders while limping off field and into injury tent Yahoo Sports"
+        "Geno Smith vents frustration at Patriots players after injury USA Today"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? - Boston Sports Journal",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGdkVjRPNDl2X1JudVRZQzRSX0pZMEFZVF9wQ0hsWW12N1I4OVF1Vy1uaW01X2NyUnNHWE9rRTliaXRqZ1NMUjVEank1SUVPQ1ZacUcyLW40c3Fvb1dVaGkxN25lTFRGNExuZnRFem8tSFc5ZlpTNHAxVHJLalZsenNzcS1QQVZURkIzTGhVYURYYUhtQlNocFYyVkZUWjNwWE5xcFZmLUc2OUdaQXRfOUZfZ1l6UzNnUVpyTGRORndiVW42VkdKa3BNQnhhTE0?oc=5",
+      "title": "New York Jets wide receiver Garrett Wilson's 32-yard sideline catch gets WR closer to setting new franchise record - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdExlYUpLNERxa3dvUC02LWMzYnhYOFdDYUtYZ3NjTEN1MzlXWjhHMFhGX3p3R3ZrQ180X1Nxb2ZlNTRJclkwcXdWZ3lETXprSW5jcGxpeF9uaXFqRURuNXZDN3Q0bkhJdWNfRGxEaE1hNmdmbUhTaVhZNTNnYzhLUW5FYmFkZC1SVE9udU5lZHRac3pPVEZYM1VCMGJNZWtzSjVSS1lrZ0NqWjg4RVA4ZXFDbw?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 19:30:00 GMT",
-      "summary": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal",
+      "pubDate": "Sun, 27 Dec 2026 21:00:47 GMT",
+      "summary": "New York Jets wide receiver Garrett Wilson's 32-yard sideline catch gets WR closer to setting new franchise record NFL.com",
       "content": [
-        "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal"
+        "New York Jets wide receiver Garrett Wilson's 32-yard sideline catch gets WR closer to setting new franchise record NFL.com"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Jets-Patriots Highlight | Garrett Wilson Makes 9-Yard Catch Along the Sideline - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPei1mU2diYlQ0ejdtU1VOeTZyRkZYVDQzb1VxOFpmXzVoZUFNWVpRUEhITkFLQzJfa3dSM3hzMU5LVTQ0RTZoa2Z2N0N3cDJLVUhkNENDTThuYUhKTEQtRTdqNTlWMllNUFdaYnpoMW9IMG5FWHVTVFpZRUVKcDVITFVXTml4WnVPQVRrSDRVZkRFY2oyMUZESXBIRjBxT3pVbEl1UkcyYTNzVTJFbzh2WVVXWEd6czBFQ3hRWXdn?oc=5",
+      "title": "Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeGtvZTNIQmMybU1EUHp5MTBqUDhHMk1vYllxX0pTSGdYZWxDMVgxUDFKZkJnTkhBMURqeXZTSkJMZzNweEotR1FNZGtXMlV6aWpRNzMzbG5FOXg3VTVDS0Y5ckpKUVJfaGw5M25tQzF6WUtmY2djV1Q5VzRzS0RsU01NVjVJYW1NV2Vnc2RWU0lWMVJxaWZKSVVTUTRWSXVoNk5JVk14eFRFc0huRzR2ZFpZLThZNVV2VmFiQTRRMC0yN0lTTmhIOFdTM09URHl0Z1E?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:41:59 GMT",
-      "summary": "Jets-Patriots Highlight | Garrett Wilson Makes 9-Yard Catch Along the Sideline New York Jets",
+      "pubDate": "Sun, 27 Dec 2026 20:48:10 GMT",
+      "summary": "Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets Yahoo Sports Tommy DeVito benched during Jets blowout six days after Patriots heroics New York Post Jets crush Patriots 34-0 NBC Sports",
       "content": [
-        "Jets-Patriots Highlight | Garrett Wilson Makes 9-Yard Catch Along the Sideline New York Jets"
+        "Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets Yahoo Sports Tommy DeVito benched during Jets blowout six days after Patriots heroics New York Post Jets crush Patriots 34-0 NBC Sports"
       ],
       "image": "",
       "type": "article",
@@ -632,70 +618,56 @@
       "spoiler": false
     },
     {
-      "title": "Surprising Report Emerges About New York Jets’ Coaching Outlook - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmRqT1FzUFV2c2staV9uYlpJRFlndEYyUF9PVDBoS2FlZHdwTTkwXzhfcmg2anNfVC1WdDNiUWxZbkRBQ0tSMEM4a0lDZ3VENnVBWmh4aERoeW5XTWREdnV4REVqZ0l1a3Y0am1yUzJBRF9EQ3JpQnhmRGZJSXFwdFo1R2lUdEVlN2hFTmJHRVZRUQ?oc=5",
+      "title": "3 Jets With Most to Lose if Aaron Glenn Returns in 2027 - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnhCV25KQmNVcWpRbE1sWUI1Ri1WWkZ2Y2llRmNUanlGR2I5TTVFNkpTMTA5WUhzRHozbWFSYWVpMmQwN3hVc1VWTnVsTS15b3JKNXJhUzJWN01pcG5NY0dXVjhzUWFKOUluWFhObHhKcV9GSUxYbTlNTE1KUXlVM0QwcjhHUDk2WjdkNmFBcXNVZGFIcGg2YXpTR2VrTXV0TlNJ?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:14:57 GMT",
-      "summary": "Surprising Report Emerges About New York Jets’ Coaching Outlook Yahoo Sports",
+      "pubDate": "Sat, 26 Dec 2026 21:00:00 GMT",
+      "summary": "3 Jets With Most to Lose if Aaron Glenn Returns in 2027 Sports Illustrated",
       "content": [
-        "Surprising Report Emerges About New York Jets’ Coaching Outlook Yahoo Sports"
+        "3 Jets With Most to Lose if Aaron Glenn Returns in 2027 Sports Illustrated"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "NFL Insider Delivers Update on Aaron Glenn's Future as New York Jets Coach - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWWExX2otQ1k4dzZLWWFTNkpZaTBsd3l1eUNtZmpZZnF2T09vS2NxVGkxX2R6Z20xRjhtRTB6YzBEdUxYMDRtVjAzQ1hWdWhBRWZUMW1oMjd1VXh5VUVNY3NVc1R0emw2N0RxNmcwUVN6TU5tWndJSlU4Q0dTcXI5Zk9PWUVHLWoyNF8ycU9JZWlwaEU1NG9WY0JrM1A1MXlKTTRKb0tTTDY0czI5ZXc?oc=5",
+      "title": "New York Jets News: Bills Deliver Coal to NYJ During Holiday Season - Gang Green Nation",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaVM4ekFZSEgteHUzNHdQTkJMVDA0eERmSEotQ2c4Nld5YWhVR29SZnZ4NnFFNFJKdEt6eFl0cHAyRFhaR0dqWkVYQkN3Wk40LUg0YkVOakVzZjNjVjZWWXUteG9PQWs1dWJULUZRdkJXMUVpbXdBSkFxaEFPSWh6eEE5alNOeEMwU3ZYRk5hdS1vdHc4TFhtZ2RZTElkclpK?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 19:31:00 GMT",
-      "summary": "NFL Insider Delivers Update on Aaron Glenn's Future as New York Jets Coach Newsweek",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 GMT",
+      "summary": "New York Jets News: Bills Deliver Coal to NYJ During Holiday Season Gang Green Nation",
       "content": [
-        "NFL Insider Delivers Update on Aaron Glenn's Future as New York Jets Coach Newsweek"
+        "New York Jets News: Bills Deliver Coal to NYJ During Holiday Season Gang Green Nation"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Injury Report: Statuses for Giants vs. Lions - Giants.com",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52NXFWci1SZkdaNTlvbmlmMmtwUjZiX0ZYY28tOFdXUDdyZk1HcXcza3RNWEpsQzI1V2NSLXlITlFoRGNwY2RvYmJoeExPdF9vOEdWSnJucnJUakdTb1lhOUNFOFZpRmQ1VU1rcnZaWkMxNloyUmJDVTZB?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sat, 26 Dec 2026 08:00:00 GMT",
-      "summary": "Injury Report: Statuses for Giants vs. Lions Giants.com",
+      "title": "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access - Patriots.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWNtOVlqSUdHUU1zM2NCdWpsT1hwcXdValhxalFMNVBIQWR4UFlLY2tTNVhxdTNRT3BVUW9ZZ0Y2MWdGTXRKUHZtbnFmT3p5dVU3NnkwMlF4ZWxoeXc3cWJrSGZQNmVvd0dQcTJmaUtGbk5nSW44OWtnVHM3dmtTR3JnSXl6OWVnOVZsXzRkVXFSOC1YM0VESkVHOUNkckNwNHNsWjFubWc3aWVXa051Mk9iZVVQUms?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 13:03:47 GMT",
+      "summary": "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access Patriots.com",
       "content": [
-        "Injury Report: Statuses for Giants vs. Lions Giants.com"
+        "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access Patriots.com"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "4 keys to a Lions victory over the Giants in Week 16 - Pride Of Detroit",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVgxWjRyaWhPTlpqMWFqcHNoU29KNTJfdGM5Y3Z4OFRHbVZ6WGtzd2gwcklGYnJDOEtzV0EwWm1MMDA1M2UtWEtGOG1RdGI4SlpTVnowNlVaNnZjWDR4WTV3Qk9XcmJCcFM3YWhBVnpwYU9wLWdpUGdSSFFaM1JxNDBKSzJaMWJZQ3FFR3dKdm5lSEtNX1F5SWFtOFZPUmlLcVl3bzBqRk00UnJZT1FHZjkycFhhUkF3d201ZlpR?oc=5",
+      "title": "Predictions: Lions vs. New York Giants - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcm9SYnJRWnlLMklpcmJUaFdENmJoYTliaUxadU8xOHdBN2FvOHh5NHZ1aDh3SXJmd0lRbUswYzN5WkhteHJSQkJKYzhUUl82anBVWGxDMkk4T3dsdXk5bnE4cTNwYUZNc0pyRFM1enluaTBUbVQ0N3RLY2YwcVBoZWFlMGxPNXVOemFYWnB6MXNrVHBrTW9VWFVOY2ZlbWVHcWRYcEc2eEVJc0EzNldsQQ?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
-      "pubDate": "Sat, 26 Dec 2026 16:21:12 GMT",
-      "summary": "4 keys to a Lions victory over the Giants in Week 16 Pride Of Detroit",
+      "pubDate": "Sun, 27 Dec 2026 16:13:00 GMT",
+      "summary": "Predictions: Lions vs. New York Giants The Detroit News Giants at Lions: Can the Giants’ keep their momentum on offense? Big Blue View Detroit Lions Week 16 Preview Against New York Giants Yahoo Sports",
       "content": [
-        "4 keys to a Lions victory over the Giants in Week 16 Pride Of Detroit"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Detroit Lions Week 16 Preview Against New York Giants - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnQ0bVJKdFB4a1hnVWNReXF2a21Ma2FsN2M3ZzRoT0xJRDZzRDc3c3hKUldDNXU1QUFxWHBxUzMtNzZzYWJkWnctUUVqVUNmNnF1dEwySjFlT0ItLWltRWFxRlZkM0lFQmQ0emhwUVA0NEVOS3BreHZmZUxNNHpocHkzQzVxWkFnbVRkQQ?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 19:42:28 GMT",
-      "summary": "Detroit Lions Week 16 Preview Against New York Giants Yahoo Sports",
-      "content": [
-        "Detroit Lions Week 16 Preview Against New York Giants Yahoo Sports"
+        "Predictions: Lions vs. New York Giants The Detroit News Giants at Lions: Can the Giants’ keep their momentum on offense? Big Blue View Detroit Lions Week 16 Preview Against New York Giants Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -716,20 +688,6 @@
       "spoiler": false
     },
     {
-      "title": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUlSaTFHVnBJOTN6RDhqTGdYOV9ISjI4NGY0SG1Vc3ZlZlJoWkF2aWxYUlFqN3pQbmRvSW0xb1Nfa0VjS054VVJHTGpWMm1GQjNROU00TVJvbTBSOFpsMm5uR2piTVFNRXdMNU5QcWFCTnkxNHNEazdaX3JVZzVLRlQ1Y0ZITGlZX1VPenB1WFRlMmlQNjIyZHlVTXRReHNpb1Z0azI4TnNwR1hLeWc?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 04:56:00 GMT",
-      "summary": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win New York Post",
-      "content": [
-        "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Commanders' win doesn't radically change Giants' playoff path - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWV1YV82SzlWVDhqOW5NOEgwNXltRWdkMmtGN0NRRlZtX3QtWVBFaWhBWTFZLURnOHNDR09CTDdjYUZPQjlKcF9sZGRVdjZZUVJUaTZxV1p1WEphRzljTmZuUEJkNXJ1eV9Sd2lBRFVoYThqTEJEOFFVa0dwMS1qaUZlYkdMaldzdURyREJCWjFnV2VTQlE?oc=5",
       "source": "NY Giants Wire",
@@ -744,28 +702,14 @@
       "spoiler": false
     },
     {
-      "title": "J.J. McCarthy Trade Turned Giants’ 2026 Season Around - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRk1mM1BCUFdpLXFyaDVEc0ROT1VoZTg0UGhZLTB1dWpCSlNjR1VvNTlTS2dqeU9ETFY2T2dBS013MjRhNEVrMnU0aUFzaENoVHhfZjI2NG1qaVFDczlGOG51MFhQeXQwT2czSllMZ2V2V25rQjM1akpjRFJvMGxhNlY0ZnE?oc=5",
+      "title": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUlSaTFHVnBJOTN6RDhqTGdYOV9ISjI4NGY0SG1Vc3ZlZlJoWkF2aWxYUlFqN3pQbmRvSW0xb1Nfa0VjS054VVJHTGpWMm1GQjNROU00TVJvbTBSOFpsMm5uR2piTVFNRXdMNU5QcWFCTnkxNHNEazdaX3JVZzVLRlQ1Y0ZITGlZX1VPenB1WFRlMmlQNjIyZHlVTXRReHNpb1Z0azI4TnNwR1hLeWc?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 16:34:19 GMT",
-      "summary": "J.J. McCarthy Trade Turned Giants’ 2026 Season Around Yahoo Sports",
+      "pubDate": "Sun, 27 Dec 2026 04:56:00 GMT",
+      "summary": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win New York Post",
       "content": [
-        "J.J. McCarthy Trade Turned Giants’ 2026 Season Around Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Giants’ top 10 stories of 2026: No. 4 — J.J. McCarthy trade changed New York’s season - Big Blue View",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0ZleUlhX3RCdk5GZEhFU2tpeVEyTHhld1ItaW9ITmxjTVU4RkdNcVpxdDU2bEJWY0tkX3JabG1UUHNrcnAydFpRbUxsb1ViRVAwV0NPbW1TWGJTLXlsRTl4ajJFVGNWMkoyNFoxRkljSHFvUUp0U0VZbDVpdmpzUFAyUmF4OXh5SnJNQVZnYVFFNHBvemFDdEZHYUVwUEFqWVlMQUhUOV82WDAzODJIZTBtaDJmX3V4YUxmQTNXeXlTVFFHX2JIN1pHcmstUQ?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 12:00:00 GMT",
-      "summary": "Giants’ top 10 stories of 2026: No. 4 — J.J. McCarthy trade changed New York’s season Big Blue View",
-      "content": [
-        "Giants’ top 10 stories of 2026: No. 4 — J.J. McCarthy trade changed New York’s season Big Blue View"
+        "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win New York Post"
       ],
       "image": "",
       "type": "article",
@@ -786,6 +730,34 @@
       "spoiler": false
     },
     {
+      "title": "Giants’ top 10 stories of 2026: No. 4 — J.J. McCarthy trade changed New York’s season - Big Blue View",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0ZleUlhX3RCdk5GZEhFU2tpeVEyTHhld1ItaW9ITmxjTVU4RkdNcVpxdDU2bEJWY0tkX3JabG1UUHNrcnAydFpRbUxsb1ViRVAwV0NPbW1TWGJTLXlsRTl4ajJFVGNWMkoyNFoxRkljSHFvUUp0U0VZbDVpdmpzUFAyUmF4OXh5SnJNQVZnYVFFNHBvemFDdEZHYUVwUEFqWVlMQUhUOV82WDAzODJIZTBtaDJmX3V4YUxmQTNXeXlTVFFHX2JIN1pHcmstUQ?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 12:00:00 GMT",
+      "summary": "Giants’ top 10 stories of 2026: No. 4 — J.J. McCarthy trade changed New York’s season Big Blue View",
+      "content": [
+        "Giants’ top 10 stories of 2026: No. 4 — J.J. McCarthy trade changed New York’s season Big Blue View"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 - FOX Sports",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXdKbzZMamRpR3VQdjRuMnREbzgxRUhYNHQyb0tEZTdNSE5wNDM3dDFGQnVsSDZ3YUg5Z0JpMVVHUzZ0Nm9jbFZKc1NWN3dnWGNxYWJNUmljSlFXbUUtYTBYWXpWdVBncFdlYk1GbjBIREN0ODBkRVd2OUNiTmpnZmZrUEt2TU9GcDJmaS1BcFNpN2lDRVZveDBpRDdGQdIBngFBVV95cUxQV3NHeGVmWWh4X1Y5Q2NSZF9lUjJZcnhaemxmR3dkNDVFN0diMEpTRWNHSVlwT082NWhxc1M3ZS1Gc2VkOXRqd0hqalBURXhPQVcza29TRGxjdkdYXzZBWWVMWmUzbDNMOHNrcnliYWRQdWM1YWx4XzViVW1oMzFkdWxGZ0s4QXhiVDduRS1kenRrUmFYMW51MmZMVEI2Zw?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 17:38:24 GMT",
+      "summary": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 FOX Sports",
+      "content": [
+        "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 FOX Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots - NFL.com",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm5OSXg2c285dURkNkZvSUZlbHM4ZzV0bFJvbVh1NkxUY0RwM2phMV9rYlpyZnFhd0tCZjAzNzlxRVRYWE9wUjJhWXplTFBfbVJmRGtseFNwSnJHQXRCR1ZFX3NCME80U0NZdkt4b1Bab3g1RGdsU0xyUDlVU3dsLWtfU0h6X21CU0Zla1NmclFIZ3RQNjVYQ2l6UlpNNUV1MW54SG5n?oc=5",
       "source": "NY Giants Wire",
@@ -800,14 +772,14 @@
       "spoiler": false
     },
     {
-      "title": "Predictions: Lions vs. New York Giants - The Detroit News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcm9SYnJRWnlLMklpcmJUaFdENmJoYTliaUxadU8xOHdBN2FvOHh5NHZ1aDh3SXJmd0lRbUswYzN5WkhteHJSQkJKYzhUUl82anBVWGxDMkk4T3dsdXk5bnE4cTNwYUZNc0pyRFM1enluaTBUbVQ0N3RLY2YwcVBoZWFlMGxPNXVOemFYWnB6MXNrVHBrTW9VWFVOY2ZlbWVHcWRYcEc2eEVJc0EzNldsQQ?oc=5",
+      "title": "Lions vs. Giants: How to watch, listen and follow - Detroit Lions",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkpLR0RGU21aMk5TWXpndXl0bkExeDRXcExxX3Y3b0lYU3pRQmF0UjkzMHdtbGMxVjByeHFaNS03U0ozSTVnNmhHdlJjRHA4ZE5YcU1SaVR2ZnVfZmN2cS1XY2pqUFdsZEpYQUhvYmxYb0lXRllUUEJQLVN1RHEyeUZhYVdxeGM?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 16:13:00 GMT",
-      "summary": "Predictions: Lions vs. New York Giants The Detroit News",
+      "pubDate": "Sun, 27 Dec 2026 16:03:34 GMT",
+      "summary": "Lions vs. Giants: How to watch, listen and follow Detroit Lions",
       "content": [
-        "Predictions: Lions vs. New York Giants The Detroit News"
+        "Lions vs. Giants: How to watch, listen and follow Detroit Lions"
       ],
       "image": "",
       "type": "article",
@@ -822,6 +794,34 @@
       "summary": "Cam Skattebo Is 99 Yards From a Milestone He Refuses to Chase Sports Illustrated",
       "content": [
         "Cam Skattebo Is 99 Yards From a Milestone He Refuses to Chase Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants rule 4 players out, expose area Lions can exploit - Lions Wire",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbi05bXlfNHhZd0VuS3ZEZWtWSlk4NnJsQ09oeXJDajlPMi0wRDNzQnU3cjlkM3pTMEtKRjJxa0ZQTmVnZ2ExRS1PcFpRRG1YWXBSTlNNcDZZWkJCWjRfeXJLeDFrMTlKMEFLSzEzSzdtYmhLVTZfWldqME5Mckk4cUlhLWZCM2RzV2RwYWo4VTJkUGhIS0h2OVcxYmJ1a1o4bGgySWlxSTBuUHFwek1qSEsxbDAybGlDamtlUnVjckktTE4xV1VSbw?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sat, 26 Dec 2026 22:15:00 GMT",
+      "summary": "Giants rule 4 players out, expose area Lions can exploit Lions Wire",
+      "content": [
+        "Giants rule 4 players out, expose area Lions can exploit Lions Wire"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "‘You can already see it’: Dan Campbell’s respect for New York Giants runs deep - MLive.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTdYeUxFV3VtVHI0UUVjelZsdEJVRTd4NDFmcnQ0dWZHZTdHZDZkNFFBNmZOdUItdFF3LWxoR1p6eUUtSWg4cTJsYVVZZ0JRUG9vZWVkMUltSnZHRjVpa1BQdHVHc0YtRXpkSXNxcXpfb0dTbzhNbTNLVHN5WFdzQzE0MFZ5X0w0YlY2S1B4bnhHc0tjUmhITTdqVEhpZTBWbGZMME4xNHY4VHQ2dXVnNzFjZEZsZw?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sat, 26 Dec 2026 15:26:00 GMT",
+      "summary": "‘You can already see it’: Dan Campbell’s respect for New York Giants runs deep MLive.com",
+      "content": [
+        "‘You can already see it’: Dan Campbell’s respect for New York Giants runs deep MLive.com"
       ],
       "image": "",
       "type": "article",
@@ -856,14 +856,14 @@
       "spoiler": false
     },
     {
-      "title": "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score - Polygon.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMnhBd3BibzJrbHdOM1I1UENTWmhjdEVPV3FlOUFhVUZGQWphcm96b1RXREdMeUE3d1hTME1rNDc1YlkyVHhJSDNjVlR4Rjlpc1E1V1dnekZJN2gwbXNKendOQlI5anRsV0wzck5oN3R4UHNFQV9sS3ROUkZabS1WbGxTRQ?oc=5",
+      "title": "Avengers: Doomsday Breaks Into MCU’s Box Office Top 5 In Just 12 Days - ScreenRant",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vcExLTVJFc2xVZzVDRVlOWmRWX0lfVmpTMTl3bl92WUtHSWZfQ0VvMVk2bDNBVExjajJvUk5uZU5fNlFCV25TYksyTU4zTXRPWVRHeXhhQmpoLUs1SndIOTUxUl90WWNRbF8yaHNuV3JwMGdfUmRkZEcwQmRzdw?oc=5",
       "source": "Marvel Wire",
       "category": "Marvel",
-      "pubDate": "Sat, 26 Dec 2026 13:00:18 GMT",
-      "summary": "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score Polygon.com",
+      "pubDate": "Sun, 27 Dec 2026 18:42:07 GMT",
+      "summary": "Avengers: Doomsday Breaks Into MCU’s Box Office Top 5 In Just 12 Days ScreenRant",
       "content": [
-        "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score Polygon.com"
+        "Avengers: Doomsday Breaks Into MCU’s Box Office Top 5 In Just 12 Days ScreenRant"
       ],
       "image": "",
       "type": "article",
@@ -878,6 +878,20 @@
       "summary": "Avengers: Doomsday Box Office Slumps With One Of MCU’s Biggest Week 2 Drops Yet ScreenRant",
       "content": [
         "Avengers: Doomsday Box Office Slumps With One Of MCU’s Biggest Week 2 Drops Yet ScreenRant"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Joe Russo Dances Around Popular Loki Doomsday Fan Theory - Comic Book Resources",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeWdfX1o1bXljWU5TUy1GR2ExRUJaWTdjaVpZX2pUdE9ITGRVVVh0T0FsX0ZEU3p4Y2JjVDVvcXEtY1JKZXNvVXpTT3pjNFdtTFFVZG1Xc09YSlZDa3FsOUwzNjRybG9HVE9uMg?oc=5",
+      "source": "Marvel Wire",
+      "category": "Marvel",
+      "pubDate": "Fri, 25 Dec 2026 19:00:11 GMT",
+      "summary": "Joe Russo Dances Around Popular Loki Doomsday Fan Theory Comic Book Resources",
+      "content": [
+        "Joe Russo Dances Around Popular Loki Doomsday Fan Theory Comic Book Resources"
       ],
       "image": "",
       "type": "article",
@@ -912,20 +926,6 @@
       "spoiler": false
     },
     {
-      "title": "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday - Comic Book Resources",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRlRmlMZUloeFFNeGFuZDVpa1diTlNNQ2JQaHBpNVV2aG1URHpZQk9QZF9qcms3OGo4VHB1WnY0VzZONUxIRUpmMnNrUVA2S3Etcl9FN1VTMlh1WnY2YlI1ZUVkOGdxUWEtS1d3WWd0VGdROFhnSGUzMkpiRldlV2xtaWI?oc=5",
-      "source": "Marvel Wire",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 04:00:12 GMT",
-      "summary": "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday Comic Book Resources",
-      "content": [
-        "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday Comic Book Resources"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Forget ‘Avengers: Doomsday,’ Marvel Fans Are Rediscovering a Very Different MCU Sequel - Collider",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQWFnZDhEMzJkdkZIWW9PNkc3eHNOV1RQaTFUeWMtbWxZWWFmbjdMeTFtUFRPQlNFQ0hJWWJyUE9YOUdySWdCc29UMHRZbUFKM1ZfZFE2SGt3WGFUdE10M1lZWjRENjRDamJTRmlCbVhxaFFYcy1OT1ZHeFNDQ1NwclROdVBmNXAwMldqS2VOdU00SnFFQnc?oc=5",
       "source": "Marvel Wire",
@@ -954,6 +954,20 @@
       "spoiler": false
     },
     {
+      "title": "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday - Comic Book Resources",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRlRmlMZUloeFFNeGFuZDVpa1diTlNNQ2JQaHBpNVV2aG1URHpZQk9QZF9qcms3OGo4VHB1WnY0VzZONUxIRUpmMnNrUVA2S3Etcl9FN1VTMlh1WnY2YlI1ZUVkOGdxUWEtS1d3WWd0VGdROFhnSGUzMkpiRldlV2xtaWI?oc=5",
+      "source": "Marvel Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 04:00:12 GMT",
+      "summary": "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday Comic Book Resources",
+      "content": [
+        "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday Comic Book Resources"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "The Russo Bros Explain Why 2 MCU Icons Had to Die in 'Avengers: Doomsday' - MovieWeb",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16SUZySXFxQ2JyREp6SlhJblBuVlZSVXE5SUI2YUJLbnhkNDIyQ2tiazhkZmZIQi05N1B2emc4dEhyWlJoa1hObURONWkzNHRJWU5Ld1FQRG5ocEFvbFBMbzNjNE5rTDRCRU9tMzNMN0lZWkFq?oc=5",
       "source": "Marvel Wire",
@@ -962,20 +976,6 @@
       "summary": "The Russo Bros Explain Why 2 MCU Icons Had to Die in 'Avengers: Doomsday' MovieWeb",
       "content": [
         "The Russo Bros Explain Why 2 MCU Icons Had to Die in 'Avengers: Doomsday' MovieWeb"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Joe Russo Dances Around Popular Loki Doomsday Fan Theory - Comic Book Resources",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeWdfX1o1bXljWU5TUy1GR2ExRUJaWTdjaVpZX2pUdE9ITGRVVVh0T0FsX0ZEU3p4Y2JjVDVvcXEtY1JKZXNvVXpTT3pjNFdtTFFVZG1Xc09YSlZDa3FsOUwzNjRybG9HVE9uMg?oc=5",
-      "source": "Marvel Wire",
-      "category": "Marvel",
-      "pubDate": "Fri, 25 Dec 2026 19:00:11 GMT",
-      "summary": "Joe Russo Dances Around Popular Loki Doomsday Fan Theory Comic Book Resources",
-      "content": [
-        "Joe Russo Dances Around Popular Loki Doomsday Fan Theory Comic Book Resources"
       ],
       "image": "",
       "type": "article",
@@ -1150,6 +1150,20 @@
       "spoiler": false
     },
     {
+      "title": "MJF touts AEW’s white hot ratings growth - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXA4SjNzVXJqNXNzQk8xRWdLSy11SUpRZlc3ZktXSXQ1Tkh5M050RWc4QnVMa1daN2hNMVgyUEJPVDV3YzJtaVc2cTJDQnYxR3U5VjFEaDJwZE5iV1FFZjNVRzBzVzdnOVItcldPdnNMa1dPMVRRY3BKckxranNhZllncFczS2gwNEFORy03WDFoblJE?oc=5",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
+      "pubDate": "Sun, 27 Dec 2026 21:05:00 GMT",
+      "summary": "MJF touts AEW’s white hot ratings growth Cageside Seats",
+      "content": [
+        "MJF touts AEW’s white hot ratings growth Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE Quietly Removes RAW Production Botch From Netflix Replay - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNW9UeDN4emFRX0E1czRaNFVsaFc5RnY3V1ZFQ0lsY0YzZFdZUHdQdDZfUFc5ZFJjb19mV3Q5a2xoRzU4ejI1NDVXaUxldkFQYk1oczZzSG1jVld0dkhzdGxfLWdUUmFodFRhQVIzOVFLR2UxUG94U0R2aWVVTU1iSTlpUHQza1VYdzJaOG82MEhDZXhBU1ZBVEY2bWdpaUxqeFZ6NmdaZWJRRDM5TTZzbjNBNEZoNmowZWZB?oc=5",
       "source": "Pro Wrestling Biz",
@@ -1284,20 +1298,6 @@
       "summary": "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews NewsBreak: Local News & Alerts",
       "content": [
         "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE NXT Viewership & Ratings Report: 12/15/2026 - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmE5V2NxWXJFYnREenhrWHlfVG9FcTRLcDdaQTdQZWFCMGdsT0h3Mk1nWVV2blpCYlE4UEFkV0c3TGJIeFlzdkhkbFMzYktscGp1VzFRT0szNnJQSDVhZjB5ZzgyWHdpZUxLU3F0M3VIUmhkdDFoQ1A5SldZcHgyN3hDTi1jWGRvUkZ5YkdHMUc3YkNaZ0dv?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
-      "summary": "WWE NXT Viewership & Ratings Report: 12/15/2026 Yahoo Sports",
-      "content": [
-        "WWE NXT Viewership & Ratings Report: 12/15/2026 Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -1444,20 +1444,6 @@
       "spoiler": false
     },
     {
-      "title": "AAA Live Tour | Sat • Dec 26 | Sacramento Memorial Auditorium at Sacramento, CA - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaFFXa3k1TllOMDR0M19VUEFwdlc3LTNJVi1ETDB0dENmTUxJb20xOVczeHZEajdUc2YyX0pxRmRCQ0h1YUZfd25nTXBweGI1Z2RmZ0MzakxGS2dkQVNTVWh3NHJCMFU5Q1VuSVZRRDRPNHh6cy1VcEpCTTFnNDFWeWRzak54UHpVZWNya21xNWxxVjFkR1c3OHNHNFFoLTRiOHo0cy1NOVFKLTlzYko4ZEJoeUxVRDF4QzNfWDVxMzBpQ2kydVVYelNQZ2xBYjY3?oc=5",
-      "source": "Contracts & Gates",
-      "category": "Business",
-      "pubDate": "Sun, 27 Dec 2026 17:02:20 GMT",
-      "summary": "AAA Live Tour | Sat • Dec 26 | Sacramento Memorial Auditorium at Sacramento, CA Wrestlenomics",
-      "content": [
-        "AAA Live Tour | Sat • Dec 26 | Sacramento Memorial Auditorium at Sacramento, CA Wrestlenomics"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Bayley, Seth Rollins & New Matches Announced for December 28 WWE Raw - Sports Illustrated",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzhkZndVbkVMX29fc1ROazV0V2UxTC05SFdHWnJIaXo2aW1WU0I2TzlJWGxNR1o4WkxKMFlVZVIxbEhzcm8wWTVjd1UtYWg0TW9hYjRRMlVwejVXTzhYUlBvTlNrdjFJTWhVYmNXWHZ6aVprWmFtd3hhRDRQOHBsU1l3WHpJOHB2bWctdGtsUFYtZ1lsOERicTJFU19yWnh1UmVER282V3pKazJQ?oc=5",
       "source": "Contracts & Gates",
@@ -1466,6 +1452,20 @@
       "summary": "Bayley, Seth Rollins & New Matches Announced for December 28 WWE Raw Sports Illustrated",
       "content": [
         "Bayley, Seth Rollins & New Matches Announced for December 28 WWE Raw Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AAA Live Tour | Sat • Dec 26 | Sacramento Memorial Auditorium at Sacramento, CA - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaFFXa3k1TllOMDR0M19VUEFwdlc3LTNJVi1ETDB0dENmTUxJb20xOVczeHZEajdUc2YyX0pxRmRCQ0h1YUZfd25nTXBweGI1Z2RmZ0MzakxGS2dkQVNTVWh3NHJCMFU5Q1VuSVZRRDRPNHh6cy1VcEpCTTFnNDFWeWRzak54UHpVZWNya21xNWxxVjFkR1c3OHNHNFFoLTRiOHo0cy1NOVFKLTlzYko4ZEJoeUxVRDF4QzNfWDVxMzBpQ2kydVVYelNQZ2xBYjY3?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Sun, 27 Dec 2026 17:02:20 GMT",
+      "summary": "AAA Live Tour | Sat • Dec 26 | Sacramento Memorial Auditorium at Sacramento, CA Wrestlenomics",
+      "content": [
+        "AAA Live Tour | Sat • Dec 26 | Sacramento Memorial Auditorium at Sacramento, CA Wrestlenomics"
       ],
       "image": "",
       "type": "article",
@@ -1528,20 +1528,6 @@
       "spoiler": false
     },
     {
-      "title": "Update On When Leon Slater's TNA Contract Is Expected To Expire - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1RpZVQwWVlINXp0bDdXRHBKU0F6dkJVRlVld1E1Ri12cGxwT0JMTnBKeHV6eUNtdXpqNXlqQzlzQU10d0dueDFEN3BfaEo5TklEQkVoZDBGZTVMSTg0M1MwaGZteDFjU01wOXpZbGI0aDNRa29Td0wtOEt5Z0R3RXc3RzdzQW10dEZXWWt3?oc=5",
-      "source": "Indie Biz Wire",
-      "category": "Business",
-      "pubDate": "Mon, 21 Dec 2026 20:54:31 GMT",
-      "summary": "Update On When Leon Slater's TNA Contract Is Expected To Expire Wrestling Inc.",
-      "content": [
-        "Update On When Leon Slater's TNA Contract Is Expected To Expire Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "GCW is a streaming free agent after collapse of TrillerTV - Cageside Seats",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaWJ0NE90Y2RHWGdSN3VsbFFDNUdiM09jaHlsZnFLcGRZbzhQN3h0akJ6cmtvX2Nhd0NkZ0ZoeHVETmdobmtUQU8xVXY4d1ZJVkZJcGtLeUYzUzA2d2tHbDdqNkNhYTdkSV9kdWNkeDhXenVTNGdzU0VKNmpTNEdPVVdTUWhHVk96eFZpOW4tTloyc1JUT3cyQXhueGlvWXc2R1pJZzRRRmZqSzdqdHZNSEVLYlN2U0NIcGtjay0zTUhyeDV4cm05RTVVWHZhaUppcHliNUF6bnRrMzloSUxsQ0xqZXl2WkNo?oc=5",
       "source": "Indie Biz Wire",
@@ -1550,6 +1536,20 @@
       "summary": "GCW is a streaming free agent after collapse of TrillerTV Cageside Seats",
       "content": [
         "GCW is a streaming free agent after collapse of TrillerTV Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Update On When Leon Slater's TNA Contract Is Expected To Expire - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1RpZVQwWVlINXp0bDdXRHBKU0F6dkJVRlVld1E1Ri12cGxwT0JMTnBKeHV6eUNtdXpqNXlqQzlzQU10d0dueDFEN3BfaEo5TklEQkVoZDBGZTVMSTg0M1MwaGZteDFjU01wOXpZbGI0aDNRa29Td0wtOEt5Z0R3RXc3RzdzQW10dEZXWWt3?oc=5",
+      "source": "Indie Biz Wire",
+      "category": "Business",
+      "pubDate": "Mon, 21 Dec 2026 20:54:31 GMT",
+      "summary": "Update On When Leon Slater's TNA Contract Is Expected To Expire Wrestling Inc.",
+      "content": [
+        "Update On When Leon Slater's TNA Contract Is Expected To Expire Wrestling Inc."
       ],
       "image": "",
       "type": "article",
@@ -2438,6 +2438,34 @@
       "spoiler": false
     },
     {
+      "title": "Cade Klubnik Postgame Press Conference (12/27) | New York Jets vs. New England Patriots | Week 16",
+      "link": "https://www.youtube.com/watch?v=TbzYxpIg-wk",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-21T19:11:05+00:00",
+      "summary": "QB Cade Klubnik speaks with reporters following the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.",
+      "content": [
+        "QB Cade Klubnik speaks with reporters following the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www."
+      ],
+      "image": "https://i1.ytimg.com/vi/TbzYxpIg-wk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Aaron Glenn Postgame Press Conference (12/27) | New York Jets vs. New England Patriots | Week 16",
+      "link": "https://www.youtube.com/watch?v=fbwe2POF_LQ",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T21:25:37+00:00",
+      "summary": "HC Aaron Glenn speaks with reporters following the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.n",
+      "content": [
+        "HC Aaron Glenn speaks with reporters following the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.n"
+      ],
+      "image": "https://i3.ytimg.com/vi/fbwe2POF_LQ/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Method Man acting as admin today 🤳 #jets #nfl #football #touchdown",
       "link": "https://www.youtube.com/shorts/waWvHQuAX6o",
       "source": "YouTube • NY Jets",
@@ -2574,30 +2602,16 @@
       "spoiler": false
     },
     {
-      "title": "Jets Players Preview Rivalry Matchup vs. Patriots",
-      "link": "https://www.youtube.com/watch?v=4UUVpQSH8Ug",
-      "source": "YouTube • NY Jets",
+      "title": "Bart Scott after Jets blank Pats: ‘First signature win’ for Aaron Glenn | Jets Post Game Live",
+      "link": "https://www.youtube.com/watch?v=Kfd5x2np-IQ",
+      "source": "YouTube • NY Jets 2",
       "category": "Jets",
-      "pubDate": "2026-12-24T21:44:50+00:00",
-      "summary": "Jets players meet the media ahead of Sunday's Week 16 AFC East rivalry matchup against the Patriots at MetLife Stadium. #Jets #JetsVsPatriots #NFL #Preview",
+      "pubDate": "2026-12-27T21:22:22+00:00",
+      "summary": "On Jets Post Game Live, Steve Gelbs is joined by Bart Scott , Willie Colon, and Connor Rogers react to the Jets 34-0 trouncing of the Patriots in Week 16, discussing the organizational impact of the win, the importance of the nature of the ",
       "content": [
-        "Jets players meet the media ahead of Sunday's Week 16 AFC East rivalry matchup against the Patriots at MetLife Stadium. #Jets #JetsVsPatriots #NFL #Preview"
+        "On Jets Post Game Live, Steve Gelbs is joined by Bart Scott , Willie Colon, and Connor Rogers react to the Jets 34-0 trouncing of the Patriots in Week 16, discussing the organizational impact of the win, the importance of the nature of the "
       ],
-      "image": "https://i1.ytimg.com/vi/4UUVpQSH8Ug/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Admin asked the guys for a few things 🤣 #wishlist #holidays #nfl #nyjets",
-      "link": "https://www.youtube.com/shorts/6_LPx0QMz3Y",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-24T18:00:28+00:00",
-      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
-      "content": [
-        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
-      ],
-      "image": "https://i3.ytimg.com/vi/6_LPx0QMz3Y/hqdefault.jpg",
+      "image": "https://i4.ytimg.com/vi/Kfd5x2np-IQ/hqdefault.jpg",
       "type": "video",
       "spoiler": false
     },
@@ -2750,20 +2764,6 @@
         "SNY NBA Insider Ian Begley delivers behind the scenes context to how the Knicks and star forward Karl-Anthony Towns came to terms on a four-year contract extension worth $220 million, and dives into potential moves that can follow as a resu"
       ],
       "image": "https://i4.ytimg.com/vi/kbk-tO3n57A/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Harrison Phillips on message to younger Jets players after being eliminated from playoff contention",
-      "link": "https://www.youtube.com/watch?v=rQ7tK7u9bNI",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-24T21:03:01+00:00",
-      "summary": "Jets veteran defensive lineman Harrison Phillips spoke with the media ahead of their Week 16 matchup against the Patriots on Sunday, and discussed what his message to the younger players in the locker room is with them officially being elim",
-      "content": [
-        "Jets veteran defensive lineman Harrison Phillips spoke with the media ahead of their Week 16 matchup against the Patriots on Sunday, and discussed what his message to the younger players in the locker room is with them officially being elim"
-      ],
-      "image": "https://i3.ytimg.com/vi/rQ7tK7u9bNI/hqdefault.jpg",
       "type": "video",
       "spoiler": false
     },
