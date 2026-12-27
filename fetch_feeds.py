@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch RSS & YouTube feeds, track ticket history, compute trending topics, and write feed.json for Grzzer Wire v4."""
+"""Fetch web-wide RSS & YouTube feeds, sort newest-first, track ticket history, and write feed.json for Grzzer Wire v4."""
 
 import copy
 import datetime as dt
@@ -10,15 +10,16 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.1)"
 TIMEOUT = 15
 
 FEEDS = [
-    # Major Wrestling News
+    # --- AEW (Web-Wide + Direct) ---
     {
         "source": "F4WOnline",
         "category": "AEW",
@@ -26,25 +27,56 @@ FEEDS = [
         "url": "https://www.f4wonline.com/feed/",
     },
     {
+        "source": "AEW Web Wire",
+        "category": "AEW",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=(AEW+OR+%22All+Elite+Wrestling%22)+when:2d&hl=en-US&gl=US&ceid=US:en",
+    },
+    {
+        "source": "PWInsider / Fightful",
+        "category": "AEW",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=AEW+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en",
+    },
+    # --- WWE (Web-Wide + Direct) ---
+    {
+        "source": "WWE Web Wire",
+        "category": "WWE",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=WWE+(news+OR+rumors+OR+Raw+OR+SmackDown+OR+NXT)+when:2d&hl=en-US&gl=US&ceid=US:en",
+    },
+    {
+        "source": "PWInsider / Fightful",
+        "category": "WWE",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=WWE+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en",
+    },
+    {
+        "source": "Cageside Seats",
+        "category": "WWE",
+        "type": "article",
+        "url": "https://www.cagesideseats.com/rss/current",
+    },
+    {
         "source": "F4WOnline",
         "category": "WWE",
         "type": "article",
         "url": "https://news.google.com/rss/search?q=site:f4wonline.com+WWE&hl=en-US&gl=US&ceid=US:en",
     },
-    # NFL
+    # --- NFL ---
     {
         "source": "NY Jets Wire",
         "category": "Jets",
         "type": "article",
-        "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+when:2d&hl=en-US&gl=US&ceid=US:en",
     },
     {
         "source": "NY Giants Wire",
         "category": "Giants",
         "type": "article",
-        "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+when:2d&hl=en-US&gl=US&ceid=US:en",
     },
-    # Marvel / MCU
+    # --- Marvel / MCU ---
     {
         "source": "Marvel Wire",
         "category": "Marvel",
@@ -383,6 +415,17 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
     return items
 
 
+def sort_key(item: dict) -> float:
+    raw = item.get("pubDate", "")
+    try:
+        return parsedate_to_datetime(raw).timestamp()
+    except Exception:
+        try:
+            return dt.datetime.fromisoformat(raw.replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0.0
+
+
 def write_summary(health_rows: list[str], total: int, ticket_events: list[dict]) -> None:
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not summary_path:
@@ -392,7 +435,7 @@ def write_summary(health_rows: list[str], total: int, ticket_events: list[dict])
         for ev in ticket_events
     ]
     lines = [
-        "### Grzzer Wire v4 Feed & Ticket Sync",
+        "### Grzzer Wire v4.1 Feed & Ticket Sync",
         f"Total unique items written: **{total}**",
         "",
         "#### Ticket Tracker",
@@ -426,6 +469,8 @@ def main() -> None:
         except Exception as exc:
             print(f"[WARN] {cfg['source']} failed: {exc}")
             health_rows.append(f"| {cfg['source']} | {cfg['category']} | WARN | 0 |")
+
+    all_items.sort(key=sort_key, reverse=True)
 
     counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
     ticket_events = parse_ticket_updates(all_items, load_previous_tickets())
