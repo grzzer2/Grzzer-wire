@@ -2,8 +2,8 @@ name: Update Grzzer Wire Feeds
 
 on:
   schedule:
-    - cron: '0 */12 * * *'   # Runs automatically every 12 hours (UTC)
-  workflow_dispatch:          # Manual "Run workflow" button
+    - cron: "0 * * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,14 +13,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - run: python fetch_feeds.py
-      - name: Commit updated feed.json & ticket_history.json
+          python-version: "3.11"
+
+      - name: Fetch RSS feeds & ticket counts
+        run: python fetch_feeds.py
+
+      - name: Commit feed.json & ticket_history.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add feed.json ticket_history.json
-          git diff --staged --quiet || git commit -m "chore: auto-update feeds & ticket history"
+          git diff --cached --quiet || git commit -m "Hourly feed & ticket sync"
           git push
