@@ -16,7 +16,7 @@ from pathlib import Path
 
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.4)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.5)"
 TIMEOUT = 15
 
 FEEDS = [
@@ -69,7 +69,7 @@ FEEDS = [
         "source": "WrestleTix Wire",
         "category": "Business",
         "type": "article",
-        "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE)+(WrestleTix+OR+%22tickets+distributed%22+OR+%22ticket+sales%22)+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE)+(WrestleTix+OR+%22tickets+distributed%22+OR+%22tickets+sold%22+OR+%22ticket+sales%22)+when:14d&hl=en-US&gl=US&ceid=US:en",
     },
     # --- NY Jets (Web-Wide + Beat Outlets) ---
     {
@@ -235,7 +235,7 @@ TREND_KEYWORDS = [
     ("Contracts", r"\b(?:contract|expir\w*|re-sign\w*)\b"),
 ]
 
-# Pre-seeded anchor events + any new future AEW/WWE events auto-discovered from feeds
+# Pre-seeded upcoming AEW & WWE slate (updated automatically if RSS reports live counts)
 DEFAULT_TICKET_EVENTS = [
     {
         "id": "rev2027",
@@ -261,22 +261,102 @@ DEFAULT_TICKET_EVENTS = [
         "getIn": "—",
         "delta": "Tracking",
     },
+    {
+        "id": "royalrumble2027",
+        "promo": "WWE",
+        "label": "Rumble 27",
+        "event": "WWE Royal Rumble 2027",
+        "date": "Jan 2027",
+        "distributed": "—",
+        "setup": "—",
+        "available": "—",
+        "getIn": "—",
+        "delta": "Tracking",
+    },
+    {
+        "id": "chamber2027",
+        "promo": "WWE",
+        "label": "Chamber 27",
+        "event": "WWE Elimination Chamber 2027",
+        "date": "Early 2027",
+        "distributed": "—",
+        "setup": "—",
+        "available": "—",
+        "getIn": "—",
+        "delta": "Tracking",
+    },
+    {
+        "id": "dynasty2027",
+        "promo": "AEW",
+        "label": "Dynasty 27",
+        "event": "AEW Dynasty 2027",
+        "date": "Spring 2027",
+        "distributed": "—",
+        "setup": "—",
+        "available": "—",
+        "getIn": "—",
+        "delta": "Tracking",
+    },
+    {
+        "id": "don2027",
+        "promo": "AEW",
+        "label": "DoN 27",
+        "event": "AEW Double or Nothing 2027",
+        "date": "May 2027",
+        "distributed": "—",
+        "setup": "—",
+        "available": "—",
+        "getIn": "—",
+        "delta": "Tracking",
+    },
+    {
+        "id": "summerslam2027",
+        "promo": "WWE",
+        "label": "S'Slam 27",
+        "event": "WWE SummerSlam 2027",
+        "date": "Aug 2027",
+        "distributed": "—",
+        "setup": "—",
+        "available": "—",
+        "getIn": "—",
+        "delta": "Tracking",
+    },
+    {
+        "id": "allin2027",
+        "promo": "AEW",
+        "label": "All In 27",
+        "event": "AEW All In 2027",
+        "date": "Late 2027",
+        "distributed": "—",
+        "setup": "—",
+        "available": "—",
+        "getIn": "—",
+        "delta": "Tracking",
+    },
 ]
 
-# Known future event templates so headlines auto-match cleanly
 KNOWN_EVENTS = [
     ("rev2027", "AEW", "AEW Rev", "AEW Revolution 2027 • SoFi Stadium", "Apr 10, 2027", r"revolution.*(?:sofi|2027|inglewood)|aew\s+revolution"),
     ("wm43", "WWE", "WM 43", "WWE WrestleMania 43 • Night One", "Apr 10, 2027", r"wrestlemania\s*43"),
-    ("royalrumble", "WWE", "Rumble", "WWE Royal Rumble", "TBD", r"royal\s+rumble"),
-    ("eliminationchamber", "WWE", "Chamber", "WWE Elimination Chamber", "TBD", r"elimination\s+chamber"),
-    ("dynasty", "AEW", "Dynasty", "AEW Dynasty", "TBD", r"aew\s+dynasty"),
-    ("don", "AEW", "DoN", "AEW Double or Nothing", "TBD", r"double\s+or\s+nothing"),
-    ("allin", "AEW", "All In", "AEW All In", "TBD", r"aew\s+all\s+in"),
-    ("summerslam", "WWE", "SummerSlam", "WWE SummerSlam", "TBD", r"summerslam"),
-    ("survivorseries", "WWE", "Survivor", "WWE Survivor Series", "TBD", r"survivor\s+series"),
-    ("fullgear", "AEW", "Full Gear", "AEW Full Gear", "TBD", r"full\s+gear"),
-    ("worldsend", "AEW", "Worlds End", "AEW Worlds End", "TBD", r"worlds\s+end"),
+    ("royalrumble2027", "WWE", "Rumble 27", "WWE Royal Rumble 2027", "Jan 2027", r"royal\s+rumble"),
+    ("chamber2027", "WWE", "Chamber 27", "WWE Elimination Chamber 2027", "Early 2027", r"elimination\s+chamber"),
+    ("dynasty2027", "AEW", "Dynasty 27", "AEW Dynasty 2027", "Spring 2027", r"aew\s+dynasty"),
+    ("don2027", "AEW", "DoN 27", "AEW Double or Nothing 2027", "May 2027", r"double\s+or\s+nothing"),
+    ("summerslam2027", "WWE", "S'Slam 27", "WWE SummerSlam 2027", "Aug 2027", r"summerslam"),
+    ("allin2027", "AEW", "All In 27", "AEW All In 2027", "Late 2027", r"aew\s+all\s+in"),
+    ("survivorseries2027", "WWE", "Survivor 27", "WWE Survivor Series 2027", "Nov 2027", r"survivor\s+series"),
+    ("fullgear2027", "AEW", "Full Gear 27", "AEW Full Gear 2027", "Fall 2027", r"full\s+gear"),
 ]
+
+
+def merge_default_tickets(prev_events: list[dict]) -> list[dict]:
+    by_id = {ev["id"]: ev for ev in prev_events}
+    merged = list(prev_events)
+    for d in DEFAULT_TICKET_EVENTS:
+        if d["id"] not in by_id:
+            merged.append(copy.deepcopy(d))
+            by_id[d["id"]] = merged[-1]
+    return merged
 
 
 def load_previous_tickets() -> list[dict]:
@@ -284,7 +364,7 @@ def load_previous_tickets() -> list[dict]:
         try:
             old = json.loads(OUT_FILE.read_text(encoding="utf-8"))
             if isinstance(old.get("ticketEvents"), list) and old["ticketEvents"]:
-                return old["ticketEvents"]
+                return merge_default_tickets(old["ticketEvents"])
         except Exception:
             pass
     return copy.deepcopy(DEFAULT_TICKET_EVENTS)
@@ -296,35 +376,45 @@ def slugify(text: str) -> str:
 
 def short_label(promo: str, title: str) -> str:
     clean = re.sub(r"\s*[-–|].*$", "", title)
-    clean = re.sub(r"(?i)\b(?:wrestletix|ticket(?:s|ing)?|update|sales|distributed|report|for)\b", "", clean)
+    clean = re.sub(r"(?i)\b(?:wrestletix|ticket(?:s|ing)?|update|sales|distributed|report|for|sold|out)\b", "", clean)
     clean = re.sub(r"\s+", " ", clean).strip()
-    if len(clean) > 14:
-        clean = clean[:14].rstrip()
-    return clean or promo
+    return (clean[:14].rstrip() if len(clean) > 14 else clean) or promo
+
+
+def parse_count_token(num_str: str, suffix: str | None) -> int:
+    val = float(num_str.replace(",", ""))
+    if suffix and suffix.lower() == "k":
+        val *= 1000
+    return int(round(val))
 
 
 def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict]:
-    patterns = {
-        "distributed": re.compile(r"(?:tickets\s+)?distributed[:\s]+([\d,]+)", re.I),
-        "setup": re.compile(r"(?:current\s+)?setup[:\s]+([\d,]+)", re.I),
-        "available": re.compile(r"available(?:\s+tickets)?[:\s]+([\d,]+)", re.I),
-        "getIn": re.compile(r"(?:cheapest|get[- ]in|from)[^$]{0,20}(\$[\d,]+(?:\.\d{2})?)", re.I),
-    }
+    dist_patterns = [
+        re.compile(r"(?:tickets?\s+)?(?:distributed|sold|out)[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
+        re.compile(r"([\d,]+(?:\.\d+)?)\s*(k)?\s+tickets?\s+(?:distributed|sold|out)", re.I),
+    ]
+    setup_pat = re.compile(r"(?:current\s+)?setup[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
+    avail_pat = re.compile(r"available(?:\s+tickets)?[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
+    getin_pat = re.compile(r"(?:cheapest|get[- ]in|from)[^$]{0,20}(\$[\d,]+(?:\.\d{2})?)", re.I)
 
     by_id = {ev["id"]: ev for ev in events}
 
     for item in all_items:
         title = item.get("title", "")
-        blob = f"{title} {item.get('summary', '')}"
+        content_blob = " ".join(item.get("content") or [])
+        blob = f"{title} {item.get('summary', '')} {content_blob}"
         if not re.search(r"\b(AEW|WWE)\b", blob, re.I):
             continue
 
-        m_dist = patterns["distributed"].search(blob)
-        if not m_dist:
-            continue
-
-        new_dist = int(m_dist.group(1).replace(",", ""))
-        if new_dist < 500:
+        new_dist = None
+        for pat in dist_patterns:
+            m = pat.search(blob)
+            if m:
+                candidate = parse_count_token(m.group(1), m.group(2))
+                if candidate >= 500:
+                    new_dist = candidate
+                    break
+        if new_dist is None:
             continue
 
         matched_ev = None
@@ -348,7 +438,6 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
                 matched_ev = by_id[ev_id]
                 break
 
-        # Auto-discover any other future AEW/WWE TV taping or PPV ticket count
         if matched_ev is None:
             promo = "AEW" if re.search(r"\bAEW\b", title, re.I) else "WWE"
             ev_id = slugify(f"{promo}-{short_label(promo, title)}")
@@ -369,18 +458,22 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
                 by_id[ev_id] = ev
             matched_ev = by_id[ev_id]
 
-        old_dist_str = str(matched_ev.get("distributed", "0")).replace(",", "")
+        old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
         if old_dist_str.isdigit() and new_dist != int(old_dist_str):
             diff = new_dist - int(old_dist_str)
             matched_ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
         matched_ev["distributed"] = f"{new_dist:,}"
 
-        for field in ("setup", "available", "getIn"):
-            m = patterns[field].search(blob)
-            if m:
-                matched_ev[field] = m.group(1)
+        m_setup = setup_pat.search(blob)
+        if m_setup:
+            matched_ev["setup"] = f"{parse_count_token(m_setup.group(1), m_setup.group(2)):,}"
+        m_avail = avail_pat.search(blob)
+        if m_avail:
+            matched_ev["available"] = f"{parse_count_token(m_avail.group(1), m_avail.group(2)):,}"
+        m_getin = getin_pat.search(blob)
+        if m_getin:
+            matched_ev["getIn"] = m_getin.group(1)
 
-    # Cap total tabs so the UI stays crisp
     return events[:16]
 
 
@@ -401,7 +494,6 @@ def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
         series = history.setdefault(ev["id"], [])
         if not series or series[-1].get("t", "")[:13] != now_iso[:13] or series[-1].get("v") != dist_val:
             series.append({"t": now_iso, "v": dist_val})
-        # Keep last 48 hourly points
         history[ev["id"]] = series[-48:]
 
     HISTORY_FILE.write_text(json.dumps(history, indent=2), encoding="utf-8")
@@ -562,7 +654,7 @@ def write_summary(health_rows: list[str], total: int, ticket_events: list[dict])
         for ev in ticket_events
     ]
     lines = [
-        "### Grzzer Wire v4.4 Hourly Feed & Ticket Sync",
+        "### Grzzer Wire v4.5 Hourly Feed & Ticket Sync",
         f"Total unique items written: **{total}**",
         "",
         "#### Ticket Tracker (All Future AEW & WWE Events)",
