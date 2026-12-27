@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch web-wide RSS & YouTube feeds, sort newest-first, track ticket history, and write feed.json for Grzzer Wire v4."""
+"""Fetch web-wide RSS & YouTube feeds across all desks, sort newest-first, track ticket history, and write feed.json for Grzzer Wire v4."""
 
 import copy
 import datetime as dt
@@ -15,7 +15,7 @@ from pathlib import Path
 
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.1)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.2)"
 TIMEOUT = 15
 
 FEEDS = [
@@ -63,25 +63,44 @@ FEEDS = [
         "type": "article",
         "url": "https://news.google.com/rss/search?q=site:f4wonline.com+WWE&hl=en-US&gl=US&ceid=US:en",
     },
-    # --- NFL ---
+    # --- NY Jets (Web-Wide + Beat Outlets) ---
     {
-        "source": "NY Jets Wire",
+        "source": "Jets Web Wire",
         "category": "Jets",
         "type": "article",
-        "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en",
     },
     {
-        "source": "NY Giants Wire",
+        "source": "Jets Beat / SNY / Post",
+        "category": "Jets",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=Jets+(site:jetsxfactor.com+OR+site:ganggreennation.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en",
+    },
+    # --- NY Giants (Web-Wide + Beat Outlets) ---
+    {
+        "source": "Giants Web Wire",
         "category": "Giants",
         "type": "article",
-        "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en",
     },
-    # --- Marvel / MCU ---
     {
-        "source": "Marvel Wire",
+        "source": "Giants Beat / SNY / Post",
+        "category": "Giants",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=Giants+(site:bigblueview.com+OR+site:giantswire.usatoday.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en",
+    },
+    # --- Marvel / MCU (Web-Wide + Trades) ---
+    {
+        "source": "Marvel Web Wire",
         "category": "Marvel",
         "type": "article",
-        "url": "https://news.google.com/rss/search?q=Marvel+MCU+Avengers+Doomsday&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+%22Avengers:+Doomsday%22+OR+%22Secret+Wars%22)+when:3d&hl=en-US&gl=US&ceid=US:en",
+    },
+    {
+        "source": "Marvel Trades & Comics",
+        "category": "Marvel",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+Omnibus)+(site:variety.com+OR+site:deadline.com+OR+site:hollywoodreporter.com+OR+site:ign.com+OR+site:comicbook.com)&hl=en-US&gl=US&ceid=US:en",
     },
     # --- WRESTLING BUSINESS (Major + Independent) ---
     {
@@ -435,7 +454,7 @@ def write_summary(health_rows: list[str], total: int, ticket_events: list[dict])
         for ev in ticket_events
     ]
     lines = [
-        "### Grzzer Wire v4.1 Feed & Ticket Sync",
+        "### Grzzer Wire v4.2 Feed & Ticket Sync",
         f"Total unique items written: **{total}**",
         "",
         "#### Ticket Tracker",
