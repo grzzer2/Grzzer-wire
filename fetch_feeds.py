@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch RSS & YouTube feeds, track ticket history, compute trending topics, and write feed.json for Grzzer Wire v3."""
+"""Fetch RSS & YouTube feeds, track ticket history, compute trending topics, and write feed.json for Grzzer Wire v4."""
 
 import copy
 import datetime as dt
@@ -14,7 +14,7 @@ from pathlib import Path
 
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/3.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.0)"
 TIMEOUT = 15
 
 FEEDS = [
@@ -159,10 +159,6 @@ FEEDS = [
     },
 ]
 
-SPOILER_RE = re.compile(
-    r"\b(spoilers?|results?|recap|winners?|defeats?|retains?|new\s+champion|title\s+change|turns\s+heel|turns\s+face)\b",
-    re.I,
-)
 TAG_RE = re.compile(r"<[^>]+>")
 IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 
@@ -272,7 +268,7 @@ def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
         series = history.setdefault(ev["id"], [])
         if not series or series[-1].get("t", "")[:13] != now_iso[:13] or series[-1].get("v") != dist_val:
             series.append({"t": now_iso, "v": dist_val})
-        history[ev["id"]] = series[-28:]  # Keep last ~14 days of 12h snapshots
+        history[ev["id"]] = series[-28:]
 
     HISTORY_FILE.write_text(json.dumps(history, indent=2), encoding="utf-8")
     return history
@@ -382,7 +378,7 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
             "content": [summary] if summary else [],
             "image": image,
             "type": cfg["type"],
-            "spoiler": bool(SPOILER_RE.search(title)),
+            "spoiler": False,
         })
     return items
 
@@ -396,7 +392,7 @@ def write_summary(health_rows: list[str], total: int, ticket_events: list[dict])
         for ev in ticket_events
     ]
     lines = [
-        "### Grzzer Wire v3 Feed & Ticket Sync",
+        "### Grzzer Wire v4 Feed & Ticket Sync",
         f"Total unique items written: **{total}**",
         "",
         "#### Ticket Tracker",
@@ -446,7 +442,7 @@ def main() -> None:
         "ticker": [
             {"title": x["title"], "link": x["link"]}
             for x in all_items
-            if x["type"] == "article" and not x["spoiler"]
+            if x["type"] == "article"
         ][:16],
         "items": all_items,
     }
