@@ -410,7 +410,9 @@
         if (view === "AEW" || (view === "Home" && filter === "AEW")) return src.includes("aew") || title.includes("aew");
         if (view === "WWE" || (view === "Home" && filter === "WWE")) return src.includes("wwe") || title.includes("wwe");
         if (view === "Marvel" || (view === "Home" && filter === "Marvel")) return src.includes("marvel") || title.includes("marvel") || title.includes("avengers");
-        if (view === "NFL" || (view === "Home" && (filter === "Jets" || filter === "Giants"))) return src.includes("jets") || src.includes("giants");
+        if (view === "NFL" || (view === "Home" && (filter === "Jets" || filter === "Giants"))) {
+          return src.includes("jets") || src.includes("giants") || title.includes("jets") || title.includes("giants");
+        }
         return matchesQuery(it, q);
       });
     }
