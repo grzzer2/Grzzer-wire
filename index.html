@@ -322,6 +322,8 @@
       ticker: []
     };
 
+    const BIZ_VID_RE = /\b(ratings?|demo|viewers?|wrestlenomics|wrestletix|ticket|gate|sellout|attendance|media\s*rights|rights\s*deal|wbd|warner|skydance|tko|netflix|valuation|revenue|earnings|stock|ppv\s*buys|buyrate|contract|expir\w*|re-sign\w*|business|deal|streaming|merger|acquisition|triller|collective)\b/i;
+
     let feed = FALLBACK_FEED;
     let view = "Home", filter = "All", hideSpoilers = true;
     let saved = new Set();
@@ -473,6 +475,14 @@
         const src = String(it.source || "").toLowerCase();
         const title = String(it.title || "").toLowerCase();
 
+        if (view === "Business" || (view === "Home" && filter === "Business")) {
+          return (
+            src.includes("wrestlenomics") ||
+            src.includes("post wrestling") ||
+            src.includes("wrestling observer") ||
+            BIZ_VID_RE.test(title)
+          ) && matchesQuery(it, q);
+        }
         if (view === "AEW" || (view === "Home" && filter === "AEW")) return src.includes("aew") || title.includes("aew");
         if (view === "WWE" || (view === "Home" && filter === "WWE")) return src.includes("wwe") || title.includes("wwe");
         if (view === "Marvel" || (view === "Home" && filter === "Marvel")) return src.includes("marvel") || title.includes("marvel") || title.includes("avengers");
