@@ -291,6 +291,12 @@
     const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
     const isVideo = it => it && (it.type === "video" || /youtube\.com|youtu\.be/i.test(it.link || ""));
 
+    function ytThumb(v) {
+      if (v && v.image) return v.image;
+      const m = String(v?.link || "").match(/[?&]v=([^&]+)/) || String(v?.link || "").match(/youtu\.be\/([^?&]+)/);
+      return m ? `https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg` : "";
+    }
+
     async function loadFeed() {
       const btn = document.getElementById("syncBtn");
       btn.textContent = "…";
@@ -382,7 +388,6 @@
         if (view === "Marvel") return cat === "marvel" && matchesQuery(it, q);
         if (view === "Business") return cat === "business" && matchesQuery(it, q);
 
-        // Home view respects the left-sidebar Desk filter
         if (view === "Home" && filter !== "All") {
           return cat === filter.toLowerCase() && matchesQuery(it, q);
         }
@@ -392,13 +397,30 @@
 
     function currentVideos() {
       const q = document.getElementById("search").value.trim().toLowerCase();
-      return (feed.items || []).filter(it => isVideo(it) && matchesQuery(it, q));
+      const seen = new Set();
+      return (feed.items || []).filter(it => {
+        if (!isVideo(it)) return false;
+        const key = String(it.title || "").trim().toLowerCase();
+        if (!key || seen.has(key)) return false;
+        seen.add(key);
+
+        const src = String(it.source || "").toLowerCase();
+        const title = String(it.title || "").toLowerCase();
+
+        if (view === "AEW" || (view === "Home" && filter === "AEW")) return src.includes("aew") || title.includes("aew");
+        if (view === "WWE" || (view === "Home" && filter === "WWE")) return src.includes("wwe") || title.includes("wwe");
+        if (view === "Marvel" || (view === "Home" && filter === "Marvel")) return src.includes("marvel") || title.includes("marvel") || title.includes("avengers");
+        if (view === "NFL" || (view === "Home" && (filter === "Jets" || filter === "Giants"))) return src.includes("jets") || src.includes("giants");
+        return matchesQuery(it, q);
+      });
     }
 
     function renderVideoCards(videos) {
-      return videos.map(v => `
+      return videos.map(v => {
+        const thumb = ytThumb(v);
+        return `
         <article class="card">
-          ${v.image ? `<a class="vid-thumb" href="${esc(v.link)}" target="_blank" rel="noopener"><img src="${esc(v.image)}" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="vid-badge">▶ WATCH</span></a>` : ""}
+          ${thumb ? `<a class="vid-thumb" href="${esc(v.link)}" target="_blank" rel="noopener"><img src="${esc(thumb)}" alt="" loading="lazy" /><span class="vid-badge">▶ WATCH</span></a>` : ""}
           <div class="card-body">
             <div class="meta">VIDEO • ${esc(v.source || "YouTube")}</div>
             <h3 class="card-title"><a href="${esc(v.link)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3>
@@ -407,7 +429,8 @@
               <a class="link-btn" href="${esc(v.link)}" target="_blank" rel="noopener">YouTube ↗</a>
             </div>
           </div>
-        </article>`).join("");
+        </article>`;
+      }).join("");
     }
 
     function render() {
@@ -441,7 +464,7 @@
       if (view === "YouTube") {
         main.innerHTML = videos.length
           ? `<div class="sec-hdr">Latest YouTube Videos</div><div class="grid">${renderVideoCards(videos)}</div>`
-          : `<div class="empty">No video items in feed.json yet. Run <strong>Update Grzzer Wire Feeds</strong> in GitHub Actions and verify YouTube feeds are reachable.</div>`;
+          : `<div class="empty">No video items match this filter yet.</div>`;
         return;
       }
 
@@ -467,8 +490,9 @@
             </div>
           </section>`;
 
-        if (view === "Home" && videos.length) {
-          html += `<div class="sec-hdr">Latest Videos <button onclick="setView('YouTube')">See All →</button></div><div class="grid" style="margin-bottom:18px;">${renderVideoCards(videos.slice(0, 6))}</div>`;
+        if (videos.length) {
+          const heading = (view === "Home" && filter === "All") ? "Latest Videos" : `${view === "Home" ? filter : view} Videos`;
+          html += `<div class="sec-hdr">${esc(heading)} <button onclick="setView('YouTube')">See All →</button></div><div class="grid" style="margin-bottom:18px;">${renderVideoCards(videos.slice(0, 6))}</div>`;
         }
 
         const cardsHtml = rest.slice(0, 30).map((it, i) => `
