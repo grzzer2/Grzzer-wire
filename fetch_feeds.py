@@ -9,90 +9,55 @@ import zlib
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-USER_AGENT = (
+UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 
-WRESTLING_FEEDS = [
+FEEDS = [
     ("F4WOnline", "https://www.f4wonline.com/feed/", "AEW"),
     ("Fightful", "https://www.fightful.com/wrestling/feed", "WWE"),
-    ("PWInsider", "https://www.pwinsider.com/rss/rss.xml", "Rumors"),
-    ("Cageside Seats", "https://www.cagesideseats.com/rss/current", "AEW"),
     ("POST Wrestling", "https://www.postwrestling.com/feed/", "Business"),
-    ("Wrestling Inc.", "https://www.wrestlinginc.com/feed/", "Rumors"),
-]
-
-TICKET_BUSINESS_FEEDS = [
     ("Wrestlenomics", "https://wrestlenomics.com/feed/", "Business"),
-]
-
-MARVEL_FEEDS = [
-    ("ComicBook.com Marvel", "https://comicbook.com/marvel/feed/", "Marvel"),
+    ("Cageside Seats", "https://www.cagesideseats.com/rss/current", "AEW"),
+    ("ComicBook Marvel", "https://comicbook.com/marvel/feed/", "Marvel"),
     ("Screen Rant Marvel", "https://screenrant.com/feed/marvel/", "Marvel"),
-    ("Collider", "https://collider.com/feed/", "Marvel"),
-    ("IGN Comics", "https://feeds.feedburner.com/ign/comics-all", "Marvel"),
-]
-
-NFL_FEEDS = [
     ("ESPN NY Jets", "https://www.espn.com/espn/rss/nfl/team?team=nyj", "Jets"),
     ("ESPN NY Giants", "https://www.espn.com/espn/rss/nfl/team?team=nyg", "Giants"),
     ("Gang Green Nation", "https://www.ganggreennation.com/rss/current", "Jets"),
     ("Big Blue View", "https://www.bigblueview.com/rss/current", "Giants"),
 ]
 
-YOUTUBE_ATOM_FEEDS = [
-    ("YouTube • Marvel Entertainment", "UCvC4D8onUfXzvjTOM-dBfEA", "YouTube"),
-    ("YouTube • ScreenCrush", "UCgMJDy6N7Q2LQQDYr9bCHhA", "YouTube"),
-    ("YouTube • New Rockstars", "UC7yRILFFJ2QZCykYmJR8S0A", "YouTube"),
-    ("YouTube • AEW Wrestling", "UCFN4JkGP_bVhAdBsoV9xftA", "YouTube"),
-    ("YouTube • WWE", "UCJ5v_MCY6GNUBTO8-D3XoAg", "YouTube"),
-    ("YouTube • New York Jets", "UCROj9vBjc4ZW3AL4Cd_BjHg", "YouTube"),
-    ("YouTube • New York Giants", "UCk2FqoG8dN5EAz5ei3bInWw", "YouTube"),
-    ("YouTube • Smosh", "UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
-    ("YouTube • Smosh Pit", "UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
-    ("YouTube • Smosh Games", "UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
+YT_CHANNELS = [
+    ("YouTube • AEW Wrestling", "UCFN4JkGP_bVhAdBsoV9xftA"),
+    ("YouTube • WWE", "UCJ5v_MCY6GNUBTO8-D3XoAg"),
+    ("YouTube • Marvel Entertainment", "UCvC4D8onUfXzvjTOM-dBfEA"),
+    ("YouTube • ScreenCrush", "UCgMJDy6N7Q2LQQDYr9bCHhA"),
+    ("YouTube • New Rockstars", "UC7yRILFFJ2QZCykYmJR8S0A"),
+    ("YouTube • New York Jets", "UCROj9vBjc4ZW3AL4Cd_BjHg"),
+    ("YouTube • New York Giants", "UCk2FqoG8dN5EAz5ei3bInWw"),
+    ("YouTube • Smosh", "UCY30JRSgfhYXA6i6xX1erWg"),
 ]
 
-SPOILER_RE = re.compile(
-    r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b",
-    re.I,
-)
-PROMO_RE = re.compile(
-    r"(\$\d+\.\d{2}|months for \$|christmas sale|flash sale|ends tonight|subscribe now)",
-    re.I,
-)
-BUSINESS_RE = re.compile(
-    r"\b(ratings|viewership|quarter-hours|global views|p18-49|media rights|valuation|revenue|wbd|warner|skydance|netflix|prime video|earnings)\b",
-    re.I,
-)
-TICKET_RE = re.compile(
-    r"\b(wrestletix|ticket|tickets|distributed|attendance|on sale|presale|sellout|sold out|gate|arena|box office)\b",
-    re.I,
-)
-MARVEL_RE = re.compile(
-    r"\b(marvel|mcu|avengers|doomsday|secret wars|x-men|fantastic four|spider-man|deadpool|daredevil|feige|omnibus|hickman|disney\+)\b",
-    re.I,
-)
-RUMOR_RE = re.compile(
-    r"\b(rumor|rumour|report:|backstage|pitch|heat|contract|free agent|update on|status on|could be|expected to)\b",
-    re.I,
-)
-YT_ID_RE = re.compile(r"(?:v=|/embed/|youtu\.be/|/shorts/|/vi/)([a-zA-Z0-9_-]{11})")
-VIDEO_RENDERER_RE = re.compile(
-    r'"videoId":"([a-zA-Z0-9_-]{11})".{0,1200}?"title":\{"runs":\[\{"text":"([^"]+)"\}\]',
-    re.S,
-)
+SPOILER_RE = re.compile(r"\b(live results|spoiler|winner|wins title|new champion)\b", re.I)
+YT_ID_RE = re.compile(r"(?:v=|/embed/|youtu\.be/|/shorts/)([a-zA-Z0-9_-]{11})")
 
 
-def parse_pub_ts(date_str):
-    if not date_str:
+def clean(s):
+    if not s:
+        return ""
+    s = html.unescape(re.sub(r"<[^>]+>", " ", str(s)))
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def parse_ts(v):
+    if not v:
         return 0.0
     try:
-        dt = datetime.fromisoformat(str(date_str).replace("Z", "+00:00"))
+        dt = datetime.fromisoformat(str(v).replace("Z", "+00:00"))
     except ValueError:
         try:
-            dt = parsedate_to_datetime(str(date_str))
+            dt = parsedate_to_datetime(str(v))
         except Exception:
             return 0.0
     if dt.tzinfo is None:
@@ -100,173 +65,52 @@ def parse_pub_ts(date_str):
     return dt.timestamp()
 
 
-def clean_text(text):
-    if not text:
-        return ""
-    s = html.unescape(str(text))
-    s = re.sub(r"<[^>]+>", " ", s)
-    s = re.sub(r"https?://\S+", "", s)
-    return re.sub(r"\s+", " ", s).strip()
-
-
-def extract_paragraphs(raw_html, title="", max_paras=16):
-    if not raw_html:
-        return []
-    s = html.unescape(str(raw_html))
-    s = re.sub(
-        r"<(script|style|iframe|figure|aside|nav|footer)[^>]*>.*?</\1>",
-        " ",
-        s,
-        flags=re.I | re.S,
+def http_get(url, timeout=14):
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "application/atom+xml,application/rss+xml,application/xml,text/xml;q=0.9,*/*;q=0.8",
+            "Accept-Encoding": "gzip, deflate",
+        },
     )
-    s = re.sub(r"<br\s*/?>", "\n", s, flags=re.I)
-    s = re.sub(r"</(p|div|li|h[1-6]|blockquote)>", "\n\n", s, flags=re.I)
-    s = re.sub(r"<[^>]+>", " ", s)
-    s = re.sub(r"[ \t]+", " ", s)
-    norm_title = clean_text(title).lower()[:35]
-    paras = []
-    for chunk in re.split(r"\n\s*\n", s):
-        p = chunk.strip()
-        if len(p) < 35:
-            continue
-        if p.lower().startswith(("read more", "click here")):
-            continue
-        if norm_title and p.lower().startswith(norm_title) and len(p) < len(norm_title) + 25:
-            continue
-        paras.append(p)
-        if len(paras) >= max_paras:
-            break
-    return paras
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        raw = r.read()
+        enc = (r.headers.get("Content-Encoding") or "").lower()
+        if "gzip" in enc or raw[:2] == b"\x1f\x8b":
+            raw = gzip.decompress(raw)
+        elif "deflate" in enc:
+            try:
+                raw = zlib.decompress(raw)
+            except zlib.error:
+                raw = zlib.decompress(raw, -zlib.MAX_WBITS)
+        return r.status, raw
 
 
-def clean_summary(desc, title, source):
-    s = clean_text(desc)
-    if not s or len(s) < 25 or s.lower().startswith("<a"):
-        return f"Latest update via {source}. Tap Read story to view the report."
-    if s.lower() == clean_text(title).lower():
-        return f"Coverage via {source}. Tap Read story for full details."
-    if len(s) > 175:
-        cut = s[:175].rsplit(" ", 1)[0]
-        return (cut or s[:175]) + "…"
-    return s
-
-
-def extract_image(item, ns):
+def extract_img(node, ns):
     for tag in ("media:thumbnail", "media:content"):
-        el = item.find(tag, ns)
+        el = node.find(tag, ns)
         if el is not None and el.attrib.get("url"):
             return el.attrib["url"]
-    enc = item.find("enclosure")
-    if enc is not None and enc.attrib.get("url") and enc.attrib.get("type", "").startswith("image"):
+    enc = node.find("enclosure")
+    if enc is not None and enc.attrib.get("url"):
         return enc.attrib["url"]
-    desc = (item.findtext("content:encoded", "", ns) or "") + " " + (item.findtext("description", "") or "")
-    m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', desc, re.I)
+    blob = (node.findtext("content:encoded", "", ns) or "") + " " + (node.findtext("description", "") or "")
+    m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', blob, re.I)
     return m.group(1) if m else ""
 
 
-def detect_category(title, default_cat, source=""):
-    t = (title or "").lower()
-    if default_cat in ("YouTube", "Jets", "Giants"):
-        return default_cat
-    if TICKET_RE.search(t):
-        return "Tickets"
-    if default_cat == "Business" or BUSINESS_RE.search(t):
-        return "Business"
-    if "ny jets" in t or "new york jets" in t:
-        return "Jets"
-    if "ny giants" in t or "new york giants" in t:
-        return "Giants"
-    if any(k in t for k in ["aew", "dynamite", "collision", "revolution", "all in", "double or nothing", "worlds end", "full gear"]):
-        return "AEW"
-    if any(k in t for k in ["wwe", "raw", "smackdown", "wrestlemania", "royal rumble", "nxt", "summerslam"]):
-        return "WWE"
-    if default_cat == "Marvel" or MARVEL_RE.search(t):
-        return "Marvel"
-    if default_cat == "Rumors" or RUMOR_RE.search(t):
-        return "Rumors"
-    return default_cat
-
-
-def fetch_bytes(url, accept="*/*", retries=2):
-    last_err = None
-    for attempt in range(retries + 1):
-        try:
-            req = urllib.request.Request(
-                url,
-                headers={
-                    "User-Agent": USER_AGENT,
-                    "Accept": accept,
-                    "Accept-Language": "en-US,en;q=0.9",
-                    "Accept-Encoding": "gzip, deflate",
-                },
-            )
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                raw = resp.read()
-                enc = (resp.headers.get("Content-Encoding") or "").lower()
-                if "gzip" in enc or raw[:2] == b"\x1f\x8b":
-                    raw = gzip.decompress(raw)
-                elif "deflate" in enc:
-                    try:
-                        raw = zlib.decompress(raw)
-                    except zlib.error:
-                        raw = zlib.decompress(raw, -zlib.MAX_WBITS)
-                return raw
-        except Exception as e:
-            last_err = e
-            if attempt < retries:
-                time.sleep(1.0 * (attempt + 1))
-    raise last_err
-
-
-def fetch_channel_videos_html(source, channel_id, limit=8):
-    url = f"https://www.youtube.com/channel/{channel_id}/videos"
+def parse_xml_feed(source, url, cat, limit=14):
+    out = []
     try:
-        raw = fetch_bytes(url, accept="text/html,application/xhtml+xml;q=0.9,*/*;q=0.8", retries=1)
-        text = raw.decode("utf-8", errors="ignore")
+        status, raw = http_get(url)
+        text = raw.decode("utf-8", errors="replace").lstrip("\ufeff \t\r\n")
+        # Strip stray control chars that break ElementTree
+        text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+        root = ET.fromstring(text)
     except Exception as e:
-        print(f"WARN: HTML fallback failed {source}: {e}")
-        return []
-
-    seen_ids = set()
-    results = []
-    now_iso = datetime.now(timezone.utc).isoformat()
-    for vid_id, raw_title in VIDEO_RENDERER_RE.findall(text):
-        if vid_id in seen_ids:
-            continue
-        seen_ids.add(vid_id)
-        try:
-            title = clean_text(json.loads(f'"{raw_title}"'))
-        except Exception:
-            title = clean_text(raw_title)
-        if not title or PROMO_RE.search(title):
-            continue
-        results.append({
-            "title": title,
-            "link": f"https://www.youtube.com/watch?v={vid_id}",
-            "source": source,
-            "category": "YouTube",
-            "pubDate": now_iso,
-            "summary": f"New video from {source.replace('YouTube • ', '')}.",
-            "content": [],
-            "image": f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg",
-            "type": "video",
-            "spoiler": False,
-        })
-        if len(results) >= limit:
-            break
-    return results
-
-
-def parse_feed(source, url, default_cat, limit=16):
-    results = []
-    try:
-        raw = fetch_bytes(url, accept="application/atom+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8")
-        # Strip leading BOM / whitespace before XML parsing
-        cleaned = raw.lstrip(b"\xef\xbb\xbf \t\r\n")
-        root = ET.fromstring(cleaned)
-    except Exception as e:
-        print(f"WARN: Failed {source}: {e}")
-        return results
+        print(f"[ERR] {source} ({url}): {e}")
+        return out, 0
 
     ns = {
         "atom": "http://www.w3.org/2005/Atom",
@@ -275,148 +119,100 @@ def parse_feed(source, url, default_cat, limit=16):
         "content": "http://purl.org/rss/1.0/modules/content/",
     }
 
-    atom_entries = root.findall(".//atom:entry", ns)
-    if atom_entries:
-        for entry in atom_entries[:limit]:
-            title = clean_text(entry.findtext("atom:title", "", ns))
-            if not title or PROMO_RE.search(title):
-                continue
-            link_el = entry.find("atom:link", ns)
-            link = link_el.attrib.get("href", "") if link_el is not None else ""
-            pub = (entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns) or "").strip()
-            vid_id = (entry.findtext("yt:videoId", "", ns) or "").strip()
-            if not vid_id:
+    entries = root.findall(".//atom:entry", ns)
+    if entries:
+        for e in entries[:limit]:
+            title = clean(e.findtext("atom:title", "", ns))
+            lnk = e.find("atom:link", ns)
+            link = lnk.attrib.get("href", "") if lnk is not None else ""
+            pub = (e.findtext("atom:published", "", ns) or e.findtext("atom:updated", "", ns) or "").strip()
+            vid = (e.findtext("yt:videoId", "", ns) or "").strip()
+            if not vid:
                 m = YT_ID_RE.search(link)
-                vid_id = m.group(1) if m else ""
-            if vid_id:
-                thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg"
-                if not link:
-                    link = f"https://www.youtube.com/watch?v={vid_id}"
-                results.append({
+                vid = m.group(1) if m else ""
+            if not title or not link:
+                continue
+            if vid:
+                out.append({
                     "title": title,
-                    "link": link,
+                    "link": f"https://www.youtube.com/watch?v={vid}",
                     "source": source,
                     "category": "YouTube",
                     "pubDate": pub,
-                    "summary": f"New video from {source.replace('YouTube • ', '')}.",
+                    "summary": f"Latest upload from {source.replace('YouTube • ', '')}.",
                     "content": [],
-                    "image": thumb,
+                    "image": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
                     "type": "video",
                     "spoiler": False,
                 })
-            else:
-                desc = entry.findtext("atom:content", "", ns) or entry.findtext("atom:summary", "", ns) or ""
-                cat = detect_category(title, default_cat, source)
-                if source == "Collider" and cat != "Marvel":
-                    continue
-                results.append({
-                    "title": title,
-                    "link": link,
-                    "source": source,
-                    "category": cat,
-                    "pubDate": pub,
-                    "summary": clean_summary(desc, title, source),
-                    "content": extract_paragraphs(desc, title),
-                    "image": extract_image(entry, ns),
-                    "type": "article",
-                    "spoiler": bool(SPOILER_RE.search(title)),
-                })
-        return results
+        return out, status
 
-    rss_items = root.findall("./channel/item") or root.findall(".//item")
-    for item in rss_items[:limit]:
-        title = clean_text(item.findtext("title", ""))
-        if not title or PROMO_RE.search(title):
+    items = root.findall("./channel/item") or root.findall(".//item")
+    for it in items[:limit]:
+        title = clean(it.findtext("title", ""))
+        link = (it.findtext("link", "") or "").strip()
+        pub = (it.findtext("pubDate", "") or "").strip()
+        desc = clean(it.findtext("description", ""))
+        if not title or not link:
             continue
-        link = (item.findtext("link", "") or "").strip()
-        pub = (item.findtext("pubDate", "") or "").strip()
-        desc = item.findtext("description", "") or ""
-        encoded = item.findtext("content:encoded", "", ns) or ""
-        img = extract_image(item, ns)
-        cat = detect_category(title, default_cat, source)
-        if source == "Collider" and cat != "Marvel":
-            continue
-        paras = extract_paragraphs(encoded or desc, title)
-        results.append({
+        out.append({
             "title": title,
             "link": link,
             "source": source,
             "category": cat,
             "pubDate": pub,
-            "summary": clean_summary(desc, title, source),
-            "content": paras,
-            "image": img,
+            "summary": desc[:190] if desc else f"Latest update via {source}.",
+            "content": [desc] if len(desc) > 40 else [],
+            "image": extract_img(it, ns),
             "type": "article",
             "spoiler": bool(SPOILER_RE.search(title)),
         })
-    return results
+    return out, status
 
 
 def main():
     seen = set()
     items = []
-    ticker = []
-    source_counts = {}
-    now_iso = datetime.now(timezone.utc).isoformat()
+    stats = {}
+    errors = []
 
-    for group in (WRESTLING_FEEDS, TICKET_BUSINESS_FEEDS, MARVEL_FEEDS, NFL_FEEDS):
-        for source, url, cat in group:
-            got = parse_feed(source, url, cat, limit=16)
-            source_counts[source] = len(got)
-            for entry in got:
-                key = entry["title"].lower()
-                if key in seen or not entry["link"]:
-                    continue
-                seen.add(key)
-                if entry["category"] == "Tickets":
-                    ticker.append({
-                        "title": entry["title"],
-                        "link": entry["link"],
-                        "source": entry["source"],
-                        "pubDate": entry["pubDate"],
-                    })
-                items.append(entry)
-
-    by_channel = {}
-    for idx, (source, channel_id, cat) in enumerate(YOUTUBE_ATOM_FEEDS):
-        if idx > 0:
-            time.sleep(0.4)
-        atom_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
-        got = parse_feed(source, atom_url, cat, limit=10)
-        source_counts[source] = len(got)
+    for source, url, cat in FEEDS:
+        got, status = parse_xml_feed(source, url, cat)
+        stats[source] = {"count": len(got), "http": status}
         if not got:
-            got = fetch_channel_videos_html(source, channel_id, limit=8)
-            source_counts[f"{source} (html)"] = len(got)
-        bucket = []
-        for entry in got:
-            key = entry["link"] or entry["title"].lower()
-            if key in seen or not entry["image"]:
+            errors.append(f"{source}: HTTP {status}")
+        for x in got:
+            k = x["title"].lower()
+            if k in seen:
                 continue
-            seen.add(key)
-            bucket.append(entry)
-        by_channel[source] = bucket
+            seen.add(k)
+            items.append(x)
 
-    videos = []
-    for source in by_channel:
-        videos.extend(by_channel[source][:6])
+    for idx, (source, cid) in enumerate(YT_CHANNELS):
+        if idx:
+            time.sleep(0.35)
+        url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
+        got, status = parse_xml_feed(source, url, "YouTube", limit=6)
+        stats[source] = {"count": len(got), "http": status}
+        for x in got:
+            k = x["link"]
+            if k in seen:
+                continue
+            seen.add(k)
+            items.append(x)
 
-    ticker.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
-    videos.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
-    items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
+    items.sort(key=lambda x: parse_ts(x.get("pubDate")), reverse=True)
 
-    if not ticker:
-        ticker = [
-            {"title": i["title"], "link": i["link"], "source": i["source"], "pubDate": i["pubDate"]}
-            for i in items if i["category"] in ("AEW", "WWE", "Tickets", "Business", "Jets", "Giants")
-        ][:16]
+    ticker = [
+        {"title": x["title"], "link": x["link"], "source": x["source"], "pubDate": x["pubDate"]}
+        for x in items if x["type"] == "article"
+    ][:20]
 
-    merged = videos[:60] + items[:160]
-    merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
-
-    out = {
-        "updatedAt": now_iso,
-        "count": len(merged),
-        "stats": source_counts,
+    payload = {
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "count": len(items),
+        "stats": stats,
+        "errors": errors,
         "ticketBanner": {
             "event": "AEW Revolution 2027 • SoFi Stadium",
             "distributed": "17,643",
@@ -425,14 +221,13 @@ def main():
             "getIn": "$78.95",
             "delta": "+699",
         },
-        "ticker": ticker[:24],
-        "items": merged,
+        "ticker": ticker,
+        "items": items[:200],
     }
 
     with open("feed.json", "w", encoding="utf-8") as f:
-        json.dump(out, f, indent=2)
-    print(f"Wrote feed.json with {len(videos)} playable videos and {len(items)} articles.")
-    print("Source counts:", json.dumps(source_counts))
+        json.dump(payload, f, indent=2)
+    print(f"Wrote {len(payload['items'])} items. Errors: {len(errors)}")
 
 
 if __name__ == "__main__":
