@@ -1,13 +1,48 @@
 {
-  "updatedAt": "2026-12-27T18:28:48.738972+00:00",
+  "updatedAt": "2026-12-27T18:44:16.050846+00:00",
+  "countsByCategory": {
+    "AEW": 12,
+    "WWE": 12,
+    "Jets": 12,
+    "Giants": 12,
+    "Marvel": 12,
+    "Business": 59
+  },
   "ticketBanner": {
+    "id": "rev2027",
+    "label": "AEW Rev",
     "event": "AEW Revolution 2027 • SoFi Stadium",
+    "date": "Apr 10, 2027",
     "distributed": "17,643",
     "setup": "25,358",
     "available": "7,715",
     "getIn": "$78.95",
     "delta": "+699"
   },
+  "ticketEvents": [
+    {
+      "id": "rev2027",
+      "label": "AEW Rev",
+      "event": "AEW Revolution 2027 • SoFi Stadium",
+      "date": "Apr 10, 2027",
+      "distributed": "17,643",
+      "setup": "25,358",
+      "available": "7,715",
+      "getIn": "$78.95",
+      "delta": "+699"
+    },
+    {
+      "id": "wm43",
+      "label": "WM 43",
+      "event": "WWE WrestleMania 43 • Night One",
+      "date": "Apr 10, 2027",
+      "distributed": "—",
+      "setup": "—",
+      "available": "—",
+      "getIn": "—",
+      "delta": "Tracking"
+    }
+  ],
   "ticker": [
     {
       "title": "AEW, CMLL wrestler Persephone files to trademark ring name",
@@ -459,23 +494,23 @@
       "source": "NY Jets Wire",
       "category": "Jets",
       "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
-      "summary": "Patriots vs Jets Predictions, Odds, NFL Moneyline Pick Action Network New York Jets discussion: Week 16 live chat during the Patriots game Yahoo Sports Patriots Week 16 Inactives vs. Jets: No Real Surprises From MetLife Stadium Sports Illustrated",
+      "summary": "Patriots vs Jets Predictions, Odds, NFL Moneyline Pick Action Network New York Jets discussion: Week 16 live chat during the Patriots game Yahoo Sports BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Bos",
       "content": [
-        "Patriots vs Jets Predictions, Odds, NFL Moneyline Pick Action Network New York Jets discussion: Week 16 live chat during the Patriots game Yahoo Sports Patriots Week 16 Inactives vs. Jets: No Real Surprises From MetLife Stadium Sports Illustrated"
+        "Patriots vs Jets Predictions, Odds, NFL Moneyline Pick Action Network New York Jets discussion: Week 16 live chat during the Patriots game Yahoo Sports BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Bos"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots - SportsLogos.Net News",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTllfZ3Q0ZnpGc0pnRktSOF9rU2lreV9Hd2l5YXRWeTF4T3Z2R3pydlowVHdqeW1hMUxENFk5Z2g3aUprelNnbW9VSHZXTHgwRUFpTnNzWjBrLWdscElnZnppUGFFQzVoLTdPNkdHd180V1NfS3JIY2I5NVB2anhHZC1fX0M4TTI2R3RyZENDbEduY2JRbGhaWGU5MEtRblJ0RXMzTWtxaGM4OEFuQmRYV3d0bjVsUnkzOFdyYXY3NGFxd3llZncyYjZkN2R6Nl9tY3pZWGJsSQ?oc=5",
+      "title": "“Gonna Set Themselves Back”: 4x Pro Bowler Warns Jets Against Firing Aaron Glenn - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREZLOHA1YUVfcUE2TWN2dzUwdk02NlJjTmpnanRrWnowR1lRbWxCOGViZmp0ZnFZVk5PdUx3UmN6T1dBblRRQjNhTVJOQzZ4RXJEbUk4bHRLLTNPMTZxSXJCSXdZQ0pNV2tYanpSMGxCN21jVTE5R3hJQWdBZ3hTemlRbUx6NlVS?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 17:54:55 GMT",
-      "summary": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News",
+      "pubDate": "Sun, 27 Dec 2026 18:00:52 GMT",
+      "summary": "“Gonna Set Themselves Back”: 4x Pro Bowler Warns Jets Against Firing Aaron Glenn Yahoo Sports",
       "content": [
-        "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News"
+        "“Gonna Set Themselves Back”: 4x Pro Bowler Warns Jets Against Firing Aaron Glenn Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -496,20 +531,6 @@
       "spoiler": false
     },
     {
-      "title": "Aaron Glenn's status with Jets for 2027 likely decided, per report - CBS Sports",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEE0NFhwOEJkbXNPaTFTUlJhUmViXzRWVmpBSVpGWUdrSDlEMUhrY1IzQWdsektEUktBNXZKTkxidFo2MzNKRkRONDI3TVN3OG0wZ0xKeExNN21oWXk2SEJ4Q3VzMUp0QTZJY1d6c2lqUDV1Q2RaSV82N0doT3BXTHVKOGc5R2RNLVJzOW95aVFxa0pVc1dTODdZajZvekwzWkdF?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 17:03:00 GMT",
-      "summary": "Aaron Glenn's status with Jets for 2027 likely decided, per report CBS Sports",
-      "content": [
-        "Aaron Glenn's status with Jets for 2027 likely decided, per report CBS Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Mike Lupica: Win over Patriots would help Glenn in his fight for 3rd Jets season - New York Daily News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1MxMWF4Q1JCVXlIX0VmMEFBN2JpSHY4dVgzOGZvTERhcjRUV0lsN0Z1TU9aZGg4Z3VhZVFTdFFJMFFHSWJlazNxdjJHUHJ4OUJ0c3o3aS1aLVRBYkhSVzgzeHAyY1JlR2JsVjhKMU5CdjBiS05LRFZWYkNtNUpFQk9qXzRHeUViUEJhN2NTM1lpNFFuaDdGakY5dU9waW9wU012bXpBRU9OSzM5emc?oc=5",
       "source": "NY Jets Wire",
@@ -524,56 +545,70 @@
       "spoiler": false
     },
     {
-      "title": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? - Boston Sports Journal",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGdkVjRPNDl2X1JudVRZQzRSX0pZMEFZVF9wQ0hsWW12N1I4OVF1Vy1uaW01X2NyUnNHWE9rRTliaXRqZ1NMUjVEank1SUVPQ1ZacUcyLW40c3Fvb1dVaGkxN25lTFRGNExuZnRFem8tSFc5ZlpTNHAxVHJLalZsenNzcS1QQVZURkIzTGhVYURYYUhtQlNocFYyVkZUWjNwWE5xcFZmLUc2OUdaQXRfOUZfZ1l6UzNnUVpyTGRORndiVW42VkdKa3BNQnhhTE0?oc=5",
+      "title": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots - SportsLogos.Net News",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTllfZ3Q0ZnpGc0pnRktSOF9rU2lreV9Hd2l5YXRWeTF4T3Z2R3pydlowVHdqeW1hMUxENFk5Z2g3aUprelNnbW9VSHZXTHgwRUFpTnNzWjBrLWdscElnZnppUGFFQzVoLTdPNkdHd180V1NfS3JIY2I5NVB2anhHZC1fX0M4TTI2R3RyZENDbEduY2JRbGhaWGU5MEtRblJ0RXMzTWtxaGM4OEFuQmRYV3d0bjVsUnkzOFdyYXY3NGFxd3llZncyYjZkN2R6Nl9tY3pZWGJsSQ?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 17:48:45 GMT",
-      "summary": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal",
+      "pubDate": "Sun, 27 Dec 2026 17:54:55 GMT",
+      "summary": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News",
       "content": [
-        "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal"
+        "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "NY Jets get excellent draft news on Saturday night - Jets X-Factor",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PQ1R4b250TW5GSEk1VUpqWXBndld3My04dTc5TDMxdlMxaHhZS2VadmVpaDY0UnBoajktNUloQmw4VWVFWlRseUNmYUdRR1lPSEF5dHliQjlaTThHeHU4dzUxOEhDd2hHcU1uQ3BqSG96cVBwNUV0WQ?oc=5",
+      "title": "3 Jets Who Deserve to Spend Another Christmas in New York - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXJyejdsOWxNZDU5Ul9DN0x5U0E2T2hETGdHV0hrNUh1SVFuQUwwZlMxTTdkV1NmUDdkMy1FWEZ1dG1lVEoxR08yaXFzblNrcmxlM1pfRFdXeEpOMGpnNUtyb2tBdnZHVUF4UVRsTU1hdXBwd1lOS29QNnNEaWl1eFZnTi1RNXpoelBiSC1ZcXI0VHRlYkVpeldNR00zR2VuZ0JfTTVR?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 01:06:31 GMT",
-      "summary": "NY Jets get excellent draft news on Saturday night Jets X-Factor",
+      "pubDate": "Fri, 25 Dec 2026 21:00:01 GMT",
+      "summary": "3 Jets Who Deserve to Spend Another Christmas in New York Sports Illustrated",
       "content": [
-        "NY Jets get excellent draft news on Saturday night Jets X-Factor"
+        "3 Jets Who Deserve to Spend Another Christmas in New York Sports Illustrated"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access - Patriots.com",
+      "title": "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access - New England Patriots",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWNtOVlqSUdHUU1zM2NCdWpsT1hwcXdValhxalFMNVBIQWR4UFlLY2tTNVhxdTNRT3BVUW9ZZ0Y2MWdGTXRKUHZtbnFmT3p5dVU3NnkwMlF4ZWxoeXc3cWJrSGZQNmVvd0dQcTJmaUtGbk5nSW44OWtnVHM3dmtTR3JnSXl6OWVnOVZsXzRkVXFSOC1YM0VESkVHOUNkckNwNHNsWjFubWc3aWVXa051Mk9iZVVQUms?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
       "pubDate": "Sun, 27 Dec 2026 13:03:47 GMT",
-      "summary": "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access Patriots.com",
+      "summary": "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access New England Patriots",
       "content": [
-        "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access Patriots.com"
+        "1-on-1 with Hunter Henry, Previewing Week 16 at New York Jets & More | Patriots All Access New England Patriots"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "New York Jets Legend Dies at 76 - The Daily Beast",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZEttTUxsaWhrSERNUzhMZEpWeFZ5bldVN2JzRy1zTW9pR0N4bU94THRDb0JieUZJdERXUWVLQTYwdmRXekowcWY0RFlrdG41eDZxbzUwdTVJTjMwaXlVRVM0elA2T0VxY282U08xc2pDSmJJOTBaRWlKeDlSUi1TWA?oc=5",
+      "title": "Jets Make Bummer Injury Announcement Ahead of Pats Game - Heavy.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0N0cTJjVUlzYllNMk9rdl9ZcTY5T0x0WnlnNi1leFVYWmYzYXlDUVBvNWNkXy1YenBoTnYtWVcxUTdYeEMyVzQ3a05SZ2F6YTdUY3R1bkFfeGVMNHJQQmFydDg1NjRUazNCYkl3TXY0UGtEUmZ4M0U5c3pLV1ctSDdB?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Fri, 25 Dec 2026 00:09:00 GMT",
-      "summary": "New York Jets Legend Dies at 76 The Daily Beast",
+      "pubDate": "Sun, 27 Dec 2026 11:53:38 GMT",
+      "summary": "Jets Make Bummer Injury Announcement Ahead of Pats Game Heavy.com",
       "content": [
-        "New York Jets Legend Dies at 76 The Daily Beast"
+        "Jets Make Bummer Injury Announcement Ahead of Pats Game Heavy.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Titans 4-round mock draft features a massive Jets trade nobody's talking about that lands 3 picks in the top 14 - A to Z Sports",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0lTU2tiNU9WTkJHNTM0dWdlRzRSQ1Fma0hMZVQtVGpWZ1BVcWphRFNZazc0QjdwN3dQQnhGcVlEOEpYVngxQ0NveEctcUQ1aGxMSnhCX2FUOUt4MDdnamVVdUlpbUN4aC1fbTN5VVdiTHpTU2lpYTAzYklJV1Y0Yml6Vm9XNjZtUXJqa2p0VTN0SUwxVVdLUjBvY3FxRW5VQlJUVjBKT2xRNURQTXFDdm1pUnhub3lXT2hNWjN3?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Fri, 25 Dec 2026 20:45:00 GMT",
+      "summary": "Titans 4-round mock draft features a massive Jets trade nobody's talking about that lands 3 picks in the top 14 A to Z Sports",
+      "content": [
+        "Titans 4-round mock draft features a massive Jets trade nobody's talking about that lands 3 picks in the top 14 A to Z Sports"
       ],
       "image": "",
       "type": "article",
@@ -608,20 +643,6 @@
       "spoiler": false
     },
     {
-      "title": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUlSaTFHVnBJOTN6RDhqTGdYOV9ISjI4NGY0SG1Vc3ZlZlJoWkF2aWxYUlFqN3pQbmRvSW0xb1Nfa0VjS054VVJHTGpWMm1GQjNROU00TVJvbTBSOFpsMm5uR2piTVFNRXdMNU5QcWFCTnkxNHNEazdaX3JVZzVLRlQ1Y0ZITGlZX1VPenB1WFRlMmlQNjIyZHlVTXRReHNpb1Z0azI4TnNwR1hLeWc?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 04:56:00 GMT",
-      "summary": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win New York Post",
-      "content": [
-        "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Commanders' win doesn't radically change Giants' playoff path - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWV1YV82SzlWVDhqOW5NOEgwNXltRWdkMmtGN0NRRlZtX3QtWVBFaWhBWTFZLURnOHNDR09CTDdjYUZPQjlKcF9sZGRVdjZZUVJUaTZxV1p1WEphRzljTmZuUEJkNXJ1eV9Sd2lBRFVoYThqTEJEOFFVa0dwMS1qaUZlYkdMaldzdURyREJCWjFnV2VTQlE?oc=5",
       "source": "NY Giants Wire",
@@ -630,6 +651,20 @@
       "summary": "Commanders' win doesn't radically change Giants' playoff path Yahoo Sports",
       "content": [
         "Commanders' win doesn't radically change Giants' playoff path Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUlSaTFHVnBJOTN6RDhqTGdYOV9ISjI4NGY0SG1Vc3ZlZlJoWkF2aWxYUlFqN3pQbmRvSW0xb1Nfa0VjS054VVJHTGpWMm1GQjNROU00TVJvbTBSOFpsMm5uR2piTVFNRXdMNU5QcWFCTnkxNHNEazdaX3JVZzVLRlQ1Y0ZITGlZX1VPenB1WFRlMmlQNjIyZHlVTXRReHNpb1Z0azI4TnNwR1hLeWc?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 04:56:00 GMT",
+      "summary": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win New York Post",
+      "content": [
+        "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win New York Post"
       ],
       "image": "",
       "type": "article",
@@ -706,28 +741,28 @@
       "spoiler": false
     },
     {
-      "title": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazkyQkxTNlpjOXBlcE9lMGdMY1M3czVuNFpIQndZLTR3aWFKNUhoYk9lYlBKZU01aXhXRGJlb1FFaGFXemZLRV9MTmlCN0RUNThCUTZIZW1HU21FNXVjV0ZXOFg3ellCVmtxY1RfYWtUaGt4ZVJLRzV3V0NWWTlXaEotdGF3RTdwT3Nhbl9KdlB2bExEN25mMzJQYw?oc=5",
+      "title": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm5OSXg2c285dURkNkZvSUZlbHM4ZzV0bFJvbVh1NkxUY0RwM2phMV9rYlpyZnFhd0tCZjAzNzlxRVRYWE9wUjJhWXplTFBfbVJmRGtseFNwSnJHQXRCR1ZFX3NCME80U0NZdkt4b1Bab3g1RGdsU0xyUDlVU3dsLWtfU0h6X21CU0Zla1NmclFIZ3RQNjVYQ2l6UlpNNUV1MW54SG5n?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 16:00:01 GMT",
-      "summary": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 Sports Illustrated",
+      "pubDate": "Sun, 27 Dec 2026 18:29:04 GMT",
+      "summary": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com",
       "content": [
-        "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 Sports Illustrated"
+        "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Commanders 24-21 Giants (Nov 12, 2026) Final Score - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96emFZekhxWDI3NWdRQzZsTmpZV2R6eURhcXh2TVFsQmRFeXhsLUNKUUx5TFdIOUlvVmw4cFZnWEdKMkE4X3RqbHlrbENVS0JUcWU0UkZONTZfWnZTSW1fMXY1VlZHS3dudHViUnFWNEw2Mmgt?oc=5",
+      "title": "Giants 34-30 Colts (Nov 29, 2026) Final Score - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QdDYwV3BDYkJKeDhyMzRrTkc2RFpVTjVRZ2FiNi10SHBwVEVlQXpPMVNYSGh0cmpJRDh4ZVVtcE5uZDh6cFBkemlVVnN5aEI2UHBIN01RVml2WmZBaURiN2l0WUstQUFSUkNoRkZ3?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
-      "pubDate": "Fri, 15 May 2026 00:24:58 GMT",
-      "summary": "Commanders 24-21 Giants (Nov 12, 2026) Final Score ESPN",
+      "pubDate": "Fri, 15 May 2026 00:50:55 GMT",
+      "summary": "Giants 34-30 Colts (Nov 29, 2026) Final Score ESPN",
       "content": [
-        "Commanders 24-21 Giants (Nov 12, 2026) Final Score ESPN"
+        "Giants 34-30 Colts (Nov 29, 2026) Final Score ESPN"
       ],
       "image": "",
       "type": "article",
@@ -1448,20 +1483,6 @@
       "spoiler": false
     },
     {
-      "title": "TNA Wrestling Confirms New Deal With Longtime Star - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU25STkU0RU01WE15X1FsVnk0MjFwenczbHpyMGo0dklrSXk0TWY4R1hHQzRuUU1LcmM2TGtWUEdldS0wSjhjcXJLWXotU3JjVGZMdFVQaVlDMjZ0aENxdGVYNG1DOU01SzAyLV83ZW5CTm83ZnUwV2k2X0U2c1pCdFNwQjRfcjQ?oc=5",
-      "source": "Indie Biz Wire",
-      "category": "Business",
-      "pubDate": "Tue, 22 Dec 2026 16:36:00 GMT",
-      "summary": "TNA Wrestling Confirms New Deal With Longtime Star AOL.com",
-      "content": [
-        "TNA Wrestling Confirms New Deal With Longtime Star AOL.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Update On When Leon Slater's TNA Contract Is Expected To Expire - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1RpZVQwWVlINXp0bDdXRHBKU0F6dkJVRlVld1E1Ri12cGxwT0JMTnBKeHV6eUNtdXpqNXlqQzlzQU10d0dueDFEN3BfaEo5TklEQkVoZDBGZTVMSTg0M1MwaGZteDFjU01wOXpZbGI0aDNRa29Td0wtOEt5Z0R3RXc3RzdzQW10dEZXWWt3?oc=5",
       "source": "Indie Biz Wire",
@@ -1554,6 +1575,20 @@
       "summary": "GCW becomes ‘streaming free agent’ as Triller relationship ends F4W/WON",
       "content": [
         "GCW becomes ‘streaming free agent’ as Triller relationship ends F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc25VcVBHYnlfUTVuM0R0eTdMOG1LWGlUdnZZZkx5ckdaeHdmVzk3MHk0LUFNU25XbFNrb2ZpSjZyRTBvaUpQSVhJT0R3dHNnUmwtQk1ZaGZDblMwZWJzOURxMnVNemFVd29MVFVMZXMxdXBDR3hBX1hmZTRROHQ5V1AxRmVvM1liUkJyTlR5Ulh6cWh3ZW5wMDJyUHNKTE9UUXA1M0tPZWJHNkpX?oc=5",
+      "source": "Indie Biz Wire",
+      "category": "Business",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "summary": "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement Wrestling Inc.",
+      "content": [
+        "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement Wrestling Inc."
       ],
       "image": "",
       "type": "article",
