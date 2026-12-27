@@ -26,6 +26,11 @@ WWE_FEEDS = [
     ("WWE News", gn_rss("WWE Raw OR SmackDown OR WrestleMania OR NXT", "when:7d"), "WWE"),
 ]
 
+NFL_FEEDS = [
+    ("NY Jets News", gn_rss("New York Jets OR NY Jets NFL", "when:7d"), "Jets"),
+    ("NY Giants News", gn_rss("New York Giants OR NY Giants NFL", "when:7d"), "Giants"),
+]
+
 MARVEL_FEEDS = [
     ("Marvel News", gn_rss("Marvel OR MCU OR Avengers Doomsday OR Secret Wars", "when:7d"), "Marvel"),
     ("Marvel Comics", gn_rss("Marvel Comics omnibus OR Hickman OR Fantastic Four OR X-Men", "when:14d"), "Marvel"),
@@ -50,6 +55,8 @@ YOUTUBE_ATOM_FEEDS = [
     ("YouTube • New Rockstars", "UC7yRILFFJ2QZCykYmJR8S0A", "YouTube"),
     ("YouTube • AEW Wrestling", "UCFN4JkGP_bVhAdBsoV9xftA", "YouTube"),
     ("YouTube • WWE", "UCJ5v_MCY6GNUBTO8-D3XoAg", "YouTube"),
+    ("YouTube • New York Jets", "UCROj9vBjc4ZW3AL4Cd_BjHg", "YouTube"),
+    ("YouTube • New York Giants", "UCk2FqoG8dN5EAz5ei3bInWw", "YouTube"),
     ("YouTube • Smosh", "UCY30JRSgfhYXA6i6xX1erWg", "YouTube"),
     ("YouTube • Smosh Pit", "UCYJPby9DRCteNS53x3r2T7A", "YouTube"),
     ("YouTube • Smosh Games", "UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
@@ -142,12 +149,16 @@ def extract_image(item, ns):
 
 def detect_category(title, default_cat):
     t = (title or "").lower()
-    if default_cat == "YouTube":
-        return "YouTube"
+    if default_cat in ("YouTube", "Jets", "Giants"):
+        return default_cat
     if default_cat == "Business" or RATINGS_ONLY_RE.search(t):
         return "Business"
     if default_cat == "Tickets" or any(k in t for k in ["wrestletix", "ticket", "distributed", "attendance", "on sale", "presale", "queue", "gate"]):
         return "Tickets"
+    if any(k in t for k in ["ny jets", "new york jets", "jets "]):
+        return "Jets"
+    if any(k in t for k in ["ny giants", "new york giants", "giants "]):
+        return "Giants"
     if any(k in t for k in ["rights deal", "wbd", "warner", "skydance", "netflix", "prime video", "valuation", "revenue"]):
         return "Business"
     if any(k in t for k in ["aew", "dynamite", "collision", "revolution", "all in", "double or nothing", "worlds end", "full gear"]):
@@ -306,7 +317,7 @@ def main():
     source_counts = {}
     now_iso = datetime.now(timezone.utc).isoformat()
 
-    for group in (AEW_FEEDS, WWE_FEEDS, TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, NEWS_RSS_FEEDS):
+    for group in (AEW_FEEDS, WWE_FEEDS, NFL_FEEDS, TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, NEWS_RSS_FEEDS):
         for source, url, cat in group:
             limit = 16 if source in ("F4WOnline", "Fightful") else 10
             got = parse_feed(source, url, cat, limit=limit)
@@ -358,11 +369,19 @@ def main():
     videos.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
-    marvel_articles = [i for i in items if i.get("category") == "Marvel"][:20]
-    other_articles = [i for i in items if i.get("category") != "Marvel"][:130]
-    balanced_articles = marvel_articles + other_articles
+    # Fallback ticker so the marquee is never blank
+    if not ticker:
+        ticker = [
+            {"title": i["title"], "link": i["link"], "source": i["source"], "pubDate": i["pubDate"]}
+            for i in items if i["category"] in ("AEW", "WWE", "Tickets", "Jets", "Giants")
+        ][:16]
 
-    merged = videos[:60] + balanced_articles
+    marvel_articles = [i for i in items if i.get("category") == "Marvel"][:20]
+    nfl_articles = [i for i in items if i.get("category") in ("Jets", "Giants")][:24]
+    other_articles = [i for i in items if i.get("category") not in ("Marvel", "Jets", "Giants")][:130]
+    balanced_articles = marvel_articles + nfl_articles + other_articles
+
+    merged = videos[:70] + balanced_articles
     merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
     out = {
