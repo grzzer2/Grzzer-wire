@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:35:43.596678+00:00",
+  "updatedAt": "2026-12-27T20:50:33.373237+00:00",
   "countsByCategory": {
     "AEW": 12,
     "WWE": 12,
@@ -8,6 +8,43 @@
     "Marvel": 12,
     "Business": 59
   },
+  "trending": [
+    {
+      "label": "GCW / Indie",
+      "query": "GCW",
+      "count": 19
+    },
+    {
+      "label": "Tickets / Gate",
+      "query": "Tickets",
+      "count": 14
+    },
+    {
+      "label": "Doomsday / MCU",
+      "query": "Doomsday",
+      "count": 12
+    },
+    {
+      "label": "Jets",
+      "query": "Jets",
+      "count": 12
+    },
+    {
+      "label": "Contracts",
+      "query": "Contracts",
+      "count": 12
+    },
+    {
+      "label": "Giants",
+      "query": "Giants",
+      "count": 10
+    },
+    {
+      "label": "Revolution",
+      "query": "Revolution",
+      "count": 7
+    }
+  ],
   "ticketBanner": {
     "id": "rev2027",
     "label": "AEW Rev",
@@ -43,6 +80,14 @@
       "delta": "Tracking"
     }
   ],
+  "ticketHistory": {
+    "rev2027": [
+      {
+        "t": "2026-12-27T20:50Z",
+        "v": 17643
+      }
+    ]
+  },
   "ticker": [
     {
       "title": "Queen Aminata reveals she learned of grandmother’s death hours before AEW Collision match",
@@ -466,9 +511,37 @@
       "source": "NY Jets Wire",
       "category": "Jets",
       "pubDate": "Sun, 27 Dec 2026 13:42:50 GMT",
-      "summary": "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports New York Jets Edge David Bailey Will Be Active for the New England Patriots Game Yahoo Sports Jets lead Patriots 17-0 at halftime NBC Sports",
+      "summary": "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets Yahoo Sports Jets vs. Patriots prediction, best bets: Tommy DeVito keeps momentum going in Week 16 New York Post",
       "content": [
-        "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports New York Jets Edge David Bailey Will Be Active for the New England Patriots Game Yahoo Sports Jets lead Patriots 17-0 at halftime NBC Sports"
+        "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets Yahoo Sports Jets vs. Patriots prediction, best bets: Tommy DeVito keeps momentum going in Week 16 New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Klubnik's TD pass to Omar Cooper Jr. boosts Jets' lead to 30-0 against Patriots - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVXF2VHFPT3hXbm0xbWRKR3hQbmtiNEhrQ2czVWFFTE4xZHJ4eFR2TGZIZEFTc2pQTkpZNHMzdlVNYjFYNlZua1NuMk1SWnc1OVlKY2NVNERyNHhENDBLLW0teFZneFVWRng0ZjE0bDZGTkJ3dGNMUl9VM1RJclpXNHFtdjQ4Nldmb1hadzBqcXo2clZ3VWF0VnZzWnJkOWFFS1ZKcm5XOA?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 20:41:11 GMT",
+      "summary": "Klubnik's TD pass to Omar Cooper Jr. boosts Jets' lead to 30-0 against Patriots NFL.com",
+      "content": [
+        "Klubnik's TD pass to Omar Cooper Jr. boosts Jets' lead to 30-0 against Patriots NFL.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets Edge David Bailey Will Be Active for the New England Patriots Game - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRU5LeHpDMGhtNi1QMGFDcUYtUXAzSkNiR0tIcy1DemlaZ1Z4MUNsUDhBeWJSdzZsVnFYN2dyWWtyLXJRRkxyWWFLdDIzdjFPaWRNa2FKbm1aT3psSmJkY190TVY3QW5hRWd3Sk9Ldm0wcktGNE1WVklfWHV5aTF1dkJad3pmT00?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 17:12:32 GMT",
+      "summary": "New York Jets Edge David Bailey Will Be Active for the New England Patriots Game Yahoo Sports",
+      "content": [
+        "New York Jets Edge David Bailey Will Be Active for the New England Patriots Game Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -503,28 +576,56 @@
       "spoiler": false
     },
     {
-      "title": "Jets' Geno Smith injured, leaves field screaming at Patriots players - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUlFvOVV2TDF5cFNEOUhKN1BQNkMyajQ2QW5ydk5VRXA3N1hpTmdOWGV4UThmYWZDb1J6UWxJWFpIOTAxVTkwck9Vdmx4RFNVQnhrSUdSaWtPdGtQQ3dUVHk2akhuSHB5Y01lM3hLckVzQ2VKNndHS182TENvQ252UlYyMXFqaWdfeWZhdmZCZF9FSnVad0dYREkzTE1EUm1MTWZLRElQVTZmR2M?oc=5",
+      "title": "Jets’ Geno Smith screams at Patriots defenders while limping off field and into injury tent - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2FRdUJoanQzd1JsUlB5MldtX3BYb1BROUtaQThtYk81TE9vNUpyc1cyY1JyTUpDWXBqeXpCa1hUdGRHR0NUb3JieVpSVy1xWlk3LTBUbkt4amMzRTRXdU1HUWU3SkltV25kOG5tUXhQcWhvMDR6bmRNbDBkNWhpNnNpdVhIVkZHT01ocWd3?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:12:00 GMT",
-      "summary": "Jets' Geno Smith injured, leaves field screaming at Patriots players USA Today",
+      "pubDate": "Sun, 27 Dec 2026 19:54:49 GMT",
+      "summary": "Jets’ Geno Smith screams at Patriots defenders while limping off field and into injury tent Yahoo Sports",
       "content": [
-        "Jets' Geno Smith injured, leaves field screaming at Patriots players USA Today"
+        "Jets’ Geno Smith screams at Patriots defenders while limping off field and into injury tent Yahoo Sports"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "New York Jets running back Braelon Allen's 19-yard rush comes via tremendous vision - NFL.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZXhxMnIxanVKOEdFZGJrVEJoS1N6TlRvOFRtaGdzcG1Ld0FOMXJfNHdUU2RfWkU4VVdUX2huclJ5QVRJY1NEYWVkb3R2bU9fdGF3REV6c0k4NTdpYmdSd2l1bjAtVF9jcDJBbWkyOVduV3FITWJ3elZaQURRdTJPcGk1WHZObUZZR3kw?oc=5",
+      "title": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? - Boston Sports Journal",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGdkVjRPNDl2X1JudVRZQzRSX0pZMEFZVF9wQ0hsWW12N1I4OVF1Vy1uaW01X2NyUnNHWE9rRTliaXRqZ1NMUjVEank1SUVPQ1ZacUcyLW40c3Fvb1dVaGkxN25lTFRGNExuZnRFem8tSFc5ZlpTNHAxVHJLalZsenNzcS1QQVZURkIzTGhVYURYYUhtQlNocFYyVkZUWjNwWE5xcFZmLUc2OUdaQXRfOUZfZ1l6UzNnUVpyTGRORndiVW42VkdKa3BNQnhhTE0?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:29:58 GMT",
-      "summary": "New York Jets running back Braelon Allen's 19-yard rush comes via tremendous vision NFL.com",
+      "pubDate": "Sun, 27 Dec 2026 19:30:00 GMT",
+      "summary": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal",
       "content": [
-        "New York Jets running back Braelon Allen's 19-yard rush comes via tremendous vision NFL.com"
+        "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Jets-Patriots Highlight | Garrett Wilson Makes 9-Yard Catch Along the Sideline - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPei1mU2diYlQ0ejdtU1VOeTZyRkZYVDQzb1VxOFpmXzVoZUFNWVpRUEhITkFLQzJfa3dSM3hzMU5LVTQ0RTZoa2Z2N0N3cDJLVUhkNENDTThuYUhKTEQtRTdqNTlWMllNUFdaYnpoMW9IMG5FWHVTVFpZRUVKcDVITFVXTml4WnVPQVRrSDRVZkRFY2oyMUZESXBIRjBxT3pVbEl1UkcyYTNzVTJFbzh2WVVXWEd6czBFQ3hRWXdn?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 20:41:59 GMT",
+      "summary": "Jets-Patriots Highlight | Garrett Wilson Makes 9-Yard Catch Along the Sideline New York Jets",
+      "content": [
+        "Jets-Patriots Highlight | Garrett Wilson Makes 9-Yard Catch Along the Sideline New York Jets"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "How Kingsley Enagbare went from unheralded signing to major Jets force - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZmFFZ3BzWFIwV1pMY3FxczFIbTlDdV80TjZfNkRYREE4cjBLa0plUkNmNks0WFROdGt3YTdJRjRrOWJYNjJ1ZFlYLVFaVjRrMi1PUDFrMk9FcTZZNVRfVE4yZ09RdC1rUjY3YWRoandCUlZ0ZmtMYU40dzdZZG85THFSMG5tS2w5Z2stZlZHRWJjZmx2U3JJWGhzU2ZaM29mVW1XdkhqTkZ2VXBt?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sat, 26 Dec 2026 22:25:00 GMT",
+      "summary": "How Kingsley Enagbare went from unheralded signing to major Jets force New York Post",
+      "content": [
+        "How Kingsley Enagbare went from unheralded signing to major Jets force New York Post"
       ],
       "image": "",
       "type": "article",
@@ -553,90 +654,6 @@
       "summary": "NFL Insider Delivers Update on Aaron Glenn's Future as New York Jets Coach Newsweek",
       "content": [
         "NFL Insider Delivers Update on Aaron Glenn's Future as New York Jets Coach Newsweek"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets-Patriots: The only 2 things you should look for from Glenn - Jets X-Factor",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzQUJUeG9KOWNkcXNZQUpVZGdSdlI3QzdaZUprTkFkVlZVU3hCaDE4SkdJM3AwQUpjY3VqTnBIYlczclFYUnIzeXZtN0J3djhPbEtabFNYd3Q3dDhSWlliSkN5MXVySlpSblBCOFRTR0dzNlZWNjZ0VHpKZjFEZWM?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 12:49:04 GMT",
-      "summary": "Jets-Patriots: The only 2 things you should look for from Glenn Jets X-Factor",
-      "content": [
-        "Jets-Patriots: The only 2 things you should look for from Glenn Jets X-Factor"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? - Boston Sports Journal",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGdkVjRPNDl2X1JudVRZQzRSX0pZMEFZVF9wQ0hsWW12N1I4OVF1Vy1uaW01X2NyUnNHWE9rRTliaXRqZ1NMUjVEank1SUVPQ1ZacUcyLW40c3Fvb1dVaGkxN25lTFRGNExuZnRFem8tSFc5ZlpTNHAxVHJLalZsenNzcS1QQVZURkIzTGhVYURYYUhtQlNocFYyVkZUWjNwWE5xcFZmLUc2OUdaQXRfOUZfZ1l6UzNnUVpyTGRORndiVW42VkdKa3BNQnhhTE0?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 19:30:00 GMT",
-      "summary": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal",
-      "content": [
-        "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots - SportsLogos.Net News",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTllfZ3Q0ZnpGc0pnRktSOF9rU2lreV9Hd2l5YXRWeTF4T3Z2R3pydlowVHdqeW1hMUxENFk5Z2g3aUprelNnbW9VSHZXTHgwRUFpTnNzWjBrLWdscElnZnppUGFFQzVoLTdPNkdHd180V1NfS3JIY2I5NVB2anhHZC1fX0M4TTI2R3RyZENDbEduY2JRbGhaWGU5MEtRblJ0RXMzTWtxaGM4OEFuQmRYV3d0bjVsUnkzOFdyYXY3NGFxd3llZncyYjZkN2R6Nl9tY3pZWGJsSQ?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 17:54:55 GMT",
-      "summary": "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots SportsLogos.Net News",
-      "content": [
-        "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots SportsLogos.Net News"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "NFL Week 16 live scores and updates: Latest from today’s games with Jets crushing Patriots - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEVFTUpGMGlJYzBQY21nMl9sN2xqczhTOXZ4OERsZWQwZFBRMlZBQ1A1SHJjWjNORmdlY0F0U0tka3RROUxPX2llRzVoT0hfYkI4RXM5VWYxR2NsaFpVNXZWQnhTSFRLLXJ0aWgxY3Q2RlpMSzBzSTh0ZFlIU0phMkw0NDJuS1FLS2ZhQnJhUWpyNjlDTEJjWnFuSmpiWHZUeUtJMWtDNmxfTG9UNzJYLUo5U0EyZw?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:32:53 GMT",
-      "summary": "NFL Week 16 live scores and updates: Latest from today’s games with Jets crushing Patriots The New York Times",
-      "content": [
-        "NFL Week 16 live scores and updates: Latest from today’s games with Jets crushing Patriots The New York Times"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUUZJSlhsSENMWERSbGNCOEF5YldIZER3M0dCU1hYRS1reWtsZ3NBY294UVJ0czVIRFNRSi1LTFRFY3Y1STVvVUx0V0JXY1ZFUWFaWmVULWlZeTBKN0JyZ0dDUnFjLXdwdllYX1YxYVhUdzdscE9QcVg4cFhsVHI3YWlDajhPcnBSSGppSDM5RQ?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 16:00:02 GMT",
-      "summary": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 Yahoo Sports",
-      "content": [
-        "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots - NFL.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm5OSXg2c285dURkNkZvSUZlbHM4ZzV0bFJvbVh1NkxUY0RwM2phMV9rYlpyZnFhd0tCZjAzNzlxRVRYWE9wUjJhWXplTFBfbVJmRGtseFNwSnJHQXRCR1ZFX3NCME80U0NZdkt4b1Bab3g1RGdsU0xyUDlVU3dsLWtfU0h6X21CU0Zla1NmclFIZ3RQNjVYQ2l6UlpNNUV1MW54SG5n?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 18:29:04 GMT",
-      "summary": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com",
-      "content": [
-        "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com"
       ],
       "image": "",
       "type": "article",
@@ -769,14 +786,42 @@
       "spoiler": false
     },
     {
-      "title": "3 Detroit Lions Under Most Pressure Against New York Giants - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzVBZFlOcmVhY00ydnhYd1FOX3NydmllMHlEVHRWNFpsRFVVWEQ4aFp6emkwb292Ym1xdXIxSEpYb0lkdnB4am5MM1hCU0xvc2s0RWNDMDRpdGFZM3NKNTB5SDY3cElycnpMQ3dOdVJwc19aay0wdVJNZ3hlSXA4VVJoSkJjUk1BRjFCa3BISmJXZnNCcU9iMmtfd2c?oc=5",
+      "title": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm5OSXg2c285dURkNkZvSUZlbHM4ZzV0bFJvbVh1NkxUY0RwM2phMV9rYlpyZnFhd0tCZjAzNzlxRVRYWE9wUjJhWXplTFBfbVJmRGtseFNwSnJHQXRCR1ZFX3NCME80U0NZdkt4b1Bab3g1RGdsU0xyUDlVU3dsLWtfU0h6X21CU0Zla1NmclFIZ3RQNjVYQ2l6UlpNNUV1MW54SG5n?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 19:34:31 GMT",
-      "summary": "3 Detroit Lions Under Most Pressure Against New York Giants Sports Illustrated",
+      "pubDate": "Sun, 27 Dec 2026 18:29:04 GMT",
+      "summary": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com",
       "content": [
-        "3 Detroit Lions Under Most Pressure Against New York Giants Sports Illustrated"
+        "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Predictions: Lions vs. New York Giants - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcm9SYnJRWnlLMklpcmJUaFdENmJoYTliaUxadU8xOHdBN2FvOHh5NHZ1aDh3SXJmd0lRbUswYzN5WkhteHJSQkJKYzhUUl82anBVWGxDMkk4T3dsdXk5bnE4cTNwYUZNc0pyRFM1enluaTBUbVQ0N3RLY2YwcVBoZWFlMGxPNXVOemFYWnB6MXNrVHBrTW9VWFVOY2ZlbWVHcWRYcEc2eEVJc0EzNldsQQ?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 16:13:00 GMT",
+      "summary": "Predictions: Lions vs. New York Giants The Detroit News",
+      "content": [
+        "Predictions: Lions vs. New York Giants The Detroit News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cam Skattebo Is 99 Yards From a Milestone He Refuses to Chase - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3VMY3pZa2JwUExieFhWMDU5bkczMjZIMmZhM0pkdEhIZ2k0Wk1zZHdpTTFpM0k4dG95RzYwSGpnSGRHSUQzaWIzYXFNTUstZHNEeHlQLVpHOWttTFR6dVJTSVdWNTJKT0FVbEU5dzhMbFVqZWZLQm9hdXhHU091V3l0X3lLMnQwSnRvWTNwZDVfVC1UY2U0Y29R?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 20:00:00 GMT",
+      "summary": "Cam Skattebo Is 99 Yards From a Milestone He Refuses to Chase Sports Illustrated",
+      "content": [
+        "Cam Skattebo Is 99 Yards From a Milestone He Refuses to Chase Sports Illustrated"
       ],
       "image": "",
       "type": "article",
@@ -1231,20 +1276,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Announces Raw Returns of Oba Femi and John Cena - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWxSVnpYTWJVeW9Fd3JlLUREOEMzTXdNaFNQWTFqU2M0ZXA1REFEVDEzUnJVTnhfSlFwZlczNjlQRGw4blV2YzMzQWxkMHY5a3MxcjZhQUcwNkRBVDFDZklkOXFWQVlwbkhZVENhMld5Y1hqeXdHcGJWSFlyYVpOS0VLc01fY21YQ1JsNW9jLUczX0RHT2hNaVpB?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Fri, 25 Dec 2026 17:43:19 GMT",
-      "summary": "WWE Announces Raw Returns of Oba Femi and John Cena Sports Illustrated",
-      "content": [
-        "WWE Announces Raw Returns of Oba Femi and John Cena Sports Illustrated"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0l4US04Y3NlOXEwN3Bnajl0ai1hTmFvaHY0NE9WMlk3NGdWbHp3RmhSbUNlMXV0bXhDelY2cFhEZlJ3U1RGUy1LRFp5WHRFN0MzM1ZiejB1RUNvNDkzWi1QdWNOZW16ZlJuWWJQQ0lneWF4dUZjVlFDekRVSlVMQ3ZZcUltSnNteElDWGxMeVZtVFF2cjZVY2JUTjAxRVBSekx5amxJMlNkb0JULXBKYjVwSFBzR1VuTmUwZWhhc216Uk12b0ZFSHNPR3otNlBXVHpTY2p2a2pxOEpOdHphdA?oc=5",
       "source": "Pro Wrestling Biz",
@@ -1253,6 +1284,20 @@
       "summary": "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews NewsBreak: Local News & Alerts",
       "content": [
         "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE NXT Viewership & Ratings Report: 12/15/2026 - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmE5V2NxWXJFYnREenhrWHlfVG9FcTRLcDdaQTdQZWFCMGdsT0h3Mk1nWVV2blpCYlE4UEFkV0c3TGJIeFlzdkhkbFMzYktscGp1VzFRT0szNnJQSDVhZjB5ZzgyWHdpZUxLU3F0M3VIUmhkdDFoQ1A5SldZcHgyN3hDTi1jWGRvUkZ5YkdHMUc3YkNaZ0dv?oc=5",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
+      "summary": "WWE NXT Viewership & Ratings Report: 12/15/2026 Yahoo Sports",
+      "content": [
+        "WWE NXT Viewership & Ratings Report: 12/15/2026 Yahoo Sports"
       ],
       "image": "",
       "type": "article",
