@@ -16,18 +16,18 @@ HEADERS = {
 }
 
 FEEDS = [
-    # --- Wrestling (all working) ---
+    # --- Wrestling (auto-sorted into AEW / WWE / Business) ---
     {"name": "F4WOnline", "url": "https://www.f4wonline.com/feed/", "category": "auto", "limit": 14},
     {"name": "Fightful", "url": "https://www.fightful.com/wrestling/feed/", "category": "auto", "limit": 12},
     {"name": "POST Wrestling", "url": "https://www.postwrestling.com/feed/", "category": "auto", "limit": 14},
     {"name": "Wrestlenomics", "url": "https://wrestlenomics.com/feed/", "category": "Business", "limit": 14},
 
-    # --- Marvel (Swapped to reliable RSS + Google News RSS) ---
+    # --- Marvel (reliable RSS + Google News RSS) ---
     {"name": "Marvel.com News", "url": "https://www.marvel.com/feeds/rss/news", "category": "Marvel", "limit": 10},
     {"name": "MCU / Marvel Wire", "url": "https://news.google.com/rss/search?q=Marvel+MCU+Avengers+when:7d&hl=en-US&gl=US&ceid=US:en", "category": "Marvel", "limit": 12},
     {"name": "ComicBook Movie", "url": "https://comicbookmovie.com/rss/", "category": "Marvel", "limit": 8},
 
-    # --- NFL: NY Jets & NY Giants (Google News RSS bypasses ESPN/SB Nation blocks) ---
+    # --- NFL: NY Jets & NY Giants ---
     {"name": "NY Jets Wire", "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+NFL+when:7d&hl=en-US&gl=US&ceid=US:en", "category": "Jets", "limit": 12},
     {"name": "NY Giants Wire", "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+NFL+when:7d&hl=en-US&gl=US&ceid=US:en", "category": "Giants", "limit": 12},
 
@@ -150,7 +150,6 @@ def main():
             errors.append(f"{cfg['name']}: HTTP {status}")
         all_items.extend(parsed)
 
-    # Deduplicate by link
     seen = set()
     unique_items = []
     for it in all_items:
