@@ -91,6 +91,32 @@ def clean_text(text):
     s = re.sub(r"https?://\S+", "", s)
     return re.sub(r"\s+", " ", s).strip()
 
+def extract_paragraphs(raw_html, title="", max_paras=16):
+    if not raw_html:
+        return []
+    s = html.unescape(str(raw_html))
+    if "news.google.com" in s.lower():
+        return []
+    s = re.sub(r"<(script|style|iframe|figure|aside|nav|footer)[^>]*>.*?</\1>", " ", s, flags=re.I | re.S)
+    s = re.sub(r"<br\s*/?>", "\n", s, flags=re.I)
+    s = re.sub(r"</(p|div|li|h[1-6]|blockquote)>", "\n\n", s, flags=re.I)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = re.sub(r"[ \t]+", " ", s)
+    norm_title = clean_text(title).lower()[:35]
+    paras = []
+    for chunk in re.split(r"\n\s*\n", s):
+        p = chunk.strip()
+        if len(p) < 35:
+            continue
+        if p.lower().startswith("read more") or p.lower().startswith("click here"):
+            continue
+        if norm_title and p.lower().startswith(norm_title) and len(p) < len(norm_title) + 25:
+            continue
+        paras.append(p)
+        if len(paras) >= max_paras:
+            break
+    return paras
+
 def clean_summary(desc, title, source):
     s = clean_text(desc)
     if not s or len(s) < 25 or s.lower().startswith("<a") or "news.google.com" in s.lower():
@@ -110,7 +136,7 @@ def extract_image(item, ns):
     enc = item.find("enclosure")
     if enc is not None and enc.attrib.get("url") and enc.attrib.get("type", "").startswith("image"):
         return enc.attrib["url"]
-    desc = item.findtext("description", "") or ""
+    desc = (item.findtext("content:encoded", "", ns) or "") + " " + (item.findtext("description", "") or "")
     m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', desc, re.I)
     return m.group(1) if m else ""
 
@@ -193,6 +219,7 @@ def fetch_channel_videos_html(source, channel_id, limit=8):
             "category": "YouTube",
             "pubDate": now_iso,
             "summary": f"New video from {source.replace('YouTube • ', '')}.",
+            "content": [],
             "image": f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg",
             "type": "video",
             "spoiler": False,
@@ -214,6 +241,7 @@ def parse_feed(source, url, default_cat, limit=12):
         "atom": "http://www.w3.org/2005/Atom",
         "yt": "http://www.youtube.com/xml/schemas/2015",
         "media": "http://search.yahoo.com/mrss/",
+        "content": "http://purl.org/rss/1.0/modules/content/",
     }
 
     atom_entries = root.findall("atom:entry", ns)
@@ -239,6 +267,7 @@ def parse_feed(source, url, default_cat, limit=12):
                 "category": "YouTube",
                 "pubDate": pub,
                 "summary": f"New video from {source.replace('YouTube • ', '')}.",
+                "content": [],
                 "image": thumb,
                 "type": "video",
                 "spoiler": False,
@@ -252,8 +281,10 @@ def parse_feed(source, url, default_cat, limit=12):
         link = (item.findtext("link", "") or "").strip()
         pub = (item.findtext("pubDate", "") or "").strip()
         desc = item.findtext("description", "") or ""
+        encoded = item.findtext("content:encoded", "", ns) or ""
         img = extract_image(item, ns)
         cat = detect_category(title, default_cat)
+        paras = extract_paragraphs(encoded or desc, title)
         results.append({
             "title": title,
             "link": link,
@@ -261,6 +292,7 @@ def parse_feed(source, url, default_cat, limit=12):
             "category": cat,
             "pubDate": pub,
             "summary": clean_summary(desc, title, source),
+            "content": paras,
             "image": img,
             "type": "article",
             "spoiler": bool(SPOILER_RE.search(title)),
