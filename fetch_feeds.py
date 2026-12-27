@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Fetch RSS & YouTube feeds and write feed.json for Grzzer Wire."""
+"""Fetch RSS & YouTube feeds and write feed.json for Grzzer Wire v2."""
 
 import datetime as dt
 import html
 import json
+import os
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections import Counter
 from pathlib import Path
 
 OUT_FILE = Path("feed.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/1.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/2.0)"
 TIMEOUT = 15
 
 FEEDS = [
@@ -151,14 +153,30 @@ SPOILER_RE = re.compile(
 TAG_RE = re.compile(r"<[^>]+>")
 IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 
-TICKET_BANNER = {
-    "event": "AEW Revolution 2027 • SoFi Stadium",
-    "distributed": "17,643",
-    "setup": "25,358",
-    "available": "7,715",
-    "getIn": "$78.95",
-    "delta": "+699",
-}
+TICKET_EVENTS = [
+    {
+        "id": "rev2027",
+        "label": "AEW Rev",
+        "event": "AEW Revolution 2027 • SoFi Stadium",
+        "date": "Apr 10, 2027",
+        "distributed": "17,643",
+        "setup": "25,358",
+        "available": "7,715",
+        "getIn": "$78.95",
+        "delta": "+699",
+    },
+    {
+        "id": "wm43",
+        "label": "WM 43",
+        "event": "WWE WrestleMania 43 • Night One",
+        "date": "Apr 10, 2027",
+        "distributed": "—",
+        "setup": "—",
+        "available": "—",
+        "getIn": "—",
+        "delta": "Tracking",
+    },
+]
 
 
 def clean_text(raw: str) -> str:
@@ -257,14 +275,33 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
     return items
 
 
+def write_summary(health_rows: list[str], total: int) -> None:
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not summary_path:
+        return
+    lines = [
+        "### Grzzer Wire Feed Sync",
+        f"Total unique items written: **{total}**",
+        "",
+        "| Source | Category | Status | Items |",
+        "| :--- | :--- | :--- | :---: |",
+        *health_rows,
+        "",
+    ]
+    with open(summary_path, "a", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+
 def main() -> None:
     seen_titles: set[str] = set()
     all_items: list[dict] = []
+    health_rows: list[str] = []
 
     for cfg in FEEDS:
         try:
             fetched = parse_feed(cfg, limit=12)
             print(f"[OK] {cfg['source']} ({cfg['category']}): {len(fetched)} items")
+            health_rows.append(f"| {cfg['source']} | {cfg['category']} | OK | {len(fetched)} |")
             for item in fetched:
                 key = item["title"].lower().strip()
                 if key in seen_titles:
@@ -273,10 +310,15 @@ def main() -> None:
                 all_items.append(item)
         except Exception as exc:
             print(f"[WARN] {cfg['source']} failed: {exc}")
+            health_rows.append(f"| {cfg['source']} | {cfg['category']} | WARN | 0 |")
+
+    counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
 
     output = {
         "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "ticketBanner": TICKET_BANNER,
+        "countsByCategory": counts_by_cat,
+        "ticketBanner": TICKET_EVENTS[0],
+        "ticketEvents": TICKET_EVENTS,
         "ticker": [
             {"title": x["title"], "link": x["link"]}
             for x in all_items
@@ -286,6 +328,7 @@ def main() -> None:
     }
 
     OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
+    write_summary(health_rows, len(all_items))
     print(f"Wrote {len(all_items)} unique items to {OUT_FILE}")
 
 
