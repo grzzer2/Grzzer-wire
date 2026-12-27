@@ -96,6 +96,21 @@
     }
     .live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--tickets); margin-right: 6px; box-shadow: 0 0 8px var(--tickets); }
 
+    .tix-banner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+      background: linear-gradient(90deg, rgba(16,185,129,.16), rgba(245,158,11,.10));
+      border: 1px solid rgba(16,185,129,.4); border-radius: 10px;
+      padding: 10px 16px; margin-bottom: 12px;
+    }
+    .tix-banner-title {
+      font-family: "Barlow Condensed", sans-serif; font-size: 16px; font-weight: 800;
+      letter-spacing: .04em; text-transform: uppercase; color: #6ee7b7;
+    }
+    .tix-stats { display: flex; flex-wrap: wrap; gap: 18px; align-items: baseline; }
+    .tix-stat { display: flex; flex-direction: column; }
+    .tix-stat strong { font-size: 16px; font-weight: 800; color: var(--text); line-height: 1.1; }
+    .tix-stat span { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+
     .ticker {
       display: flex; align-items: center; gap: 12px;
       background: var(--surface); border: 1px solid var(--line-strong);
@@ -340,6 +355,7 @@
   </header>
   <main class="wrap">
     <div class="meta-row"><span><span class="live-dot"></span><span id="updated">Loading wire…</span></span><span id="count">0 items</span></div>
+    <div id="tixBanner"></div>
     <div id="ticker"></div>
     <div id="chips" class="chips"></div>
     <div id="view"><div class="empty">Loading Grzzer Wire feed…</div></div>
@@ -378,7 +394,16 @@
   <script>
     const FEED_URL = "./feed.json";
     const PROMO_RE = /(\$\d+\.\d{2}|months for \$|christmas sale|flash sale|ends tonight)/i;
-    let items = [], ticker = [], tab = "Home", newsCat = "All", ticketCat = "All", shield = true;
+    const DEFAULT_TIX = {
+      event: "AEW Revolution 2027 • SoFi Stadium",
+      distributed: "17,643",
+      setup: "25,358",
+      available: "7,715",
+      getIn: "$78.95",
+      delta: "+699"
+    };
+    let items = [], ticker = [], ticketBanner = DEFAULT_TIX;
+    let tab = "Home", newsCat = "All", ticketCat = "All", shield = true;
     let openEmbeds = new Set();
     let saved = new Set();
     let activeReaderLink = "";
@@ -515,15 +540,33 @@
         const data = JSON.parse(raw);
         items = Array.isArray(data.items) ? data.items : [];
         ticker = Array.isArray(data.ticker) ? data.ticker : [];
+        ticketBanner = (data.ticketBanner && data.ticketBanner.distributed) ? data.ticketBanner : DEFAULT_TIX;
         const d = data.updatedAt ? new Date(data.updatedAt) : null;
         updatedEl.textContent = (d && !Number.isNaN(d.getTime())) ? `Updated ${d.toLocaleTimeString()}` : "Live";
         render();
       } catch (e) {
         updatedEl.textContent = "Feed error";
+        renderTixBanner();
         viewEl.innerHTML = `<div class="empty">Could not load feed.json: ${esc(e.message)}</div>`;
       } finally {
         if (btn) btn.textContent = "↻ Sync";
       }
+    }
+
+    function renderTixBanner() {
+      const el = document.getElementById("tixBanner");
+      if (!el) return;
+      const d = ticketBanner || DEFAULT_TIX;
+      el.innerHTML = `
+        <div class="tix-banner">
+          <div class="tix-banner-title">🎟️ ${esc(d.event)}</div>
+          <div class="tix-stats">
+            <div class="tix-stat"><strong>${esc(d.distributed)}</strong><span>Distributed (${esc(d.delta)})</span></div>
+            <div class="tix-stat"><strong>${esc(d.setup)}</strong><span>Setup</span></div>
+            <div class="tix-stat"><strong>${esc(d.available)}</strong><span>Available</span></div>
+            <div class="tix-stat"><strong>${esc(d.getIn)}</strong><span>Get-In</span></div>
+          </div>
+        </div>`;
     }
 
     function renderTicker() {
@@ -575,6 +618,7 @@
 
     function render() {
       try {
+        renderTixBanner();
         renderTicker();
         const q = document.getElementById("q").value.trim().toLowerCase();
         const safe = items.filter(i => !(shield && i.spoiler) && !PROMO_RE.test(i.title || ""));
