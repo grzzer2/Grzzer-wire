@@ -518,21 +518,44 @@
       });
     }
 
+    function renderDrawerArticle(it) {
+      document.getElementById("drawerMeta").textContent = `${it.category || "Wire"} • ${it.source || "Desk"}`;
+      const paras = (it.content && it.content.length ? it.content : [it.summary || ""])
+        .filter(Boolean)
+        .map(p => `<p>${esc(p)}</p>`)
+        .join("");
+      const isGoogleNews = /news\.google\.com\/rss\/articles/i.test(it.link || "");
+      const note = isGoogleNews
+        ? `<p style="font-size:12px;color:var(--muted);">Google News feeds only supply short wire summaries—use the button below for the publisher's full page.</p>`
+        : "";
+      document.getElementById("drawerBody").innerHTML =
+        (it.image ? `<img src="${esc(it.image)}" alt="" onerror="this.remove()" />` : "") +
+        `<h2 style="margin:0 0 10px;font-family:'Barlow Condensed',sans-serif;font-size:30px;line-height:1.05;">${esc(it.title)}</h2>` +
+        paras +
+        note +
+        (it.link && it.link !== "#" ? `<p><a class="btn" style="text-decoration:none;background:var(--accent);border-color:var(--accent);" href="${esc(it.link)}" target="_blank" rel="noopener">Open Full Story ↗</a></p>` : "");
+      document.getElementById("backdrop").classList.add("open");
+      document.getElementById("drawer").classList.add("open");
+    }
+
     function openItem(idx) {
       const list = getArticles();
       const it = list[idx];
       if (!it) return;
       drawerIdx = idx;
-      document.getElementById("drawerMeta").textContent = `${it.category || "Wire"} • ${it.source || "Desk"}`;
-      const paras = (it.content && it.content.length ? it.content : [it.summary || ""]).map(p => `<p>${esc(p)}</p>`).join("");
-      document.getElementById("drawerBody").innerHTML =
-        (it.image ? `<img src="${esc(it.image)}" alt="" onerror="this.remove()" />` : "") +
-        `<h2 style="margin:0 0 10px;font-family:'Barlow Condensed',sans-serif;font-size:30px;line-height:1.05;">${esc(it.title)}</h2>` +
-        paras +
-        (it.link && it.link !== "#" ? `<p><a class="btn" style="text-decoration:none;background:var(--accent);border-color:var(--accent);" href="${esc(it.link)}" target="_blank" rel="noopener">Open Full Story ↗</a></p>` : "");
-      document.getElementById("backdrop").classList.add("open");
-      document.getElementById("drawer").classList.add("open");
+      renderDrawerArticle(it);
     }
+
+    function openByLink(url) {
+      const it = (feed.items || []).find(x => x.link === url);
+      if (!it) {
+        if (url && url !== "#") window.open(url, "_blank", "noopener");
+        return;
+      }
+      drawerIdx = -1;
+      renderDrawerArticle(it);
+    }
+
     function stepDrawer(d) {
       const list = getArticles();
       if (drawerIdx < 0 || !list.length) return;
@@ -627,7 +650,7 @@
       ).join("");
 
       const wire = (feed.ticker && feed.ticker.length ? feed.ticker : feed.items || []).slice(0, 16);
-      const wHtml = wire.map(x => `<a href="${esc(x.link || "#")}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join("");
+      const wHtml = wire.map(x => `<a href="${esc(x.link || "#")}" onclick="event.preventDefault();openByLink('${esc(x.link || "")}')">${esc(x.title)}</a>`).join("");
       document.getElementById("tickerTrack").innerHTML = wHtml + wHtml;
 
       const trends = feed.trending || [];
