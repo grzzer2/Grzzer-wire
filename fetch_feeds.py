@@ -12,41 +12,33 @@ from email.utils import parsedate_to_datetime
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
-def gn_rss(query, window="when:7d"):
-    q = f"{query} {window}".strip()
-    return f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&hl=en-US&gl=US&ceid=US:en"
-
-AEW_FEEDS = [
-    ("AEW News", gn_rss("AEW OR All Elite Wrestling", "when:7d"), "AEW"),
-    ("AEW Dynamite & Collision", gn_rss("AEW Dynamite OR AEW Collision OR AEW Revolution", "when:14d"), "AEW"),
-    ("AEW Roster & News", gn_rss("AEW signing OR contract OR injury OR return OR promo", "when:14d"), "AEW"),
+# Direct publisher RSS feeds (reliable from GitHub Actions, unlike news.google.com)
+WRESTLING_FEEDS = [
+    ("F4WOnline", "https://www.f4wonline.com/feed/", "AEW"),
+    ("Fightful", "https://www.fightful.com/wrestling/feed", "WWE"),
+    ("PWInsider", "https://www.pwinsider.com/rss/rss.xml", "Rumors"),
+    ("Cageside Seats", "https://www.cagesideseats.com/rss/current", "AEW"),
+    ("POST Wrestling", "https://www.postwrestling.com/feed/", "Business"),
+    ("Wrestling Inc.", "https://www.wrestlinginc.com/feed/", "Rumors"),
 ]
 
-WWE_FEEDS = [
-    ("WWE News", gn_rss("WWE Raw OR SmackDown OR WrestleMania OR NXT", "when:7d"), "WWE"),
-]
-
-NFL_FEEDS = [
-    ("NY Jets News", gn_rss("New York Jets OR NY Jets NFL", "when:7d"), "Jets"),
-    ("NY Giants News", gn_rss("New York Giants OR NY Giants NFL", "when:7d"), "Giants"),
+TICKET_BUSINESS_FEEDS = [
+    ("Wrestlenomics", "https://wrestlenomics.com/feed/", "Business"),
+    ("Fightful Select / News", "https://www.fightful.com/wrestling/feed", "Tickets"),
 ]
 
 MARVEL_FEEDS = [
-    ("Marvel News", gn_rss("Marvel OR MCU OR Avengers Doomsday OR Secret Wars", "when:7d"), "Marvel"),
-    ("Marvel Comics", gn_rss("Marvel Comics omnibus OR Hickman OR Fantastic Four OR X-Men", "when:14d"), "Marvel"),
-    ("Marvel Studios", gn_rss("Marvel Studios casting OR trailer OR box office OR Disney Plus", "when:7d"), "Marvel"),
+    ("ComicBook.com Marvel", "https://comicbook.com/marvel/feed/", "Marvel"),
+    ("Screen Rant Marvel", "https://screenrant.com/feed/marvel/", "Marvel"),
+    ("Collider", "https://collider.com/feed/", "Marvel"),
+    ("IGN Comics", "https://feeds.feedburner.com/ign/comics-all", "Marvel"),
 ]
 
-TICKET_FEEDS = [
-    ("WrestleTix", gn_rss("WrestleTix AEW OR WWE", "when:14d"), "Tickets"),
-    ("Wrestlenomics", gn_rss("site:wrestlenomics.com AEW OR WWE tickets OR attendance", "when:14d"), "Tickets"),
-    ("AEW Events & Tickets", gn_rss("AEW tickets on sale OR announced OR Revolution OR Dynamite OR Collision OR PPV", "when:14d"), "Tickets"),
-    ("WWE Events & Tickets", gn_rss("WWE tickets on sale OR announced OR Raw OR SmackDown OR WrestleMania OR PLE", "when:14d"), "Tickets"),
-]
-
-BUSINESS_FEEDS = [
-    ("Wrestling Business", gn_rss("AEW OR WWE media rights OR WBD OR Skydance OR Netflix OR Prime Video OR valuation OR revenue", "when:7d"), "Business"),
-    ("TV Ratings & Quarters", gn_rss("AEW Dynamite OR Collision OR WWE Raw OR SmackDown ratings OR viewership", "when:7d"), "Business"),
+NFL_FEEDS = [
+    ("ESPN NY Jets", "https://www.espn.com/espn/rss/nfl/team?team=nyj", "Jets"),
+    ("ESPN NY Giants", "https://www.espn.com/espn/rss/nfl/team?team=nyg", "Giants"),
+    ("Gang Green Nation (Jets)", "https://www.ganggreennation.com/rss/current", "Jets"),
+    ("Big Blue View (Giants)", "https://www.bigblueview.com/rss/current", "Giants"),
 ]
 
 YOUTUBE_ATOM_FEEDS = [
@@ -62,14 +54,11 @@ YOUTUBE_ATOM_FEEDS = [
     ("YouTube • Smosh Games", "UCJ2ZDzMRgSrxmwphstrm8Ww", "YouTube"),
 ]
 
-NEWS_RSS_FEEDS = [
-    ("F4WOnline", "https://www.f4wonline.com/feed/", "AEW"),
-    ("Fightful", "https://www.fightful.com/wrestling/feed", "WWE"),
-]
-
 SPOILER_RE = re.compile(r"\b(results|live results|spoilers|recap|winner|wins title|new champion|returns to)\b", re.I)
 PROMO_RE = re.compile(r"(\$\d+\.\d{2}|months for \$|christmas sale|flash sale|ends tonight|subscribe now)", re.I)
-RATINGS_ONLY_RE = re.compile(r"\b(ratings|viewership|quarter-hours|global views|p18-49)\b", re.I)
+RATINGS_ONLY_RE = re.compile(r"\b(ratings|viewership|quarter-hours|global views|p18-49|media rights|valuation|revenue|wbd|warner|skydance|netflix|prime video)\b", re.I)
+TICKET_RE = re.compile(r"\b(wrestletix|ticket|tickets|distributed|attendance|on sale|presale|sellout|sold out|gate|arena)\b", re.I)
+MARVEL_RE = re.compile(r"\b(marvel|mcu|avengers|doomsday|secret wars|x-men|fantastic four|spider-man|deadpool|daredevil|feige|omnibus|hickman|disney\+)\b", re.I)
 YT_ID_RE = re.compile(r"(?:v=|/embed/|youtu\.be/|/shorts/|/vi/)([a-zA-Z0-9_-]{11})")
 VIDEO_RENDERER_RE = re.compile(
     r'"videoId":"([a-zA-Z0-9_-]{11})".{0,1200}?"title":\{"runs":\[\{"text":"([^"]+)"\}\]',
@@ -102,8 +91,6 @@ def extract_paragraphs(raw_html, title="", max_paras=16):
     if not raw_html:
         return []
     s = html.unescape(str(raw_html))
-    if "news.google.com" in s.lower():
-        return []
     s = re.sub(r"<(script|style|iframe|figure|aside|nav|footer)[^>]*>.*?</\1>", " ", s, flags=re.I | re.S)
     s = re.sub(r"<br\s*/?>", "\n", s, flags=re.I)
     s = re.sub(r"</(p|div|li|h[1-6]|blockquote)>", "\n\n", s, flags=re.I)
@@ -126,7 +113,7 @@ def extract_paragraphs(raw_html, title="", max_paras=16):
 
 def clean_summary(desc, title, source):
     s = clean_text(desc)
-    if not s or len(s) < 25 or s.lower().startswith("<a") or "news.google.com" in s.lower():
+    if not s or len(s) < 25 or s.lower().startswith("<a"):
         return f"Latest update via {source}. Tap Read story to view the report."
     if s.lower() == clean_text(title).lower():
         return f"Coverage via {source}. Tap Read story for full details."
@@ -147,25 +134,23 @@ def extract_image(item, ns):
     m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', desc, re.I)
     return m.group(1) if m else ""
 
-def detect_category(title, default_cat):
+def detect_category(title, default_cat, source=""):
     t = (title or "").lower()
     if default_cat in ("YouTube", "Jets", "Giants"):
         return default_cat
+    if TICKET_RE.search(t) and ("wrestletix" in t or "ticket" in t or "attendance" in t or "on sale" in t or "presale" in t or "sold out" in t):
+        return "Tickets"
     if default_cat == "Business" or RATINGS_ONLY_RE.search(t):
         return "Business"
-    if default_cat == "Tickets" or any(k in t for k in ["wrestletix", "ticket", "distributed", "attendance", "on sale", "presale", "queue", "gate"]):
-        return "Tickets"
-    if any(k in t for k in ["ny jets", "new york jets", "jets "]):
+    if any(k in t for k in ["ny jets", "new york jets"]):
         return "Jets"
-    if any(k in t for k in ["ny giants", "new york giants", "giants "]):
+    if any(k in t for k in ["ny giants", "new york giants"]):
         return "Giants"
-    if any(k in t for k in ["rights deal", "wbd", "warner", "skydance", "netflix", "prime video", "valuation", "revenue"]):
-        return "Business"
     if any(k in t for k in ["aew", "dynamite", "collision", "revolution", "all in", "double or nothing", "worlds end", "full gear"]):
         return "AEW"
     if any(k in t for k in ["wwe", "raw", "smackdown", "wrestlemania", "royal rumble", "nxt", "summerslam"]):
         return "WWE"
-    if default_cat == "Marvel" or any(k in t for k in ["marvel", "avengers", "doomsday", "secret wars", "mcu", "x-men", "fantastic four"]):
+    if default_cat == "Marvel" or MARVEL_RE.search(t):
         return "Marvel"
     if any(k in t for k in ["rumor", "report:", "backstage", "leaving", "contract", "free agent"]):
         return "Rumors"
@@ -239,7 +224,7 @@ def fetch_channel_videos_html(source, channel_id, limit=8):
             break
     return results
 
-def parse_feed(source, url, default_cat, limit=12):
+def parse_feed(source, url, default_cat, limit=16):
     results = []
     try:
         raw = fetch_bytes(url, accept="application/atom+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8")
@@ -268,21 +253,39 @@ def parse_feed(source, url, default_cat, limit=12):
             if not vid_id:
                 m = YT_ID_RE.search(link)
                 vid_id = m.group(1) if m else ""
-            thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg" if vid_id else ""
-            if vid_id and not link:
-                link = f"https://www.youtube.com/watch?v={vid_id}"
-            results.append({
-                "title": title,
-                "link": link,
-                "source": source,
-                "category": "YouTube",
-                "pubDate": pub,
-                "summary": f"New video from {source.replace('YouTube • ', '')}.",
-                "content": [],
-                "image": thumb,
-                "type": "video",
-                "spoiler": False,
-            })
+            if vid_id:
+                thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg"
+                if not link:
+                    link = f"https://www.youtube.com/watch?v={vid_id}"
+                results.append({
+                    "title": title,
+                    "link": link,
+                    "source": source,
+                    "category": "YouTube",
+                    "pubDate": pub,
+                    "summary": f"New video from {source.replace('YouTube • ', '')}.",
+                    "content": [],
+                    "image": thumb,
+                    "type": "video",
+                    "spoiler": False,
+                })
+            else:
+                desc = entry.findtext("atom:content", "", ns) or entry.findtext("atom:summary", "", ns) or ""
+                cat = detect_category(title, default_cat, source)
+                if source == "Collider" and cat != "Marvel":
+                    continue
+                results.append({
+                    "title": title,
+                    "link": link,
+                    "source": source,
+                    "category": cat,
+                    "pubDate": pub,
+                    "summary": clean_summary(desc, title, source),
+                    "content": extract_paragraphs(desc, title),
+                    "image": extract_image(entry, ns),
+                    "type": "article",
+                    "spoiler": bool(SPOILER_RE.search(title)),
+                })
         return results
 
     for item in root.findall("./channel/item")[:limit]:
@@ -294,7 +297,9 @@ def parse_feed(source, url, default_cat, limit=12):
         desc = item.findtext("description", "") or ""
         encoded = item.findtext("content:encoded", "", ns) or ""
         img = extract_image(item, ns)
-        cat = detect_category(title, default_cat)
+        cat = detect_category(title, default_cat, source)
+        if source == "Collider" and cat != "Marvel":
+            continue
         paras = extract_paragraphs(encoded or desc, title)
         results.append({
             "title": title,
@@ -317,17 +322,16 @@ def main():
     source_counts = {}
     now_iso = datetime.now(timezone.utc).isoformat()
 
-    for group in (AEW_FEEDS, WWE_FEEDS, NFL_FEEDS, TICKET_FEEDS, BUSINESS_FEEDS, MARVEL_FEEDS, NEWS_RSS_FEEDS):
+    for group in (WRESTLING_FEEDS, TICKET_BUSINESS_FEEDS, MARVEL_FEEDS, NFL_FEEDS):
         for source, url, cat in group:
-            limit = 16 if source in ("F4WOnline", "Fightful") else 10
-            got = parse_feed(source, url, cat, limit=limit)
+            got = parse_feed(source, url, cat, limit=16)
             source_counts[source] = len(got)
             for entry in got:
                 key = entry["title"].lower()
                 if key in seen or not entry["link"]:
                     continue
                 seen.add(key)
-                if entry["category"] == "Tickets" and not RATINGS_ONLY_RE.search(entry["title"]):
+                if entry["category"] == "Tickets":
                     ticker.append({
                         "title": entry["title"],
                         "link": entry["link"],
@@ -339,7 +343,7 @@ def main():
     by_channel = {}
     for idx, (source, channel_id, cat) in enumerate(YOUTUBE_ATOM_FEEDS):
         if idx > 0:
-            time.sleep(0.5)
+            time.sleep(0.4)
         atom_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
         got = parse_feed(source, atom_url, cat, limit=10)
         source_counts[source] = len(got)
@@ -358,30 +362,19 @@ def main():
     videos = []
     for source in by_channel:
         videos.extend(by_channel[source][:6])
-    seen_vid_links = {v["link"] for v in videos}
-    for source in by_channel:
-        for entry in by_channel[source][6:]:
-            if entry["link"] not in seen_vid_links:
-                videos.append(entry)
-                seen_vid_links.add(entry["link"])
 
     ticker.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     videos.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
     items.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
-    # Fallback ticker so the marquee is never blank
+    # Guarantee the ticker is never blank
     if not ticker:
         ticker = [
             {"title": i["title"], "link": i["link"], "source": i["source"], "pubDate": i["pubDate"]}
             for i in items if i["category"] in ("AEW", "WWE", "Tickets", "Jets", "Giants")
         ][:16]
 
-    marvel_articles = [i for i in items if i.get("category") == "Marvel"][:20]
-    nfl_articles = [i for i in items if i.get("category") in ("Jets", "Giants")][:24]
-    other_articles = [i for i in items if i.get("category") not in ("Marvel", "Jets", "Giants")][:130]
-    balanced_articles = marvel_articles + nfl_articles + other_articles
-
-    merged = videos[:70] + balanced_articles
+    merged = videos[:60] + items[:160]
     merged.sort(key=lambda x: parse_pub_ts(x.get("pubDate", "")), reverse=True)
 
     out = {
@@ -402,7 +395,7 @@ def main():
 
     with open("feed.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)
-    print(f"Wrote feed.json with {len(videos)} playable videos and {len(balanced_articles)} articles.")
+    print(f"Wrote feed.json with {len(videos)} playable videos and {len(items)} articles.")
     print("Source counts:", json.dumps(source_counts))
 
 if __name__ == "__main__":
