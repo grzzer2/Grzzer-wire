@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Fetch RSS & YouTube feeds and write feed.json for Grzzer Wire v2."""
+"""Fetch RSS & YouTube feeds, auto-parse ticket counts, and write feed.json for Grzzer Wire v2."""
 
+import copy
 import datetime as dt
 import html
 import json
@@ -155,12 +156,6 @@ FEEDS = [
         "type": "video",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChHKLv3oQQT4hwWtZjXbfyg",
     },
-    {
-        "source": "YouTube • Wrestling Observer",
-        "category": "Business",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjW1bV1S_jL2aG_f7m4u1dA",
-    },
 ]
 
 SPOILER_RE = re.compile(
@@ -170,7 +165,7 @@ SPOILER_RE = re.compile(
 TAG_RE = re.compile(r"<[^>]+>")
 IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 
-TICKET_EVENTS = [
+DEFAULT_TICKET_EVENTS = [
     {
         "id": "rev2027",
         "label": "AEW Rev",
@@ -194,6 +189,56 @@ TICKET_EVENTS = [
         "delta": "Tracking",
     },
 ]
+
+
+def load_previous_tickets() -> list[dict]:
+    if OUT_FILE.exists():
+        try:
+            old = json.loads(OUT_FILE.read_text(encoding="utf-8"))
+            if isinstance(old.get("ticketEvents"), list) and old["ticketEvents"]:
+                return old["ticketEvents"]
+        except Exception:
+            pass
+    return copy.deepcopy(DEFAULT_TICKET_EVENTS)
+
+
+def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict]:
+    """Scan incoming Wrestlenomics/Business items for updated ticket figures."""
+    patterns = {
+        "distributed": re.compile(r"(?:tickets\s+)?distributed[:\s]+([\d,]+)", re.I),
+        "setup": re.compile(r"(?:current\s+)?setup[:\s]+([\d,]+)", re.I),
+        "available": re.compile(r"available(?:\s+tickets)?[:\s]+([\d,]+)", re.I),
+        "getIn": re.compile(r"(?:cheapest|get[- ]in|from)[^$]{0,20}(\$[\d,]+(?:\.\d{2})?)", re.I),
+    }
+    matchers = {
+        "rev2027": re.compile(r"revolution.*(?:sofi|2027|inglewood)|aew\s+revolution", re.I),
+        "wm43": re.compile(r"wrestlemania\s*43", re.I),
+    }
+
+    for item in all_items:
+        blob = f"{item.get('title', '')} {item.get('summary', '')}"
+        for ev in events:
+            pat = matchers.get(ev["id"])
+            if not pat or not pat.search(blob):
+                continue
+
+            m_dist = patterns["distributed"].search(blob)
+            if not m_dist:
+                continue
+
+            new_dist_str = m_dist.group(1)
+            new_dist = int(new_dist_str.replace(",", ""))
+            old_dist_str = str(ev.get("distributed", "0")).replace(",", "")
+            if old_dist_str.isdigit() and new_dist != int(old_dist_str):
+                diff = new_dist - int(old_dist_str)
+                ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
+            ev["distributed"] = f"{new_dist:,}"
+
+            for field in ("setup", "available", "getIn"):
+                m = patterns[field].search(blob)
+                if m:
+                    ev[field] = m.group(1)
+    return events
 
 
 def clean_text(raw: str) -> str:
@@ -292,13 +337,20 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
     return items
 
 
-def write_summary(health_rows: list[str], total: int) -> None:
+def write_summary(health_rows: list[str], total: int, ticket_events: list[dict]) -> None:
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not summary_path:
         return
+    tix_lines = [
+        f"- **{ev['label']}**: {ev['distributed']} dist ({ev['delta']}) | Setup: {ev['setup']} | Avail: {ev['available']} | Get-in: {ev['getIn']}"
+        for ev in ticket_events
+    ]
     lines = [
-        "### Grzzer Wire Feed Sync",
+        "### Grzzer Wire Feed & Ticket Sync",
         f"Total unique items written: **{total}**",
+        "",
+        "#### Ticket Tracker",
+        *tix_lines,
         "",
         "| Source | Category | Status | Items |",
         "| :--- | :--- | :--- | :---: |",
@@ -330,12 +382,13 @@ def main() -> None:
             health_rows.append(f"| {cfg['source']} | {cfg['category']} | WARN | 0 |")
 
     counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
+    ticket_events = parse_ticket_updates(all_items, load_previous_tickets())
 
     output = {
         "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
         "countsByCategory": counts_by_cat,
-        "ticketBanner": TICKET_EVENTS[0],
-        "ticketEvents": TICKET_EVENTS,
+        "ticketBanner": ticket_events[0],
+        "ticketEvents": ticket_events,
         "ticker": [
             {"title": x["title"], "link": x["link"]}
             for x in all_items
@@ -345,7 +398,7 @@ def main() -> None:
     }
 
     OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
-    write_summary(health_rows, len(all_items))
+    write_summary(health_rows, len(all_items), ticket_events)
     print(f"Wrote {len(all_items)} unique items to {OUT_FILE}")
 
 
