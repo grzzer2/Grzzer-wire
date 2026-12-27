@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T22:30:28.776534+00:00",
+  "updatedAt": "2026-12-27T22:33:32.046729+00:00",
   "countsByCategory": {
-    "WWE": 32,
-    "AEW": 36,
     "Marvel": 24,
+    "WWE": 31,
+    "AEW": 36,
     "Jets": 23,
     "Giants": 24,
     "Business": 67
@@ -17,12 +17,12 @@
     {
       "label": "Tickets / Gate",
       "query": "Tickets",
-      "count": 21
+      "count": 22
     },
     {
       "label": "GCW / Indie",
       "query": "GCW",
-      "count": 21
+      "count": 22
     },
     {
       "label": "Jets",
@@ -83,12 +83,16 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-27T22:30Z",
+        "t": "2026-12-27T22:33Z",
         "v": 17643
       }
     ]
   },
   "ticker": [
+    {
+      "title": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. - KSAT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb284WEhUNlpMNF9MTWlXVWFKWTRzNjROUGJwaFJDQl9fd0U4WXpMOHNzclRCN3ZOYmszS0ZxN1cwS1hDREgzRkZVYzFrUGh2dF9hMXJSMG5sdzJRZmdHVVRFUWRvcVVtejNKRG8tZmtBNGdNNFp3aXNqcWxqRjNfUWZtai1HR291VUt0OVFMYnZkVVhuNUxGQ1I4OGtuLU9mUkRvTmp3bWRfTjBCcnE3XzdjclBqZmdOTS1OZ3kya1NqQ25NWUdDVFN1R2Z1SWM?oc=5"
+    },
     {
       "title": "The Unfortunate Reality For WWE's Seth Rollins - Bleacher Report",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0daa2habi1Yd010WFRUTHhDampKY2pIdlBQd01iamlMbG9sRncwR2tOYXFLcF9FdXExRjBvellmMWlfci00d1ZyWTZ6T3FYU242dE96Y3JseDJ1a21vMU0wZk1JU2toRVRHQ1o4ZXVvZnZMYnAwbXE2NTdTOW9BN1Q4RWs5WVJraUE?oc=5"
@@ -122,10 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2RsSHNFX2E2dEh5UkNuQmYxc3QyVkhGenh0ZkI5RXVpcGUzRUNvdk4zSXZ6ZjlsMmhJQ0RzTDlDMjFzeDlSYkxuV2VWTkg1QnhzaTlGRFVPVkwxVkpiMk96Yi1jeVp5UEJVV2gzNzBRdExCbVNocmFpY3Vod3hSUk9PYnVZSlJoTU45MlpUZmlUX0dieDNpM3d3aUlSUEJMSHdEREs4MV9oaktwTVJZdzdiNjU?oc=5"
     },
     {
-      "title": "'Avengers: Doomsday' Holds Back 'Werwulf' and 'Jumanji' - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHVydFZoeXVmVXI5cTJUOFpBekJGMnhOY3d4Si1RejBMUG4xYnlYNVdGb0txaEp3WGM5czhCTnJqbm92NXExOUt0RG4wallnMjlwSUJmbHluZUhRZ3ZwT2c1bDFhQWhtX0lPdEl0UWh1QlkzSzEwc0hZcFZGZWEzemdPUU4tNW1xemthaGpQR25uQk01RUdmNTZ5aDc?oc=5"
-    },
-    {
       "title": "Disney's Overindulgence Dooms 'Doomsday' - spyglass.org",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FaVZrS3N5VmNSdGJhSE9mYXgxek8wN1BYNVZkNmlHbVVLRWN3Y2t3dGczMlJYWk1ZT0ZqX3c5M1FFM2xQSUlaakwwTTdhNTh5SDJ6OGppa2NvZGhm?oc=5"
     },
@@ -142,19 +142,33 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanpScE5FYkJIenAwU2xCR0lETjI1M2xJQnZOVTdTVHBCUE51blp6SG85TUpxbkM3bUJnYkE0Q0d1Q3RnWG1EOXd2MWVXZXV3V1lXNUVuREtnQWhfdlhCdllFMHBsZjlOQXBqX0lFVm9rNDZDMjBabHpKcktta1lwLXhJSEthLXVTckpOenBDSHNGN2s?oc=5"
     },
     {
-      "title": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVktCR2JQbTlaODhCVWtBeVFXaW5QYWs2RVpYZDNvYWRPdTFGQnV1V2ZxRkRHamVGNlpHSDFzMWFLRWQwUzNtU21mQWUzLVlJSFpqdmI0ZkdkLTl3b0xGX1pSNHZGS0tZWmw3dURtbjB6Wi14ai00UEgxemFDQnduV1dxUTJRVDV0NGhuWnRhUnR4V0NwOC1lZXVZcXFJNUNXbWNQZjVxZmVIcTVL?oc=5"
-    },
-    {
       "title": "Tommy DeVito benched during Jets blowout six days after Patriots heroics - New York Post",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnRUZ3ktVGE3dzdmOC16ZUd1UW9GVTg4S1lsLXRfT0ZQN0k5QzJvTFJEU05lVkRZQWs1MWNGWWRvX21fM1FyR2NQNWNKUjNKUEw1Vmh5TGlCQk5sSWFQckhsdGhpRzVuTnhjbnFEaXdaZWRCSnVWYm1TVm96TzU4dnlXN0x0b3Ayd0lZXzVnUGZpQXpQYjA3NndyM0YwLVFyekFWOWl2cnRfM0JuaUxV?oc=5"
     },
     {
       "title": "5 takeaways as Patriots suffer embarrassing blowout loss to New York Jets - MassLive",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTFBUSHFXZjdrVG1NclRha1RXMDRZYXVRNHlTUVdwcHJ6bE0zbVZ3SEZ4VGFSUm5fYktoY05FU09zY0M4U1FJdk9FZGlCMWpkdE42bWhnTDRkUm9COGUxcnpDWGJBc2t2aU9IMEN1TXVoRUhaS21uQnVpbHlIeTZzVGJVYkVkdk80UzdyelFlcUR5eUNMNUMzcE9kUHBOei1La25IQ1J5V1VreDBBendNbDFxVEljRHFMOThzMg?oc=5"
+    },
+    {
+      "title": "Rams’ improbable playoff path now requires help from their biggest rival - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXU3eTRYQ28ydi1Yd2ZvejRqTjNVQk5CeUxkRmc1UVp6NUo2dVNvckhQZ0pBaHJxZkV0dXhNOVV1RlN2T0tseU5JazlVS05WZHVSTFJwcG1LTzVWd0tGUEpNNXdqSFF6XzBlTnNVZDJaNHY2M0tFZ3hwRC04dldKbnpVY21mZ25LM25lYWt1bEMzREtwRUU4a0hjN2RCRHBfMXNF?oc=5"
     }
   ],
   "items": [
+    {
+      "title": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. - KSAT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb284WEhUNlpMNF9MTWlXVWFKWTRzNjROUGJwaFJDQl9fd0U4WXpMOHNzclRCN3ZOYmszS0ZxN1cwS1hDREgzRkZVYzFrUGh2dF9hMXJSMG5sdzJRZmdHVVRFUWRvcVVtejNKRG8tZmtBNGdNNFp3aXNqcWxqRjNfUWZtai1HR291VUt0OVFMYnZkVVhuNUxGQ1I4OGtuLU9mUkRvTmp3bWRfTjBCcnE3XzdjclBqZmdOTS1OZ3kya1NqQ25NWUdDVFN1R2Z1SWM?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 22:29:30 GMT",
+      "summary": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. KSAT",
+      "content": [
+        "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. KSAT"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "The Unfortunate Reality For WWE's Seth Rollins - Bleacher Report",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0daa2habi1Yd010WFRUTHhDampKY2pIdlBQd01iamlMbG9sRncwR2tOYXFLcF9FdXExRjBvellmMWlfci00d1ZyWTZ6T3FYU242dE96Y3JseDJ1a21vMU0wZk1JU2toRVRHQ1o4ZXVvZnZMYnAwbXE2NTdTOW9BN1Q4RWs5WVJraUE?oc=5",
@@ -380,20 +394,6 @@
       "spoiler": false
     },
     {
-      "title": "'Avengers: Doomsday' Holds Back 'Werwulf' and 'Jumanji' - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHVydFZoeXVmVXI5cTJUOFpBekJGMnhOY3d4Si1RejBMUG4xYnlYNVdGb0txaEp3WGM5czhCTnJqbm92NXExOUt0RG4wallnMjlwSUJmbHluZUhRZ3ZwT2c1bDFhQWhtX0lPdEl0UWh1QlkzSzEwc0hZcFZGZWEzemdPUU4tNW1xemthaGpQR25uQk01RUdmNTZ5aDc?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 21:15:22 GMT",
-      "summary": "'Avengers: Doomsday' Holds Back 'Werwulf' and 'Jumanji' Gizmodo",
-      "content": [
-        "'Avengers: Doomsday' Holds Back 'Werwulf' and 'Jumanji' Gizmodo"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Disney's Overindulgence Dooms 'Doomsday' - spyglass.org",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FaVZrS3N5VmNSdGJhSE9mYXgxek8wN1BYNVZkNmlHbVVLRWN3Y2t3dGczMlJYWk1ZT0ZqX3c5M1FFM2xQSUlaakwwTTdhNTh5SDJ6OGppa2NvZGhm?oc=5",
       "source": "Marvel Web Wire",
@@ -444,20 +444,6 @@
       "summary": "New England Patriots Dominated by New York Jets in Week 16 Dud Yahoo Sports",
       "content": [
         "New England Patriots Dominated by New York Jets in Week 16 Dud Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVktCR2JQbTlaODhCVWtBeVFXaW5QYWs2RVpYZDNvYWRPdTFGQnV1V2ZxRkRHamVGNlpHSDFzMWFLRWQwUzNtU21mQWUzLVlJSFpqdmI0ZkdkLTl3b0xGX1pSNHZGS0tZWmw3dURtbjB6Wi14ai00UEgxemFDQnduV1dxUTJRVDV0NGhuWnRhUnR4V0NwOC1lZXVZcXFJNUNXbWNQZjVxZmVIcTVL?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:58:56 GMT",
-      "summary": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? Sports Illustrated",
-      "content": [
-        "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? Sports Illustrated"
       ],
       "image": "",
       "type": "article",
@@ -520,20 +506,6 @@
       "spoiler": false
     },
     {
-      "title": "Avengers: Doomsday Hits $1.5 Billion Milestone As Dune: Part Three And Jumanji Light Up Box Office - Empire",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc2szYTdCVTJOdUQybTA0TnhZNWZTTnBJbndZekFMUWFIQTJlTk9pNHhZcWJJMXpaRjc2bXl6Sl80dUlCUjVBYzVVZjVQSVV5eWlWTGNnRTBHcTBnV1RieTREYWxLNjJrb3lpNDFqdjZ2bUlfN3Z3YmNpSUdJdXJWMHoyRFVfdlQ5VGRtTHlCWVl3cnVoUzFiakN6bU1QM0hNdTJMY0huczJUREtPSFc4dGh1X25fT1BfSDNzQ2tGeHRwUXhmRjhEVzM5TlpQQVJ5WlYw?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 20:34:49 GMT",
-      "summary": "Avengers: Doomsday Hits $1.5 Billion Milestone As Dune: Part Three And Jumanji Light Up Box Office Empire",
-      "content": [
-        "Avengers: Doomsday Hits $1.5 Billion Milestone As Dune: Part Three And Jumanji Light Up Box Office Empire"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Geno Smith injury: Latest on Jets QB, more after dirty Milton Williams hit - amNewYork",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vQ2ZJWG1NTkIyUjAxcTNyQ0dfVkhYbXBKREpIM3piaGRrNHduQkNXbnBqeXNEZ2FFdnBtODV6VlcwQ19ZV2JsOWU3X2VlQjUxOUctOFVfNEFqS0xLYVQ5S1ZwVUs4aUV3bVhKXw?oc=5",
       "source": "Jets Web Wire",
@@ -556,6 +528,20 @@
       "summary": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office The Hollywood Reporter",
       "content": [
         "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office The Hollywood Reporter"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model - CBS Sports",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkxZMkZHenh1VHgtQm1KRElaYlFFVm5Pc2NVOURyQVU5TGY0cUxpVm1pWldiTTZ5ZHlRZFczOG5OTTl0clZ4cHQyYkV1SUR0dHFwQWkyTUphSnJkZG9aR0U1eWU4Q2ItR2ttZmNGZHUyWTIyWE1zYUFTT1BUMmsyOTNjUzJ5ZlpxU0lBM29JZmVoTksyaElIZHl1MThuUkRqUExyTnhOMnBXWXg1VkZlOGUxUQ?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 20:01:00 GMT",
+      "summary": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model CBS Sports",
+      "content": [
+        "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model CBS Sports"
       ],
       "image": "",
       "type": "article",
@@ -707,20 +693,6 @@
       "summary": "Paige Opens Up About Drug and Alcohol Addiction During Her WWE Career Yahoo Sports",
       "content": [
         "Paige Opens Up About Drug and Alcohol Addiction During Her WWE Career Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "A Tag Title Match, Bayley Vs Roxanne, And More Set For WWE’s Final Monday Night RAW of 2026 - BodySlam.net",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOclMtOUZ6NWl2TXhyY1NVSWhuZWpZRTAzNHh0M2dveEFtTWlZS1lRNlJZMVY0dGN6bUNycnVubDB2WmpEX0Exdko1M2VTbkJkY0VnU0VraXdiSU1TQS1ZQWpnVGhSY05Lb28zTHZPdGROUmVZcXpFdlVPcTNsamtWNGdQaHljRVRTRmFwc1c3N203U0E2QkRhZ2hFb250b1k2WDZZSTFNZ3lSb2VFbnM0?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 19:05:52 GMT",
-      "summary": "A Tag Title Match, Bayley Vs Roxanne, And More Set For WWE’s Final Monday Night RAW of 2026 BodySlam.net",
-      "content": [
-        "A Tag Title Match, Bayley Vs Roxanne, And More Set For WWE’s Final Monday Night RAW of 2026 BodySlam.net"
       ],
       "image": "",
       "type": "article",
@@ -914,14 +886,28 @@
       "spoiler": false
     },
     {
-      "title": "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots - SportsLogos.Net News",
+      "title": "WWE Raw Has Rollins And Bloodline Chasing The 946 - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjlNSGwtZU5xMWlTX0pOZk0wbWUzU1Q1VHV0Ykp2bk5FdURTdGdKbzJMekR6WDJ3ZEd4MVpweVA3aFdvQmxmdTRmUmhEZTc5aUNZQlhreWl0b0JlUzlQYmJOdDlxSzhTamZudDdQdFVCS20xSHFvV05vWWowM0lVNFR4b3ZpNFk2ZGhQM3VaVE93WXQ4MWpRSlEwSUt6cUMtT1QwT0RWR1ZTOFFW?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 17:58:36 GMT",
+      "summary": "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts",
+      "content": [
+        "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots - SportsLogos.Net News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTllfZ3Q0ZnpGc0pnRktSOF9rU2lreV9Hd2l5YXRWeTF4T3Z2R3pydlowVHdqeW1hMUxENFk5Z2g3aUprelNnbW9VSHZXTHgwRUFpTnNzWjBrLWdscElnZnppUGFFQzVoLTdPNkdHd180V1NfS3JIY2I5NVB2anhHZC1fX0M4TTI2R3RyZENDbEduY2JRbGhaWGU5MEtRblJ0RXMzTWtxaGM4OEFuQmRYV3d0bjVsUnkzOFdyYXY3NGFxd3llZncyYjZkN2R6Nl9tY3pZWGJsSQ?oc=5",
       "source": "Jets Web Wire",
       "category": "Jets",
       "pubDate": "Sun, 27 Dec 2026 17:54:55 GMT",
-      "summary": "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots SportsLogos.Net News",
+      "summary": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News",
       "content": [
-        "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots SportsLogos.Net News"
+        "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News"
       ],
       "image": "",
       "type": "article",
@@ -953,6 +939,20 @@
       ],
       "image": "https://i3.ytimg.com/vi/2_d-yRQ3lM8/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Tops Box Office Over Christmas Holiday - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnJCdV82SmNFZmhreG9sMUtUNjZjc3BDTi1mSXZhdjQxVGVyZF82WThSc0U2M0FNY1Y3QV9BdDQzWXV1eWZGX0R3VWlVcy1oRkR4cEQ0WFlfT1NfcTlQVm92ZVBFa1Y4MGVaczFpb2VRSHFNbUNtd0xBTkFNVm1qOW1ZU25Wa2JWdk1NaEplb3ZsaGhQd0s5SzFZTzR0QWpEWGltcWZsZkptNWhF?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 17:28:36 GMT",
+      "summary": "‘Avengers: Doomsday’ Tops Box Office Over Christmas Holiday Bloomberg.com",
+      "content": [
+        "‘Avengers: Doomsday’ Tops Box Office Over Christmas Holiday Bloomberg.com"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -1012,20 +1012,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Stock Report: One of the last men who pinned Oba Femi is now a comedy jobber in WWE - Cageside Seats",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMTlGRUJfck1NWG1lSGV0N1l0YXdjd2c5bU1SeENROVFxcll1NFFLSVo3VlMxNXN5VXFpclN6OTk5TjdtWG92U2FFME9ZTG1HdkwxeHBhSkh2bG9SNzVCaEZWX2QxOHlRNUhaZUlGV3Jab0xSNU1aVlc2S3V4NTlCREJfX0hKV3pyN1ZKTWxfbkVXQ0oxMFdPSEVCXzdEeGlMN0ItLWF2elViN1c5NWlFVEJETnF5RkpDa09sbTVBeUplYTEtNTFyS0xTZw?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
-      "summary": "WWE Stock Report: One of the last men who pinned Oba Femi is now a comedy jobber in WWE Cageside Seats",
-      "content": [
-        "WWE Stock Report: One of the last men who pinned Oba Femi is now a comedy jobber in WWE Cageside Seats"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Bayley, Seth Rollins & New Matches Announced for December 28 WWE Raw - Sports Illustrated",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzhkZndVbkVMX29fc1ROazV0V2UxTC05SFdHWnJIaXo2aW1WU0I2TzlJWGxNR1o4WkxKMFlVZVIxbEhzcm8wWTVjd1UtYWg0TW9hYjRRMlVwejVXTzhYUlBvTlNrdjFJTWhVYmNXWHZ6aVprWmFtd3hhRDRQOHBsU1l3WHpJOHB2bWctdGtsUFYtZ1lsOERicTJFU19yWnh1UmVER282V3pKazJQ?oc=5",
       "source": "WWE Web Wire",
@@ -1062,6 +1048,20 @@
       "summary": "Bully Ray Pitches WWE Raw Storyline Involving 946 & Adam Pearce Wrestling Inc.",
       "content": [
         "Bully Ray Pitches WWE Raw Storyline Involving 946 & Adam Pearce Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Jets List 6 Players Inactive Against New England Patriots - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmhkRWJxYTRKUzBUY1V6eThWZE82ZC12MEVFOV9VMjB6U2tDNWxYTGVYSjlJQTkxSWdUaFNJSEhVbmRJY2Nha28yS1RqVlhrZjBQZlNRT0d6ekE5TUdIX2hxbm95Z1h1cF90Smgzb2FNYzZUSWhuTXh5eFo3MmpYU1hJWURlQQ?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 16:30:33 GMT",
+      "summary": "Jets List 6 Players Inactive Against New England Patriots New York Jets",
+      "content": [
+        "Jets List 6 Players Inactive Against New England Patriots New York Jets"
       ],
       "image": "",
       "type": "article",
@@ -2490,20 +2490,6 @@
       "summary": "New York Giants mailbag: NFL draft, Tae Banks’ future, more Big Blue View",
       "content": [
         "New York Giants mailbag: NFL draft, Tae Banks’ future, more Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Week 16 opponent: What the Giants are saying - Detroit Lions",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHF0T3htOGtfelJ6VEYxQTZwQ05PMERsSkQ4Szl5czVSUGFFUGtvczVWRjBuTlJFZmpSbXBOdXA2TGt5b2VVeW8ySVdXaXhzeWU0NkR4Z0ZMai1oOWFtU0pCZl9vUFdmLVVLV0d5aUZ4bVlRNW1JalJuMktacGdFalNqZHk2YnhLWWMzNlNHNUZ3Q0lWcG9BdmtDMy1henV1M0Zv?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Sat, 26 Dec 2026 12:03:17 GMT",
-      "summary": "Week 16 opponent: What the Giants are saying Detroit Lions",
-      "content": [
-        "Week 16 opponent: What the Giants are saying Detroit Lions"
       ],
       "image": "",
       "type": "article",
@@ -4108,6 +4094,20 @@
       "spoiler": false
     },
     {
+      "title": "GCW Announces Joey Janela’s Spring Break 11 Is Sold Out - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOenRHV1Vmd2hZQmNDUzVRUEhJUlV3ZmdtOWU5OFNzcGtIUG1tNWpURjdnQ2VDTndxOWVJaExmWGdOZEF2WFVSdlM5U2NhTHlQcEYwWkVtNURyQXlZUWJybW5DV0JQcHlzQkN3VkhDaTJUb3JwVnY3QjV0Q2JLYUFCZVRCeWk3c1M2Skl2RmxmT3NLWHBfS3FpLThB?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "summary": "GCW Announces Joey Janela’s Spring Break 11 Is Sold Out Fightful",
+      "content": [
+        "GCW Announces Joey Janela’s Spring Break 11 Is Sold Out Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE Wrestlepalooza 2026 Results: Winners, Highlights, and Full Recap - Netflix",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1VrdVhhUGJibURRR21vTkF6ZEF0WWdIdjlad1hHa3BrYXJzelBVdDhZZjZnTU5jeGE3cVoyZC1yRGNrTm9ERC0xMFRpZVlSVVdBTXl3SmQ1S0xXVFh2bHFGWGRLRUhCVUVIRGpGM1FpeTQ4LW1pdm5hb1UxRjdSQk5hX1JGU0JoWGpUVlVDalYtdVQwRGpFXw?oc=5",
       "source": "Pro Wrestling Biz",
@@ -4455,20 +4455,6 @@
       ],
       "image": "https://i2.ytimg.com/vi/eEScAKMu_10/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVZWaktrWHFkQkNWaXUyNDBISUt0LTdBb0M0SGxsM3N0SXAzeGk0dGh2S2JDRXNNVnB4OXc3cmJaSURuNUJoWXk3aFdlc3U2dGVNOGs5MVd4QTUwLWdpdF9PZGFJaVFKRmRWUjd5MUJOQ0J6UVdUZjBobEdEZGlPMTRZbDZaeFhmSVBz?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "summary": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley Yahoo Sports",
-      "content": [
-        "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
