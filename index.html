@@ -509,7 +509,7 @@
       } else {
         document.getElementById("drawerBody").innerHTML =
           `${snip ? `<p>${esc(snip)}</p>` : ""}` +
-          `<div class="drawer-note">This source only sends a short headline preview in its RSS feed (common for Google News links). Tap <strong>Open original ↗</strong> below to view the full article.</div>`;
+          `<div class="drawer-note">This source only sends a short headline preview in its RSS feed. Tap <strong>Open original ↗</strong> below to view the full article.</div>`;
       }
 
       document.getElementById("drawerOpenLink").href = link;
@@ -646,18 +646,19 @@
           return;
         }
         if (tab === "Home") {
-          const news = safe.filter(i => !isVideoItem(i) && !["Tickets","Business","Jets","Giants"].includes(i.category));
-          const nfl = safe.filter(i => ["Jets","Giants"].includes(i.category) && !isVideoItem(i));
+          const latestArticles = safe.filter(i => !isVideoItem(i));
           const marvel = safe.filter(i => i.category === "Marvel" && !isVideoItem(i));
+          const nfl = safe.filter(i => ["Jets","Giants"].includes(i.category) && !isVideoItem(i));
           const tickets = safe.filter(i => i.category === "Tickets");
           const videos = safe.filter(isVideoItem);
-          document.getElementById("count").textContent = `${safe.length} live items`;
+          document.getElementById("count").textContent = `${safe.length} live items${shield ? " • spoilers hidden" : ""}`;
           view.innerHTML =
+            heroListSection("Latest News", latestArticles, 5, "News") +
             stripSection("Latest Videos", videos, 8, "YouTube") +
-            heroListSection("Top Headlines", news, 5, "News") +
             gridSection("NY Jets & NY Giants Wire", nfl, 4, "NFL", "sec-jets") +
             gridSection("Marvel & MCU Wire", marvel, 4, "News", "sec-marvel") +
-            (tickets.length ? `<div class="sec-head sec-tix"><h2>Upcoming Event Tickets</h2><button onclick="setTab('Tickets')">See all →</button></div><div class="compact-list">${tickets.slice(0, 5).map(rowHTML).join("")}</div>` : "");
+            (tickets.length ? `<div class="sec-head sec-tix"><h2>Upcoming Event Tickets</h2><button onclick="setTab('Tickets')">See all →</button></div><div class="compact-list">${tickets.slice(0, 5).map(rowHTML).join("")}</div>` : "") +
+            (!latestArticles.length && !videos.length ? `<div class="empty">No items match current filters. Try toggling <strong>Shield: OFF</strong> or running the GitHub Action workflow.</div>` : "");
           return;
         }
         if (tab === "News") {
@@ -671,7 +672,7 @@
           const secCls = newsCat === "Marvel" ? "sec-marvel" : "";
           view.innerHTML = pool.length
             ? heroListSection(`${newsCat} Headlines`, pool, 5, "", secCls) + (pool.length > 6 ? gridSection("More Coverage", pool.slice(6), 9, "", secCls) : "")
-            : `<div class="empty">No stories in ${esc(newsCat)}.</div>`;
+            : `<div class="empty">No stories in ${esc(newsCat)} in this sync${shield ? " (try Shield: OFF)" : ""}.</div>`;
           return;
         }
         if (tab === "NFL") {
