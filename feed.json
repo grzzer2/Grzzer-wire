@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T22:37:32.824380+00:00",
+  "updatedAt": "2026-12-27T22:48:49.999220+00:00",
   "countsByCategory": {
     "Marvel": 24,
     "WWE": 32,
-    "AEW": 36,
     "Jets": 23,
+    "AEW": 36,
     "Giants": 24,
-    "Business": 66
+    "Business": 67
   },
   "trending": [
     {
@@ -15,29 +15,29 @@
       "count": 23
     },
     {
-      "label": "GCW / Indie",
-      "query": "GCW",
-      "count": 22
-    },
-    {
       "label": "Tickets / Gate",
       "query": "Tickets",
       "count": 21
     },
     {
+      "label": "GCW / Indie",
+      "query": "GCW",
+      "count": 21
+    },
+    {
       "label": "Jets",
       "query": "Jets",
-      "count": 20
+      "count": 21
     },
     {
       "label": "Doomsday / MCU",
       "query": "Doomsday",
-      "count": 18
+      "count": 19
     },
     {
       "label": "Revolution",
       "query": "Revolution",
-      "count": 12
+      "count": 13
     },
     {
       "label": "Contracts",
@@ -179,19 +179,19 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-27T22:37Z",
+        "t": "2026-12-27T22:48Z",
         "v": 12000
       }
     ],
     "wwe-aaa-sacramento": [
       {
-        "t": "2026-12-27T22:37Z",
+        "t": "2026-12-27T22:48Z",
         "v": 3081
       }
     ],
     "wwe-titus-o-neil-t": [
       {
-        "t": "2026-12-27T22:37Z",
+        "t": "2026-12-27T22:48Z",
         "v": 2016
       }
     ]
@@ -210,12 +210,12 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0daa2habi1Yd010WFRUTHhDampKY2pIdlBQd01iamlMbG9sRncwR2tOYXFLcF9FdXExRjBvellmMWlfci00d1ZyWTZ6T3FYU242dE96Y3JseDJ1a21vMU0wZk1JU2toRVRHQ1o4ZXVvZnZMYnAwbXE2NTdTOW9BN1Q4RWs5WVJraUE?oc=5"
     },
     {
-      "title": "MJF Explains Why Revolution 2027 Is The 'Most Important' Show AEW Will Ever Run - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFlQemFPVzBBelhTcjBjOW93eVlyZTRfX0pMdTg2SmVSSGlUcVRyNl9PTzJ1TnU4YmdGbVE0WGcxWERWcTdyMUVSLWpTa3pLNHJqOFN6NkluaE5QUEZwRjREMlZGeXhNTml0Tm9qZC1qV3RiVnFJT2hBa0p6QjdXUEt0VUtZV3JoZHBaaHAzNmxPN3VE?oc=5"
+      "title": "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJxYmswM2ctemVUajFTZ2NxTXZsaEUtb3RnNmFzN1pKOFAwNTZsemhYTkh5QWtBaXJ6Ykl6RTg4NkhJQ0xBNlF4Nmx3V2lqbU1vWVNCY3NZOUhzZkM2YlNReFczQ0MwNDlTRXNjMV9kRDVrUXRvUE56aUlDY3YyZ0tycUFQbVFXSll1Y1RBNnVjOHJNRUc0WUQxbm5aMGRNVS1xb0kzRjM5ZnFuYjVIOUt1U1JFa3pwb0VjeFdHUFBqZEtkc2ZN?oc=5"
     },
     {
-      "title": "AEW's Speedball Mike Bailey Calls This CMLL Star The 'Greatest Wrestler Of All Time' - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1JXekhnZnlRS2J6NjhxTldHRWZ0UUktMVFNR0ZzMDgwdFhsem9wVTBtVlZBR3JwNF9sRWlnanlqVENNSE91Zy1VeGRabXE0SjBvcXhEc2RXQ0dWLVNXVzNVZXRYdUFnOElTWGtkYUtVWWI5UTZVank3d24tZjZITkVFanBCdDg0dnJDZHZZdk1XaFU3VkhLT1Q5SFF4bHcybml4TlpR?oc=5"
+      "title": "MJF Explains Why Revolution 2027 Is The 'Most Important' Show AEW Will Ever Run - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFlQemFPVzBBelhTcjBjOW93eVlyZTRfX0pMdTg2SmVSSGlUcVRyNl9PTzJ1TnU4YmdGbVE0WGcxWERWcTdyMUVSLWpTa3pLNHJqOFN6NkluaE5QUEZwRjREMlZGeXhNTml0Tm9qZC1qV3RiVnFJT2hBa0p6QjdXUEt0VUtZV3JoZHBaaHAzNmxPN3VE?oc=5"
     },
     {
       "title": "\"Avengers: Doomsday\" is a Multiverse of Mediocrity and Missed Opportunities - Cinemasters",
@@ -230,8 +230,16 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHBKTDdNdW1ZSVJNYkhsSXJBOVhNSHppZGdValFOSm5aelNnY1dPOWE0MDNKV1RndU92anVKNGMxRWdjNVRJLXVxcHBhTlprZ0VsYXNyMC0zVjc1aXNmNlhhUWZFbEdQMEswbGExN0FZc0RQaEVISG9rUWViVzZNc3d1NzBIdnlaYW1WN2tuamJGRGtTQ2kwZWZOZk4?oc=5"
     },
     {
+      "title": "Avengers: Doomsday dominates holiday weekend box office - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0xzT3ZFNWxld1lKSmZNbUZSNHBBczZmRGxaTkpTemstNmU2MzlLT3dNTjNEQWhReFlqZ1dfOGdpcUZwOVQ0a2VHZGp0NHRtYUtoRlZrclJBSTBGSWJfTUFrRUd5Xy04elBCajhsZkk4dlFZcW1ab3RpS1kyNk9jalNzVTQ4Q0tydXJLZFh4dkJSekgzZ053Uy1MU2RQbUVQNi1TR1dncWo5dC04cXNB?oc=5"
+    },
+    {
       "title": "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0 - New York Jets",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcjVOMEdldFBFZ0ZaRmZPTHRKTXh4cXRtTWZrckxTbUxiQUEzamtYTlR6TjdreG1SdjdWaGlCNlJFSENjV3hWNEwweFFsczN4ellNTWJHMV9ReC1VVXdPMUNnOWltX1ZQZFpBUEZ1Z3VFXzlWc0V6Qmltc2s?oc=5"
+    },
+    {
+      "title": "'Avengers: Doomsday' second weekend box office – How did it hold up? - The Daily Telegram",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0w1MldDMVU3eXZPTDZ3bk13VkNQdUxGR0U2OTlTVF9ETUdaQUpkVHRQSnJHeTdYdzlOeDZKckxWNmgzZ2xPMVJZRHpsQVBqOUE0MzlGalBFbXJjVmFEQmllelJGSFFMS29uQXZJWVkwRHdRV2hGVjFBYnVzdGFhZEE1RkNacmt0UkR5SmFMQnNVcmk3MndIOENVMjFMV3RUNHEtVExWWmRRd1RFTW9MV3N0SGhQTGhCYWZfRHJ3?oc=5"
     },
     {
       "title": "Geno Smith vents frustration at Patriots players after injury - USA Today",
@@ -250,19 +258,53 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXA4SjNzVXJqNXNzQk8xRWdLSy11SUpRZlc3ZktXSXQ1Tkh5M050RWc4QnVMa1daN2hNMVgyUEJPVDV3YzJtaVc2cTJDQnYxR3U5VjFEaDJwZE5iV1FFZjNVRzBzVzdnOVItcldPdnNMa1dPMVRRY3BKckxranNhZllncFczS2gwNEFORy03WDFoblJE?oc=5"
     },
     {
-      "title": "New England Patriots Dominated by New York Jets in Week 16 Dud - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanpScE5FYkJIenAwU2xCR0lETjI1M2xJQnZOVTdTVHBCUE51blp6SG85TUpxbkM3bUJnYkE0Q0d1Q3RnWG1EOXd2MWVXZXV3V1lXNUVuREtnQWhfdlhCdllFMHBsZjlOQXBqX0lFVm9rNDZDMjBabHpKcktta1lwLXhJSEthLXVTckpOenBDSHNGN2s?oc=5"
-    },
-    {
-      "title": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVktCR2JQbTlaODhCVWtBeVFXaW5QYWs2RVpYZDNvYWRPdTFGQnV1V2ZxRkRHamVGNlpHSDFzMWFLRWQwUzNtU21mQWUzLVlJSFpqdmI0ZkdkLTl3b0xGX1pSNHZGS0tZWmw3dURtbjB6Wi14ai00UEgxemFDQnduV1dxUTJRVDV0NGhuWnRhUnR4V0NwOC1lZXVZcXFJNUNXbWNQZjVxZmVIcTVL?oc=5"
-    },
-    {
-      "title": "Tommy DeVito benched during Jets blowout six days after Patriots heroics - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnRUZ3ktVGE3dzdmOC16ZUd1UW9GVTg4S1lsLXRfT0ZQN0k5QzJvTFJEU05lVkRZQWs1MWNGWWRvX21fM1FyR2NQNWNKUjNKUEw1Vmh5TGlCQk5sSWFQckhsdGhpRzVuTnhjbnFEaXdaZWRCSnVWYm1TVm96TzU4dnlXN0x0b3Ayd0lZXzVnUGZpQXpQYjA3NndyM0YwLVFyekFWOWl2cnRfM0JuaUxV?oc=5"
+      "title": "Jets shockingly destroy Patriots as rookie Cade Klubnik shines after Geno Smith injury - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVy1Jd2VQdWktcFJiMWJPWmc0c2c5Q1dRaTU1N01GcVdiQWRHeVl4enFBdnNVbXdkTG1nNzJ5OGsyQXZZakJxUU9HaGR5UTZUdXR2VHl2dXVveVNGV0NQaHI1WHllbWJ2ZjBtdU45LXNmOWNlQU1RNWRKSU4tV2lhSFpacTkyaUg0UHFEMlVHMjFMUWV1Q0N4NWJLSlZiYzFMMy1iclBFUjJla3FLenZGZjV3ZHdKczZM?oc=5"
     }
   ],
   "items": [
+    {
+      "title": "Braelon Allen on first 1,000 yard season, Omar Cooper Jr. on Jets offense after Geno Smith injury",
+      "link": "https://www.youtube.com/watch?v=k6qbZytw3DU",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-27T22:46:39+00:00",
+      "summary": "Jets running back Braelon Allen reacted to his first 1,000 rushing yard season as his team blanked the Patriots 34-0. WR Omar Cooper, Jr. spoke about how the offense rebounded after starting QB Geno Smith left the game with an injury. Safet",
+      "content": [
+        "Jets running back Braelon Allen reacted to his first 1,000 rushing yard season as his team blanked the Patriots 34-0. WR Omar Cooper, Jr. spoke about how the offense rebounded after starting QB Geno Smith left the game with an injury. Safet"
+      ],
+      "image": "https://i4.ytimg.com/vi/k6qbZytw3DU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Do the Jets already have their QB of the future? | Jets Final Drive",
+      "link": "https://www.youtube.com/watch?v=xU7gKz1vml4",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-27T22:44:44+00:00",
+      "summary": "On Jets Final Drive, SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt react to a monumental Jets win over the Patriots, as they shut out New England 34-0 in Week 16, with rookie QB Cade Klubnik stepping in for the injured Ge",
+      "content": [
+        "On Jets Final Drive, SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt react to a monumental Jets win over the Patriots, as they shut out New England 34-0 in Week 16, with rookie QB Cade Klubnik stepping in for the injured Ge"
+      ],
+      "image": "https://i1.ytimg.com/vi/xU7gKz1vml4/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Cade Klubnik and Jets React to Shutout Win Over Patriots | Press Pass",
+      "link": "https://www.youtube.com/watch?v=3d4AvOHfg3U",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T22:41:47+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i4.ytimg.com/vi/3d4AvOHfg3U/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
     {
       "title": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark - Entertainment Weekly",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5",
@@ -275,6 +317,34 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Garrett Wilson on Cade Klubnik connection; Armand Membou, Josh Myers on hit that injured Geno Smith",
+      "link": "https://www.youtube.com/watch?v=kKmR6H6Kj5w",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-27T22:31:00+00:00",
+      "summary": "Following the Jets’ 34-0 trouncing of the Patriots in Week 16, wide receiver Garrett Wilson spoke with the media to discuss his thoughts on how rookie QB Cade Klubnik performed in relief of Geno Smith, and shared how he feels about his conn",
+      "content": [
+        "Following the Jets’ 34-0 trouncing of the Patriots in Week 16, wide receiver Garrett Wilson spoke with the media to discuss his thoughts on how rookie QB Cade Klubnik performed in relief of Geno Smith, and shared how he feels about his conn"
+      ],
+      "image": "https://i4.ytimg.com/vi/kKmR6H6Kj5w/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Connor Hughes' takeaway from Jets shut out of Pats",
+      "link": "https://www.youtube.com/shorts/otupTAae8DU",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-27T22:30:10+00:00",
+      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
+      "content": [
+        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
+      ],
+      "image": "https://i4.ytimg.com/vi/otupTAae8DU/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -320,6 +390,20 @@
       "spoiler": false
     },
     {
+      "title": "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJxYmswM2ctemVUajFTZ2NxTXZsaEUtb3RnNmFzN1pKOFAwNTZsemhYTkh5QWtBaXJ6Ykl6RTg4NkhJQ0xBNlF4Nmx3V2lqbU1vWVNCY3NZOUhzZkM2YlNReFczQ0MwNDlTRXNjMV9kRDVrUXRvUE56aUlDY3YyZ0tycUFQbVFXSll1Y1RBNnVjOHJNRUc0WUQxbm5aMGRNVS1xb0kzRjM5ZnFuYjVIOUt1U1JFa3pwb0VjeFdHUFBqZEtkc2ZN?oc=5",
+      "source": "Jets Beat / SNY / Post",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 22:05:00 GMT",
+      "summary": "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots New York Post",
+      "content": [
+        "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "MJF Explains Why Revolution 2027 Is The 'Most Important' Show AEW Will Ever Run - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFlQemFPVzBBelhTcjBjOW93eVlyZTRfX0pMdTg2SmVSSGlUcVRyNl9PTzJ1TnU4YmdGbVE0WGcxWERWcTdyMUVSLWpTa3pLNHJqOFN6NkluaE5QUEZwRjREMlZGeXhNTml0Tm9qZC1qV3RiVnFJT2hBa0p6QjdXUEt0VUtZV3JoZHBaaHAzNmxPN3VE?oc=5",
       "source": "AEW Web Wire",
@@ -328,20 +412,6 @@
       "summary": "MJF Explains Why Revolution 2027 Is The 'Most Important' Show AEW Will Ever Run Wrestling Inc.",
       "content": [
         "MJF Explains Why Revolution 2027 Is The 'Most Important' Show AEW Will Ever Run Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "AEW's Speedball Mike Bailey Calls This CMLL Star The 'Greatest Wrestler Of All Time' - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1JXekhnZnlRS2J6NjhxTldHRWZ0UUktMVFNR0ZzMDgwdFhsem9wVTBtVlZBR3JwNF9sRWlnanlqVENNSE91Zy1VeGRabXE0SjBvcXhEc2RXQ0dWLVNXVzNVZXRYdUFnOElTWGtkYUtVWWI5UTZVank3d24tZjZITkVFanBCdDg0dnJDZHZZdk1XaFU3VkhLT1Q5SFF4bHcybml4TlpR?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 21:59:20 GMT",
-      "summary": "AEW's Speedball Mike Bailey Calls This CMLL Star The 'Greatest Wrestler Of All Time' Wrestling Inc.",
-      "content": [
-        "AEW's Speedball Mike Bailey Calls This CMLL Star The 'Greatest Wrestler Of All Time' Wrestling Inc."
       ],
       "image": "",
       "type": "article",
@@ -460,6 +530,20 @@
       "spoiler": false
     },
     {
+      "title": "Avengers: Doomsday dominates holiday weekend box office - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0xzT3ZFNWxld1lKSmZNbUZSNHBBczZmRGxaTkpTemstNmU2MzlLT3dNTjNEQWhReFlqZ1dfOGdpcUZwOVQ0a2VHZGp0NHRtYUtoRlZrclJBSTBGSWJfTUFrRUd5Xy04elBCajhsZkk4dlFZcW1ab3RpS1kyNk9jalNzVTQ4Q0tydXJLZFh4dkJSekgzZ053Uy1MU2RQbUVQNi1TR1dncWo5dC04cXNB?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 21:33:00 GMT",
+      "summary": "Avengers: Doomsday dominates holiday weekend box office The Independent",
+      "content": [
+        "Avengers: Doomsday dominates holiday weekend box office The Independent"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Aaron Glenn Postgame Press Conference (12/27) | New York Jets vs. New England Patriots | Week 16",
       "link": "https://www.youtube.com/watch?v=fbwe2POF_LQ",
       "source": "YouTube • NY Jets",
@@ -496,6 +580,20 @@
       "summary": "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0 New York Jets",
       "content": [
         "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0 New York Jets"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "'Avengers: Doomsday' second weekend box office – How did it hold up? - The Daily Telegram",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0w1MldDMVU3eXZPTDZ3bk13VkNQdUxGR0U2OTlTVF9ETUdaQUpkVHRQSnJHeTdYdzlOeDZKckxWNmgzZ2xPMVJZRHpsQVBqOUE0MzlGalBFbXJjVmFEQmllelJGSFFMS29uQXZJWVkwRHdRV2hGVjFBYnVzdGFhZEE1RkNacmt0UkR5SmFMQnNVcmk3MndIOENVMjFMV3RUNHEtVExWWmRRd1RFTW9MV3N0SGhQTGhCYWZfRHJ3?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 21:20:00 GMT",
+      "summary": "'Avengers: Doomsday' second weekend box office – How did it hold up? The Daily Telegram",
+      "content": [
+        "'Avengers: Doomsday' second weekend box office – How did it hold up? The Daily Telegram"
       ],
       "image": "",
       "type": "article",
@@ -558,6 +656,20 @@
       "spoiler": false
     },
     {
+      "title": "Jets shockingly destroy Patriots as rookie Cade Klubnik shines after Geno Smith injury - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVy1Jd2VQdWktcFJiMWJPWmc0c2c5Q1dRaTU1N01GcVdiQWRHeVl4enFBdnNVbXdkTG1nNzJ5OGsyQXZZakJxUU9HaGR5UTZUdXR2VHl2dXVveVNGV0NQaHI1WHllbWJ2ZjBtdU45LXNmOWNlQU1RNWRKSU4tV2lhSFpacTkyaUg0UHFEMlVHMjFMUWV1Q0N4NWJLSlZiYzFMMy1iclBFUjJla3FLenZGZjV3ZHdKczZM?oc=5",
+      "source": "Jets Beat / SNY / Post",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 21:05:00 GMT",
+      "summary": "Jets shockingly destroy Patriots as rookie Cade Klubnik shines after Geno Smith injury New York Post",
+      "content": [
+        "Jets shockingly destroy Patriots as rookie Cade Klubnik shines after Geno Smith injury New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "New England Patriots Dominated by New York Jets in Week 16 Dud - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanpScE5FYkJIenAwU2xCR0lETjI1M2xJQnZOVTdTVHBCUE51blp6SG85TUpxbkM3bUJnYkE0Q0d1Q3RnWG1EOXd2MWVXZXV3V1lXNUVuREtnQWhfdlhCdllFMHBsZjlOQXBqX0lFVm9rNDZDMjBabHpKcktta1lwLXhJSEthLXVTckpOenBDSHNGN2s?oc=5",
       "source": "Jets Web Wire",
@@ -566,20 +678,6 @@
       "summary": "New England Patriots Dominated by New York Jets in Week 16 Dud Yahoo Sports",
       "content": [
         "New England Patriots Dominated by New York Jets in Week 16 Dud Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVktCR2JQbTlaODhCVWtBeVFXaW5QYWs2RVpYZDNvYWRPdTFGQnV1V2ZxRkRHamVGNlpHSDFzMWFLRWQwUzNtU21mQWUzLVlJSFpqdmI0ZkdkLTl3b0xGX1pSNHZGS0tZWmw3dURtbjB6Wi14ai00UEgxemFDQnduV1dxUTJRVDV0NGhuWnRhUnR4V0NwOC1lZXVZcXFJNUNXbWNQZjVxZmVIcTVL?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:58:56 GMT",
-      "summary": "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? Sports Illustrated",
-      "content": [
-        "6 Takeaways From Patriots' 34-0 Loss to Jets: When Will Drake Maye Return? Sports Illustrated"
       ],
       "image": "",
       "type": "article",
@@ -608,20 +706,6 @@
       "summary": "5 takeaways as Patriots suffer embarrassing blowout loss to New York Jets MassLive",
       "content": [
         "5 takeaways as Patriots suffer embarrassing blowout loss to New York Jets MassLive"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Rams’ improbable playoff path now requires help from their biggest rival - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXU3eTRYQ28ydi1Yd2ZvejRqTjNVQk5CeUxkRmc1UVp6NUo2dVNvckhQZ0pBaHJxZkV0dXhNOVV1RlN2T0tseU5JazlVS05WZHVSTFJwcG1LTzVWd0tGUEpNNXdqSFF6XzBlTnNVZDJaNHY2M0tFZ3hwRC04dldKbnpVY21mZ25LM25lYWt1bEMzREtwRUU4a0hjN2RCRHBfMXNF?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 20:54:00 GMT",
-      "summary": "Rams’ improbable playoff path now requires help from their biggest rival New York Post",
-      "content": [
-        "Rams’ improbable playoff path now requires help from their biggest rival New York Post"
       ],
       "image": "",
       "type": "article",
@@ -670,6 +754,20 @@
       "spoiler": false
     },
     {
+      "title": "Jets quarterback Geno Smith injures knee, ruled out to return vs. Patriots - AP News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWZfUDN6cHRzU203QUtCTV9ta1hWRjNQbUNvcnNFSV90a3haWHV6NFE3RDg4ZHJlQzdaclp0QmxIb3dmeWp4aWlEc1hnVWZhRnR4YWNSNEJsdkdlU3Q4Wkp5ZlN6QjdFc0lmazNtWEpQZzhvS0djUVU5VjBSX2ttd0ZrN2F2OWhtZEI5aHZGRkdYcjFYbWN4eA?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 20:03:00 GMT",
+      "summary": "Jets quarterback Geno Smith injures knee, ruled out to return vs. Patriots AP News",
+      "content": [
+        "Jets quarterback Geno Smith injures knee, ruled out to return vs. Patriots AP News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model - CBS Sports",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkxZMkZHenh1VHgtQm1KRElaYlFFVm5Pc2NVOURyQVU5TGY0cUxpVm1pWldiTTZ5ZHlRZFczOG5OTTl0clZ4cHQyYkV1SUR0dHFwQWkyTUphSnJkZG9aR0U1eWU4Q2ItR2ttZmNGZHUyWTIyWE1zYUFTT1BUMmsyOTNjUzJ5ZlpxU0lBM29JZmVoTksyaElIZHl1MThuUkRqUExyTnhOMnBXWXg1VkZlOGUxUQ?oc=5",
       "source": "Giants Web Wire",
@@ -678,20 +776,6 @@
       "summary": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model CBS Sports",
       "content": [
         "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model CBS Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "The Time Iron Man and Doctor Doom Went to War in Marvel Comics - Comic Book Resources",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHUwTGVrQW52c0FKa2piSjN5aXh1NkdpakZsWEJVM1dHZDBXN2dSV2NIdkMwMzFTRHFaNVo2N0VNTGVTNVhBUnBZSExjai1VMlhhRVBLcXhoQW8xRU13QmJ0MnlPUnpjTDQ4cHdPTVZidzRGeWhSLWxQX3hEZnBZY0g0X2hXVHRRY1hv?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 20:00:12 GMT",
-      "summary": "The Time Iron Man and Doctor Doom Went to War in Marvel Comics Comic Book Resources",
-      "content": [
-        "The Time Iron Man and Doctor Doom Went to War in Marvel Comics Comic Book Resources"
       ],
       "image": "",
       "type": "article",
@@ -863,20 +947,6 @@
       "spoiler": false
     },
     {
-      "title": "Jets quarterback Geno Smith questionable to return vs. Patriots with a knee injury - AP News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWZfUDN6cHRzU203QUtCTV9ta1hWRjNQbUNvcnNFSV90a3haWHV6NFE3RDg4ZHJlQzdaclp0QmxIb3dmeWp4aWlEc1hnVWZhRnR4YWNSNEJsdkdlU3Q4Wkp5ZlN6QjdFc0lmazNtWEpQZzhvS0djUVU5VjBSX2ttd0ZrN2F2OWhtZEI5aHZGRkdYcjFYbWN4eA?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 18:50:00 GMT",
-      "summary": "Jets quarterback Geno Smith questionable to return vs. Patriots with a knee injury AP News",
-      "content": [
-        "Jets quarterback Geno Smith questionable to return vs. Patriots with a knee injury AP News"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Jets QB Geno Smith fumes as he exits with injury after low hit by Patriots’ Milton Williams - New York Post",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFBwLUZCYURBa21kVm9oNHZteGh0RS03eDRKdjVBV1dqV2tNcW13a1UteV93NWE5c1g0Z2ZtdGFLaWdadjFXZm5ud2pVaE95N095NktwdVVvTG1FRm42UTN4R3d6YzZfRVAzVk5qUW9tSlVaRktKY1dkYUNBR3pJUlVRVXlCcko5V2dHVC1pRjVsNnBfN3U5Q25ZY2NNVnJJYUNTVDdjZFM2Ulp6Y21XVkRpdw?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -933,20 +1003,6 @@
       "spoiler": false
     },
     {
-      "title": "‘Avengers: Doomsday’ Rakes In $118 Million At Box Office In Massive Christmas Weekend - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS0NyWGhYTV9oTS1ZMmZQeHVYR19BRDl3eUs0X2N1U085NXFqRldXQTdkSzZiUFNYMWw3cy0yNy1RYTFkZElGLWFEOXJWdW5IcmJ2S2w5MlFjVDRiRHQ3d2pBMjlwS3pmSHk4VUY2aEtTRWN6WWVfUkhZVG5LclUyQVFwa01oZXk3ZUxMWTFxUUQ4X3ZSa1ZKUDJ5WGhWTmtudThQTUlKTm01cVRoLV9QRTl2RjB0NjFMb2R5QlBCZ2tUWFk1bGVHZlNXMV9sSFRZOV9pTjh3?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sun, 27 Dec 2026 18:21:43 GMT",
-      "summary": "‘Avengers: Doomsday’ Rakes In $118 Million At Box Office In Massive Christmas Weekend Forbes",
-      "content": [
-        "‘Avengers: Doomsday’ Rakes In $118 Million At Box Office In Massive Christmas Weekend Forbes"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "AEW, CMLL wrestler Persephone files to trademark ring name",
       "link": "https://www.f4wonline.com/news/aew/aew-cmll-persephone-trademark-ring-name/",
       "source": "F4WOnline",
@@ -974,6 +1030,20 @@
       "summary": "AEW, CMLL wrestler Persephone files to trademark ring name F4W/WON",
       "content": [
         "AEW, CMLL wrestler Persephone files to trademark ring name F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Best AEW Matches Of 2026, Ranked & Reviewed - TheSportster",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN2d3bWV6Sm1CMnB3dEdSaDRnMi1CZlZXSE5RN05nOTJHbHFMUjNsWkxPelFUSEk5TkRmbXQ2UTF4Y0x3eURETjVMbDR2elg0SVM2N0V4MVpzcnZPcDUwT25nWTczMVZLcGtLYnJFUnFlOGQtaWF1a3Y1OUh0QTRhLXhRaDZENmhXT2Y5N0d3NUY3dmpsNGc?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 18:00:20 GMT",
+      "summary": "Best AEW Matches Of 2026, Ranked & Reviewed TheSportster",
+      "content": [
+        "Best AEW Matches Of 2026, Ranked & Reviewed TheSportster"
       ],
       "image": "",
       "type": "article",
@@ -1008,14 +1078,28 @@
       "spoiler": false
     },
     {
-      "title": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots - SportsLogos.Net News",
+      "title": "WWE Raw Has Rollins And Bloodline Chasing The 946 - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjlNSGwtZU5xMWlTX0pOZk0wbWUzU1Q1VHV0Ykp2bk5FdURTdGdKbzJMekR6WDJ3ZEd4MVpweVA3aFdvQmxmdTRmUmhEZTc5aUNZQlhreWl0b0JlUzlQYmJOdDlxSzhTamZudDdQdFVCS20xSHFvV05vWWowM0lVNFR4b3ZpNFk2ZGhQM3VaVE93WXQ4MWpRSlEwSUt6cUMtT1QwT0RWR1ZTOFFW?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 17:58:36 GMT",
+      "summary": "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts",
+      "content": [
+        "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots - Chris Creamer's Sports Logos Page - SportsLogos.Net",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTllfZ3Q0ZnpGc0pnRktSOF9rU2lreV9Hd2l5YXRWeTF4T3Z2R3pydlowVHdqeW1hMUxENFk5Z2g3aUprelNnbW9VSHZXTHgwRUFpTnNzWjBrLWdscElnZnppUGFFQzVoLTdPNkdHd180V1NfS3JIY2I5NVB2anhHZC1fX0M4TTI2R3RyZENDbEduY2JRbGhaWGU5MEtRblJ0RXMzTWtxaGM4OEFuQmRYV3d0bjVsUnkzOFdyYXY3NGFxd3llZncyYjZkN2R6Nl9tY3pZWGJsSQ?oc=5",
       "source": "Jets Web Wire",
       "category": "Jets",
       "pubDate": "Sun, 27 Dec 2026 17:54:55 GMT",
-      "summary": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News",
+      "summary": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots Chris Creamer's Sports Logos Page - SportsLogos.Net",
       "content": [
-        "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News"
+        "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots Chris Creamer's Sports Logos Page - SportsLogos.Net"
       ],
       "image": "",
       "type": "article",
@@ -1156,6 +1240,20 @@
       "summary": "Bully Ray Pitches WWE Raw Storyline Involving 946 & Adam Pearce Wrestling Inc.",
       "content": [
         "Bully Ray Pitches WWE Raw Storyline Involving 946 & Adam Pearce Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Jets List 6 Players Inactive Against New England Patriots - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmhkRWJxYTRKUzBUY1V6eThWZE82ZC12MEVFOV9VMjB6U2tDNWxYTGVYSjlJQTkxSWdUaFNJSEhVbmRJY2Nha28yS1RqVlhrZjBQZlNRT0d6ekE5TUdIX2hxbm95Z1h1cF90Smgzb2FNYzZUSWhuTXh5eFo3MmpYU1hJWURlQQ?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 16:30:33 GMT",
+      "summary": "Jets List 6 Players Inactive Against New England Patriots New York Jets",
+      "content": [
+        "Jets List 6 Players Inactive Against New England Patriots New York Jets"
       ],
       "image": "",
       "type": "article",
@@ -1442,20 +1540,6 @@
         "No it’s not me but you’re all very very close lol https://t.co/9XFhsbmfYp"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Screenshot-2026-12-27-at-9.15.34-AM-scaled.png",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Kazuchika Okada, Stay Away From WWE - TheSportster",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNjJ4c2UtZmhwMVF6c1lfNnplVm95VVJRT01rT3lsT0ZwSm9EWHRXMjQzTng0NEtvTmZkUWhCYW9fZEJRVFNWenlhb19hem1RMU00RFlzVE5pakFEV3VEbTU0eHhza0hvbXRTZm9lOHhoUkVNWU1qcHFSaFllbnBCMHZ2OHFvZw?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 14:24:41 GMT",
-      "summary": "Kazuchika Okada, Stay Away From WWE TheSportster",
-      "content": [
-        "Kazuchika Okada, Stay Away From WWE TheSportster"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -2688,34 +2772,6 @@
       "spoiler": false
     },
     {
-      "title": "Victor Wembanyama talks Spurs' victory over Knicks at Madison Square Garden on Christmas Day",
-      "link": "https://www.youtube.com/watch?v=nRwlCP737j0",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-25T22:21:04+00:00",
-      "summary": "After the Spurs took down the Knicks 93-91 in a re-match of the NBA Finals at MSG on Christmas Day, Victor Wembanyama talked about the close victory and what went right as he dropped 41 points with 13 rebounds against New York. Subscribe to",
-      "content": [
-        "After the Spurs took down the Knicks 93-91 in a re-match of the NBA Finals at MSG on Christmas Day, Victor Wembanyama talked about the close victory and what went right as he dropped 41 points with 13 rebounds against New York. Subscribe to"
-      ],
-      "image": "https://i3.ytimg.com/vi/nRwlCP737j0/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "With his extension, Karl-Anthony Towns says he stuck by his word to help keep these Knicks together",
-      "link": "https://www.youtube.com/shorts/f35EUGvGqM4",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-25T21:50:36+00:00",
-      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
-      "content": [
-        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
-      ],
-      "image": "https://i3.ytimg.com/vi/f35EUGvGqM4/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight - WWE",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UcWw2Uk9qdGUyN0hDdHNtb2labWFlYjFWYTI2OHMtX1JBOGJ5NldSOGE0NV9DbGVNMFI4Z0hUdFU1Y19heG4yWlIzcmZYRk1NR2xwa1RTRHFLQQ?oc=5",
       "source": "Pro Wrestling Biz",
@@ -2730,20 +2786,6 @@
       "spoiler": false
     },
     {
-      "title": "Jalen Brunson and Karl-Anthony Towns talk small step forward in Knicks' loss to Spurs, KAT extension",
-      "link": "https://www.youtube.com/watch?v=Fgk8FkjQDx0",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-25T21:32:19+00:00",
-      "summary": "As they dropped a close game to the Spurs on Christmas Day in a re-match of last season's NBA Finals, the Knicks continued their recent uneven play. Jalen Brunson and Karl-Anthony Towns talked small steps forward, what they need to do to st",
-      "content": [
-        "As they dropped a close game to the Spurs on Christmas Day in a re-match of last season's NBA Finals, the Knicks continued their recent uneven play. Jalen Brunson and Karl-Anthony Towns talked small steps forward, what they need to do to st"
-      ],
-      "image": "https://i3.ytimg.com/vi/Fgk8FkjQDx0/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Fav Christmas Movie? 🍿 #nyjets #nfl #christmas",
       "link": "https://www.youtube.com/shorts/2iCbd5jYYBk",
       "source": "YouTube • NY Jets",
@@ -2754,18 +2796,6 @@
         "which christmas movie are you watching today 📺 ⬇️"
       ],
       "image": "https://i3.ytimg.com/vi/2iCbd5jYYBk/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Minkah Fitzpatrick 🤝 Dane Belton | Breaking down the INT vs. Cardinals 🎥 #nyjets #film #shorts #film",
-      "link": "https://www.youtube.com/shorts/FUmpRAzGX_U",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-25T21:00:28+00:00",
-      "summary": "",
-      "content": [],
-      "image": "https://i3.ytimg.com/vi/FUmpRAzGX_U/hqdefault.jpg",
       "type": "video",
       "spoiler": false
     },
@@ -2854,6 +2884,20 @@
       "spoiler": false
     },
     {
+      "title": "WWE Announces Raw Returns of Oba Femi and John Cena - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWxSVnpYTWJVeW9Fd3JlLUREOEMzTXdNaFNQWTFqU2M0ZXA1REFEVDEzUnJVTnhfSlFwZlczNjlQRGw4blV2YzMzQWxkMHY5a3MxcjZhQUcwNkRBVDFDZklkOXFWQVlwbkhZVENhMld5Y1hqeXdHcGJWSFlyYVpOS0VLc01fY21YQ1JsNW9jLUczX0RHT2hNaVpB?oc=5",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
+      "pubDate": "Fri, 25 Dec 2026 17:43:19 GMT",
+      "summary": "WWE Announces Raw Returns of Oba Femi and John Cena Sports Illustrated",
+      "content": [
+        "WWE Announces Raw Returns of Oba Femi and John Cena Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Giants QB Jaxson Dart, Eagles’ Big Dom spotted together at NJ steakhouse - New York Post",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUtDM1NSc1NuVXA5eFFRZkxRTWRvbUhVMXQtbElvbjJaUjdYd2RaMHI1SjRrTXg5SnZweFFHcS1aRzlJZUFqU3ptZjhkSVBCc0l4REZhbXN4UVY4eENCT28wOEkyWFZERVV3ay1STE0xQVNReFYwcF8xcTdFZTZKc3BCa0U2ZGdheThkTGhjZEVKd282aTlTTFJFUmdieGRnUkFCSE1JWWdlemJp?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -2921,20 +2965,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Mike White breaks down Missouri QB Austin Simmons | Jets Final Drive",
-      "link": "https://www.youtube.com/watch?v=2jV85JzeX7A",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-25T15:00:35+00:00",
-      "summary": "On Jets Final Drive, former NFL QB Mike White joins SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt to deliver a break down of potential Jets draft target Austin Simmons, QB out of Missouri. Subscribe to get the latest from",
-      "content": [
-        "On Jets Final Drive, former NFL QB Mike White joins SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt to deliver a break down of potential Jets draft target Austin Simmons, QB out of Missouri. Subscribe to get the latest from"
-      ],
-      "image": "https://i3.ytimg.com/vi/2jV85JzeX7A/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3657,20 +3687,6 @@
       ],
       "image": "https://i3.ytimg.com/vi/fEGEC1SlGsk/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Exclusive | Jets bust Mekhi Becton sued for allegedly blowing off massive credit card debt — weeks after getting cut - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXBOMmNIRFVEZ0xkSVMwN0RHU2xsTFlWamJwNXVPOTlUdGthd3I1ZVprd051WlRVUzBvczRCUGtDWkU3U1o4UDdpS3BmZk9HZkZqVWs2MEcyWlVOcG9vNnhZS1Y3WHRlNmtJMlNEdElHeGNXVllHTzkwLWNidlpfNnk4R2FQUk94czdyRWZYNGMwcGZManQzYlptazVtemVOU2lIUTU1dG01U2p6TEhELUlyaUFFYlJJZFVQOHU3bFB1dw?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Tue, 22 Dec 2026 19:47:00 GMT",
-      "summary": "Exclusive | Jets bust Mekhi Becton sued for allegedly blowing off massive credit card debt — weeks after getting cut New York Post",
-      "content": [
-        "Exclusive | Jets bust Mekhi Becton sued for allegedly blowing off massive credit card debt — weeks after getting cut New York Post"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -4412,6 +4428,20 @@
       "spoiler": false
     },
     {
+      "title": "Indie Promotion Adds Show to AEW Revolution 2027 Weekend - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGJIZUNzUjVBdk0tSjJyTGxLX2tTcm5FalVwM2lOb0hyUTZKSXJ6UGRwNnV6QVlqaHdCeTdwcTExSDVkMG9BSjFlNXJ0OEQ4bUMyOGhOTmtTLUFWcVVKQkhJb0pIMUN0OXNDLXBCOWYxZXhuQ2tsb3FTdk1seXNfN25ueTZhLUloaVY3MnUyWDlpZw?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "summary": "Indie Promotion Adds Show to AEW Revolution 2027 Weekend Yahoo Sports",
+      "content": [
+        "Indie Promotion Adds Show to AEW Revolution 2027 Weekend Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Kitsune Women’s Wrestling Announces Show For 2027 AEW Revolution Weekend - Fightful",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGpURkpBd0JSTEZUSzh4TEdOd082ZHZSLXB4ZWFEVDdYSGhreWlHQUdtaDNEM040cTVNMTZzYUY4X2FxU2lkS09BY3BTWjZ3UVo4bzVwQ3pVa2RYX18wTnlYdTBvaklCQXdwYmpVaUtNNjRXU0JVZzEwbVo0Ui0wQkR5YjVuYk5idzVVdG90M2tYM2dnS29xNEFPREVQWkVxa2NIWTFkRzZLb3c?oc=5",
       "source": "Collective & Indie Week",
@@ -4552,20 +4582,6 @@
       "spoiler": false
     },
     {
-      "title": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVZWaktrWHFkQkNWaXUyNDBISUt0LTdBb0M0SGxsM3N0SXAzeGk0dGh2S2JDRXNNVnB4OXc3cmJaSURuNUJoWXk3aFdlc3U2dGVNOGs5MVd4QTUwLWdpdF9PZGFJaVFKRmRWUjd5MUJOQ0J6UVdUZjBobEdEZGlPMTRZbDZaeFhmSVBz?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "summary": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley Yahoo Sports",
-      "content": [
-        "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Crown Jewel 2019 Revisited | Location change in Saudi | Pollock & Thurston",
       "link": "https://www.youtube.com/watch?v=Ld1ULdPYE7s",
       "source": "YouTube • Wrestlenomics",
@@ -4636,20 +4652,6 @@
       "spoiler": false
     },
     {
-      "title": "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVV6QmRHcUFOQ1hScmp4aWp5SUQ0RGRRbjJGdnppdHp1VUVsRzNKeU03ZGZDUVlHbVJJNlp5cUtDdlI0UVB5czNYdjBISlRGLXFKVHJQUmYzZkx5NUVXVmpoUW5BZVNqay1ZSXhzT1FDRVBRSldQZThpMTJPN0tYYi00LWk4ZkU0am5DVl9QLVdzVDh0N3A5aWtLV3VDWmFzM3B4blZCRFRib2s4Q0EteFhPMWNGUmZLbkZqXw?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "summary": "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says Fox News",
-      "content": [
-        "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says Fox News"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Maple Leaf Pro title changes hands with Gisele Shaw signing ‘exclusive’ NWA deal - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWRvZ0VveHBJd3dWUEZUeWxVeTF6TGFWYmRFZy01Q2JLSWhnYkJnUVJzeUo1SHpCMFo4X19kQ1g0YXpiYUxGUTAyajA2Z0MwY002ZnBaNENrcVdNbF9FeGpaeFV5S3dJanM4Y1VUNTF3ZUhha2hsb0J0MjRBY24zWW5XWkoyRFM1eDVQZlpVYkRXNnM1WUQyRXF0Z3h3VmJjWUtBcTdzRFFYZDZyOEgtRkN3ck1PS0k4YTJsWmJyalhNeS1a?oc=5",
       "source": "Collective & Indie Week",
@@ -4672,6 +4674,20 @@
       "summary": "From Bret Hart to the next big thing: How Maple Leaf Pro Wrestling is building a new generation of Canadian stars Toronto Star",
       "content": [
         "From Bret Hart to the next big thing: How Maple Leaf Pro Wrestling is building a new generation of Canadian stars Toronto Star"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 - POST Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0V1X09xMFc5TS1xdWR6MXJEZUg2UkM4TFRQMkFXVFZiUDZwa0RUbXIwQWdocUNhdHZILWl6ZGZoUWNxN1Iwam5yMnQwdjN5dEQtVTRXMm9XbWlqdzQwdlJtTkhpUWRnRE16M2hWUC00alU5TlJqSWVPdDVRTWFPdUhBU2hvR1h4NkUyYW1LVFBsVDFiNmJHWWZ2U0lLMmgxMHo3T0htQXhkUkVUaVBqOTdKWXVaVlVrNnlyWXdtNA?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
+      "summary": "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 POST Wrestling",
+      "content": [
+        "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 POST Wrestling"
       ],
       "image": "",
       "type": "article",
