@@ -1,189 +1,265 @@
+#!/usr/bin/env python3
+"""Fetch RSS & YouTube feeds and write feed.json for Grzzer Wire."""
+
+import datetime as dt
+import html
 import json
 import re
 import urllib.request
-import urllib.error
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
-from html import unescape
+from pathlib import Path
 
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/128.0.0.0 Safari/537.36"
-    ),
-    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-}
+OUT_FILE = Path("feed.json")
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/1.0)"
+TIMEOUT = 15
 
+# --- Feed Definitions ---
 FEEDS = [
-    # --- Wrestling (auto-sorted into AEW / WWE / Business) ---
-    {"name": "F4WOnline", "url": "https://www.f4wonline.com/feed/", "category": "auto", "limit": 14},
-    {"name": "Fightful", "url": "https://www.fightful.com/wrestling/feed/", "category": "auto", "limit": 12},
-    {"name": "POST Wrestling", "url": "https://www.postwrestling.com/feed/", "category": "auto", "limit": 14},
-    {"name": "Wrestlenomics", "url": "https://wrestlenomics.com/feed/", "category": "Business", "limit": 14},
-
-    # --- Marvel (reliable RSS + Google News RSS) ---
-    {"name": "Marvel.com News", "url": "https://www.marvel.com/feeds/rss/news", "category": "Marvel", "limit": 10},
-    {"name": "MCU / Marvel Wire", "url": "https://news.google.com/rss/search?q=Marvel+MCU+Avengers+when:7d&hl=en-US&gl=US&ceid=US:en", "category": "Marvel", "limit": 12},
-    {"name": "ComicBook Movie", "url": "https://comicbookmovie.com/rss/", "category": "Marvel", "limit": 8},
-
-    # --- NFL: NY Jets & NY Giants ---
-    {"name": "NY Jets Wire", "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+NFL+when:7d&hl=en-US&gl=US&ceid=US:en", "category": "Jets", "limit": 12},
-    {"name": "NY Giants Wire", "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+NFL+when:7d&hl=en-US&gl=US&ceid=US:en", "category": "Giants", "limit": 12},
-
-    # --- YouTube Channels (XML feeds) ---
-    {"name": "YouTube • AEW Wrestling", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA", "category": "YouTube", "type": "video", "limit": 6},
-    {"name": "YouTube • WWE", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg", "category": "YouTube", "type": "video", "limit": 6},
-    {"name": "YouTube • Marvel Entertainment", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA", "category": "YouTube", "type": "video", "limit": 6},
-    {"name": "YouTube • Smosh", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg", "category": "YouTube", "type": "video", "limit": 6},
+    # Major Wrestling News
+    {
+        "source": "F4WOnline",
+        "category": "AEW",
+        "type": "article",
+        "url": "https://www.f4wonline.com/feed/",
+    },
+    {
+        "source": "F4WOnline",
+        "category": "WWE",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=site:f4wonline.com+WWE&hl=en-US&gl=US&ceid=US:en",
+    },
+    # NFL
+    {
+        "source": "NY Jets Wire",
+        "category": "Jets",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22&hl=en-US&gl=US&ceid=US:en",
+    },
+    {
+        "source": "NY Giants Wire",
+        "category": "Giants",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22&hl=en-US&gl=US&ceid=US:en",
+    },
+    # Marvel / MCU
+    {
+        "source": "Marvel Wire",
+        "category": "Marvel",
+        "type": "article",
+        "url": "https://news.google.com/rss/search?q=Marvel+MCU+Avengers+Doomsday&hl=en-US&gl=US&ceid=US:en",
+    },
+    # --- WRESTLING BUSINESS (Major + Independent) ---
+    {
+        "source": "Wrestlenomics",
+        "category": "Business",
+        "type": "article",
+        "url": "https://wrestlenomics.com/feed/",
+    },
+    {
+        "source": "Pro Wrestling Biz",
+        "category": "Business",
+        "type": "article",
+        "url": (
+            "https://news.google.com/rss/search?q="
+            "(AEW+OR+WWE+OR+TKO)+"
+            "(%22media+rights%22+OR+valuation+OR+ratings+OR+WBD+OR+Skydance+OR+Netflix+OR+%22ticket+sales%22+OR+gate+OR+revenue)"
+            "&hl=en-US&gl=US&ceid=US:en"
+        ),
+    },
+    {
+        "source": "Contracts & Gates",
+        "category": "Business",
+        "type": "article",
+        "url": (
+            "https://news.google.com/rss/search?q="
+            "(AEW+OR+WWE)+"
+            "(contract+OR+expiration+OR+attendance+OR+WrestleTix+OR+%22TV+ratings%22)"
+            "&hl=en-US&gl=US&ceid=US:en"
+        ),
+    },
+    {
+        "source": "Indie Biz Wire",
+        "category": "Business",
+        "type": "article",
+        "url": (
+            "https://news.google.com/rss/search?q="
+            "(GCW+OR+%22Game+Changer+Wrestling%22+OR+ROH+OR+TNA+OR+MLW+OR+NJPW+OR+CMLL)+"
+            "(business+OR+rights+OR+deal+OR+streaming+OR+Triller+OR+%22ticket+sales%22+OR+sellout+OR+gate+OR+venue+OR+attendance+OR+contract+OR+partnership)"
+            "&hl=en-US&gl=US&ceid=US:en"
+        ),
+    },
+    {
+        "source": "Collective & Indie Week",
+        "category": "Business",
+        "type": "article",
+        "url": (
+            "https://news.google.com/rss/search?q="
+            "(%22The+Collective%22+OR+%22Spring+Break%22+OR+DEFY+OR+%22Maple+Leaf+Pro%22+OR+Kitsune)+"
+            "(wrestling+AND+(tickets+OR+sellout+OR+venue+OR+streaming+OR+Triller+OR+deal))"
+            "&hl=en-US&gl=US&ceid=US:en"
+        ),
+    },
+    # YouTube Channels (replace channel_id values if you customized yours)
+    {
+        "source": "YouTube • AEW Wrestling",
+        "category": "AEW",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA",
+    },
+    {
+        "source": "YouTube • Marvel Entertainment",
+        "category": "Marvel",
+        "type": "video",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA",
+    },
 ]
 
 SPOILER_RE = re.compile(
-    r"\b(live results|spoilers?|quick results|play-by-play|full results|post-show recap)\b",
-    re.IGNORECASE,
+    r"\b(spoilers?|results?|recap|winners?|defeats?|retains?|new\s+champion|title\s+change|turns\s+heel|turns\s+face)\b",
+    re.I,
 )
+TAG_RE = re.compile(r"<[^>]+>")
+IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 
-def strip_html(text: str) -> str:
-    if not text:
-        return ""
-    text = re.sub(r"<[^>]+>", " ", text)
-    text = unescape(text)
-    return re.sub(r"\s+", " ", text).strip()
+TICKET_BANNER = {
+    "event": "AEW Revolution 2027 • SoFi Stadium",
+    "distributed": "17,643",
+    "setup": "25,358",
+    "available": "7,715",
+    "getIn": "$78.95",
+    "delta": "+699",
+}
 
-def classify_wrestling(title: str, summary: str) -> str:
-    blob = f"{title} {summary}".lower()
-    if any(k in blob for k in ["wrestletix", "tv ratings", "viewers", "p18-49", "box office", "media rights", "contract", "valuation"]):
-        return "Business"
-    if any(k in blob for k in ["aew", "dynamite", "collision", "rampage", "worlds end", "full gear", "all in", "revolution", "mjf", "jon moxley", "mercedes mon", "young bucks", "death riders", "tbs title", "queen aminata"]):
-        return "AEW"
-    if any(k in blob for k in ["wwe", "smackdown", "raw", "nxt", "wrestlemania", "royal rumble", "cody rhodes", "seth rollins", "rey mysterio", "aaa ", "guerra de titanes", "john cena", "intercontinental"]):
-        return "WWE"
-    return "Business"
 
-def fetch_url(url: str):
-    req = urllib.request.Request(url, headers=HEADERS)
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            return resp.status, resp.read()
-    except urllib.error.HTTPError as e:
-        return e.code, b""
-    except Exception:
-        return 0, b""
+def clean_text(raw: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(TAG_RE.sub(" ", raw or ""))).strip()
 
-def local_tag(tag: str) -> str:
+
+def fetch_xml(url: str) -> ET.Element:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        data = resp.read()
+    return ET.fromstring(data)
+
+
+def local_name(tag: str) -> str:
     return tag.split("}", 1)[-1] if "}" in tag else tag
 
-def find_text(elem, names):
-    for child in elem:
-        if local_tag(child.tag) in names and child.text:
-            return child.text.strip()
-    return ""
 
-def extract_image(elem) -> str:
-    for child in elem.iter():
-        tag = local_tag(child.tag)
-        if tag in ("thumbnail", "content") and child.attrib.get("url"):
-            return child.attrib["url"]
-        if tag == "enclosure" and "image" in child.attrib.get("type", "") and child.attrib.get("url"):
-            return child.attrib["url"]
-    return ""
+def extract_image(item: ET.Element, raw_html: str) -> str:
+    for el in item.iter():
+        ln = local_name(el.tag)
+        if ln in ("thumbnail", "content", "enclosure"):
+            url = el.attrib.get("url", "")
+            if url and not url.endswith(".mp3"):
+                return url
+    m = IMG_RE.search(raw_html or "")
+    return m.group(1) if m else ""
 
-def parse_feed(xml_bytes: bytes, feed_cfg: dict):
+
+def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
     items = []
-    if not xml_bytes:
-        return items
-    try:
-        root = ET.fromstring(xml_bytes)
-    except ET.ParseError:
+    root = fetch_xml(cfg["url"])
+
+    # Atom (YouTube)
+    if local_name(root.tag) == "feed":
+        entries = [el for el in root if local_name(el.tag) == "entry"]
+        for entry in entries[:limit]:
+            title = link = pub = summary = image = ""
+            for el in entry:
+                ln = local_name(el.tag)
+                if ln == "title":
+                    title = clean_text(el.text or "")
+                elif ln == "link" and el.attrib.get("href"):
+                    link = el.attrib["href"]
+                elif ln in ("published", "updated") and not pub:
+                    pub = (el.text or "").strip()
+                elif ln == "group":
+                    for sub in el:
+                        sln = local_name(sub.tag)
+                        if sln == "description":
+                            summary = clean_text(sub.text or "")[:240]
+                        elif sln == "thumbnail" and sub.attrib.get("url"):
+                            image = sub.attrib["url"]
+            if title and link:
+                items.append({
+                    "title": title,
+                    "link": link,
+                    "source": cfg["source"],
+                    "category": cfg["category"],
+                    "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(),
+                    "summary": summary,
+                    "content": [summary] if summary else [],
+                    "image": image,
+                    "type": cfg["type"],
+                    "spoiler": False,
+                })
         return items
 
-    entries = [el for el in root.iter() if local_tag(el.tag) in ("item", "entry")]
-    for entry in entries[: feed_cfg.get("limit", 12)]:
-        title = strip_html(find_text(entry, ("title",)))
-        if not title:
+    # RSS 2.0
+    channel_items = [el for el in root.iter() if local_name(el.tag) == "item"]
+    for it in channel_items[:limit]:
+        title = link = pub = raw_desc = ""
+        for el in it:
+            ln = local_name(el.tag)
+            if ln == "title":
+                title = clean_text(el.text or "")
+            elif ln == "link":
+                link = (el.text or "").strip()
+            elif ln == "pubDate":
+                pub = (el.text or "").strip()
+            elif ln in ("description", "encoded") and not raw_desc:
+                raw_desc = el.text or ""
+        if not title or not link:
             continue
-
-        link = find_text(entry, ("link",))
-        if not link:
-            for child in entry:
-                if local_tag(child.tag) == "link" and child.attrib.get("href"):
-                    link = child.attrib["href"]
-                    break
-
-        pub = find_text(entry, ("pubDate", "published", "updated"))
-        raw_desc = find_text(entry, ("description", "summary", "content"))
-        summary = strip_html(raw_desc)[:220]
-        image = extract_image(entry)
-
-        if feed_cfg.get("type") == "video" and not image and "v=" in link:
-            vid = link.split("v=", 1)[1].split("&", 1)[0]
-            image = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
-
-        category = feed_cfg["category"]
-        if category == "auto":
-            category = classify_wrestling(title, summary)
-
+        summary = clean_text(raw_desc)[:260]
+        image = extract_image(it, raw_desc)
         items.append({
             "title": title,
             "link": link,
-            "source": feed_cfg["name"],
-            "category": category,
-            "pubDate": pub,
-            "summary": summary or f"Latest update from {feed_cfg['name']}.",
-            "content": [strip_html(raw_desc)] if raw_desc else [],
+            "source": cfg["source"],
+            "category": cfg["category"],
+            "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(),
+            "summary": summary,
+            "content": [summary] if summary else [],
             "image": image,
-            "type": feed_cfg.get("type", "article"),
+            "type": cfg["type"],
             "spoiler": bool(SPOILER_RE.search(title)),
         })
     return items
 
-def main():
-    all_items = []
-    stats = {}
-    errors = []
+
+def main() -> None:
+    seen_titles: set[str] = set()
+    all_items: list[dict] = []
 
     for cfg in FEEDS:
-        status, data = fetch_url(cfg["url"])
-        parsed = parse_feed(data, cfg) if status == 200 else []
-        stats[cfg["name"]] = {"count": len(parsed), "http": status}
-        if len(parsed) == 0:
-            errors.append(f"{cfg['name']}: HTTP {status}")
-        all_items.extend(parsed)
-
-    seen = set()
-    unique_items = []
-    for it in all_items:
-        if it["link"] in seen:
-            continue
-        seen.add(it["link"])
-        unique_items.append(it)
-
-    ticker = [
-        {"title": it["title"], "link": it["link"], "source": it["source"], "pubDate": it["pubDate"]}
-        for it in unique_items[:20]
-    ]
+        try:
+            fetched = parse_feed(cfg, limit=12)
+            print(f"[OK] {cfg['source']} ({cfg['category']}): {len(fetched)} items")
+            for item in fetched:
+                key = item["title"].lower().strip()
+                if key in seen_titles:
+                    continue
+                seen_titles.add(key)
+                all_items.append(item)
+        except Exception as exc:
+            print(f"[WARN] {cfg['source']} failed: {exc}")
 
     output = {
-        "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "count": len(unique_items),
-        "stats": stats,
-        "errors": errors,
-        "ticketBanner": {
-            "event": "AEW Revolution 2027 • SoFi Stadium",
-            "distributed": "17,643",
-            "setup": "25,358",
-            "available": "7,715",
-            "getIn": "$78.95",
-            "delta": "+699",
-        },
-        "ticker": ticker,
-        "items": unique_items,
+        "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "ticketBanner": TICKET_BANNER,
+        "ticker": [
+            {"title": x["title"], "link": x["link"]}
+            for x in all_items
+            if x["type"] == "article" and not x["spoiler"]
+        ][:16],
+        "items": all_items,
     }
 
-    with open("feed.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2)
+    OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Wrote {len(all_items)} unique items to {OUT_FILE}")
 
-    print(f"Wrote {len(unique_items)} items to feed.json")
 
 if __name__ == "__main__":
     main()
