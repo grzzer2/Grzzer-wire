@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:29:40.798974+00:00",
+  "updatedAt": "2026-12-27T20:35:43.596678+00:00",
   "countsByCategory": {
     "AEW": 12,
     "WWE": 12,
@@ -45,6 +45,14 @@
   ],
   "ticker": [
     {
+      "title": "Queen Aminata reveals she learned of grandmother’s death hours before AEW Collision match",
+      "link": "https://www.f4wonline.com/news/aew/queen-aminata-grandmother-death-aew-collision/"
+    },
+    {
+      "title": "Bryan Alvarez’s AEW Collision Holiday Bash report for subscribers",
+      "link": "https://www.f4wonline.com/news/aew/bryan-alvarezs-aew-collision-december-26-report-for-subscribers/"
+    },
+    {
       "title": "AEW, CMLL wrestler Persephone files to trademark ring name",
       "link": "https://www.f4wonline.com/news/aew/aew-cmll-persephone-trademark-ring-name/"
     },
@@ -71,14 +79,6 @@
     {
       "title": "Gail Kim praises JCW, says mainstream wrestling has become too corporate",
       "link": "https://www.f4wonline.com/news/other-wrestling/gail-kim-praises-jcw-says-mainstream-wrestling-has-become-too-corporate/"
-    },
-    {
-      "title": "Jinder Mahal says WrestleMania is ‘no longer for the wrestling fans’",
-      "link": "https://www.f4wonline.com/news/wwe/jinder-mahal-says-wrestlemania-is-no-longer-for-the-wrestling-fans/"
-    },
-    {
-      "title": "AEW announces participants for Stadium Stampede match at The Onion Holiday Bowl",
-      "link": "https://www.f4wonline.com/news/aew/aew-announces-participants-for-stadium-stampede-match-at-the-onion-holiday-bowl/"
     },
     {
       "title": "Backstage update on Stephanie Vaquer & La Hiedra situation in WWE | Exclusive - F4W/WON",
@@ -110,6 +110,34 @@
     }
   ],
   "items": [
+    {
+      "title": "Queen Aminata reveals she learned of grandmother’s death hours before AEW Collision match",
+      "link": "https://www.f4wonline.com/news/aew/queen-aminata-grandmother-death-aew-collision/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 19:57:00 +0000",
+      "summary": "Queen Aminata has revealed that she learned of her grandmother’s death just hours before wrestling a match taped for Saturday’s episode of AEW Collision. In a post to social media on Sunday, Aminata revealed that she was preparing for her match with Thunder Ro",
+      "content": [
+        "Queen Aminata has revealed that she learned of her grandmother’s death just hours before wrestling a match taped for Saturday’s episode of AEW Collision. In a post to social media on Sunday, Aminata revealed that she was preparing for her match with Thunder Ro"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/10/08_AMINATA_VS_PERSEPHONE___10_28_2026_037_large.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Bryan Alvarez’s AEW Collision Holiday Bash report for subscribers",
+      "link": "https://www.f4wonline.com/news/aew/bryan-alvarezs-aew-collision-december-26-report-for-subscribers/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 19:30:54 +0000",
+      "summary": "Bryan Alvarez’s report on the December 26 edition of AEW Collision is now available for subscribers.",
+      "content": [
+        "Bryan Alvarez’s report on the December 26 edition of AEW Collision is now available for subscribers."
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/0cd77dc5-e1ba-4883-84ab-7ef028989371.webp",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "AEW, CMLL wrestler Persephone files to trademark ring name",
       "link": "https://www.f4wonline.com/news/aew/aew-cmll-persephone-trademark-ring-name/",
@@ -251,34 +279,6 @@
       "spoiler": true
     },
     {
-      "title": "Jinder Mahal says WrestleMania is ‘no longer for the wrestling fans’",
-      "link": "https://www.f4wonline.com/news/wwe/jinder-mahal-says-wrestlemania-is-no-longer-for-the-wrestling-fans/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 04:25:00 +0000",
-      "summary": "Former WWE Champion Jinder Mahal has shared his brutal opinion that WrestleMania is no longer for wrestling fans. During his latest appearance with former WWE wrestler David Otunga, Mahal was asked whether WWE is now leaning too heavily on celebrities at Wrest",
-      "content": [
-        "Former WWE Champion Jinder Mahal has shared his brutal opinion that WrestleMania is no longer for wrestling fans. During his latest appearance with former WWE wrestler David Otunga, Mahal was asked whether WWE is now leaning too heavily on celebrities at Wrest"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/11/Jinder-Mahal-explains-why-he-supports-content-creators-entering-pro-wrestling-1280x720-1.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "AEW announces participants for Stadium Stampede match at The Onion Holiday Bowl",
-      "link": "https://www.f4wonline.com/news/aew/aew-announces-participants-for-stadium-stampede-match-at-the-onion-holiday-bowl/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 04:17:56 +0000",
-      "summary": "The participants have been revealed for Monday’s Stadium Stampede match. AEW announced following Saturday’s Collision that Shane Taylor Promotions & The Cut will take on the Death Riders & The Conglomeration as part of Halftime Havoc during The Onion Holiday B",
-      "content": [
-        "The participants have been revealed for Monday’s Stadium Stampede match. AEW announced following Saturday’s Collision that Shane Taylor Promotions & The Cut will take on the Death Riders & The Conglomeration as part of Halftime Havoc during The Onion Holiday B"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/AEW-to-hold-a-match-at-The-Onion-Holiday-Bowl.jpeg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Backstage update on Stephanie Vaquer & La Hiedra situation in WWE | Exclusive - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQU40N0hRUjdaZC01SzNydVNuY0FqaG92bHZXQ0VuYTg1NmhIVzd6SFRKbER3ckpCdDByOXIzY1RVSnplZ21jWjdKZi10eXJTUXJ0c0wzeEdwektVT1lLQUlLVWYyMU1JWXFOSm4xTVFaanA5c2Z5VUt1M3pDMHRVcWtpYnEtVXpLWXZtb1VfRm9TSjBMczFJUlpCdnd2ZENB?oc=5",
       "source": "F4WOnline",
@@ -335,20 +335,6 @@
       "spoiler": false
     },
     {
-      "title": "AAA Guerra de Titanes live results: La Parka vs. Daga, La Catalina defends title - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRFo1aTNnY2gxMDJhN3cyYjd5Mlplb18zN3dHc25abzY3azlRYlRmZHViaGNXbDhJMi1zV2MwWExOZjVNcWJrTE02LTVQZm1qOTVjSFBOcFRRMkJhZVNjMG5MWXAwazdidDRWVjgwdzBaZXRIUlJOVEZZMHlkVzRHNlZMWHNCN0xPVm9YbGNPNDM3M1M3aUJYVjRGVWtzTUswU1E4NlUyNW43d05YSUk4ZFFBTzhWdmQzMHA2Y1lB?oc=5",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 01:15:00 GMT",
-      "summary": "AAA Guerra de Titanes live results: La Parka vs. Daga, La Catalina defends title F4W/WON",
-      "content": [
-        "AAA Guerra de Titanes live results: La Parka vs. Daga, La Catalina defends title F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": true
-    },
-    {
       "title": "Update on Jade Cargill’s WWE absence | Exclusive - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVlRiTDZBbER4Vnh5UUVRc1p0UDFCcC1LTE9MTnZBMDB5VURJOHBYRm5ZaWM4RF9ZbUk4SDdNcWlMMmxNaHRLcGhycXpKZUhhampxRVpLaXBqXzdiWERjSjJ6YzBvRk51WHR0Zld6MG10Zko5cXdqRm1rR1U3M0N1SXp0RXZWOGg5?oc=5",
       "source": "F4WOnline",
@@ -361,6 +347,20 @@
       "image": "",
       "type": "article",
       "spoiler": false
+    },
+    {
+      "title": "AAA Guerra de Titanes live results: La Parka vs. Daga, La Catalina defends title - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRFo1aTNnY2gxMDJhN3cyYjd5Mlplb18zN3dHc25abzY3azlRYlRmZHViaGNXbDhJMi1zV2MwWExOZjVNcWJrTE02LTVQZm1qOTVjSFBOcFRRMkJhZVNjMG5MWXAwazdidDRWVjgwdzBaZXRIUlJOVEZZMHlkVzRHNlZMWHNCN0xPVm9YbGNPNDM3M1M3aUJYVjRGVWtzTUswU1E4NlUyNW43d05YSUk4ZFFBTzhWdmQzMHA2Y1lB?oc=5",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 01:15:00 GMT",
+      "summary": "AAA Guerra de Titanes live results: La Parka vs. Daga, La Catalina defends title F4W/WON",
+      "content": [
+        "AAA Guerra de Titanes live results: La Parka vs. Daga, La Catalina defends title F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": true
     },
     {
       "title": "AAA pleased with U.S. ticket sales, expects more events in 2027 | Exclusive - F4W/WON",
@@ -461,140 +461,98 @@
       "spoiler": false
     },
     {
-      "title": "Jets remain favored against Patriots in Week 15 contest - NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYUhLZkp5T05fazE4bldqZU1RbzJoMUk4eFluOVA2MmFtaThURThiaFFkdDFDckxUS293VS1yQzNsMWlhc1ZwMkRlQ3RHYm4ySUJtbTdZQ1ZrLXFGZEFtd3h2dllIbFVFc01hZ2RnQk9Hb2VPRE16LTNDX0RSTkdVNGk2aXhieFp1LWVkckZieVRMSDJGT29fckVGN3hndnFaUnpzZUlWY0loaEp0R1ktdGtFWk9rbktv?oc=5",
+      "title": "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time - FOX Sports",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlNTdGlNak1jSWRXc3Jja0dDTURRN01HbFFNeU9vVUprWXVsenBsdXZUajU4LTY3UFF6bFBQTlhEc09mYUZPMXItSjB1UXFuTW9PWTBCcEtNTzVfWF9rcDZ2MDZLVGQ4RFRoNlVHalhydExLT0JpZ2hSc01IbE14bzNnczU4bE5JdXNRVy1uUmNoY0JVUmQ5cmRIN0FQa0F1T0dWbEVYQ2tTSjg?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 17:23:42 GMT",
-      "summary": "Jets remain favored against Patriots in Week 15 contest NBC Sports",
+      "pubDate": "Sun, 27 Dec 2026 13:42:50 GMT",
+      "summary": "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports New York Jets Edge David Bailey Will Be Active for the New England Patriots Game Yahoo Sports Jets lead Patriots 17-0 at halftime NBC Sports",
       "content": [
-        "Jets remain favored against Patriots in Week 15 contest NBC Sports"
+        "How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports New York Jets Edge David Bailey Will Be Active for the New England Patriots Game Yahoo Sports Jets lead Patriots 17-0 at halftime NBC Sports"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Garrett Wilson navigates to the pylon to notch his fifth TD of 2026 - NFL.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYm9mY3VLWFl0UFhyd3M4ZkRHVVlUamw5OXoybE0weWx4Ym10VndRZW85V3c0ZXhqNFBiQk42bV9USmlDZDJtaUlROXJmNmltZXJCZ2FfWFBYRjhzTmhnWER6Y1BRT0R4V3BNRVZ4RmVBS3Rvc2hzdWxfQ0dPVUhPMjUwUW91SE1MS0hZdkFtNHNNMjJ3U2VwX1pR?oc=5",
+      "title": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1lmMTQ4RlJRWW9FS0RGOHFieWJ5RTBwaVh0MmhVQ1lNRnViMDkwdmxIeEVqZndqeTdPYTh1VWF4cHB4ZEFQeXJ6MmV1N3dMYWR6SkpnOE92OWIwRmtJV3ZnME9UV3FoYXhXWU5Dbm8tT0NTdHdyN084amM2bUNPUnBlbzF4ak5tdVB4WExyZ0puSk5icXNRbg?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 19:23:32 GMT",
-      "summary": "Garrett Wilson navigates to the pylon to notch his fifth TD of 2026 NFL.com",
+      "pubDate": "Sun, 27 Dec 2026 19:57:00 GMT",
+      "summary": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams ESPN",
       "content": [
-        "Garrett Wilson navigates to the pylon to notch his fifth TD of 2026 NFL.com"
+        "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams ESPN"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Patriots vs Jets Predictions, Odds, NFL Moneyline Pick - Action Network",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0lhcXlwQ0g2dHVBUzZYdDVRWFdPbGd2RG1JLWx5MUxIQzd2UHVDMERpeEU2eW9uTGFFc1prU3ViQUZqdUZubXNrcEE2U1RsRV81NlJ0YmFTdDZ5TEs1TlN5VUk0VzVMWWlhVWdHYmJoaHZNcl9TM3F0ako5M213SjJYS29yMTNNaTgwZnRubTExdm9xQ0F3ZERsSm1RTkRaSTlreFFoV19yakdPZ0ZkQXg1WERUbVU?oc=5",
+      "title": "Geno Smith leaves Jets game with left knee injury but not before he delivers choice words to Patriots linemen - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLXctS0pmVE5jQmVja3pCYlVEckdCRkdKTVdpdmg5Tzc1eXc1TXJ0R2RSbG1Xd0Y5MTJYM3B0M2Fraldyb1prTHlJZjRrbHl1QnBZbUJhTGZkcl8zZkNXcDJIdkZ1OWJrdGdRQlZySEwxcWZxV290NThyejVocnAwT21CNmZJRG9MNzIwd28zdWs1VnJaQTFhQUo1SHRnTlF3T2RGZFhGcjQyT3lidnNYS1hEdlIyM2lYamplYS1VRQ?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
-      "summary": "Patriots vs Jets Predictions, Odds, NFL Moneyline Pick Action Network How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports Patriots Pregame: New England looks to carry momentum into Week 16 vs. Jets Yahoo Sports",
+      "pubDate": "Sun, 27 Dec 2026 19:22:32 GMT",
+      "summary": "Geno Smith leaves Jets game with left knee injury but not before he delivers choice words to Patriots linemen Fox News",
       "content": [
-        "Patriots vs Jets Predictions, Odds, NFL Moneyline Pick Action Network How to Watch Patriots vs. Jets: TV Channel, Live Stream, Time FOX Sports Patriots Pregame: New England looks to carry momentum into Week 16 vs. Jets Yahoo Sports"
+        "Geno Smith leaves Jets game with left knee injury but not before he delivers choice words to Patriots linemen Fox News"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots - SportsLogos.Net News",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTllfZ3Q0ZnpGc0pnRktSOF9rU2lreV9Hd2l5YXRWeTF4T3Z2R3pydlowVHdqeW1hMUxENFk5Z2g3aUprelNnbW9VSHZXTHgwRUFpTnNzWjBrLWdscElnZnppUGFFQzVoLTdPNkdHd180V1NfS3JIY2I5NVB2anhHZC1fX0M4TTI2R3RyZENDbEduY2JRbGhaWGU5MEtRblJ0RXMzTWtxaGM4OEFuQmRYV3d0bjVsUnkzOFdyYXY3NGFxd3llZncyYjZkN2R6Nl9tY3pZWGJsSQ?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 17:54:55 GMT",
-      "summary": "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News",
-      "content": [
-        "New York Jets Uniforms Today: Black Helmets, Gotham City Rivalries vs. Patriots SportsLogos.Net News"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? - Boston Sports Journal",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGdkVjRPNDl2X1JudVRZQzRSX0pZMEFZVF9wQ0hsWW12N1I4OVF1Vy1uaW01X2NyUnNHWE9rRTliaXRqZ1NMUjVEank1SUVPQ1ZacUcyLW40c3Fvb1dVaGkxN25lTFRGNExuZnRFem8tSFc5ZlpTNHAxVHJLalZsenNzcS1QQVZURkIzTGhVYURYYUhtQlNocFYyVkZUWjNwWE5xcFZmLUc2OUdaQXRfOUZfZ1l6UzNnUVpyTGRORndiVW42VkdKa3BNQnhhTE0?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 17:48:45 GMT",
-      "summary": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal",
-      "content": [
-        "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Geno Smith injury update as Jets QB hurts leg vs. Patriots - USA Today",
+      "title": "Jets' Geno Smith injured, leaves field screaming at Patriots players - USA Today",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUlFvOVV2TDF5cFNEOUhKN1BQNkMyajQ2QW5ydk5VRXA3N1hpTmdOWGV4UThmYWZDb1J6UWxJWFpIOTAxVTkwck9Vdmx4RFNVQnhrSUdSaWtPdGtQQ3dUVHk2akhuSHB5Y01lM3hLckVzQ2VKNndHS182TENvQ252UlYyMXFqaWdfeWZhdmZCZF9FSnVad0dYREkzTE1EUm1MTWZLRElQVTZmR2M?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 18:41:00 GMT",
-      "summary": "Geno Smith injury update as Jets QB hurts leg vs. Patriots USA Today",
+      "pubDate": "Sun, 27 Dec 2026 20:12:00 GMT",
+      "summary": "Jets' Geno Smith injured, leaves field screaming at Patriots players USA Today",
       "content": [
-        "Geno Smith injury update as Jets QB hurts leg vs. Patriots USA Today"
+        "Jets' Geno Smith injured, leaves field screaming at Patriots players USA Today"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Jets quarterback Geno Smith questionable to return vs. Patriots with a knee injury - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaEUxcVlUa0V2YlEzSzczYkE0QUJfTnFVLVgyV0ZKN3B4NGFURzRvdVFqdUtmYmx2YV9zam5ma2dwRXNIQ0xMNzVvbUwxd25BTmNYWS1rcEkzaVBrdEFZVEx3RHpGUEk3a2d5Y0hUU3dubDFzYVkwVGRSQkhOZloxRjNqOHhjTFlsRDdOSVJvWncwTGdsMEMyNQ?oc=5",
+      "title": "New York Jets running back Braelon Allen's 19-yard rush comes via tremendous vision - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZXhxMnIxanVKOEdFZGJrVEJoS1N6TlRvOFRtaGdzcG1Ld0FOMXJfNHdUU2RfWkU4VVdUX2huclJ5QVRJY1NEYWVkb3R2bU9fdGF3REV6c0k4NTdpYmdSd2l1bjAtVF9jcDJBbWkyOVduV3FITWJ3elZaQURRdTJPcGk1WHZObUZZR3kw?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 18:50:50 GMT",
-      "summary": "Jets quarterback Geno Smith questionable to return vs. Patriots with a knee injury Yahoo Sports",
+      "pubDate": "Sun, 27 Dec 2026 20:29:58 GMT",
+      "summary": "New York Jets running back Braelon Allen's 19-yard rush comes via tremendous vision NFL.com",
       "content": [
-        "Jets quarterback Geno Smith questionable to return vs. Patriots with a knee injury Yahoo Sports"
+        "New York Jets running back Braelon Allen's 19-yard rush comes via tremendous vision NFL.com"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Jets QB Geno Smith fumes as he exits with injury after low hit by Patriots’ Milton Williams - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFBwLUZCYURBa21kVm9oNHZteGh0RS03eDRKdjVBV1dqV2tNcW13a1UteV93NWE5c1g0Z2ZtdGFLaWdadjFXZm5ud2pVaE95N095NktwdVVvTG1FRm42UTN4R3d6YzZfRVAzVk5qUW9tSlVaRktKY1dkYUNBR3pJUlVRVXlCcko5V2dHVC1pRjVsNnBfN3U5Q25ZY2NNVnJJYUNTVDdjZFM2Ulp6Y21XVkRpdw?oc=5",
+      "title": "Surprising Report Emerges About New York Jets’ Coaching Outlook - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmRqT1FzUFV2c2staV9uYlpJRFlndEYyUF9PVDBoS2FlZHdwTTkwXzhfcmg2anNfVC1WdDNiUWxZbkRBQ0tSMEM4a0lDZ3VENnVBWmh4aERoeW5XTWREdnV4REVqZ0l1a3Y0am1yUzJBRF9EQ3JpQnhmRGZJSXFwdFo1R2lUdEVlN2hFTmJHRVZRUQ?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 18:45:00 GMT",
-      "summary": "Jets QB Geno Smith fumes as he exits with injury after low hit by Patriots’ Milton Williams New York Post",
+      "pubDate": "Sun, 27 Dec 2026 20:14:57 GMT",
+      "summary": "Surprising Report Emerges About New York Jets’ Coaching Outlook Yahoo Sports",
       "content": [
-        "Jets QB Geno Smith fumes as he exits with injury after low hit by Patriots’ Milton Williams New York Post"
+        "Surprising Report Emerges About New York Jets’ Coaching Outlook Yahoo Sports"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "How Kingsley Enagbare went from unheralded signing to major Jets force - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZmFFZ3BzWFIwV1pMY3FxczFIbTlDdV80TjZfNkRYREE4cjBLa0plUkNmNks0WFROdGt3YTdJRjRrOWJYNjJ1ZFlYLVFaVjRrMi1PUDFrMk9FcTZZNVRfVE4yZ09RdC1rUjY3YWRoandCUlZ0ZmtMYU40dzdZZG85THFSMG5tS2w5Z2stZlZHRWJjZmx2U3JJWGhzU2ZaM29mVW1XdkhqTkZ2VXBt?oc=5",
+      "title": "NFL Insider Delivers Update on Aaron Glenn's Future as New York Jets Coach - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWWExX2otQ1k4dzZLWWFTNkpZaTBsd3l1eUNtZmpZZnF2T09vS2NxVGkxX2R6Z20xRjhtRTB6YzBEdUxYMDRtVjAzQ1hWdWhBRWZUMW1oMjd1VXh5VUVNY3NVc1R0emw2N0RxNmcwUVN6TU5tWndJSlU4Q0dTcXI5Zk9PWUVHLWoyNF8ycU9JZWlwaEU1NG9WY0JrM1A1MXlKTTRKb0tTTDY0czI5ZXc?oc=5",
       "source": "NY Jets Wire",
       "category": "Jets",
-      "pubDate": "Sat, 26 Dec 2026 22:25:00 GMT",
-      "summary": "How Kingsley Enagbare went from unheralded signing to major Jets force New York Post",
+      "pubDate": "Sun, 27 Dec 2026 19:31:00 GMT",
+      "summary": "NFL Insider Delivers Update on Aaron Glenn's Future as New York Jets Coach Newsweek",
       "content": [
-        "How Kingsley Enagbare went from unheralded signing to major Jets force New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "NFL Week 16 live scores and updates: Jets leading Patriots; Latest from today’s games - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEVFTUpGMGlJYzBQY21nMl9sN2xqczhTOXZ4OERsZWQwZFBRMlZBQ1A1SHJjWjNORmdlY0F0U0tka3RROUxPX2llRzVoT0hfYkI4RXM5VWYxR2NsaFpVNXZWQnhTSFRLLXJ0aWgxY3Q2RlpMSzBzSTh0ZFlIU0phMkw0NDJuS1FLS2ZhQnJhUWpyNjlDTEJjWnFuSmpiWHZUeUtJMWtDNmxfTG9UNzJYLUo5U0EyZw?oc=5",
-      "source": "NY Jets Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 19:26:16 GMT",
-      "summary": "NFL Week 16 live scores and updates: Jets leading Patriots; Latest from today’s games The New York Times",
-      "content": [
-        "NFL Week 16 live scores and updates: Jets leading Patriots; Latest from today’s games The New York Times"
+        "NFL Insider Delivers Update on Aaron Glenn's Future as New York Jets Coach Newsweek"
       ],
       "image": "",
       "type": "article",
@@ -615,14 +573,112 @@
       "spoiler": false
     },
     {
+      "title": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? - Boston Sports Journal",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGdkVjRPNDl2X1JudVRZQzRSX0pZMEFZVF9wQ0hsWW12N1I4OVF1Vy1uaW01X2NyUnNHWE9rRTliaXRqZ1NMUjVEank1SUVPQ1ZacUcyLW40c3Fvb1dVaGkxN25lTFRGNExuZnRFem8tSFc5ZlpTNHAxVHJLalZsenNzcS1QQVZURkIzTGhVYURYYUhtQlNocFYyVkZUWjNwWE5xcFZmLUc2OUdaQXRfOUZfZ1l6UzNnUVpyTGRORndiVW42VkdKa3BNQnhhTE0?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 19:30:00 GMT",
+      "summary": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal",
+      "content": [
+        "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m. - Can DeVito do it again in homecoming? Boston Sports Journal"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots - SportsLogos.Net News",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTllfZ3Q0ZnpGc0pnRktSOF9rU2lreV9Hd2l5YXRWeTF4T3Z2R3pydlowVHdqeW1hMUxENFk5Z2g3aUprelNnbW9VSHZXTHgwRUFpTnNzWjBrLWdscElnZnppUGFFQzVoLTdPNkdHd180V1NfS3JIY2I5NVB2anhHZC1fX0M4TTI2R3RyZENDbEduY2JRbGhaWGU5MEtRblJ0RXMzTWtxaGM4OEFuQmRYV3d0bjVsUnkzOFdyYXY3NGFxd3llZncyYjZkN2R6Nl9tY3pZWGJsSQ?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 17:54:55 GMT",
+      "summary": "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots SportsLogos.Net News",
+      "content": [
+        "New York Jets Wearing Black Helmets, “Gotham City Football” Rivalries Uniforms Against New England Patriots SportsLogos.Net News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "NFL Week 16 live scores and updates: Latest from today’s games with Jets crushing Patriots - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEVFTUpGMGlJYzBQY21nMl9sN2xqczhTOXZ4OERsZWQwZFBRMlZBQ1A1SHJjWjNORmdlY0F0U0tka3RROUxPX2llRzVoT0hfYkI4RXM5VWYxR2NsaFpVNXZWQnhTSFRLLXJ0aWgxY3Q2RlpMSzBzSTh0ZFlIU0phMkw0NDJuS1FLS2ZhQnJhUWpyNjlDTEJjWnFuSmpiWHZUeUtJMWtDNmxfTG9UNzJYLUo5U0EyZw?oc=5",
+      "source": "NY Jets Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 20:32:53 GMT",
+      "summary": "NFL Week 16 live scores and updates: Latest from today’s games with Jets crushing Patriots The New York Times",
+      "content": [
+        "NFL Week 16 live scores and updates: Latest from today’s games with Jets crushing Patriots The New York Times"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUUZJSlhsSENMWERSbGNCOEF5YldIZER3M0dCU1hYRS1reWtsZ3NBY294UVJ0czVIRFNRSi1LTFRFY3Y1STVvVUx0V0JXY1ZFUWFaWmVULWlZeTBKN0JyZ0dDUnFjLXdwdllYX1YxYVhUdzdscE9QcVg4cFhsVHI3YWlDajhPcnBSSGppSDM5RQ?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 16:00:02 GMT",
+      "summary": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 Yahoo Sports",
+      "content": [
+        "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm5OSXg2c285dURkNkZvSUZlbHM4ZzV0bFJvbVh1NkxUY0RwM2phMV9rYlpyZnFhd0tCZjAzNzlxRVRYWE9wUjJhWXplTFBfbVJmRGtseFNwSnJHQXRCR1ZFX3NCME80U0NZdkt4b1Bab3g1RGdsU0xyUDlVU3dsLWtfU0h6X21CU0Zla1NmclFIZ3RQNjVYQ2l6UlpNNUV1MW54SG5n?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 18:29:04 GMT",
+      "summary": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com",
+      "content": [
+        "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Injury Report: Statuses for Giants vs. Lions - Giants.com",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52NXFWci1SZkdaNTlvbmlmMmtwUjZiX0ZYY28tOFdXUDdyZk1HcXcza3RNWEpsQzI1V2NSLXlITlFoRGNwY2RvYmJoeExPdF9vOEdWSnJucnJUakdTb1lhOUNFOFZpRmQ1VU1rcnZaWkMxNloyUmJDVTZB?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
       "pubDate": "Sat, 26 Dec 2026 08:00:00 GMT",
-      "summary": "Injury Report: Statuses for Giants vs. Lions Giants.com Predictions: Lions vs. New York Giants The Detroit News John Harbaugh Sizes Up Giants' Tough Monday Night Test vs. Lions Yahoo Sports",
+      "summary": "Injury Report: Statuses for Giants vs. Lions Giants.com",
       "content": [
-        "Injury Report: Statuses for Giants vs. Lions Giants.com Predictions: Lions vs. New York Giants The Detroit News John Harbaugh Sizes Up Giants' Tough Monday Night Test vs. Lions Yahoo Sports"
+        "Injury Report: Statuses for Giants vs. Lions Giants.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "4 keys to a Lions victory over the Giants in Week 16 - Pride Of Detroit",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVgxWjRyaWhPTlpqMWFqcHNoU29KNTJfdGM5Y3Z4OFRHbVZ6WGtzd2gwcklGYnJDOEtzV0EwWm1MMDA1M2UtWEtGOG1RdGI4SlpTVnowNlVaNnZjWDR4WTV3Qk9XcmJCcFM3YWhBVnpwYU9wLWdpUGdSSFFaM1JxNDBKSzJaMWJZQ3FFR3dKdm5lSEtNX1F5SWFtOFZPUmlLcVl3bzBqRk00UnJZT1FHZjkycFhhUkF3d201ZlpR?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sat, 26 Dec 2026 16:21:12 GMT",
+      "summary": "4 keys to a Lions victory over the Giants in Week 16 Pride Of Detroit",
+      "content": [
+        "4 keys to a Lions victory over the Giants in Week 16 Pride Of Detroit"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Detroit Lions Week 16 Preview Against New York Giants - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnQ0bVJKdFB4a1hnVWNReXF2a21Ma2FsN2M3ZzRoT0xJRDZzRDc3c3hKUldDNXU1QUFxWHBxUzMtNzZzYWJkWnctUUVqVUNmNnF1dEwySjFlT0ItLWltRWFxRlZkM0lFQmQ0emhwUVA0NEVOS3BreHZmZUxNNHpocHkzQzVxWkFnbVRkQQ?oc=5",
+      "source": "NY Giants Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 19:42:28 GMT",
+      "summary": "Detroit Lions Week 16 Preview Against New York Giants Yahoo Sports",
+      "content": [
+        "Detroit Lions Week 16 Preview Against New York Giants Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -699,84 +755,28 @@
       "spoiler": false
     },
     {
-      "title": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 - FOX Sports",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXdKbzZMamRpR3VQdjRuMnREbzgxRUhYNHQyb0tEZTdNSE5wNDM3dDFGQnVsSDZ3YUg5Z0JpMVVHUzZ0Nm9jbFZKc1NWN3dnWGNxYWJNUmljSlFXbUUtYTBYWXpWdVBncFdlYk1GbjBIREN0ODBkRVd2OUNiTmpnZmZrUEt2TU9GcDJmaS1BcFNpN2lDRVZveDBpRDdGQdIBngFBVV95cUxQV3NHeGVmWWh4X1Y5Q2NSZF9lUjJZcnhaemxmR3dkNDVFN0diMEpTRWNHSVlwT082NWhxc1M3ZS1Gc2VkOXRqd0hqalBURXhPQVcza29TRGxjdkdYXzZBWWVMWmUzbDNMOHNrcnliYWRQdWM1YWx4XzViVW1oMzFkdWxGZ0s4QXhiVDduRS1kenRrUmFYMW51MmZMVEI2Zw?oc=5",
+      "title": "Giants encouraged by J.J. McCarthy's growth on and off the field - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0VwdWp3aHJ2VDZ6cER0NDRWdG5MTW95bTFvd1RqaFFpa3hLaVZGcFJoMGNjOHJwMFRVMEFTY2hIX24wZmpSTVpWQm80TE01SzFaT0JvTUtCOHFucXQtMDdyQUYwUzN0NGIyNk43QldEWFlnY0FBUkJ6ZE5FN2s1WVV6dlhqakRvSkJLa291SFRSN3FIZV9J?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 17:38:24 GMT",
-      "summary": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 FOX Sports",
+      "pubDate": "Sun, 27 Dec 2026 19:14:29 GMT",
+      "summary": "Giants encouraged by J.J. McCarthy's growth on and off the field ESPN",
       "content": [
-        "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 FOX Sports"
+        "Giants encouraged by J.J. McCarthy's growth on and off the field ESPN"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots - NFL.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm5OSXg2c285dURkNkZvSUZlbHM4ZzV0bFJvbVh1NkxUY0RwM2phMV9rYlpyZnFhd0tCZjAzNzlxRVRYWE9wUjJhWXplTFBfbVJmRGtseFNwSnJHQXRCR1ZFX3NCME80U0NZdkt4b1Bab3g1RGdsU0xyUDlVU3dsLWtfU0h6X21CU0Zla1NmclFIZ3RQNjVYQ2l6UlpNNUV1MW54SG5n?oc=5",
+      "title": "3 Detroit Lions Under Most Pressure Against New York Giants - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzVBZFlOcmVhY00ydnhYd1FOX3NydmllMHlEVHRWNFpsRFVVWEQ4aFp6emkwb292Ym1xdXIxSEpYb0lkdnB4am5MM1hCU0xvc2s0RWNDMDRpdGFZM3NKNTB5SDY3cElycnpMQ3dOdVJwc19aay0wdVJNZ3hlSXA4VVJoSkJjUk1BRjFCa3BISmJXZnNCcU9iMmtfd2c?oc=5",
       "source": "NY Giants Wire",
       "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 18:29:04 GMT",
-      "summary": "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com",
+      "pubDate": "Sun, 27 Dec 2026 19:34:31 GMT",
+      "summary": "3 Detroit Lions Under Most Pressure Against New York Giants Sports Illustrated",
       "content": [
-        "Geno Smith's 20th TD pass of 2026 pinpoints Isaiah Williams against Patriots NFL.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Commanders 24-21 Giants (Nov 12, 2026) Final Score - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96emFZekhxWDI3NWdRQzZsTmpZV2R6eURhcXh2TVFsQmRFeXhsLUNKUUx5TFdIOUlvVmw4cFZnWEdKMkE4X3RqbHlrbENVS0JUcWU0UkZONTZfWnZTSW1fMXY1VlZHS3dudHViUnFWNEw2Mmgt?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Fri, 15 May 2026 00:24:58 GMT",
-      "summary": "Commanders 24-21 Giants (Nov 12, 2026) Final Score ESPN",
-      "content": [
-        "Commanders 24-21 Giants (Nov 12, 2026) Final Score ESPN"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "NOTEBOOK: St. Brown questionable for Lions-Giants - Detroit Lions",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFBDMHliX1NQQVZ1cUpBUkFZVFktTE0wTk1HaFpJNUVNY0p3QmZPZ1YzMmRYWlNQb3VjY0lLTjJJM2tMZWh1b01abmpUay1mRUlVNUtxTmdxeFBqUVpsVXNyTHBMM2s5cU8wem5pT1pROTZIV2x4WlFnbWplanJ5ZUpDV1BKU2ktWUpDbE5tUlFNMi1fU3c?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sat, 26 Dec 2026 20:53:17 GMT",
-      "summary": "NOTEBOOK: St. Brown questionable for Lions-Giants Detroit Lions",
-      "content": [
-        "NOTEBOOK: St. Brown questionable for Lions-Giants Detroit Lions"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Giants rule 4 players out, expose area Lions can exploit - Lions Wire",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbi05bXlfNHhZd0VuS3ZEZWtWSlk4NnJsQ09oeXJDajlPMi0wRDNzQnU3cjlkM3pTMEtKRjJxa0ZQTmVnZ2ExRS1PcFpRRG1YWXBSTlNNcDZZWkJCWjRfeXJLeDFrMTlKMEFLSzEzSzdtYmhLVTZfWldqME5Mckk4cUlhLWZCM2RzV2RwYWo4VTJkUGhIS0h2OVcxYmJ1a1o4bGgySWlxSTBuUHFwek1qSEsxbDAybGlDamtlUnVjckktTE4xV1VSbw?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sat, 26 Dec 2026 22:15:00 GMT",
-      "summary": "Giants rule 4 players out, expose area Lions can exploit Lions Wire",
-      "content": [
-        "Giants rule 4 players out, expose area Lions can exploit Lions Wire"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazkyQkxTNlpjOXBlcE9lMGdMY1M3czVuNFpIQndZLTR3aWFKNUhoYk9lYlBKZU01aXhXRGJlb1FFaGFXemZLRV9MTmlCN0RUNThCUTZIZW1HU21FNXVjV0ZXOFg3ellCVmtxY1RfYWtUaGt4ZVJLRzV3V0NWWTlXaEotdGF3RTdwT3Nhbl9KdlB2bExEN25mMzJQYw?oc=5",
-      "source": "NY Giants Wire",
-      "category": "Giants",
-      "pubDate": "Sun, 27 Dec 2026 16:00:01 GMT",
-      "summary": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 Sports Illustrated",
-      "content": [
-        "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026 Sports Illustrated"
+        "3 Detroit Lions Under Most Pressure Against New York Giants Sports Illustrated"
       ],
       "image": "",
       "type": "article",
@@ -811,14 +811,14 @@
       "spoiler": false
     },
     {
-      "title": "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene - Looper",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGliT0dsUXV0blI0dHpWemg3LTMtU3d3S2p6dXBKWldhOUl6ZHRqZWM1b0QzMVNpbUhmaXJhTkhjcXVpN3lWOUx2WkMwUkExSlU3LXU3UjZwNmItY0R3N3JBcXVUWVRjb1BOS1FJSlpMRFdJTDdoWnJFNWg5Wnd2NGhmZTVHVWR3OWprS1FGbHRvbFk?oc=5",
+      "title": "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score - Polygon.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMnhBd3BibzJrbHdOM1I1UENTWmhjdEVPV3FlOUFhVUZGQWphcm96b1RXREdMeUE3d1hTME1rNDc1YlkyVHhJSDNjVlR4Rjlpc1E1V1dnekZJN2gwbXNKendOQlI5anRsV0wzck5oN3R4UHNFQV9sS3ROUkZabS1WbGxTRQ?oc=5",
       "source": "Marvel Wire",
       "category": "Marvel",
-      "pubDate": "Sat, 26 Dec 2026 13:18:00 GMT",
-      "summary": "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene Looper",
+      "pubDate": "Sat, 26 Dec 2026 13:00:18 GMT",
+      "summary": "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score Polygon.com",
       "content": [
-        "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene Looper"
+        "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score Polygon.com"
       ],
       "image": "",
       "type": "article",
@@ -847,6 +847,34 @@
       "summary": "What Avengers: Doomsday's Red Hulk Post-Credits Scene Means For Secret Wars BGR",
       "content": [
         "What Avengers: Doomsday's Red Hulk Post-Credits Scene Means For Secret Wars BGR"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene - Looper",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGliT0dsUXV0blI0dHpWemg3LTMtU3d3S2p6dXBKWldhOUl6ZHRqZWM1b0QzMVNpbUhmaXJhTkhjcXVpN3lWOUx2WkMwUkExSlU3LXU3UjZwNmItY0R3N3JBcXVUWVRjb1BOS1FJSlpMRFdJTDdoWnJFNWg5Wnd2NGhmZTVHVWR3OWprS1FGbHRvbFk?oc=5",
+      "source": "Marvel Wire",
+      "category": "Marvel",
+      "pubDate": "Sat, 26 Dec 2026 13:18:00 GMT",
+      "summary": "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene Looper",
+      "content": [
+        "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene Looper"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday - Comic Book Resources",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRlRmlMZUloeFFNeGFuZDVpa1diTlNNQ2JQaHBpNVV2aG1URHpZQk9QZF9qcms3OGo4VHB1WnY0VzZONUxIRUpmMnNrUVA2S3Etcl9FN1VTMlh1WnY2YlI1ZUVkOGdxUWEtS1d3WWd0VGdROFhnSGUzMkpiRldlV2xtaWI?oc=5",
+      "source": "Marvel Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 04:00:12 GMT",
+      "summary": "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday Comic Book Resources",
+      "content": [
+        "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday Comic Book Resources"
       ],
       "image": "",
       "type": "article",
@@ -895,6 +923,20 @@
       "spoiler": false
     },
     {
+      "title": "Joe Russo Dances Around Popular Loki Doomsday Fan Theory - Comic Book Resources",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeWdfX1o1bXljWU5TUy1GR2ExRUJaWTdjaVpZX2pUdE9ITGRVVVh0T0FsX0ZEU3p4Y2JjVDVvcXEtY1JKZXNvVXpTT3pjNFdtTFFVZG1Xc09YSlZDa3FsOUwzNjRybG9HVE9uMg?oc=5",
+      "source": "Marvel Wire",
+      "category": "Marvel",
+      "pubDate": "Fri, 25 Dec 2026 19:00:11 GMT",
+      "summary": "Joe Russo Dances Around Popular Loki Doomsday Fan Theory Comic Book Resources",
+      "content": [
+        "Joe Russo Dances Around Popular Loki Doomsday Fan Theory Comic Book Resources"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Every MCU Post-Credits Scene Killed By Avengers: Doomsday - ScreenRant",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uOEZZbVlUMkFyUlFSNzlRVThLVTlJS1NSVkRuWEp6eHhNaDVoMkUyR1N1RTdKVnhFeXJ5TUZHN2tadi1IUlZqSC1XdFpldTBLX1BCSHlpd0pjaE1QaU55ejNTenB4VExHQWtmUGxORlJKRW5peXJTYXlYaHE?oc=5",
       "source": "Marvel Wire",
@@ -903,48 +945,6 @@
       "summary": "Every MCU Post-Credits Scene Killed By Avengers: Doomsday ScreenRant",
       "content": [
         "Every MCU Post-Credits Scene Killed By Avengers: Doomsday ScreenRant"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Avengers: Doomsday officially makes box-office history (but not the good kind) - Bam Smack Pow",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHU5aWVDcV9OMkFtM01YclhVbXpGNEhUTUdDdUJBeDdsb2g0UlJkNUlEUUpRbHZ1SldJazdySHZKbjV6WjNNRWNpX0dqT2RrR3dLLTJVb28zWlF2MGtCczB4dkdtQmdhTnlsSGtiVHJmWVFPaU5SWEpLZDh2X0pCSWxpcGkyX2RkMkRmN1VNbTlNaGZhUGtjOHc2LVEyTXZ6XzJBT0Nn?oc=5",
-      "source": "Marvel Wire",
-      "category": "Marvel",
-      "pubDate": "Sat, 26 Dec 2026 20:13:08 GMT",
-      "summary": "Avengers: Doomsday officially makes box-office history (but not the good kind) Bam Smack Pow",
-      "content": [
-        "Avengers: Doomsday officially makes box-office history (but not the good kind) Bam Smack Pow"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Why Doctor Doom Carefully Abducts Certain Marvel Heroes Clarified In Avengers: Doomsday - ScreenRant",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYmZfbU9mWmdoOTFNZ01YalcwRk5ZRVhSamVORmpHWUhhbHI2OFlzc251MkdlN3dqTDhNbG9rM2t3OXY1NVpKSEdMSTRVdmJPMDlsQUNTQi1ESWxMUFphdU43emgxNHkzVE53T01DV1p0VXY0T2hreUF5RVRiOXBlMDdjZEZnR0VXN216djM0Uml3T2g1ZUlIcEdR?oc=5",
-      "source": "Marvel Wire",
-      "category": "Marvel",
-      "pubDate": "Fri, 25 Dec 2026 20:00:18 GMT",
-      "summary": "Why Doctor Doom Carefully Abducts Certain Marvel Heroes Clarified In Avengers: Doomsday ScreenRant",
-      "content": [
-        "Why Doctor Doom Carefully Abducts Certain Marvel Heroes Clarified In Avengers: Doomsday ScreenRant"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Power Ranking Avengers: Secret Wars' 10 Most Powerful Characters After Doomsday - ScreenRant",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmhOZFh0NWlDYXB3cTVzZGIzZkticGRCb0cxdURJLWQ5OVR3U19DVUd1c3FQZmRvc090dkdNdEE5cldEeHlfeEQtTkcxVks0SlFYQTJUdXBLa2o3bk9POGNTVURfd2tFNjZ4a2pBVGdYc0p0T1VJU1k0OUFmSzNMUFlmaXdWOXhYV243d0t0dw?oc=5",
-      "source": "Marvel Wire",
-      "category": "Marvel",
-      "pubDate": "Fri, 25 Dec 2026 01:02:00 GMT",
-      "summary": "Power Ranking Avengers: Secret Wars' 10 Most Powerful Characters After Doomsday ScreenRant",
-      "content": [
-        "Power Ranking Avengers: Secret Wars' 10 Most Powerful Characters After Doomsday ScreenRant"
       ],
       "image": "",
       "type": "article",
@@ -1133,20 +1133,6 @@
       "spoiler": false
     },
     {
-      "title": "TKO Q2 Revenue Climbs 18% as UFC, WWE Drive Growth - TicketNews",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVTRJNHpBckdxbTNmNjBKZW5PRWcxVmtmMEZIWGVPZXBYektOLWlYSEhQU090VUZidEdHNjM0aHNZc1R0RVpTQUVCRzFHemlfTkxweHZ2RnhNcS02Y280U0pKQXJ6X1R3MmFjMzMwamJJZmpIUmZGNnNSZ09jbmFzaXhSdXFqcHNkMjU4cg?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Wed, 23 Dec 2026 18:28:42 GMT",
-      "summary": "TKO Q2 Revenue Climbs 18% as UFC, WWE Drive Growth TicketNews",
-      "content": [
-        "TKO Q2 Revenue Climbs 18% as UFC, WWE Drive Growth TicketNews"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE finances - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04VS1wd1hBVXZkeFhYdEVTNmN2T1ZlMHZuSzlSclBQZGpkWVFmbmFIV2JncUo1bzBvWFpkWnphdl90Y3c2enRFS1VjWGI1MXIt?oc=5",
       "source": "Pro Wrestling Biz",
@@ -1173,20 +1159,6 @@
       "image": "",
       "type": "article",
       "spoiler": true
-    },
-    {
-      "title": "AEW Revolution: Revised ticket sales count paints slightly rosier picture - Cageside Seats",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPenM3ZEtoZ0VnUXVkaVM3dFM0QzFLTzZoZy0yTy1tajc1YVcxODhiclRxRE5lZlJPbElUUnFhcUkwVFd2VFQwbDI5SlNjRjBZYTUyUFFDTENYdFNfem5DUHZ3d19yTHo3aGVGYXhXZGFacHFzUGh4OHVDYnctT1ZseUJkSnhoaUlzV0plQ1NMUVZSREt3Um5TVnVBeHQtNnljdF9UNk01cGw2UjZFMEUyREZMcw?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Wed, 23 Dec 2026 15:30:00 GMT",
-      "summary": "AEW Revolution: Revised ticket sales count paints slightly rosier picture Cageside Seats",
-      "content": [
-        "AEW Revolution: Revised ticket sales count paints slightly rosier picture Cageside Seats"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
     },
     {
       "title": "WWE Raw In Perth Ratings & Viewership Report: 12/14/2026 - Yahoo Sports",
@@ -1253,6 +1225,34 @@
       "summary": "WWE Raw in Perth records 1.8 million viewers on Netflix, John Cena Classic not in global top 10 POST Wrestling",
       "content": [
         "WWE Raw in Perth records 1.8 million viewers on Netflix, John Cena Classic not in global top 10 POST Wrestling"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Announces Raw Returns of Oba Femi and John Cena - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWxSVnpYTWJVeW9Fd3JlLUREOEMzTXdNaFNQWTFqU2M0ZXA1REFEVDEzUnJVTnhfSlFwZlczNjlQRGw4blV2YzMzQWxkMHY5a3MxcjZhQUcwNkRBVDFDZklkOXFWQVlwbkhZVENhMld5Y1hqeXdHcGJWSFlyYVpOS0VLc01fY21YQ1JsNW9jLUczX0RHT2hNaVpB?oc=5",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
+      "pubDate": "Fri, 25 Dec 2026 17:43:19 GMT",
+      "summary": "WWE Announces Raw Returns of Oba Femi and John Cena Sports Illustrated",
+      "content": [
+        "WWE Announces Raw Returns of Oba Femi and John Cena Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0l4US04Y3NlOXEwN3Bnajl0ai1hTmFvaHY0NE9WMlk3NGdWbHp3RmhSbUNlMXV0bXhDelY2cFhEZlJ3U1RGUy1LRFp5WHRFN0MzM1ZiejB1RUNvNDkzWi1QdWNOZW16ZlJuWWJQQ0lneWF4dUZjVlFDekRVSlVMQ3ZZcUltSnNteElDWGxMeVZtVFF2cjZVY2JUTjAxRVBSekx5amxJMlNkb0JULXBKYjVwSFBzR1VuTmUwZWhhc216Uk12b0ZFSHNPR3otNlBXVHpTY2p2a2pxOEpOdHphdA?oc=5",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 11:37:06 GMT",
+      "summary": "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews NewsBreak: Local News & Alerts",
+      "content": [
+        "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews NewsBreak: Local News & Alerts"
       ],
       "image": "",
       "type": "article",
@@ -1329,20 +1329,6 @@
       "spoiler": false
     },
     {
-      "title": "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeFJSWW5XeU5UdkF5Tm1HSDA0aWQwMGRJbk5jNExuRlJvU1dkQWRrcFk3OEtkVTdXQ2R1RVhkQ00ydXhoSjdqLUhDTGhaUHBGNHhGdi1IQTc1YzFCLVFpN3laTmFLWXdVbXpEd0lzWUF4aXhLUFFVWTNDVTRsNW1NMFJPQzA1eDQwMUhlcnpyOFZUQWtLV2NzbjA3Rmgzb0JmU3hZN1VkeGdtT2lFbEJTSnhKQXk1dHJDcl9PXy1JdGFxVHQtTVNDRmtTWF95NmNDdkFtWA?oc=5",
-      "source": "Contracts & Gates",
-      "category": "Business",
-      "pubDate": "Sun, 27 Dec 2026 14:08:15 GMT",
-      "summary": "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG NewsBreak: Local News & Alerts",
-      "content": [
-        "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "AEW Could Offer Bayley a Lucrative Deal as WWE Contract Nears Expiration — Report - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMk52QmctZFpmUDF3SmluMjd6Ul9CMjMwSjNaUkxWellqNnUwTE9ERk5MWWIyNm80dnhoVWRBTWtUWU9LektsTVh4aVBSLVRIcTJVNTVQb1BObWlsbnpQQVZRVnRfcE93QmxHVTdFcEhGYTJ6dTNUNGd6emlFTDVWQWdLWHNDWjhiQjJheFdLSjFiR1NoQ2c?oc=5",
       "source": "Contracts & Gates",
@@ -1365,6 +1351,20 @@
       "summary": "Backstage Update On Kazuchika Okada's AEW Contract Wrestling Inc.",
       "content": [
         "Backstage Update On Kazuchika Okada's AEW Contract Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeFJSWW5XeU5UdkF5Tm1HSDA0aWQwMGRJbk5jNExuRlJvU1dkQWRrcFk3OEtkVTdXQ2R1RVhkQ00ydXhoSjdqLUhDTGhaUHBGNHhGdi1IQTc1YzFCLVFpN3laTmFLWXdVbXpEd0lzWUF4aXhLUFFVWTNDVTRsNW1NMFJPQzA1eDQwMUhlcnpyOFZUQWtLV2NzbjA3Rmgzb0JmU3hZN1VkeGdtT2lFbEJTSnhKQXk1dHJDcl9PXy1JdGFxVHQtTVNDRmtTWF95NmNDdkFtWA?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Sun, 27 Dec 2026 14:08:15 GMT",
+      "summary": "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG NewsBreak: Local News & Alerts",
+      "content": [
+        "Liv Morgan reacts to WWE changing advertised title match against Bayley at MSG NewsBreak: Local News & Alerts"
       ],
       "image": "",
       "type": "article",
@@ -1483,20 +1483,6 @@
       "spoiler": false
     },
     {
-      "title": "TNA Wrestling Confirms New Deal With Longtime Star - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU25STkU0RU01WE15X1FsVnk0MjFwenczbHpyMGo0dklrSXk0TWY4R1hHQzRuUU1LcmM2TGtWUEdldS0wSjhjcXJLWXotU3JjVGZMdFVQaVlDMjZ0aENxdGVYNG1DOU01SzAyLV83ZW5CTm83ZnUwV2k2X0U2c1pCdFNwQjRfcjQ?oc=5",
-      "source": "Indie Biz Wire",
-      "category": "Business",
-      "pubDate": "Tue, 22 Dec 2026 16:36:00 GMT",
-      "summary": "TNA Wrestling Confirms New Deal With Longtime Star AOL.com",
-      "content": [
-        "TNA Wrestling Confirms New Deal With Longtime Star AOL.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Update On When Leon Slater's TNA Contract Is Expected To Expire - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1RpZVQwWVlINXp0bDdXRHBKU0F6dkJVRlVld1E1Ri12cGxwT0JMTnBKeHV6eUNtdXpqNXlqQzlzQU10d0dueDFEN3BfaEo5TklEQkVoZDBGZTVMSTg0M1MwaGZteDFjU01wOXpZbGI0aDNRa29Td0wtOEt5Z0R3RXc3RzdzQW10dEZXWWt3?oc=5",
       "source": "Indie Biz Wire",
@@ -1589,6 +1575,20 @@
       "summary": "GCW becomes ‘streaming free agent’ as Triller relationship ends F4W/WON",
       "content": [
         "GCW becomes ‘streaming free agent’ as Triller relationship ends F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc25VcVBHYnlfUTVuM0R0eTdMOG1LWGlUdnZZZkx5ckdaeHdmVzk3MHk0LUFNU25XbFNrb2ZpSjZyRTBvaUpQSVhJT0R3dHNnUmwtQk1ZaGZDblMwZWJzOURxMnVNemFVd29MVFVMZXMxdXBDR3hBX1hmZTRROHQ5V1AxRmVvM1liUkJyTlR5Ulh6cWh3ZW5wMDJyUHNKTE9UUXA1M0tPZWJHNkpX?oc=5",
+      "source": "Indie Biz Wire",
+      "category": "Business",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "summary": "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement Wrestling Inc.",
+      "content": [
+        "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement Wrestling Inc."
       ],
       "image": "",
       "type": "article",
