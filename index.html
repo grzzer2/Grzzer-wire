@@ -195,14 +195,18 @@
       padding: 16px; display: flex; flex-direction: column; justify-content: space-between;
     }
     .tele-head {
-      display: flex; align-items: center; justify-content: space-between;
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
       border-bottom: 2px solid var(--accent); padding-bottom: 8px; margin-bottom: 12px;
     }
     .tele-head h3 {
       margin: 0; font-family: "Barlow Condensed", sans-serif; font-style: italic;
       font-size: 19px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
+      white-space: nowrap;
     }
-    .tix-tabs { display: flex; gap: 5px; }
+    .tix-tabs {
+      display: flex; gap: 5px; flex-wrap: wrap; max-width: 220px;
+      max-height: 62px; overflow-y: auto; justify-content: flex-end;
+    }
     .tix-tab {
       background: var(--surface-2); border: 1px solid var(--line); color: var(--muted);
       font-size: 10px; font-weight: 800; text-transform: uppercase; padding: 4px 8px; border-radius: 3px; cursor: pointer;
@@ -396,8 +400,8 @@
       trending: [],
       ticketHistory: {},
       ticketEvents: [
-        { id: "rev2027", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
-        { id: "wm43", label: "WM 43", event: "WWE WrestleMania 43 • Night One", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
+        { id: "rev2027", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "Apr 10, 2027", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
+        { id: "wm43", label: "WM 43", event: "WWE WrestleMania 43 • Night One", date: "Apr 10, 2027", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
       ],
       items: [],
       ticker: []
@@ -568,7 +572,7 @@
     }
 
     function sparkSvg(points) {
-      if (!points || points.length < 2) return `<div style="font-size:10px;color:var(--muted);">Logging 12h snapshots… (${points ? points.length : 0} pt)</div>`;
+      if (!points || points.length < 2) return `<div style="font-size:10px;color:var(--muted);">Logging 1h snapshots… (${points ? points.length : 0} pt)</div>`;
       const w = 280, h = 42, pad = 3;
       const vals = points.map(p => p.v);
       const min = Math.min(...vals), max = Math.max(...vals), span = Math.max(max - min, 1);
@@ -594,7 +598,7 @@
                 ${events.map((e, i) => `<button class="tix-tab ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};render()">${esc(e.label)}</button>`).join("")}
               </div>
             </div>
-            <div class="tele-event">${esc(t.event)}</div>
+            <div class="tele-event">${esc(t.event)}${t.date ? ` <span style="color:var(--muted);font-weight:500;">• ${esc(t.date)}</span>` : ""}</div>
             <div class="tele-big">
               <strong class="num">${esc(t.distributed)}</strong>
               <span class="tele-delta num">${esc(t.delta)}</span>
@@ -608,7 +612,7 @@
           <div class="tele-stats num">
             <div class="tstat"><strong>${esc(t.available)}</strong><span>Available</span></div>
             <div class="tstat"><strong>${esc(t.getIn)}</strong><span>Get-In</span></div>
-            <div class="tstat"><strong>${hist.length}</strong><span>12h Pts</span></div>
+            <div class="tstat"><strong>${hist.length}</strong><span>1h Pts</span></div>
           </div>
         </aside>`;
     }
