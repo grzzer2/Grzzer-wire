@@ -264,7 +264,7 @@
     .vtitle { margin: 0; font-size: 13.5px; font-weight: 800; line-height: 1.3; cursor: pointer; }
     .vtitle:hover { color: var(--gold); }
 
-    /* Lower Split: Wire Stack + Feed Status */
+    /* Lower Split: Wire Stack + Feed Status / X Watchlist */
     .lower-split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; padding-bottom: 64px; }
     .wire-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 10px; }
     .wrow {
@@ -280,6 +280,26 @@
 
     .rail-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 14px; }
     .rail-card h4 { margin: 0 0 10px; font-family: "Barlow Condensed", sans-serif; font-size: 16px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+
+    .x-group { margin-bottom: 11px; }
+    .x-group:last-child { margin-bottom: 0; }
+    .x-group-lbl {
+      font-size: 9.5px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: .09em; color: var(--muted); margin-bottom: 6px;
+    }
+    .x-links { display: flex; flex-wrap: wrap; gap: 5px; }
+    .x-pill {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: var(--surface-2); border: 1px solid var(--line);
+      color: #e2e8f0; text-decoration: none;
+      font-size: 10.5px; font-weight: 700;
+      padding: 4px 8px; border-radius: 4px;
+      transition: all .14s ease;
+    }
+    .x-pill:hover { background: var(--surface-3); border-color: var(--accent); color: #fff; }
+    .x-pill.tix:hover { border-color: #10b981; }
+    .x-pill.aew:hover { border-color: #e11d2e; }
+    .x-pill.wwe:hover { border-color: #f59e0b; }
 
     .trend-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
     .trend-lbl { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
@@ -752,6 +772,42 @@
                 Articles Shown: <strong style="color:#fff;">${articles.length}</strong><br>
                 Videos Matched: <strong style="color:#fff;">${videos.length}</strong><br>
                 Last Sync: <strong style="color:#fff;">${esc(dt)}</strong>
+              </div>
+            </div>
+
+            <div class="rail-card">
+              <h4>X Watchlist</h4>
+              <div class="x-group">
+                <div class="x-group-lbl">Tickets &amp; Gates</div>
+                <div class="x-links">
+                  <a class="x-pill tix" href="https://x.com/WrestleTix" target="_blank" rel="noopener">@WrestleTix ↗</a>
+                  <a class="x-pill tix" href="https://x.com/AEWTicketMap" target="_blank" rel="noopener">@AEWTicketMap ↗</a>
+                  <a class="x-pill tix" href="https://x.com/wrestlenomics" target="_blank" rel="noopener">@wrestlenomics ↗</a>
+                </div>
+              </div>
+              <div class="x-group">
+                <div class="x-group-lbl">AEW &amp; Indie</div>
+                <div class="x-links">
+                  <a class="x-pill aew" href="https://x.com/AEW" target="_blank" rel="noopener">@AEW ↗</a>
+                  <a class="x-pill aew" href="https://x.com/GCWrestling_" target="_blank" rel="noopener">@GCWrestling_ ↗</a>
+                  <a class="x-pill aew" href="https://x.com/SeanRossSapp" target="_blank" rel="noopener">@SeanRossSapp ↗</a>
+                </div>
+              </div>
+              <div class="x-group">
+                <div class="x-group-lbl">WWE</div>
+                <div class="x-links">
+                  <a class="x-pill wwe" href="https://x.com/WWE" target="_blank" rel="noopener">@WWE ↗</a>
+                  <a class="x-pill wwe" href="https://x.com/PWInsidercom" target="_blank" rel="noopener">@PWInsidercom ↗</a>
+                  <a class="x-pill wwe" href="https://x.com/WrestleVotes" target="_blank" rel="noopener">@WrestleVotes ↗</a>
+                </div>
+              </div>
+              <div class="x-group">
+                <div class="x-group-lbl">NFL</div>
+                <div class="x-links">
+                  <a class="x-pill" href="https://x.com/nyjets" target="_blank" rel="noopener">@nyjets ↗</a>
+                  <a class="x-pill" href="https://x.com/Giants" target="_blank" rel="noopener">@Giants ↗</a>
+                  <a class="x-pill" href="https://x.com/AdamSchefter" target="_blank" rel="noopener">@AdamSchefter ↗</a>
+                </div>
               </div>
             </div>
           </aside>
