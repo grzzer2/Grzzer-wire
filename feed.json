@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T22:07:13.919895+00:00",
+  "updatedAt": "2026-12-28T22:10:35.844567+00:00",
   "countsByCategory": {
     "Jets": 24,
     "WWE": 31,
     "Marvel": 23,
     "AEW": 36,
     "Giants": 24,
-    "Business": 67
+    "Business": 58
   },
   "trending": [
     {
@@ -15,14 +15,14 @@
       "count": 25
     },
     {
-      "label": "Tickets / Gate",
-      "query": "Tickets",
-      "count": 24
-    },
-    {
       "label": "GCW / Indie",
       "query": "GCW",
       "count": 24
+    },
+    {
+      "label": "Tickets / Gate",
+      "query": "Tickets",
+      "count": 23
     },
     {
       "label": "Giants",
@@ -30,14 +30,14 @@
       "count": 23
     },
     {
-      "label": "Revolution",
-      "query": "Revolution",
-      "count": 18
-    },
-    {
       "label": "Doomsday / MCU",
       "query": "Doomsday",
       "count": 18
+    },
+    {
+      "label": "Revolution",
+      "query": "Revolution",
+      "count": 17
     },
     {
       "label": "Contracts",
@@ -338,19 +338,19 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-28T22:07Z",
+        "t": "2026-12-28T22:10Z",
         "v": 18000
       }
     ],
     "wwe-rumble-27": [
       {
-        "t": "2026-12-28T22:07Z",
+        "t": "2026-12-28T22:10Z",
         "v": 26000
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-28T22:07Z",
+        "t": "2026-12-28T22:10Z",
         "v": 2026
       }
     ]
@@ -390,10 +390,6 @@
     {
       "title": "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars - IMDb",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EcUpldS14Slppc2thdDNLR2d3LWlsSmV5UC1SVE5Sc2xKbFRBTHUySUEtV0JiZHFfREhrRVctQjEwT2pVMW1PRFl2b3hLV3NnYTVhakRzSENBVTJOX29PMHpR?oc=5"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Officially Overtakes Peter Jackson’s Greatest Lord of the Rings Blockbuster - Collider",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTdxYTl5Nkp2VThMY2MyTHd3SHFHRzdIV09wRkp3NEJHTE9mNkY3SVBWemJuaEtjTnJXeTVQb29aNXpNenFqanFnQWJWb3l3dW81TTVJWlludG10bXNWSFBUcjdQemptVjVhM0FtX2M0MGo2eWwwRkE5OFBqYWIxb0t2TUlSeVRDWkJhbmJKRXpoeG05YmZ4WHhIYmwxQQ?oc=5"
     },
     {
       "title": "Avengers: Doomsday Directors Explain Why They Killed Off Two Major Marvel Heroes - BGR",
@@ -442,6 +438,10 @@
     {
       "title": "WWE former champion Bayley's contract status revealed amid ongoing negotiations and uncertain future - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQUhLLXJ4RFdSRXhJNVJfeHFiWGZWTGVSYmxfdFFEcXNVd3N6OFFqNGRfQWdINi1ST014TUd6TTRFWmoxaWFNa2ptLW92Y2I1Rzk3M1dDWUJDeHpJeEtBTUN3cXpkWjFOY2EzMGdFaXFuTVBBR2NMYlBZd2dOWEE5ZEJpZEpLbWRGVG91UVNPUVp0MkJ4NXktZkZuT1ZsNWF2Vk5lek9RYmRGSUFTUm0wMVVWZUdEc3RfSjdXQi1pWU15ZnVyX2tKS0ZvYWFJeTZ3YzQxNTk0Yk5oRkZ4ZE94bWF6ODdPbXZUUzZsQlhIdTlZTGh1QllQMXZSVUZHR25IbEJZdDdPSnoydFB4ODNGNlp30gGXAkFVX3lxTFBla2NWQ185S2paaVNPNXlTWEJXRXRKUktfemM4N0FoTGhwYmh5WFZNZ3FObkhBYW90RGhXR2N3aFpaSkpfeVctbXd5amMtSTJXMUQ1VF9QSllsRGlXaXpoMGJSSVo1QkVCRENTcnRsR0FFeWZjNzVKZHVSbHMzbVE3TzdQQ0F0VUdCTzNNajdaaElaSHZKOFhDakRjamh1RUFxX05MM21xZ1R1c3VMZEJGMHVhYjNsOFhidDE4aGxWb1MwXzNmeDczSWREN0pmM0dFVWFKR0F2eWZPOEd0WVYzWmxfaG42UGYyRk1ZYVozUmQ0VHNKZFZqOEJ5NmRVaklEQXFWLXloRGxPZjVXY0Vsa0NvZFRLWQ?oc=5"
+    },
+    {
+      "title": "Additional Details On AEW's Will Ospreay Withdrawing From NJPW Wrestle Kingdom 21 - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcl83U0hjenBZZ0NRQ2VIYXdjX3lIeE43eGtjU20wYUpkZzB3b0VOYTFvUEtHcGQtOEZFdVFOLXVqdFBjcUVLMVJYSGdkUVVCSEdEYk91VnRWQXZfdmZlbjcxaktva0VXWldNbmh5UVk1MmgtOXcwcm9ObnZnbmRWNXhUSzlhRXBvb0R4cHI0c3JaRjNFZVY0TzFlQV95TEthUi1vcFllbHhqbU1mTkE?oc=5"
     }
   ],
   "items": [
@@ -496,20 +496,6 @@
       "summary": "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars IMDb",
       "content": [
         "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars IMDb"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Officially Overtakes Peter Jackson’s Greatest Lord of the Rings Blockbuster - Collider",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTdxYTl5Nkp2VThMY2MyTHd3SHFHRzdIV09wRkp3NEJHTE9mNkY3SVBWemJuaEtjTnJXeTVQb29aNXpNenFqanFnQWJWb3l3dW81TTVJWlludG10bXNWSFBUcjdQemptVjVhM0FtX2M0MGo2eWwwRkE5OFBqYWIxb0t2TUlSeVRDWkJhbmJKRXpoeG05YmZ4WHhIYmwxQQ?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Mon, 28 Dec 2026 21:31:18 GMT",
-      "summary": "‘Avengers: Doomsday’ Officially Overtakes Peter Jackson’s Greatest Lord of the Rings Blockbuster Collider",
-      "content": [
-        "‘Avengers: Doomsday’ Officially Overtakes Peter Jackson’s Greatest Lord of the Rings Blockbuster Collider"
       ],
       "image": "",
       "type": "article",
@@ -1440,20 +1426,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Raw Has a Special Start Time Tonight Ahead of Major SmackDown Change - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFFyYzQxS1NibnZDY2ExcFdkN2RobWtKV2EyQVA3dE94amxGaXJhU29MQnBQOHNqQ2w4eUNXQ203UWhxWllDdjdkVXFzVlBSbXZMdjlkVzNwdWxlbjg4eUNwRTRrMXlWUk5xZ0liQi0wUV9qU3dqWHRPMzI4RzFXT3Q5Qm52a2lVbzR5T2tB?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Mon, 28 Dec 2026 17:10:39 GMT",
-      "summary": "WWE Raw Has a Special Start Time Tonight Ahead of Major SmackDown Change Yahoo Sports",
-      "content": [
-        "WWE Raw Has a Special Start Time Tonight Ahead of Major SmackDown Change Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE RAW Start Time Tonight (12-28-2026) - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2l0ZHRudzZMRkl3ZHZnTVlrYjQ5RUlUQmNGa2xJRklzU0hmTkhJQ0NhZHU2aFNjYVpHNTNPZWxnTkVtWVZRZm8ySlRQclQzbnZZTUtzVFA5Z3VHdWRnTFEyNmNBR1dVOEhGZlFqMEc4SHhnZ1R4S0VMTjRkb2JLbUFpYw?oc=5",
       "source": "WWE Web Wire",
@@ -1884,20 +1856,6 @@
       "spoiler": false
     },
     {
-      "title": "MJF Fires Back at AEW Critics With December Ratings Numbers - Heavy.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUG9kcF8zemdUcDFkNjVUSjV0b1VwQ2RITTVQWkpwbUFJMXVCYjdEaWxYWHZIbEVTZjVVYkF1THV5RVBBOHdqTXZIaFhUVlp6RTZQMk1wajFXOEpOVXIxLXhlMTlDMEVBV1lDTGg5X1dFNEk2NzJvYXBvQWZXcldhRkFoV0dtQk1USlVSZkh0OTJkZlljcG1LUFBDWW9XQjBs?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Mon, 28 Dec 2026 15:00:12 GMT",
-      "summary": "MJF Fires Back at AEW Critics With December Ratings Numbers Heavy.com",
-      "content": [
-        "MJF Fires Back at AEW Critics With December Ratings Numbers Heavy.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Watch AEW Halftime Havoc This Thursday on MyAEW & YouTube - All Elite Wrestling",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOU00M0dkMy10OVBWU05IWmZMTkVFM0VvN0ZjSFQtdDdCdnNZQ2hzeG4yRkV2VmlESVBzQU1aQTB2T2lWVlVZZ1hSRTRFVU5LSm5UQlpsdlJQT2JwRldubWZNZWRqOXVfZWJ6RXRNY2phQjBkRnlDNzZnRVFWQ28xUkRwOHAtZHp1WXoydkw5QU5QZGFTZkV5LWhsVHBCaUwtUEJjOW1KUGJ6Zw?oc=5",
       "source": "AEW Web Wire",
@@ -1976,6 +1934,20 @@
       "summary": "NY Giants injury report: Jon Runyan Jr. out, Francis Mauigoa practices in full Yahoo Sports",
       "content": [
         "NY Giants injury report: Jon Runyan Jr. out, Francis Mauigoa practices in full Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cleveland’s Russo brothers dominate Christmas box office with ‘Avengers: Doomsday’ - Cleveland.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMnV4QzdpMmM0bnRJa3FLbVljeUJOOEF6NUxKaUpYWEd5VnNxcjRMdnl1d2h6ZXM4MzAwRkhaYVV2c3I5dHJ4SXdsNTNMZGZJd2RlNU94SVluVGxraTV2bEI2dGtOa3ZQekVTVWItcklQWnQ3R0l5WWtlU1ZQYUxNU3pJWDUyYy1XaS1pXzFiVEFfNjMyQ0xzOXAyN1FJc25TcXo1c3lMUmlnN3UtcElDZEk2RWZRUTlza2N1U09OZGtUUHRJOFVxN3Jiaw?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 14:42:00 GMT",
+      "summary": "Cleveland’s Russo brothers dominate Christmas box office with ‘Avengers: Doomsday’ Cleveland.com",
+      "content": [
+        "Cleveland’s Russo brothers dominate Christmas box office with ‘Avengers: Doomsday’ Cleveland.com"
       ],
       "image": "",
       "type": "article",
@@ -2144,20 +2116,6 @@
       "summary": "WWE Legend Makes Huge Brock Lesnar Declaration ClutchPoints",
       "content": [
         "WWE Legend Makes Huge Brock Lesnar Declaration ClutchPoints"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE Raw December 28, 2026: Bloodline Revenge, Bayley Farewell Fears, Start Time, Winners, And How To Watch - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2FLakxWLV80NVBsU0E1dFVSOXg2VU9aclZZdk1qWFo2Q245RVZkWkdCQm1xZ3ZyVnFIcHpOeFp1bjFFaHBUYTh2alhicEtEQUlhd3Y5ajZseG9PRk9xZlRmdXR5V2R3NFFaT1BKOHRFMkdkcTdUQzFGWFFid1YtMzRlYXlrTnBlbGtz?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Mon, 28 Dec 2026 13:16:39 GMT",
-      "summary": "WWE Raw December 28, 2026: Bloodline Revenge, Bayley Farewell Fears, Start Time, Winners, And How To Watch Yahoo Sports",
-      "content": [
-        "WWE Raw December 28, 2026: Bloodline Revenge, Bayley Farewell Fears, Start Time, Winners, And How To Watch Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -2376,20 +2334,6 @@
       "summary": "Marvel Has Two Avengers: Doomsday Jokes More Meta Than Anything in Deadpool ComicBook.com",
       "content": [
         "Marvel Has Two Avengers: Doomsday Jokes More Meta Than Anything in Deadpool ComicBook.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WOR: WWE MSG fallout, Cody’s wild cage dive, AEW Revolution ticket sales update - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM3M3QzRuOWQxT0lvOWpOVy1ySEU4SHU3aFA5RjJCbm00UG50SGF0MUJaenRyR1hsWENPZ1ZSLVV3czJRLVZUMFZBRzVra1d3WWVHSU9mVGszVkI0LUJ0aVRncjZQbk1aWi1HWFBnZEZCOHdoNGduV3didnktcnlQc2ZCcHQtd0ZKQ3NiQ0F5Y2pnNVNXMnF0NmFvOTB5aElHdmlYajhjcUlVUlpxRTN5NFJIOTBwNTUtb3VDN09UOXctZ1ZhaEs5bmk0MVZQejFvZFE?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Mon, 28 Dec 2026 08:50:50 GMT",
-      "summary": "WOR: WWE MSG fallout, Cody’s wild cage dive, AEW Revolution ticket sales update NewsBreak: Local News & Alerts",
-      "content": [
-        "WOR: WWE MSG fallout, Cody’s wild cage dive, AEW Revolution ticket sales update NewsBreak: Local News & Alerts"
       ],
       "image": "",
       "type": "article",
@@ -2884,20 +2828,6 @@
       "spoiler": false
     },
     {
-      "title": "MJF touts AEW’s white hot ratings growth - Cageside Seats",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXA4SjNzVXJqNXNzQk8xRWdLSy11SUpRZlc3ZktXSXQ1Tkh5M050RWc4QnVMa1daN2hNMVgyUEJPVDV3YzJtaVc2cTJDQnYxR3U5VjFEaDJwZE5iV1FFZjNVRzBzVzdnOVItcldPdnNMa1dPMVRRY3BKckxranNhZllncFczS2gwNEFORy03WDFoblJE?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Sun, 27 Dec 2026 21:05:00 GMT",
-      "summary": "MJF touts AEW’s white hot ratings growth Cageside Seats",
-      "content": [
-        "MJF touts AEW’s white hot ratings growth Cageside Seats"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Tommy DeVito benched during Jets blowout six days after Patriots heroics - New York Post",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnRUZ3ktVGE3dzdmOC16ZUd1UW9GVTg4S1lsLXRfT0ZQN0k5QzJvTFJEU05lVkRZQWs1MWNGWWRvX21fM1FyR2NQNWNKUjNKUEw1Vmh5TGlCQk5sSWFQckhsdGhpRzVuTnhjbnFEaXdaZWRCSnVWYm1TVm96TzU4dnlXN0x0b3Ayd0lZXzVnUGZpQXpQYjA3NndyM0YwLVFyekFWOWl2cnRfM0JuaUxV?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -3350,20 +3280,6 @@
       "summary": "Marvel’s Most Underrated Avengers Epic Could Be the MCU’s Next Big Thing ComicBook.com",
       "content": [
         "Marvel’s Most Underrated Avengers Epic Could Be the MCU’s Next Big Thing ComicBook.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight - WWE",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UcWw2Uk9qdGUyN0hDdHNtb2labWFlYjFWYTI2OHMtX1JBOGJ5NldSOGE0NV9DbGVNMFI4Z0hUdFU1Y19heG4yWlIzcmZYRk1NR2xwa1RTRHFLQQ?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Fri, 25 Dec 2026 21:36:16 GMT",
-      "summary": "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight WWE",
-      "content": [
-        "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight WWE"
       ],
       "image": "",
       "type": "article",
@@ -3890,20 +3806,6 @@
       "summary": "Details On Bayley-WWE-AEW Fightful",
       "content": [
         "Details On Bayley-WWE-AEW Fightful"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "‘Monster Hunter Rise’ Leaving Netflix Games After Just Five Weeks, With ‘WWE 2K25’ Also On the Way Out - What's on Netflix",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUExVbTV3WDVZUERMcUxVWlBUMTFldVZVWTNvd0NobUJGSkZqbU50MVl6MXlMbDBha3VYMzJ4QllQS05EZWU2QUE2SUhJbGE1SHhCdnNRVk1wV0hGT2RrbDdoNU9seEk3d0JSRjV2TExtbXAwcm1SUXptZlk4clJBbml5ZzNtMFQyUjdfZUdsU2o1b0lVcU9pMTV4NWE4Y0k3eWNwYmNiZkNwQWt4R0htVlNJZjJCT2F4RUJWRnI5ZDVzVlJuVUtLWjBHOWRoZkZ6X21fSU45cVlrYk1qeHcwczBoMUg?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Wed, 23 Dec 2026 18:24:04 GMT",
-      "summary": "‘Monster Hunter Rise’ Leaving Netflix Games After Just Five Weeks, With ‘WWE 2K25’ Also On the Way Out What's on Netflix",
-      "content": [
-        "‘Monster Hunter Rise’ Leaving Netflix Games After Just Five Weeks, With ‘WWE 2K25’ Also On the Way Out What's on Netflix"
       ],
       "image": "",
       "type": "article",
@@ -4662,20 +4564,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Wrestlepalooza 2026 Results: Winners, Highlights, and Full Recap - Netflix",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1VrdVhhUGJibURRR21vTkF6ZEF0WWdIdjlad1hHa3BrYXJzelBVdDhZZjZnTU5jeGE3cVoyZC1yRGNrTm9ERC0xMFRpZVlSVVdBTXl3SmQ1S0xXVFh2bHFGWGRLRUhCVUVIRGpGM1FpeTQ4LW1pdm5hb1UxRjdSQk5hX1JGU0JoWGpUVlVDalYtdVQwRGpFXw?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
-      "summary": "WWE Wrestlepalooza 2026 Results: Winners, Highlights, and Full Recap Netflix",
-      "content": [
-        "WWE Wrestlepalooza 2026 Results: Winners, Highlights, and Full Recap Netflix"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Mark Shapiro: “No One Missed A Beat” | Pollock & Thurston",
       "link": "https://www.youtube.com/watch?v=nktzyfQHhjA",
       "source": "YouTube • Wrestlenomics",
@@ -4922,20 +4810,6 @@
       "summary": "Historical attendance Wrestlenomics",
       "content": [
         "Historical attendance Wrestlenomics"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE finances - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04VS1wd1hBVXZkeFhYdEVTNmN2T1ZlMHZuSzlSclBQZGpkWVFmbmFIV2JncUo1bzBvWFpkWnphdl90Y3c2enRFS1VjWGI1MXIt?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Tue, 01 Dec 2026 16:09:11 GMT",
-      "summary": "WWE finances Wrestlenomics",
-      "content": [
-        "WWE finances Wrestlenomics"
       ],
       "image": "",
       "type": "article",
