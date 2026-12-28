@@ -17,18 +17,11 @@ from pathlib import Path
 
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.7)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.8)"
 TIMEOUT = 15
 
 # Optional RSS/Atom bridge feeds for the X Timeline rail card.
-# Supports either a list of {"handle": "@WrestleTix", "tag": "Tickets", "url": "..."}
-# or a JSON array in GRZZER_SOCIAL_FEEDS_JSON (GitHub Actions secret/variable).
-SOCIAL_FEEDS: list[dict] = [
-    # Example (paste RSS.app / self-hosted Nitter / bridge RSS URLs when ready):
-    # {"handle": "@WrestleTix", "tag": "Tickets", "url": "https://example.com/wrestletix.rss"},
-    # {"handle": "@AEWTicketMap", "tag": "Tickets", "url": "https://example.com/aewticketmap.rss"},
-    # {"handle": "@wrestlenomics", "tag": "Business", "url": "https://example.com/wrestlenomics.rss"},
-]
+SOCIAL_FEEDS: list[dict] = []
 
 FEEDS = [
     # --- AEW (Web-Wide + Direct) ---
@@ -246,7 +239,6 @@ TREND_KEYWORDS = [
     ("Contracts", r"\b(?:contract|expir\w*|re-sign\w*)\b"),
 ]
 
-# Full AEW & WWE TV, specials, PPVs, and PLEs (auto-updated by live counts)
 DEFAULT_TICKET_EVENTS = [
     # AEW PPVs & Specials
     {"id": "aew-dynasty-27", "promo": "AEW", "label": "Dynasty", "event": "AEW Dynasty • M&S Bank Arena (Liverpool)", "date": "Feb 7, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
@@ -277,6 +269,8 @@ DEFAULT_TICKET_EVENTS = [
     {"id": "wwe-smackdown", "promo": "WWE", "label": "SmackDown", "event": "WWE SmackDown (Weekly Broadcast)", "date": "Fridays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
 ]
 
+CANONICAL_IDS = {ev["id"] for ev in DEFAULT_TICKET_EVENTS}
+
 KNOWN_EVENTS = [
     ("aew-dynasty-27", r"\baew\s+dynasty\b"),
     ("aew-grandslam-uk-27", r"\bgrand\s+slam\b"),
@@ -303,19 +297,21 @@ KNOWN_EVENTS = [
     ("wwe-smackdown", r"\bsmackdown\b"),
 ]
 
+CORRECTION_RE = re.compile(r"\b(?:corrected|revised|refund|cancelled|postponed|lowered|drop(?:ped)?\s+to)\b", re.I)
+
 
 def merge_default_tickets(prev_events: list[dict]) -> list[dict]:
-    by_id = {ev["id"]: ev for ev in prev_events}
-    merged = list(prev_events)
+    prev_by_id = {ev["id"]: ev for ev in prev_events if ev.get("id") in CANONICAL_IDS}
+    merged: list[dict] = []
     for d in DEFAULT_TICKET_EVENTS:
-        if d["id"] not in by_id:
-            merged.append(copy.deepcopy(d))
-            by_id[d["id"]] = merged[-1]
-        else:
-            existing = by_id[d["id"]]
-            for k in ("promo", "label", "event", "date"):
-                if not existing.get(k):
-                    existing[k] = d[k]
+        ev = copy.deepcopy(d)
+        old = prev_by_id.get(d["id"])
+        if old:
+            for k in ("distributed", "setup", "available", "getIn", "delta"):
+                val = old.get(k)
+                if val and val != "—":
+                    ev[k] = val
+        merged.append(ev)
     return merged
 
 
@@ -379,9 +375,14 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
             continue
 
         old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
-        if old_dist_str.isdigit() and new_dist != int(old_dist_str):
-            diff = new_dist - int(old_dist_str)
-            matched_ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
+        if old_dist_str.isdigit():
+            old_dist = int(old_dist_str)
+            # Reject stale/noisy lower parses unless explicitly flagged as a correction/drop.
+            if new_dist < old_dist and not CORRECTION_RE.search(blob):
+                continue
+            if new_dist != old_dist:
+                diff = new_dist - old_dist
+                matched_ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
         elif old_dist_str == "—":
             matched_ev["delta"] = "Live"
         matched_ev["distributed"] = f"{new_dist:,}"
@@ -399,6 +400,26 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
     return events
 
 
+def sanitize_ticket_history(history: dict[str, list[dict]], events: list[dict]) -> dict[str, list[dict]]:
+    cleaned: dict[str, list[dict]] = {}
+    for ev in events:
+        ev_id = ev["id"]
+        series = history.get(ev_id) or []
+        dist_raw = str(ev.get("distributed", "")).replace(",", "")
+        if dist_raw.isdigit() and series:
+            current_val = int(dist_raw)
+            # Drop one-off outlier spikes/dips > 35% below the current count when only 1-2 points exist.
+            filtered = [
+                pt for pt in series
+                if not (len(series) <= 3 and isinstance(pt.get("v"), (int, float)) and pt["v"] < current_val * 0.65)
+            ]
+            if filtered:
+                cleaned[ev_id] = filtered[-48:]
+        elif series:
+            cleaned[ev_id] = series[-48:]
+    return cleaned
+
+
 def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
     history: dict[str, list[dict]] = {}
     if HISTORY_FILE.exists():
@@ -407,6 +428,7 @@ def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
         except Exception:
             history = {}
 
+    history = sanitize_ticket_history(history, events)
     now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     for ev in events:
         dist_raw = str(ev.get("distributed", "")).replace(",", "")
@@ -632,7 +654,7 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
         if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
-        "### Grzzer Wire v4.7 Hourly Feed & Ticket Sync",
+        "### Grzzer Wire v4.8 Hourly Feed & Ticket Sync",
         f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
         "",
         "#### Active / Tracked Ticket Counts",
