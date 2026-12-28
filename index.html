@@ -26,7 +26,7 @@
     body[data-desk="AEW"] { --accent: #e11d2e; --accent-soft: rgba(225,29,46,.18); }
     body[data-desk="WWE"] { --accent: #f59e0b; --accent-soft: rgba(245,158,11,.17); }
     body[data-desk="NFL"], body[data-desk="Jets"], body[data-desk="Giants"] { --accent: #0ea5e9; --accent-soft: rgba(14,165,233,.18); }
-    body[data-desk="Marvel"] { --accent: #a855f7; --accent-soft: rgba(168,85,247,.18); }
+    body[data-desk="Marvel"], body[data-desk="Breakdowns"] { --accent: #a855f7; --accent-soft: rgba(168,85,247,.18); }
     body[data-desk="Business"] { --accent: #10b981; --accent-soft: rgba(16,185,129,.18); }
 
     * { box-sizing: border-box; }
@@ -232,7 +232,7 @@
 
     /* Section Headings */
     .sec-head {
-      display: flex; align-items: center; justify-content: space-between;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
       margin: 20px 0 11px; padding-bottom: 6px; border-bottom: 1px solid var(--line);
     }
     .sec-head h2 {
@@ -339,6 +339,7 @@
         <button data-v="Marvel" onclick="setView('Marvel')">Marvel</button>
         <button data-v="Business" onclick="setView('Business')">Business</button>
         <button data-v="YouTube" onclick="setView('YouTube')">YouTube</button>
+        <button data-v="Breakdowns" onclick="setView('Breakdowns')">Breakdowns</button>
         <button data-v="Saved" onclick="setView('Saved')">Saved</button>
       </nav>
 
@@ -424,10 +425,15 @@
       { id: "Business", label: "Wrestling Biz" }
     ];
     const BIZ_RE = /\b(ratings?|demo|viewers?|wrestlenomics|wrestletix|ticket|gate|sellout|attendance|media\s*rights|wbd|warner|skydance|tko|netflix|valuation|revenue|contract|deal|streaming|triller|collective)\b/i;
+    const BREAKDOWN_CHANNELS = [
+      { id: "ALL", label: "Both Channels", match: /screencrush|new rockstars|UCgMJGv4cQl8-q71AyFeFmtg|UC7yRILFFJ2QZCykymr8LPwA/i },
+      { id: "SC", label: "ScreenCrush", match: /screencrush|UCgMJGv4cQl8-q71AyFeFmtg/i },
+      { id: "NR", label: "New Rockstars", match: /new rockstars|UC7yRILFFJ2QZCykymr8LPwA/i }
+    ];
 
     let feed = FALLBACK;
     let fallbackSocial = [];
-    let view = "Home", filter = "All", tixPromo = "ALL", tixIdx = 0, drawerIdx = -1;
+    let view = "Home", filter = "All", breakdownChannel = "ALL", tixPromo = "ALL", tixIdx = 0, drawerIdx = -1;
     let saved = new Set();
 
     try {
@@ -487,7 +493,7 @@
     function setView(v) {
       view = v;
       if (["AEW","WWE","Marvel","Business"].includes(v)) filter = v;
-      else if (v === "Home" || v === "YouTube" || v === "NFL") filter = "All";
+      else if (v === "Home" || v === "YouTube" || v === "Breakdowns" || v === "NFL") filter = "All";
       document.querySelectorAll("#topNav button").forEach(b => b.classList.toggle("active", b.dataset.v === v));
       setDeskAccent();
       render();
@@ -515,7 +521,7 @@
       const q = searchEl ? searchEl.value.trim().toLowerCase() : "";
       const items = Array.isArray(feed.items) ? feed.items : [];
       return items.filter(it => {
-        if (!it || isVideo(it) || view === "YouTube") return false;
+        if (!it || isVideo(it) || view === "YouTube" || view === "Breakdowns") return false;
         const cat = String(it.category || "").toLowerCase();
         if (view === "Saved") return saved.has(it.link) && matchesQ(it, q);
         if (view === "NFL") return (cat === "jets" || cat === "giants") && (filter === "All" || cat === filter.toLowerCase()) && matchesQ(it, q);
@@ -539,6 +545,10 @@
         const cat = String(it.category || "").toLowerCase();
         const src = String(it.source || "").toLowerCase();
         const title = String(it.title || "").toLowerCase();
+        if (topic === "Breakdowns") {
+          const ch = BREAKDOWN_CHANNELS.find(c => c.id === breakdownChannel) || BREAKDOWN_CHANNELS[0];
+          return ch.match.test(`${src} ${it.link || ""}`) && matchesQ(it, q);
+        }
         if (topic === "Business") return (cat === "business" || src.includes("wrestlenomics") || src.includes("post wrestling") || BIZ_RE.test(title)) && matchesQ(it, q);
         if (topic === "NFL") return (cat === "jets" || cat === "giants") && matchesQ(it, q);
         if (topic !== "All" && topic !== "YouTube" && topic !== "Home" && topic !== "Saved") {
@@ -707,6 +717,7 @@
         { l: "Marvel / MCU Desk", k: "Marvel", r: () => setView("Marvel") },
         { l: "Wrestling Business Desk", k: "Biz", r: () => setView("Business") },
         { l: "YouTube Video Hub", k: "Video", r: () => setView("YouTube") },
+        { l: "Breakdowns (ScreenCrush / New Rockstars)", k: "MCU Vid", r: () => setView("Breakdowns") },
         { l: "Saved Reading List", k: "Saved", r: () => setView("Saved") },
         { l: "Sync Live Feeds", k: "Fetch", r: loadFeed }
       ].filter(c => !q || c.l.toLowerCase().includes(q) || c.k.toLowerCase().includes(q));
@@ -751,12 +762,27 @@
         document.getElementById("tickerTrack").innerHTML = wHtml + wHtml;
 
         const trends = Array.isArray(feed.trending) ? feed.trending : [];
-        document.getElementById("trendRow").innerHTML = trends.length && view !== "YouTube"
+        document.getElementById("trendRow").innerHTML = trends.length && view !== "YouTube" && view !== "Breakdowns"
           ? `<span class="trend-lbl">Trending Now:</span>` + trends.map(t => `<button class="pill" style="padding:4px 9px;font-size:10px;" onclick="document.getElementById('search').value='${esc(t.query)}';render();">${esc(t.label)} <span class="cnt num">${t.count}</span></button>`).join("")
           : "";
 
         const articles = getArticles();
         const videos = getVideos();
+
+        if (view === "Breakdowns") {
+          const chips = BREAKDOWN_CHANNELS.map(ch =>
+            `<button class="pill ${breakdownChannel === ch.id ? "active" : ""}" onclick="breakdownChannel='${ch.id}';render()">${esc(ch.label)}</button>`
+          ).join("");
+          app.innerHTML = `
+            <div class="sec-head">
+              <h2>ScreenCrush &amp; New Rockstars Breakdowns</h2>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">${chips}</div>
+            </div>
+            ${videos.length
+              ? `<div class="vid-rail">${videos.map(v => renderVidCard(v)).join("")}</div>`
+              : `<div class="empty">No ScreenCrush or New Rockstars videos in <code>feed.json</code> yet—run <strong>Update Grzzer Wire Feeds</strong> under Actions.</div>`}`;
+          return;
+        }
 
         if (view === "YouTube") {
           app.innerHTML = videos.length
