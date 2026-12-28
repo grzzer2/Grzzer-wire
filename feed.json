@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-28T19:11:08.911209+00:00",
+  "updatedAt": "2026-12-28T21:27:02.548097+00:00",
   "countsByCategory": {
-    "Jets": 24,
     "AEW": 36,
-    "WWE": 28,
-    "Giants": 11,
-    "Marvel": 12,
-    "Business": 45
+    "WWE": 30,
+    "Giants": 23,
+    "Jets": 24,
+    "Marvel": 23,
+    "Business": 64
   },
   "trending": [
     {
-      "label": "Jets",
-      "query": "Jets",
-      "count": 24
-    },
-    {
       "label": "GCW / Indie",
       "query": "GCW",
-      "count": 23
+      "count": 26
     },
     {
       "label": "Tickets / Gate",
       "query": "Tickets",
-      "count": 18
+      "count": 25
+    },
+    {
+      "label": "Jets",
+      "query": "Jets",
+      "count": 25
     },
     {
       "label": "Giants",
       "query": "Giants",
-      "count": 12
-    },
-    {
-      "label": "Revolution",
-      "query": "Revolution",
-      "count": 8
+      "count": 23
     },
     {
       "label": "Doomsday / MCU",
       "query": "Doomsday",
-      "count": 8
+      "count": 17
+    },
+    {
+      "label": "Revolution",
+      "query": "Revolution",
+      "count": 15
     },
     {
       "label": "Contracts",
       "query": "Contracts",
-      "count": 6
+      "count": 14
     }
   ],
   "ticketBanner": {
@@ -338,13 +338,13 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-28T19:11Z",
+        "t": "2026-12-28T21:27Z",
         "v": 18000
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-28T19:11Z",
+        "t": "2026-12-28T21:27Z",
         "v": 2026
       }
     ]
@@ -374,71 +374,583 @@
   ],
   "ticker": [
     {
-      "title": "Rookie QB Cade Klubnik Could Make First NFL Start in Wk. 17 vs Vikings; Geno Smith Sustained MCL Injury - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0RtVzFLWkJpNS1rd3JfVHJ2dXl5ZEs2QVdPS25NMWZhSHZkdWpTTVI4Y1ExeEI3Q2p1VFJUUTgwT3B4RzBhUFBtbFFIT2lId3Y0NWFkNVI2RXRDdVhMNTA4dmhJRm1CbDZkM3Z3dWQ4clMzN3VydnlzRmRUS2xwSnRKai1hYnVfMlVKMzA5M3Z3RnVhc3V3UmJYX01jYldCVnFUNEpoNjJDQ0JPd21XQlprY1Y0bnItMmsyczYxMnlua3p2cktYMlhoVVNpZnB3WHYyS1RNMA?oc=5"
+      "title": "WOL: AEW Revolution ticket sales, Chelsea Green’s injury update, Bayley’s future",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-revolution-ticket-sales-chelsea-greens-injury-update-bayleys-future/"
     },
     {
-      "title": "Four new title matches confirmed for TJPW New Year Princess 2027 on January 4",
-      "link": "https://www.f4wonline.com/news/tjpw-new-year-princess-2027-four-new-title-matches-january-4/"
+      "title": "WWE Raw Preview (12/28/26) – World Tag Team Championship Tops 4-Match Card - Last Word On Sports",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjh4RzFDbzVKa0RhZmJzbVFkSVZhWXRjdVYtbHBxNktYSGZsS1p5RHpWWjMwdEsxYlBjaXpYcEppelkxMGNsM2xHMFBTRjBOUW9ENWFTLVQ3YnBfSDByUUc3Nml2eTQzYXdNVENaZEI2UW5OMThiZkZGRHlkNEZzd2Zzakh5T1Z3eUJrUG5FdXVUbFNzcHNqeDkxRUpudE5fWnZiZzlCYzBrWFBxMmdvNGRHTWhQekZuU2t0ZEh6SF9Bdw?oc=5"
     },
     {
-      "title": "Kevin Nash criticizes MJF AEW Worlds End spot: ‘Obviously you’re still a mark’",
-      "link": "https://www.f4wonline.com/news/aew/kevin-nash-criticizes-mjf-aew-worlds-end-spot-obviously-youre-still-a-mark/"
+      "title": "Giants make big change in front of J.J. McCarthy for MNF vs. Lions - ClutchPoints",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkFDak9UX3l5VnpBbzV3OGFkdzM2X1dXZzZvbUplY1hYNWgtN2liVGRENnlZdjF6dGJnWFdibHFnVVNiVG85WUhKNjRfZXRmTFJEdW1vMUtVRkZMVWRpNGFOOHpXUlBfU19vaEFhNUhDZlRpWHVXYldDTFJvU0lWWUdnSHZfVm93WmJOS3lnSmNoUk4zNVExYmFaUlo4UlVVVDJxU3JGem96MFJNczF2emcyS1Jna0hHVE5kcEVR?oc=5"
     },
     {
-      "title": "Promotion wants to put together Jon Jones vs Francis Ngannou for Christmas Eve 2027",
-      "link": "https://www.f4wonline.com/news/ufc/jon-jones-vs-francis-ngannou-christmas-eve-2027-mvp-jake-paul-mma/"
+      "title": "Lions vs. Giants injury report: Amon-Ra St. Brown questionable, Giants without both starting cornerbacks - Lyndy's Sports Annuals",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUTU2WDZTTDdlbWZFSUdKWmhpc3B2d2duQThCRmdPdWEzb3J5cnQ0enlnQ2VOZ1c1aGREZlE5Y1dfWl9VaGpVaFhVMVoxRFdZREp0elBra0xrRzZvb0d0TzE2M0F4UzVsbE1xbTFxYm1hcG0tNEx0X2I3MG5WMmlrM3lLblI1UDVYMjItZ09iLW1tb2tTSzRxeUxuN3E0aXU3eUpENzBaWWdBTGxfb3ZBV3Z3MVE4bmtEMlowTGc1eHI2TmJLR0hNTmdHaDVjdG1YTk9iZHZSS0RzdHc?oc=5"
     },
     {
-      "title": "Olympic Champion Tamyra Mensah-Stock Shares Regrets After WWE Release - Just Women's Sports",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGVZSHZ1RVpmNk14X3Q0SGg0Um9fX2l5NWNQTm1VWUVodktrMm5iaTRlTDVaYm9ZYzEzV2VtbmtFMlpBaHI5dGRGMnlvcXZyemJxUHBfbjNhT3NOcnNNVU9JT191RnVIN2dHZEltVEp6WWg1aG96emVlOUJQZm9NX2hDX21BdFN1a0NWcDVlQXZ3eFlvQk5TZ2MzX3gxSlE3SWFv?oc=5"
+      "title": "Raw preview, Dec. 28, 2026: What's next for the 946, Seth Rollins and The Bloodline? - WWE",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPUEU0WUlnNnMtTjBZdkxvTUdsMVFMampVRE9TMHZJOGJUS3BaeEROb2xFQWxpZmtKLWVnWjhDWm1fYWxLeXZHUWxselA5ZnNuOHc?oc=5"
     },
     {
-      "title": "Kazuchika Okada vs Will Ospreay – AEW Worlds End 2024 | WON Flashback",
-      "link": "https://www.f4wonline.com/news/aew/kazuchika-okada-vs-will-ospreay-aew-worlds-end-2024-won-flashback/"
+      "title": "New York Jets head coach Aaron Glenn makes waves with replay flag toss technique - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmU0X1lGazBoR29VZnpaREFTVXd6QWZSMmNFWHVWMjJGOXB1SlVsNW43S1Q2LVpiY1BoZTdUWW0tWlFMOEprcVlTNmctVUlBR1o3cXhLcXJCX1NSai0zOHlCM0NnRW94OWxkV0s2UWc0dElyOHlGOUFLRFBmT05mcFJMVk9MQkROTW5saEhLUGpVNW4tbXhVYlZNMW0?oc=5"
     },
     {
-      "title": "Kazuchika Okada vs Will Ospreay – AEW Worlds End 2024 | WON Flashback - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVJfZEpreFAtOHlGWXFEUWxiUnpkWGdWLUs1N3loSEpsaTFLcHI5TlR1cUhDRGxEZHJWQVNaZzBOSlMzVkFEaXlUcnJwSEgwaWtJd25SbnUzYzF2WkZvcnVZUk45Nmp0cFIxTTlwQk5ZOGVXdklhRnU5c1RJbWhFeGd2eFFKbHRDR2hXU3ZQb3NFdFRqTS1fNHVuT2huZUl3dlJr?oc=5"
+      "title": "Daily Update: CMLL sellouts, Bayley, The Headbangers",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-cmll-sellouts-bayley-the-headbangers/"
     },
     {
-      "title": "Cruz Montana reflects on his WWE Madison Square Garden debut",
-      "link": "https://www.f4wonline.com/news/wwe/cruz-montana-reflects-on-his-wwe-madison-square-garden-debut/"
+      "title": "Bayley WWE Contract Expiring: AEW Interest Explained - 25YearsLaterSite.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNW51ZjVsaV9CRnFqamtoeS1CMW1NVXdYRlU4aVlLdW41SV9xdHd5NjZJbjFjNjNZTDJHZ1M4WXBabi1rZnU1RHVLY1RoWmIyZnpsRjlOYWM0LU5XR3E4ai1OdU1mZzN3MFdfYzU3Y3UwTHppcTE4eTFOVzZxc2FRRVhwazl3MDA2WXNUM21TaGVmYVV5ZUNmS0ZnUW55SXZMN1RuR3Nocw?oc=5"
     },
     {
-      "title": "WWE RAW PREVIEW (12/28): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdHZRcXo5WXpHZkdmTmctb3puUms3YWJBSlVJM1VzcjhVMmJVcl9qeXRlNlFZUmdfTzlweVZlNDBydThwSmw2VGRqdzRwZk45Z2N4bGktTzdpdWplbTZZcnIwbW42VVNvSVoxUXFRbVYxMi03bzRQSzI5eHpWMWFqdXBCb0VzejIwNmQ5emZiOW5RbTJWNG1ZaUhIQ21ac2tVMHlsSWNlbUdmRVFBUGxTNzdMZkNzdw?oc=5"
+      "title": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026 - IndieWire",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWW9KejRFUTJQaUNTT1ZmeVZ0U0pTY1JZODhNUFAxWHRVMGJuZW42Ymc5Ym85b2tvM2EwU1I2a09acTYzUVR2d3dhLTBlZ0lRTDFQb0hWRm5LTWowemZOV3piNnVUN1NRVFg5TnhmSk9rZ3hoMnRZWGdzZ2tKX05Ra2M3ekwxZXJYZmN4VWR5WXZvZ2d0U2kxblVReVJQdHBiV21B?oc=5"
     },
     {
-      "title": "Aaron Glenn reveals Jets’ quarterback plan as they await Geno Smith injury update - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSF9Qc2FDd1VKbG82X19jeV9xVE5BVFo1aW9fNHhnc01adHU0S0cwUDMtam45SHZTSmJxUGFHZHdUNENobjJvUkRaYnhXRGYyNGMxZzl5SXljXzZBQVo3ZmJzRkkwdmxWZnFYaElxMWV2TGtYMmlYanlIVTdUNDhCQVBFcHo0YXlDNHZlR1c4clJ3TlpDWjlUQ21RamNmQWlWR1JORmVveDMya01CeXc?oc=5"
+      "title": "WWE former champion Bayley's contract status revealed amid ongoing negotiations and uncertain future - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQUhLLXJ4RFdSRXhJNVJfeHFiWGZWTGVSYmxfdFFEcXNVd3N6OFFqNGRfQWdINi1ST014TUd6TTRFWmoxaWFNa2ptLW92Y2I1Rzk3M1dDWUJDeHpJeEtBTUN3cXpkWjFOY2EzMGdFaXFuTVBBR2NMYlBZd2dOWEE5ZEJpZEpLbWRGVG91UVNPUVp0MkJ4NXktZkZuT1ZsNWF2Vk5lek9RYmRGSUFTUm0wMVVWZUdEc3RfSjdXQi1pWU15ZnVyX2tKS0ZvYWFJeTZ3YzQxNTk0Yk5oRkZ4ZE94bWF6ODdPbXZUUzZsQlhIdTlZTGh1QllQMXZSVUZHR25IbEJZdDdPSnoydFB4ODNGNlp30gGXAkFVX3lxTFBla2NWQ185S2paaVNPNXlTWEJXRXRKUktfemM4N0FoTGhwYmh5WFZNZ3FObkhBYW90RGhXR2N3aFpaSkpfeVctbXd5amMtSTJXMUQ1VF9QSllsRGlXaXpoMGJSSVo1QkVCRENTcnRsR0FFeWZjNzVKZHVSbHMzbVE3TzdQQ0F0VUdCTzNNajdaaElaSHZKOFhDakRjamh1RUFxX05MM21xZ1R1c3VMZEJGMHVhYjNsOFhidDE4aGxWb1MwXzNmeDczSWREN0pmM0dFVWFKR0F2eWZPOEd0WVYzWmxfaG42UGYyRk1ZYVozUmQ0VHNKZFZqOEJ5NmRVaklEQXFWLXloRGxPZjVXY0Vsa0NvZFRLWQ?oc=5"
     },
     {
-      "title": "Boxing legend would reportedly ‘love to fight’ Conor McGregor in bare knuckle boxing",
-      "link": "https://www.f4wonline.com/news/floyd-mayweather-conor-mcgregor-bare-knuckle-boxing-fight-bkfc-david-feldman/"
+      "title": "Additional Details On AEW's Will Ospreay Withdrawing From NJPW Wrestle Kingdom 21 - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcl83U0hjenBZZ0NRQ2VIYXdjX3lIeE43eGtjU20wYUpkZzB3b0VOYTFvUEtHcGQtOEZFdVFOLXVqdFBjcUVLMVJYSGdkUVVCSEdEYk91VnRWQXZfdmZlbjcxaktva0VXWldNbmh5UVk1MmgtOXcwcm9ObnZnbmRWNXhUSzlhRXBvb0R4cHI0c3JaRjNFZVY0TzFlQV95TEthUi1vcFllbHhqbU1mTkE?oc=5"
     },
     {
-      "title": "Sting vs Hollywood Hogan – WCW Starrcade 1997 | WON Flashback",
-      "link": "https://www.f4wonline.com/news/other-wrestling/sting-vs-hollywood-hogan-wcw-starrcade-1997-won-flashback/"
+      "title": "Mick Foley Picks Three AEW World Champions And Former WWE Women’s Champion For Dream Matchups - BodySlam.net",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtoR1ZSMzAyYTVTM0dwVXlpMGR0VUFtNHpWaUhBVTlUNW1lWUY3V2l1Sjk4NFR0cTdWLUNFa01SaTViUnh0dXRtWUY5Q0VLN2hoRy13SDhOamZFdlBLSEtkVmdwU3EyNzdSVXpWQ05WazNpV1Vab3ozWm1XSGtqZmNtUlJxZXdOeGF0VmdVNHE3bUFwS2xzLUVDclJMSlV3UXNMUDBaREx0WDliTWNMTXlJeFc?oc=5"
     },
     {
-      "title": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXFlOC1yeVBsclVZbnh1S1AxRTg4bkU3N3l1NFU5RnZLRElKZWR5UGhuRVVJOTJ2TU5aOE90S2IzeGhGTzV6VnpNVWI0QVZNVWtraHpwQks5WW1lWVZpOVhqVnRVZUV1X1FuQ0Fhc1FabTBxYVZQbEl4OUZjTk42c0p6SmNUMUg2OE1IcDJtWmM2UEpDOHlMMktpdFRSdEE?oc=5"
+      "title": "Matt Hardy addresses whether The Hardys should be on TV every week",
+      "link": "https://www.f4wonline.com/news/tna-wrestling/matt-hardy-addresses-whether-the-hardys-should-be-on-tv-every-week/"
     },
     {
-      "title": "Conor McGregor hoping to return to the UFC octagon in 2027",
-      "link": "https://www.f4wonline.com/news/ufc/conor-mcgregor-return-timeline-ufc-2027/"
+      "title": "MJF vs. Takeshita & More Added to New Year’s Smash - All Elite Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2lkMGszQk0tLVhXUVBIZWlLcGJGTlpObEVzSDktVkw2eUVUdHQxbzQzYUxJcTNBcHAxN0tSOGVoR1NkYnY0dGFwUnlEeXFhN1Jkb29uMTlkVHk0TXg1UXhYdlVKZFVPcXhvT0lEQUg2TVRhV0gxelRRdTBXY2FhSHhaUXdjVG9RMTdJYW9LNUdNWG9HVmFtNG5RQVZRbEo3MVRYNk4yRmdaY28xMkdaT1VIUGpCTk0wcGtCU2cyTV92eFphSURuVVVtVW1IUUU?oc=5"
     },
     {
-      "title": "WWE RAW ticket update ahead of tonight’s show (12-28-2026) - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHFNcVVTZXFNbExFOUNQMFFpLTNBTVJWRGFTWUh4Q1UyeUZHaVJmaHRKYVpLaWhNZlpnMWRtcm9SUlRMN0hIRjZTQXNNY1dKS1RRa3dCN01UNmhRei05SC1Fck9zRGIzVTRBYzF6WEw1UVZiSDVhR0gzekQyYkN6ckVwaWRGRHVRRUZkU0JuQnBCbEhseDZSS1ViclRsNDZJQTl1ZGY2TU5ObGVIRGVhek53NWJkMVE?oc=5"
+      "title": "Mick Foley names his AEW dream opponents - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzVEb29rbnpwamhSN2ZlNEtVTVI5c1k0UzBNY3dscG5qYjhZQ0FWU3hIYndmR0s0UnNDZDVkdUxISGJkR2hKbkx5UUpSMlpiSHBJaHRTc0xWSnROU09HVEROeXIwYS1OZmNlX0t0bUhvb0dlbTJ4dUh1N3pPUEJESlIySzI2Y3NBbVZoTXE5M1BabWxRa2JzOFdIRWJKVGx0S3c?oc=5"
     },
     {
-      "title": "WWE RAW ticket update ahead of tonight’s show (12-28-2026)",
-      "link": "https://www.f4wonline.com/news/wwe/wwe-raw-ticket-update-tonight-show-12-28-2026/"
+      "title": "Mick Foley names his AEW dream opponents",
+      "link": "https://www.f4wonline.com/news/aew/mick-foley-names-his-aew-dream-opponents/"
     }
   ],
   "items": [
+    {
+      "title": "WOL: AEW Revolution ticket sales, Chelsea Green’s injury update, Bayley’s future",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-revolution-ticket-sales-chelsea-greens-injury-update-bayleys-future/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 21:04:00 +0000",
+      "summary": "Wrestling Observer Live with Bryan Alvarez and Lance Storm is back with tons to talk about today including AEW Revolution ticket sales at over four months out, a laundry list of Chelsea Green procedures after her ankle injury, RAW tonight and what title change we might see, Bayley’s future and what Bryan thinks she sho",
+      "content": [
+        "Wrestling Observer Live with Bryan Alvarez and Lance Storm is back with tons to talk about today including AEW Revolution ticket sales at over four months out, a laundry list of Chelsea Green procedures after her ankle injury, RAW tonight and what title change we might see, Bayley’s future and what Bryan thinks she should do, positives and negatives of both WWE and AEW contracts, and tons more! A fun show as always so check it out~!",
+        "Subscribers Right Click Save As"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Roxanne-Pereez-vs.-Becky-Lynch.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Raw Preview (12/28/26) – World Tag Team Championship Tops 4-Match Card - Last Word On Sports",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjh4RzFDbzVKa0RhZmJzbVFkSVZhWXRjdVYtbHBxNktYSGZsS1p5RHpWWjMwdEsxYlBjaXpYcEppelkxMGNsM2xHMFBTRjBOUW9ENWFTLVQ3YnBfSDByUUc3Nml2eTQzYXdNVENaZEI2UW5OMThiZkZGRHlkNEZzd2Zzakh5T1Z3eUJrUG5FdXVUbFNzcHNqeDkxRUpudE5fWnZiZzlCYzBrWFBxMmdvNGRHTWhQekZuU2t0ZEh6SF9Bdw?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Mon, 28 Dec 2026 20:54:42 GMT",
+      "summary": "WWE Raw Preview (12/28/26) – World Tag Team Championship Tops 4-Match Card Last Word On Sports",
+      "content": [
+        "WWE Raw Preview (12/28/26) – World Tag Team Championship Tops 4-Match Card Last Word On Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants make big change in front of J.J. McCarthy for MNF vs. Lions - ClutchPoints",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkFDak9UX3l5VnpBbzV3OGFkdzM2X1dXZzZvbUplY1hYNWgtN2liVGRENnlZdjF6dGJnWFdibHFnVVNiVG85WUhKNjRfZXRmTFJEdW1vMUtVRkZMVWRpNGFOOHpXUlBfU19vaEFhNUhDZlRpWHVXYldDTFJvU0lWWUdnSHZfVm93WmJOS3lnSmNoUk4zNVExYmFaUlo4UlVVVDJxU3JGem96MFJNczF2emcyS1Jna0hHVE5kcEVR?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 20:48:45 GMT",
+      "summary": "Giants make big change in front of J.J. McCarthy for MNF vs. Lions ClutchPoints",
+      "content": [
+        "Giants make big change in front of J.J. McCarthy for MNF vs. Lions ClutchPoints"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Lions vs. Giants injury report: Amon-Ra St. Brown questionable, Giants without both starting cornerbacks - Lyndy's Sports Annuals",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUTU2WDZTTDdlbWZFSUdKWmhpc3B2d2duQThCRmdPdWEzb3J5cnQ0enlnQ2VOZ1c1aGREZlE5Y1dfWl9VaGpVaFhVMVoxRFdZREp0elBra0xrRzZvb0d0TzE2M0F4UzVsbE1xbTFxYm1hcG0tNEx0X2I3MG5WMmlrM3lLblI1UDVYMjItZ09iLW1tb2tTSzRxeUxuN3E0aXU3eUpENzBaWWdBTGxfb3ZBV3Z3MVE4bmtEMlowTGc1eHI2TmJLR0hNTmdHaDVjdG1YTk9iZHZSS0RzdHc?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 20:47:05 GMT",
+      "summary": "Lions vs. Giants injury report: Amon-Ra St. Brown questionable, Giants without both starting cornerbacks Lyndy's Sports Annuals",
+      "content": [
+        "Lions vs. Giants injury report: Amon-Ra St. Brown questionable, Giants without both starting cornerbacks Lyndy's Sports Annuals"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Raw preview, Dec. 28, 2026: What's next for the 946, Seth Rollins and The Bloodline? - WWE",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPUEU0WUlnNnMtTjBZdkxvTUdsMVFMampVRE9TMHZJOGJUS3BaeEROb2xFQWxpZmtKLWVnWjhDWm1fYWxLeXZHUWxselA5ZnNuOHc?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Mon, 28 Dec 2026 20:44:34 GMT",
+      "summary": "Raw preview, Dec. 28, 2026: What's next for the 946, Seth Rollins and The Bloodline? WWE",
+      "content": [
+        "Raw preview, Dec. 28, 2026: What's next for the 946, Seth Rollins and The Bloodline? WWE"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets head coach Aaron Glenn makes waves with replay flag toss technique - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmU0X1lGazBoR29VZnpaREFTVXd6QWZSMmNFWHVWMjJGOXB1SlVsNW43S1Q2LVpiY1BoZTdUWW0tWlFMOEprcVlTNmctVUlBR1o3cXhLcXJCX1NSai0zOHlCM0NnRW94OWxkV0s2UWc0dElyOHlGOUFLRFBmT05mcFJMVk9MQkROTW5saEhLUGpVNW4tbXhVYlZNMW0?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Mon, 28 Dec 2026 20:43:00 GMT",
+      "summary": "New York Jets head coach Aaron Glenn makes waves with replay flag toss technique ESPN",
+      "content": [
+        "New York Jets head coach Aaron Glenn makes waves with replay flag toss technique ESPN"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Daily Update: CMLL sellouts, Bayley, The Headbangers",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-cmll-sellouts-bayley-the-headbangers/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 20:39:07 +0000",
+      "summary": "Matt Hardy addresses whether The Hardys should be on TV every week Mick Foley names his AEW dream opponents CMLL confirms sellout for final Lunes Clasico of 2026 Four new title matches confirmed for TJPW New Year Princess 2027 on January 4 Kevin Nash criticizes MJF AEW Worlds End spot: ‘Obviously you’re still a mark’ P",
+      "content": [
+        "Matt Hardy addresses whether The Hardys should be on TV every week",
+        "Mick Foley names his AEW dream opponents",
+        "CMLL confirms sellout for final Lunes Clasico of 2026",
+        "Four new title matches confirmed for TJPW New Year Princess 2027 on January 4",
+        "Kevin Nash criticizes MJF AEW Worlds End spot: ‘Obviously you’re still a mark’",
+        "Promotion wants to put together Jon Jones vs Francis Ngannou for Christmas Eve 2027",
+        "Kazuchika Okada vs Will Ospreay – AEW Worlds End 2024 | WON Flashback",
+        "Cruz Montana reflects on his WWE Madison Square Garden debut",
+        "WOR: WWE MSG fallout, Cody’s wild cage dive, AEW Revolution ticket sales update",
+        "B&V: Holiday wrestling overload with Dynamite, NXT, SmackDown and Collision",
+        "WOL Sunday: A deep dive into the first six months of the pro wrestling year",
+        "This Week’s Wrestling Observer Newsletter",
+        "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down",
+        "The most complete look at ticket sales for AEW Revolution, comparisons with other major non-WWE shows including biggest gates adjusted for inflation in U.S. history, biggest AEW gates and projections for this show.",
+        "A look at the biggest non-WWE crowds in history",
+        "Full coverage of AEW Worlds End as well as business notes on the show.",
+        "Tokyo Dome preview for this week",
+        "AAA Guerra de Titanes coverage",
+        "Death of the GLEAT promotion",
+        "The bus crash that killed Centella/Candy Swing",
+        "A look at the life of Maple Leaf Pro administrator Jeff Kavanaugh and those whose careers he helped make"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2025/07/bayleyev.jpeg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Do the Jets already have their QB of the future? | Jets Final Drive",
+      "link": "https://www.youtube.com/watch?v=P_zrY2N2S6Q",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-28T20:34:27+00:00",
+      "summary": "On Jets Final Drive, SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt react to a monumental Jets win over the Patriots, as they shut out New England 34-0 in Week 16, with rookie QB Cade Klubnik stepping in for the injured Ge",
+      "content": [
+        "On Jets Final Drive, SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt react to a monumental Jets win over the Patriots, as they shut out New England 34-0 in Week 16, with rookie QB Cade Klubnik stepping in for the injured Ge"
+      ],
+      "image": "https://i1.ytimg.com/vi/P_zrY2N2S6Q/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Bayley WWE Contract Expiring: AEW Interest Explained - 25YearsLaterSite.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNW51ZjVsaV9CRnFqamtoeS1CMW1NVXdYRlU4aVlLdW41SV9xdHd5NjZJbjFjNjNZTDJHZ1M4WXBabi1rZnU1RHVLY1RoWmIyZnpsRjlOYWM0LU5XR3E4ai1OdU1mZzN3MFdfYzU3Y3UwTHppcTE4eTFOVzZxc2FRRVhwazl3MDA2WXNUM21TaGVmYVV5ZUNmS0ZnUW55SXZMN1RuR3Nocw?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 20:34:26 GMT",
+      "summary": "Bayley WWE Contract Expiring: AEW Interest Explained 25YearsLaterSite.com",
+      "content": [
+        "Bayley WWE Contract Expiring: AEW Interest Explained 25YearsLaterSite.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026 - IndieWire",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWW9KejRFUTJQaUNTT1ZmeVZ0U0pTY1JZODhNUFAxWHRVMGJuZW42Ymc5Ym85b2tvM2EwU1I2a09acTYzUVR2d3dhLTBlZ0lRTDFQb0hWRm5LTWowemZOV3piNnVUN1NRVFg5TnhmSk9rZ3hoMnRZWGdzZ2tKX05Ra2M3ekwxZXJYZmN4VWR5WXZvZ2d0U2kxblVReVJQdHBiV21B?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 20:29:11 GMT",
+      "summary": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026 IndieWire",
+      "content": [
+        "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026 IndieWire"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Joe Tippmann & David Onyemata on Jets’ ‘energy’ playing for Aaron Glenn, Cade Klubnik’s performance",
+      "link": "https://www.youtube.com/watch?v=XwSyU-olNS0",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-28T20:26:15+00:00",
+      "summary": "On the day after the Jets shutout the Patriots 34-0 behind the heroics of rookie quarterback Cade Klubnik, Joe Tippmann and David Onyemata met the media to talk about the impressive play of the rookie signal caller, plus the growing energy ",
+      "content": [
+        "On the day after the Jets shutout the Patriots 34-0 behind the heroics of rookie quarterback Cade Klubnik, Joe Tippmann and David Onyemata met the media to talk about the impressive play of the rookie signal caller, plus the growing energy "
+      ],
+      "image": "https://i1.ytimg.com/vi/XwSyU-olNS0/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets vs. Minnesota Vikings Postgame Show | NFL | Week 17 | Jets Overtime",
+      "link": "https://www.youtube.com/watch?v=t2_qi4cB1Rk",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-28T20:18:24+00:00",
+      "summary": "Live postgame show following the home game against the Vikings. #NewYorkJets #Jets #NFL Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets videos: https://bit.ly/2rkCbal For more Jets action: https://www.newyork",
+      "content": [
+        "Live postgame show following the home game against the Vikings. #NewYorkJets #Jets #NFL Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets videos: https://bit.ly/2rkCbal For more Jets action: https://www.newyork"
+      ],
+      "image": "https://i1.ytimg.com/vi/t2_qi4cB1Rk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets vs. Minnesota Vikings Pregame Show | NFL | Week 17 | Jets Pregame Central",
+      "link": "https://www.youtube.com/watch?v=x8pnaezrM7Y",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-28T20:15:35+00:00",
+      "summary": "Live pregame show before the home game against the Vikings. #NewYorkJets #Jets #NFL Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets videos: https://bit.ly/2rkCbal For more Jets action: https://www.newyorkjets",
+      "content": [
+        "Live pregame show before the home game against the Vikings. #NewYorkJets #Jets #NFL Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets videos: https://bit.ly/2rkCbal For more Jets action: https://www.newyorkjets"
+      ],
+      "image": "https://i1.ytimg.com/vi/x8pnaezrM7Y/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WWE former champion Bayley's contract status revealed amid ongoing negotiations and uncertain future - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQUhLLXJ4RFdSRXhJNVJfeHFiWGZWTGVSYmxfdFFEcXNVd3N6OFFqNGRfQWdINi1ST014TUd6TTRFWmoxaWFNa2ptLW92Y2I1Rzk3M1dDWUJDeHpJeEtBTUN3cXpkWjFOY2EzMGdFaXFuTVBBR2NMYlBZd2dOWEE5ZEJpZEpLbWRGVG91UVNPUVp0MkJ4NXktZkZuT1ZsNWF2Vk5lek9RYmRGSUFTUm0wMVVWZUdEc3RfSjdXQi1pWU15ZnVyX2tKS0ZvYWFJeTZ3YzQxNTk0Yk5oRkZ4ZE94bWF6ODdPbXZUUzZsQlhIdTlZTGh1QllQMXZSVUZHR25IbEJZdDdPSnoydFB4ODNGNlp30gGXAkFVX3lxTFBla2NWQ185S2paaVNPNXlTWEJXRXRKUktfemM4N0FoTGhwYmh5WFZNZ3FObkhBYW90RGhXR2N3aFpaSkpfeVctbXd5amMtSTJXMUQ1VF9QSllsRGlXaXpoMGJSSVo1QkVCRENTcnRsR0FFeWZjNzVKZHVSbHMzbVE3TzdQQ0F0VUdCTzNNajdaaElaSHZKOFhDakRjamh1RUFxX05MM21xZ1R1c3VMZEJGMHVhYjNsOFhidDE4aGxWb1MwXzNmeDczSWREN0pmM0dFVWFKR0F2eWZPOEd0WVYzWmxfaG42UGYyRk1ZYVozUmQ0VHNKZFZqOEJ5NmRVaklEQXFWLXloRGxPZjVXY0Vsa0NvZFRLWQ?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Mon, 28 Dec 2026 20:12:00 GMT",
+      "summary": "WWE former champion Bayley's contract status revealed amid ongoing negotiations and uncertain future The Times of India",
+      "content": [
+        "WWE former champion Bayley's contract status revealed amid ongoing negotiations and uncertain future The Times of India"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Additional Details On AEW's Will Ospreay Withdrawing From NJPW Wrestle Kingdom 21 - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcl83U0hjenBZZ0NRQ2VIYXdjX3lIeE43eGtjU20wYUpkZzB3b0VOYTFvUEtHcGQtOEZFdVFOLXVqdFBjcUVLMVJYSGdkUVVCSEdEYk91VnRWQXZfdmZlbjcxaktva0VXWldNbmh5UVk1MmgtOXcwcm9ObnZnbmRWNXhUSzlhRXBvb0R4cHI0c3JaRjNFZVY0TzFlQV95TEthUi1vcFllbHhqbU1mTkE?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 20:09:33 GMT",
+      "summary": "Additional Details On AEW's Will Ospreay Withdrawing From NJPW Wrestle Kingdom 21 Wrestling Inc.",
+      "content": [
+        "Additional Details On AEW's Will Ospreay Withdrawing From NJPW Wrestle Kingdom 21 Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mick Foley Picks Three AEW World Champions And Former WWE Women’s Champion For Dream Matchups - BodySlam.net",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtoR1ZSMzAyYTVTM0dwVXlpMGR0VUFtNHpWaUhBVTlUNW1lWUY3V2l1Sjk4NFR0cTdWLUNFa01SaTViUnh0dXRtWUY5Q0VLN2hoRy13SDhOamZFdlBLSEtkVmdwU3EyNzdSVXpWQ05WazNpV1Vab3ozWm1XSGtqZmNtUlJxZXdOeGF0VmdVNHE3bUFwS2xzLUVDclJMSlV3UXNMUDBaREx0WDliTWNMTXlJeFc?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 20:08:45 GMT",
+      "summary": "Mick Foley Picks Three AEW World Champions And Former WWE Women’s Champion For Dream Matchups BodySlam.net",
+      "content": [
+        "Mick Foley Picks Three AEW World Champions And Former WWE Women’s Champion For Dream Matchups BodySlam.net"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Matt Hardy addresses whether The Hardys should be on TV every week",
+      "link": "https://www.f4wonline.com/news/tna-wrestling/matt-hardy-addresses-whether-the-hardys-should-be-on-tv-every-week/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 20:01:55 +0000",
+      "summary": "Being featured on television every single week isn’t the biggest deal to Matt Hardy. During a Q&A on the most recent episode of his Extreme Life podcast , Hardy was asked, when making contract decisions, how much of a determining factor it is to have a weekly spot on television. It’s nice to have a consistent presence ",
+      "content": [
+        "Being featured on television every single week isn’t the biggest deal to Matt Hardy.",
+        "During a Q&A on the most recent episode of his Extreme Life podcast , Hardy was asked, when making contract decisions, how much of a determining factor it is to have a weekly spot on television. It’s nice to have a consistent presence in the show, but Hardy feels it’s best that he and his brother Jeff aren’t wrestling weekly. He’d rather have their matches treated as an attraction.",
+        "“I don’t think necessarily being on TV weekly is like a big be-all, end-all. I think most importantly, we just want to be in a good position where we’re in an accurate story, a story that has continuity, that is carefully thought out and puts us in a position to play to our strengths,” Hardy said. “As far as being on TV every week, it is nice to be represented in some capacity. You know, maybe a video package, maybe it’s a promo, maybe it’s just some sort of angle in the story.",
+        "“But as far as wrestling every week, I think we’re better off when we don’t wrestle every week. I think having us advertised to wrestle kind of makes us a novelty and more of an attraction and people tune in. It is nice to have us present on the show when we can, but as far as having to be on every single week, that is not a dealbreaker in any capacity. Just I think to succeed, I just want to be in a situation, a story where people care about what we’re doing and we’re allowed to play to our strengths and really utilize the best weapons…"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/10/88978011befef459e8e04a51632bdf16-1-1.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "MJF vs. Takeshita & More Added to New Year’s Smash - All Elite Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2lkMGszQk0tLVhXUVBIZWlLcGJGTlpObEVzSDktVkw2eUVUdHQxbzQzYUxJcTNBcHAxN0tSOGVoR1NkYnY0dGFwUnlEeXFhN1Jkb29uMTlkVHk0TXg1UXhYdlVKZFVPcXhvT0lEQUg2TVRhV0gxelRRdTBXY2FhSHhaUXdjVG9RMTdJYW9LNUdNWG9HVmFtNG5RQVZRbEo3MVRYNk4yRmdaY28xMkdaT1VIUGpCTk0wcGtCU2cyTV92eFphSURuVVVtVW1IUUU?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 20:01:24 GMT",
+      "summary": "MJF vs. Takeshita & More Added to New Year’s Smash All Elite Wrestling",
+      "content": [
+        "MJF vs. Takeshita & More Added to New Year’s Smash All Elite Wrestling"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mick Foley names his AEW dream opponents - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzVEb29rbnpwamhSN2ZlNEtVTVI5c1k0UzBNY3dscG5qYjhZQ0FWU3hIYndmR0s0UnNDZDVkdUxISGJkR2hKbkx5UUpSMlpiSHBJaHRTc0xWSnROU09HVEROeXIwYS1OZmNlX0t0bUhvb0dlbTJ4dUh1N3pPUEJESlIySzI2Y3NBbVZoTXE5M1BabWxRa2JzOFdIRWJKVGx0S3c?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 20:00:57 GMT",
+      "summary": "Mick Foley names his AEW dream opponents NewsBreak: Local News & Alerts",
+      "content": [
+        "Mick Foley names his AEW dream opponents NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Jets head coach Aaron Glenn's deployment of the challenge flag has become iconic 😭",
+      "link": "https://www.youtube.com/shorts/l8Don9-C0hw",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-28T20:00:45+00:00",
+      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
+      "content": [
+        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
+      ],
+      "image": "https://i1.ytimg.com/vi/l8Don9-C0hw/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "The 2026 POST Wrestling Christmas Show (The Harrell Cut) #christmas",
+      "link": "https://www.youtube.com/shorts/8nTj1_Ln2Z0",
+      "source": "YouTube • POST Wrestling",
+      "category": "Business",
+      "pubDate": "2026-12-28T20:00:37+00:00",
+      "summary": "It's that time of year again... Time to ditch your family and watch the 2026 POST Wrestling Christmas Show! If you can't get away from the family for over 7 hours then enjoy this montage from the show! Edited by: Sean Harrell Bluesky: https",
+      "content": [
+        "It's that time of year again... Time to ditch your family and watch the 2026 POST Wrestling Christmas Show! If you can't get away from the family for over 7 hours then enjoy this montage from the show! Edited by: Sean Harrell Bluesky: https"
+      ],
+      "image": "https://i1.ytimg.com/vi/8nTj1_Ln2Z0/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Connor Hughes on path to postseason for Giants, and Big Blue’s MNF matchup with the Lions in Detroit",
+      "link": "https://www.youtube.com/watch?v=Twah9UO2bdw",
+      "source": "YouTube • NY Jets 2",
+      "category": "Jets",
+      "pubDate": "2026-12-28T19:55:18+00:00",
+      "summary": "SNY NFL Insider Connor Hughes breaks down the Giants possibilities of winning the NFC East in the coming weeks, while also previewing Big Blue’s Monday Night Football matchup with the Lions, including the massive challenge of stopping Jahmy",
+      "content": [
+        "SNY NFL Insider Connor Hughes breaks down the Giants possibilities of winning the NFC East in the coming weeks, while also previewing Big Blue’s Monday Night Football matchup with the Lions, including the massive challenge of stopping Jahmy"
+      ],
+      "image": "https://i1.ytimg.com/vi/Twah9UO2bdw/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Aaron Glenn Postgame Press Conference (1/3) | New York Jets vs. Minnesota Vikings | Week 17",
+      "link": "https://www.youtube.com/watch?v=a38RQbKB3EE",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-28T19:51:05+00:00",
+      "summary": "HC Aaron Glenn speaks with reporters following the Vikings game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.ne",
+      "content": [
+        "HC Aaron Glenn speaks with reporters following the Vikings game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.ne"
+      ],
+      "image": "https://i2.ytimg.com/vi/a38RQbKB3EE/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Aaron Glenn Press Conference (1/1) | Week 17 | New York Jets",
+      "link": "https://www.youtube.com/watch?v=NkcxrLsbwj0",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-28T19:49:55+00:00",
+      "summary": "HC Aaron Glenn speaks with reporters for the final time before the home game against the Vikings. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For",
+      "content": [
+        "HC Aaron Glenn speaks with reporters for the final time before the home game against the Vikings. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For"
+      ],
+      "image": "https://i3.ytimg.com/vi/NkcxrLsbwj0/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Aaron Glenn Press Conference (12/30) | Week 17 | New York Jets",
+      "link": "https://www.youtube.com/watch?v=1FTJIMOmMuQ",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-28T19:42:09+00:00",
+      "summary": "HC Aaron Glenn speaks with reporters leading up to the Week 15 game against the Vikings. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jet",
+      "content": [
+        "HC Aaron Glenn speaks with reporters leading up to the Week 15 game against the Vikings. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jet"
+      ],
+      "image": "https://i2.ytimg.com/vi/1FTJIMOmMuQ/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Mick Foley names his AEW dream opponents",
+      "link": "https://www.f4wonline.com/news/aew/mick-foley-names-his-aew-dream-opponents/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 19:37:04 +0000",
+      "summary": "MJF, Darby Allin, and Jon Moxley seem like the three most likely opponents if Mick Foley ever returns to the ring. In a newly uploaded video from his appearance at Comic Con Scotland this October, Foley named MJF, Allin, and Moxley as dream opponents if he were able to face anyone from today’s generation of wrestlers. ",
+      "content": [
+        "MJF, Darby Allin, and Jon Moxley seem like the three most likely opponents if Mick Foley ever returns to the ring.",
+        "In a newly uploaded video from his appearance at Comic Con Scotland this October, Foley named MJF, Allin, and Moxley as dream opponents if he were able to face anyone from today’s generation of wrestlers. When it comes to names from the past, Foley would have loved to match up against Bruiser Brody.",
+        "“I don’t know how many people are familiar with the name Bruiser Brody here. Brody died in 1988, but I think he was the greatest brawler who ever lived. Him and Terry Funk, probably. And if I had been in my prime against Brody in his prime, I think that could have been an incredible match,” Foley said.",
+        "“But I’m working for AEW wrestling right now, and I believe I could have a really good match with a gentleman named Darby Allin or with a not-so-gentleman named MJF, so one of those two would be great opponents. Moxley would be a good one. So, yeah, if I could go back in time, it would be Bruiser Brody. But if I could have a match with anyone in the current day, it would be one of those three people.”",
+        "Possibility of Mick Foley AEW retirement match —",
+        "The 61-year-old Foley has not wrestled in nearly 15 years. There were plans for him to come out of retirement for one last match in celebration of his 60th birthday in 2025, but Foley called that off after suffering a concussion in light training. Since joining AEW, Foley has again brought up the idea of having a retirement…"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/05/mickfoleyjj.jpeg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Vikings vs Jets picks, score predictions, odds for NFL Week 17 game Sunday - azcentral.com and The Arizona Republic",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkdCaEExX2JZaDE4RDV5WXZmcEF2YWF3R0l1bmRXX0IyUkdScE5leVF6MnJnZ05Tc04zbjFWREdPb0J4bFd3X2d0b2xLOHpiV2wzWkh1MkcwYWg5TS1xWWdGbUx2WVd0Mkp0bl9rZU9KTjRwSll0cm1UdGR0d1hNdGJkcTg2UHJyMlZYLTNBUlFCOVhJLThVckJIQW9HY015dGRfbW0wQzBXVDFYeWtOVmxidFdvUnlDZjhhVUtjRmFaendLQ1pKSDNJdUNwQQ?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Mon, 28 Dec 2026 19:35:00 GMT",
+      "summary": "Vikings vs Jets picks, score predictions, odds for NFL Week 17 game Sunday azcentral.com and The Arizona Republic",
+      "content": [
+        "Vikings vs Jets picks, score predictions, odds for NFL Week 17 game Sunday azcentral.com and The Arizona Republic"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants vs Cowboys picks, score predictions, odds for NFL Week 17 game Sunday - azcentral.com and The Arizona Republic",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaGxyNmd4V2JMdGs4cFcxeUE3cnBzc0J4aEtkUktNWTJ0NEN4a2FfTnhIakp4OVU4WjB1MFVuT2JKSW0xMEdVVnRyT3RjNHoyRXNFT0I2QU1jQndKZU9RSi1pajd1VXdoZWZMUWlXTUk2U0RkQjAtc3RyN0pEZUd6S0JVTzZkTVQwVXdRVVVGeTQ4eTJzNXRxcE5DekthTWFyYXhkOEZvUWc3dl9XeFJUaE9ISU9KTzBrZ1h0MGljMDR2QnF6QnhoSFhxVzU?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 19:35:00 GMT",
+      "summary": "Giants vs Cowboys picks, score predictions, odds for NFL Week 17 game Sunday azcentral.com and The Arizona Republic",
+      "content": [
+        "Giants vs Cowboys picks, score predictions, odds for NFL Week 17 game Sunday azcentral.com and The Arizona Republic"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Jets Week 16 Stats & Notes | Complete Effort Leads to Shutout of Patriots - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnpEc2JkaklPQ05kX1NIVjFrWnJOamlVYzBacF9zNXRrNXZydURiQkswdmw1X0V5Ql9sUDBWbVNoY21aTkxTa0NjR0ZzTWlEUzRlREJCVlR6SEYydERLQnV5Rko1U0UtaWxka1N5OElkOE94TjBYLVY2Z1dlYTY0WXRuRGN0aXZNWW90ZGNhOA?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Mon, 28 Dec 2026 19:31:24 GMT",
+      "summary": "Jets Week 16 Stats & Notes | Complete Effort Leads to Shutout of Patriots New York Jets",
+      "content": [
+        "Jets Week 16 Stats & Notes | Complete Effort Leads to Shutout of Patriots New York Jets"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit - CBS Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZm5xeGR5aTNvMk9rYU5jaWxCQnFTUEdrM3B6eXFtbUZSMkl2dl9SNEhCMWEwU2E5Z1MzT3pDRDFtQ0VGUDBVMEVGVW42YWtnNmtLazFfb0dvazdIRjRXM3EzQ0NoMnN1dE1ldlExeHJTNDZqdXRvSTJoR0Y1bEdlTzUwZWYwMUZaV0lrYg?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 19:21:00 GMT",
+      "summary": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit CBS Sports",
+      "content": [
+        "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit CBS Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Update On AEW Revolution 2027 Ticket Sales - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWtRaXQyR0lrR0dyYjlNM0JHNC1RekNZWmVucjVkOERzX0hxVnBVcUctenVITGlQSmhMQkVHMDJBNGJXN0F4N0NqdmM4Tmd5RnJ6VDlwV041RWNTaEs5T0dEODdDRGRCSzZOVTJPbDhRMHd5YmJUbzF4UTB2ZWFjd0xWVW9yWVVWZG43OXZhWTBmV0FB?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 19:19:30 GMT",
+      "summary": "Update On AEW Revolution 2027 Ticket Sales Wrestling Inc.",
+      "content": [
+        "Update On AEW Revolution 2027 Ticket Sales Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Former WWE & AEW Tag Team Set For TNA Return - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb05Iekx5czFVWmNVLU4tVy1VQ0lVVVhmc3pyTWJveEdSRVhWbG1pcXctWXpMdk1QRVdMdjVwWFhneWZXRUlqT3FkdGZtNmNGRzR5ZDJaZUtUSGlYcTE3VTFYTy1HTWFOZDcyVjJZT3VXVVd4akhxdzBPY3BnVUJtMlc1LVBCelgzU1E?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Mon, 28 Dec 2026 19:18:46 GMT",
+      "summary": "Former WWE & AEW Tag Team Set For TNA Return Yahoo Sports",
+      "content": [
+        "Former WWE & AEW Tag Team Set For TNA Return Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "CMLL confirms sellout for final Lunes Clasico of 2026",
+      "link": "https://www.f4wonline.com/news/mexico/cmll-confirms-sellout-final-lunes-clasico-2026/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 19:17:26 +0000",
+      "summary": "CMLL has confirmed that the final Lunes Clasico card for 2026 has sold out. The show will be taking place tonight from the Arena Puebla in Heroica Puebla de Zaragoza, Puebla, Mexico. The card has already been confirmed for the show, with the main event featuring Averno, Barbaro Cavernario & Volador Jr. vs. El Sky Team ",
+      "content": [
+        "CMLL has confirmed that the final Lunes Clasico card for 2026 has sold out. The show will be taking place tonight from the Arena Puebla in Heroica Puebla de Zaragoza, Puebla, Mexico. The card has already been confirmed for the show, with the main event featuring Averno, Barbaro Cavernario & Volador Jr. vs. El Sky Team (Mascara Dorada & Neon) & Flip Gordon in a Best Two Out Of Three Falls Six Man Tag Team match.",
+        "Also confirmed are El Hijo del Perverso & El Perverso vs. Black Onix & Dreyko, Astro & Makro vs. Kamelot & Robin, Asturiano vs. The Tiger vs. Rey Apocalipsis vs. Tiger Boy vs. Sombra Diabolica vs. Millenium vs. Multy vs. Rey Espartano, Capitan Suicida, Rey Pegasus & Titan vs. La Maquina de la Destruccion (El Terrible & Máquina Letal) & Valiente and Arkalis & Meyer vs. Kheops & Stigma in the Gran Alternativa Poblana 2026 Final.",
+        "Here is the full card for tonight’s event (via Cagematch ):",
+        "El Hijo del Perverso & El Perverso vs. Black Onix & Dreyko",
+        "Best Two Out Of Three Falls Tag Team Match: Astro & Makro vs. Kamelot & Robin",
+        "Losers Advance To A Mask Vs..Hair Match Next Week Battle Royal: Asturiano vs. The Tiger vs. Rey Apocalipsis vs. Tiger Boy vs. Sombra Diabolica vs. Millenium vs. Multy vs. Rey Espartano",
+        "Best Two Out Of Three Falls Six Man Tag Team Match: Capitan Suicida, Rey Pegasus & Titan vs. La Maquina de la Destruccion (El Terrible & Máquina Letal) & Valiente",
+        "Gran Alternativa Poblana 2026 Final Match: Arkalis & Meyer vs. Kheops & Stigma"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/09/CMLL-Logo-2026.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cade Klubnik gives the New York Jets plenty to think about at quarterback - PFF",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkU5MDBuRlBNa0RuVzNnYmJhanY4VkZIY0dYZXUwMWpmcWZ4TE9XdHRrbFBQMG1zVkpMTUl5VjBXVU5HM3RvN0h2Y2JyZUhiMk9GbnZfOVFFMDRsT0VZUUxpaVVtaHYyaGlmY3Y3S0JqZU1jcE5PMHVCQVgybUpfTllR?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Mon, 28 Dec 2026 19:10:47 GMT",
+      "summary": "Cade Klubnik gives the New York Jets plenty to think about at quarterback PFF",
+      "content": [
+        "Cade Klubnik gives the New York Jets plenty to think about at quarterback PFF"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "Rookie QB Cade Klubnik Could Make First NFL Start in Wk. 17 vs Vikings; Geno Smith Sustained MCL Injury - New York Jets",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0RtVzFLWkJpNS1rd3JfVHJ2dXl5ZEs2QVdPS25NMWZhSHZkdWpTTVI4Y1ExeEI3Q2p1VFJUUTgwT3B4RzBhUFBtbFFIT2lId3Y0NWFkNVI2RXRDdVhMNTA4dmhJRm1CbDZkM3Z3dWQ4clMzN3VydnlzRmRUS2xwSnRKai1hYnVfMlVKMzA5M3Z3RnVhc3V3UmJYX01jYldCVnFUNEpoNjJDQ0JPd21XQlprY1Y0bnItMmsyczYxMnlua3p2cktYMlhoVVNpZnB3WHYyS1RNMA?oc=5",
@@ -501,6 +1013,20 @@
       "spoiler": false
     },
     {
+      "title": "WWE Replaces Bayley In World Title Match And What It Means For Her Contract Status - BodySlam.net",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUxKN3l4VVFYZHpCcFkwU3FqT2hVeW5TRVB5MEJTdGg4b1pSS2FvTk9QRXZTTkxlM1hIZy1fal9BYlRxSVhmd2pvdnVZWS0xTnJiUkRRNFdKZ0Q1LWFQSDBzMFJ1SU9BeWQwRVE5eEZnUkZGeUdleDRRSjVWWmhSNFEwMC1GUFk0bC1MY01yMjNBUXFyM1puTmllclVscG1lSmJNZUYwQQ?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Mon, 28 Dec 2026 18:57:07 GMT",
+      "summary": "WWE Replaces Bayley In World Title Match And What It Means For Her Contract Status BodySlam.net",
+      "content": [
+        "WWE Replaces Bayley In World Title Match And What It Means For Her Contract Status BodySlam.net"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Kevin Nash criticizes MJF AEW Worlds End spot: ‘Obviously you’re still a mark’",
       "link": "https://www.f4wonline.com/news/aew/kevin-nash-criticizes-mjf-aew-worlds-end-spot-obviously-youre-still-a-mark/",
       "source": "F4WOnline",
@@ -515,6 +1041,34 @@
         "“I think it comes with the spot,” Nash responded. “I think that if you’re the top f***ing guy in the territory and you’re having a ladder match, you’re expected to do something that f***ing you can severely get hurt for. I mean, we just lost one of the guys [Bronson Reed]. I mean, I don’t know, man. I don’t know how — I look at it and I just, you’re so f***ing, like, he was so lucky. Because I don’t think he sold that like, ‘Oh, let me just sell the f*** out of this.’ I think it rocked him. I think it…"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2024/02/nashwwe.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline - Polygon.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFUtc3dNUG5PeUV2VDR0SHhHVHB6WlhXcDJvdFVZUlR6ZmtVeEFDNTljc0dWM01FdkxDWDd2cUZiTUJnbTlSb3Y3b002dEtGNkxzQ1JtZWIwOVpUWEtIODlsZndJTm5TV1ZuQzBkSG1ZbFBQT2NUMEhJcTgzYmI2MlQ1R0F3YXBMbGdLMFRn?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 18:40:59 GMT",
+      "summary": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline Polygon.com",
+      "content": [
+        "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline Polygon.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Star Is Going Viral For Wearing A Black Leather Corset In The Stands At A Chiefs Game - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWjJQVTI5Vk5uOW41WGQ5U3hTQ3N1U2xYOXJHVF9NYTljMW9vVER2WDBnWWdvT3phSEc4MGpVSGZNRzZFZFRHVjY0ckpKbVA1RVRIVHVmVDVoNTZ6cFJqNmtoZ20yOFZIcTF0azRJWW1Za2NLaTRZbUxCZlZoRHdRNmhjWWZQaEY5M3RNWkcydGZRdkVFeEVkczZlbDlWZy16WDFSZWJKOVc3bHQxT0J1em9WUTN4MlBqNVFVUkd4Mm1pNS1KQTBvZV9YXzJsX0J0U1VxbkNFckJORUc1anl0Ri1KWlMtYU5DWnhVNQ?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Mon, 28 Dec 2026 18:40:32 GMT",
+      "summary": "WWE Star Is Going Viral For Wearing A Black Leather Corset In The Stands At A Chiefs Game NewsBreak: Local News & Alerts",
+      "content": [
+        "WWE Star Is Going Viral For Wearing A Black Leather Corset In The Stands At A Chiefs Game NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -545,6 +1099,20 @@
       "summary": "Olympic Champion Tamyra Mensah-Stock Shares Regrets After WWE Release Just Women's Sports",
       "content": [
         "Olympic Champion Tamyra Mensah-Stock Shares Regrets After WWE Release Just Women's Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Latest On Bayley's WWE Future After Last Minute Title Match Change - TheSportster",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT0RCXzJVb2pra0U3U1ozMkl3TjZnaklVVFhmZXBGdDBHVlpSSFlxTjlZSG5SdkFsUGQzUkxiMzAybC1Lb2o0V0RaSGVrU1ZzMnZ4b0JJRDFwbzRuYkt1VlpMT1hLckhISkNiaUM5MDRKNkhmVmhSdWdhY0NZZzhPYmF2S3Rnd004UEd3WUhxSWFVdHda?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Mon, 28 Dec 2026 18:28:41 GMT",
+      "summary": "Latest On Bayley's WWE Future After Last Minute Title Match Change TheSportster",
+      "content": [
+        "Latest On Bayley's WWE Future After Last Minute Title Match Change TheSportster"
       ],
       "image": "",
       "type": "article",
@@ -694,6 +1262,34 @@
       "spoiler": false
     },
     {
+      "title": "MJF Fires Back at AEW Critics With December Ratings Numbers - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnRfZFNxSkhXcVFRT0VxV1o0MUYyZE1oa01vUVlMcDg4eFBhQVpVd2VhRVk3cmlmbFczUWM4d3ZqQVBUODVPTUZZNk0teWdiUUNZdXUwdEUxcUR4WVdvb3VPcFdEXzNTdWxDalJkSUprNVh4R3BMc25iNTFaMDEtay16ZGpNZktUZW9PaU9R?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 18:00:12 GMT",
+      "summary": "MJF Fires Back at AEW Critics With December Ratings Numbers Yahoo Sports",
+      "content": [
+        "MJF Fires Back at AEW Critics With December Ratings Numbers Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The 13 Best Villains in the MCU, Ranked - TheWrap",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGJoS2JSQnp0REJBQ0g0LXVsUVdpYngtM3lwNGo0aXFOVGNWY3pSbWVUenduSmJka1dhVC1qNE5fejNPMjBkRkJiMFJtVUotT0ZWeGNrMjJZOUl5d29UYU1lOHBuMVVaUnB5b2lsTUplZlh0WmxKYmxjSzdXT3lLbkdTaUFTcW8?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 18:00:00 GMT",
+      "summary": "The 13 Best Villains in the MCU, Ranked TheWrap",
+      "content": [
+        "The 13 Best Villains in the MCU, Ranked TheWrap"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Franklin Richards Revives Sue Storm | The Fantastic Four: First Steps | Official Clip",
       "link": "https://www.youtube.com/watch?v=W59Uvbm11fc",
       "source": "YouTube • Marvel Entertainment",
@@ -705,6 +1301,20 @@
       ],
       "image": "https://i4.ytimg.com/vi/W59Uvbm11fc/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Latest Update On Bayley's WWE Contract Negotiations - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRThja3dxcU9wemZSYWNLZVQ2UGc4OFUzbGwzakxvZEZNeGc0akdDQ3ZtNXB1TGJzaTdfU3dLRC1EMVRtRnFydnMzMW1mekZiY0VkTGMyVmVsSzBQdDlqb3NhYXlUY2FZU1U0bTdNQlpSdUdhNmJoQTdRME5vQ1NjajZ4QXAzTllUczExOA?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Mon, 28 Dec 2026 17:58:21 GMT",
+      "summary": "Latest Update On Bayley's WWE Contract Negotiations Wrestling Inc.",
+      "content": [
+        "Latest Update On Bayley's WWE Contract Negotiations Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -740,86 +1350,17 @@
       "spoiler": false
     },
     {
-      "title": "Conor McGregor hoping to return to the UFC octagon in 2027",
-      "link": "https://www.f4wonline.com/news/ufc/conor-mcgregor-return-timeline-ufc-2027/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 17:30:42 +0000",
-      "summary": "Conor McGregor has revealed the potential timeline for his return to the octagon. McGregor injured himself during his fight against Max Holloway earlier this year, and he is hoping for a return at some point in 2027. “I had to go into a calorie surplus to recover from the surgical procedure,” McGregor revealed in a vid",
+      "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 17:27:40 GMT",
+      "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
       "content": [
-        "Conor McGregor has revealed the potential timeline for his return to the octagon. McGregor injured himself during his fight against Max Holloway earlier this year, and he is hoping for a return at some point in 2027.",
-        "“I had to go into a calorie surplus to recover from the surgical procedure,” McGregor revealed in a video on social media. “People think an orthopedic surgery is like, oh, a little scalpel here and there. It is a fucking power drill going into your joints. You’re fully cut open and put back together” ‘Notorious’ added.",
-        "Conor McGregor on potential return",
-        "“So I’m happy where I’m at. A scan this coming week, we’ll see where I’m really at. And then we’ll make our moves off of those results. God willing, the return is 2027 ” McGregor noted.",
-        "We don’t know who McGregor is likely to face next, but another fight against Holloway is not completely out of the question. Speaking earlier this month , McGregor revealed why the loss to Holloway affected him so much mentally: “Haunting experience to go through it. All of my weapons were primed. I had went through my training camp wearing the full protective gear and I had been throwing all of my weapons. My knees, elbows, my feet, my shins, with full protection, and I had developed them greatly. And to not get to show it was very heartbreaking. It’s something I’m still dealing with traumatically right now.”",
-        "Credit to MMAFighting for the transcription"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/07/Conor-McGregor-Ariel-Helwani-Show-Appearance-Hat.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE RAW ticket update ahead of tonight’s show (12-28-2026) - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHFNcVVTZXFNbExFOUNQMFFpLTNBTVJWRGFTWUh4Q1UyeUZHaVJmaHRKYVpLaWhNZlpnMWRtcm9SUlRMN0hIRjZTQXNNY1dKS1RRa3dCN01UNmhRei05SC1Fck9zRGIzVTRBYzF6WEw1UVZiSDVhR0gzekQyYkN6ckVwaWRGRHVRRUZkU0JuQnBCbEhseDZSS1ViclRsNDZJQTl1ZGY2TU5ObGVIRGVhek53NWJkMVE?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Mon, 28 Dec 2026 17:25:10 GMT",
-      "summary": "WWE RAW ticket update ahead of tonight’s show (12-28-2026) NewsBreak: Local News & Alerts",
-      "content": [
-        "WWE RAW ticket update ahead of tonight’s show (12-28-2026) NewsBreak: Local News & Alerts"
+        "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE RAW ticket update ahead of tonight’s show (12-28-2026)",
-      "link": "https://www.f4wonline.com/news/wwe/wwe-raw-ticket-update-tonight-show-12-28-2026/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 17:24:38 +0000",
-      "summary": "WWE RAW takes place tonight from the Benchmark International Arena in Tampa, FL. According to the latest update from WrestleTix , there have been around 12,300 tickets distributed thus far for the event , which is up +406 since the last update (from 1 day ago). The last time the company ran the building was for the 5/9",
-      "content": [
-        "WWE RAW takes place tonight from the Benchmark International Arena in Tampa, FL. According to the latest update from WrestleTix , there have been around 12,300 tickets distributed thus far for the event , which is up +406 since the last update (from 1 day ago).",
-        "The last time the company ran the building was for the 5/9/2026 WWE Backlash PLE, which saw 14,746 tickets distributed overall. As of writing, there are around 214 tickets available on the resale market, and the Cheapest Ticket (for Standard Admission) is $60.75.",
-        "The company will be closing out 2026 with Penta and Je’Von Evans defending their WWE World Tag Team Title against Cruz Montana and Carmelo Hayes of the 946. Also confirmed are Ethan Page vs. Joe Hendry, Bayley vs. Roxanne Perez and Sol Ruca vs. Raquel Rodriguez. WWE will also be taping SmackDown following the RAW broadcast, so we will have spoilers for that as soon as they are available.",
-        "Here are all of the matches and segments confirmed for tonight’s episode of WWE RAW from the Benchmark International Arena in Tampa, FL:",
-        "WWE World Tag Team Title Match: Penta and Je’Von Evans vs. Cruz Montana and Carmelo Hayes of 946",
-        "Sol Ruca vs. Raquel Rodriguez"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2025/09/WWE-RAW-Logo-2025.png",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "AEW New Year’s Smash Dynamite 2027 Global Start Times UK, US, Australia and more",
-      "link": "https://www.f4wonline.com/event-guides/aew-new-years-smash-dynamite-2027-global-start-times-uk-us-australia/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 17:16:03 +0000",
-      "summary": "AEW New Year’s Smash Dynamite 2027 takes place on Friday, January 1st 2027 from the Gateway Arena in Atlanta, GA with a start time of 3:45pm Eastern, 2:45pm Central and 12:45pm Pacific . What time does AEW Dynamite New Years Smash 2027 start? Here are the global start times for AEW Dynamite New Year’s Smash 2027 from t",
-      "content": [
-        "AEW New Year’s Smash Dynamite 2027 takes place on Friday, January 1st 2027 from the Gateway Arena in Atlanta, GA with a start time of 3:45pm Eastern, 2:45pm Central and 12:45pm Pacific .",
-        "What time does AEW Dynamite New Years Smash 2027 start?",
-        "Here are the global start times for AEW Dynamite New Year’s Smash 2027 from the Gateway Arena in Atlanta, GA:",
-        "Region / city Time zone Local start time Hawaii (Honolulu) HST 10:45 a.m. Fri, Jan 1 Alaska (Anchorage) AKST 11:45 a.m. Fri, Jan 1 US Pacific (Los Angeles) PST 12:45 p.m. Fri, Jan 1 US Mountain (Denver) MST 1:45 p.m. Fri, Jan 1 US Central (Chicago) CST 2:45 p.m. Fri, Jan 1 US Eastern (New York) EST 3:45 p.m. Fri, Jan 1 Atlantic Canada (Halifax) AST 4:45 p.m. Fri, Jan 1 Newfoundland (St. John’s) NST 5:15 p.m. Fri, Jan 1 Brazil (São Paulo) BRT 5:45 p.m. Fri, Jan 1 Argentina (Buenos Aires) ART 5:45 p.m. Fri, Jan 1 UK & Ireland (London) GMT 8:45 p.m. Fri, Jan 1 Central Europe (Paris, Berlin) CET 9:45 p.m. Fri, Jan 1 Eastern Europe (Athens) EET 10:45 p.m. Fri, Jan 1 Moscow MSK 11:45 p.m. Fri, Jan 1 UAE (Dubai) GST 12:45 a.m. Sat, Jan 2 India (New Delhi) IST 2:15 a.m. Sat, Jan 2 Singapore / Hong Kong SGT / HKT 4:45 a.m. Sat, Jan 2 Japan (Tokyo) JST 5:45 a.m. Sat, Jan 2 W. Australia (Perth) AWST 4:45 a.m. Sat, Jan 2 Queensland (Brisbane) AEST 6:45 a.m. Sat, Jan 2 S. Australia (Adelaide) ACDT 7:15 a.m. Sat, Jan 2 E. Australia (Sydney, Melbourne) AEDT 7:45 a.m. Sat, Jan 2 New Zealand (Auckland) NZDT 9:45 a.m. Sat, Jan 2"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/AEW-New-Years-Smash-Dynamite-2027-and-Collision-Poster.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Do the Jets already have their QB of the future? | Jets Final Drive",
-      "link": "https://www.youtube.com/watch?v=xU7gKz1vml4",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T17:14:25+00:00",
-      "summary": "On Jets Final Drive, SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt react to a monumental Jets win over the Patriots, as they shut out New England 34-0 in Week 16, with rookie QB Cade Klubnik stepping in for the injured Ge",
-      "content": [
-        "On Jets Final Drive, SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt react to a monumental Jets win over the Patriots, as they shut out New England 34-0 in Week 16, with rookie QB Cade Klubnik stepping in for the injured Ge"
-      ],
-      "image": "https://i1.ytimg.com/vi/xU7gKz1vml4/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -833,25 +1374,6 @@
         "WWE Raw Has a Special Start Time Tonight Ahead of Major SmackDown Change Athlon Sports"
       ],
       "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE RAW Start Time Tonight (12-28-2026)",
-      "link": "https://www.f4wonline.com/event-guides/wwe-raw-start-time-tonight-12-28-2026/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 17:06:13 +0000",
-      "summary": "WWE RAW takes place tonight from the Benchmark International Arena in Tampa, FL with a start time of 7pm Eastern, 6pm Central and 4pm Pacific . The company will be closing out 2026 with Penta and Je’Von Evans defending their WWE World Tag Team Title against Cruz Montana and Carmelo Hayes of the 946. Also confirmed are ",
-      "content": [
-        "WWE RAW takes place tonight from the Benchmark International Arena in Tampa, FL with a start time of 7pm Eastern, 6pm Central and 4pm Pacific .",
-        "The company will be closing out 2026 with Penta and Je’Von Evans defending their WWE World Tag Team Title against Cruz Montana and Carmelo Hayes of the 946. Also confirmed are Ethan Page vs. Joe Hendry, Bayley vs. Roxanne Perez and Sol Ruca vs. Raquel Rodriguez.",
-        "WWE will also be taping SmackDown following the RAW broadcast, so we will have spoilers for that as soon as they are available.",
-        "What time does WWE RAW start tonight?",
-        "Here are the start times for tonight’s WWE RAW from the Benchmark International Arena in Tampa, FL:",
-        "Region / city Time zone Start time Day Hawaii (Honolulu) HST (UTC-10) 2:00 PM Mon, Dec 28 Alaska (Anchorage) AKST (UTC-9) 3:00 PM Mon, Dec 28 US Pacific (LA, Seattle) PST (UTC-8) 4:00 PM Mon, Dec 28 US Mountain (Denver) MST (UTC-7) 5:00 PM Mon, Dec 28 US Central (Chicago, Dallas) CST (UTC-6) 6:00 PM Mon, Dec 28 US Eastern (New York, Toronto) EST (UTC-5) 7:00 PM Mon, Dec 28 Atlantic (Halifax, San Juan) AST (UTC-4) 8:00 PM Mon, Dec 28 Newfoundland (St. John’s) NST (UTC-3:30) 8:30 PM Mon, Dec 28 Brazil / Argentina (Sao Paulo) BRT/ART (UTC-3) 9:00 PM Mon, Dec 28 Azores AZOT (UTC-1) 11:00 PM Mon, Dec 28 UK & Ireland (London, Dublin) GMT (UTC+0) 12:00 AM Tue, Dec 29 Central Europe (Paris, Berlin) CET (UTC+1) 1:00 AM Tue, Dec 29 E. Europe / S. Africa (Athens, Cairo) EET/SAST (UTC+2) 2:00 AM Tue, Dec 29 Moscow & Saudi…"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/07/WWE-RAW-Netflix-Logo.jpg",
       "type": "article",
       "spoiler": false
     },
@@ -872,8 +1394,8 @@
     {
       "title": "WWE Holiday Live Tour | Sun • Dec 27 | Upstate Medical University Arena at The Oncenter War Memorial at Syracuse, NY - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVzhNdENfNUNBVjI2REpRakhwaG1oQk16UnBESUtlWWlQWVpEd0tialBUbXlfVEJSLW16VldBTGVCSlY2dEc5blYtXzZibVhLT1dKTks2TmZNaTNVUENrNnZMek5BeEhxMjRZMW5WeTU3X1ZSNTZycENYSWd6WEpSdFBIQTRTZmQ5YmpiUmplcmJHSlFSRkJqWWVDZElfM3U3M2Vaa3djR29hNWFxMmlTT2g5MTJwd0owNWdnT25qOVJ3WmExdFVVY0JQQ2xuUjVKY0pqSGEwdkxYNkhDTHR4TVUtRl9BejNheExLamNwX1ZaWmh0bklKWEZVSFVJWDFYZ0E?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
+      "source": "Contracts & Gates",
+      "category": "Business",
       "pubDate": "Mon, 28 Dec 2026 17:02:17 GMT",
       "summary": "WWE Holiday Live Tour | Sun • Dec 27 | Upstate Medical University Arena at The Oncenter War Memorial at Syracuse, NY Wrestlenomics",
       "content": [
@@ -952,6 +1474,34 @@
       "spoiler": false
     },
     {
+      "title": "Giants-Lions ‘5 questions’: Detroit facing its own devastating injuries - Big Blue View",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYi1MdFAwVGRxV09lWnJmMlhhR1dZWXJhekNTUGk5MVN2Y3dyOUI0MFh2a05iZXA1N1ptb1JMSUNfdUNYQnlLbTVZYm9sa2M2bEhNT0RoM2RscEN6bm16aUJ2UE1Ld01sSmM0SnlwTnlWanpONGlUdlFlVk9jWU1TTW83Z1dYNzQwOVNoX1FxQjRmTTZpWFZuNzllWjlhdzFwWURzanRMSGdkRk1jMmJabmYyYWNiNnR4eTFEN29uRmxfbTU2emRaLW53?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 17:00:00 GMT",
+      "summary": "Giants-Lions ‘5 questions’: Detroit facing its own devastating injuries Big Blue View",
+      "content": [
+        "Giants-Lions ‘5 questions’: Detroit facing its own devastating injuries Big Blue View"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants at Lions: Best odds, bets, and parlays - Pride Of Detroit",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGM4UEI0dVJZejN3RHl5X282aXd1d3dvMHllOEN0a3NHcGlzRWZuQUU1TUFHQWRXc2VlRGpkd1V4MjVZeDJBeGdob2huRVRwRG9vQ2RPSkdfX1UxdTMxM3lDdjVBVDFnYWY3R2FHRTV5d0ZxdHZsOUQtdzRzY3gzMGNEaXo3NmUySTZDWGRZTVBOUUJRYUk3R1k0LTlzZ010dFZSMlUwMFEyajgydGVmMDZxMWREY3ZiLVA0YXpydWxTMzZLMkhYag?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 17:00:00 GMT",
+      "summary": "Giants at Lions: Best odds, bets, and parlays Pride Of Detroit",
+      "content": [
+        "Giants at Lions: Best odds, bets, and parlays Pride Of Detroit"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Giants vs. Lions prediction, best bet: Big Blue will serve Detroit a ‘Monday Night Football’ scare - New York Post",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVWNOaXppV1FqMmZOSWF4VkZqU1VUNDdKd0s0U3FkTTM2aUpBaTdaeUF4bEpBOG1pcExUN3VkMlRfQlYtaFdkVWZGY3hSOGwyOGRvd2JCUEhIMGgwaGo2b2tvaXk2aDFlVFFXTnVPS05lbEIybmF0cEd2T3NmSkR2N01kaVBQcHk0Vng0NnJmaWpBWHIyZS1jZU9VM3FTelFLNzk5NnRqbzdnSXJsNmRKUzZ4NzBJT19ZLVRDNVRSUEt1bjRKVWtwT1RXTWJlUQ?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -966,47 +1516,14 @@
       "spoiler": false
     },
     {
-      "title": "WWE RAW Preview: Confirmed matches and segments (12-28-2026) - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVpEWlVKV19oYlZoamw5elNNdnE5ZV9WLWlITmVIZXIwU2d1Z2NwOXRjV3B3dGpSZ2FrWEZvV0RRYnA3STlSNHF0cTM4V05kTHB4RjVta3l3bl9VdXpBRzFsWGtwTDBSbHlXQUtCTFFqc0JXakp3VXlTbDhpOEotbU5mTXFuX0tIT21QUHp2QkRSR1hGSUtUbFZhYkhhV1lnWXhzS0hKR2FNUVpWLXBOS3ZBYkw0U2R5?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Mon, 28 Dec 2026 16:59:49 GMT",
-      "summary": "WWE RAW Preview: Confirmed matches and segments (12-28-2026) NewsBreak: Local News & Alerts",
-      "content": [
-        "WWE RAW Preview: Confirmed matches and segments (12-28-2026) NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE RAW Preview: Confirmed matches and segments (12-28-2026)",
-      "link": "https://www.f4wonline.com/news/wwe/wwe-raw-preview-confirmed-matches-segments-12-28-2026/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 16:59:22 +0000",
-      "summary": "WWE RAW takes place tonight from the Benchmark International Arena in Tampa, FL, and several matches and segments have been confirmed for the broadcast. The company will be closing out 2026 with Penta and Je’Von Evans defending their WWE World Tag Team Title against Cruz Montana and Carmelo Hayes of the 946. Also confi",
-      "content": [
-        "WWE RAW takes place tonight from the Benchmark International Arena in Tampa, FL, and several matches and segments have been confirmed for the broadcast.",
-        "The company will be closing out 2026 with Penta and Je’Von Evans defending their WWE World Tag Team Title against Cruz Montana and Carmelo Hayes of the 946. Also confirmed are Ethan Page vs. Joe Hendry, Bayley vs. Roxanne Perez and Sol Ruca vs. Raquel Rodriguez.",
-        "WWE will also be taping SmackDown following the RAW broadcast, so we will have spoilers for that as soon as they are available.",
-        "Here are all of the matches and segments confirmed for tonight’s episode of WWE RAW from the Benchmark International Arena in Tampa, FL:",
-        "WWE World Tag Team Title Match: Penta and Je’Von Evans vs. Cruz Montana and Carmelo Hayes of 946",
-        "Sol Ruca vs. Raquel Rodriguez"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2025/09/WWE-RAW-Logo-2025.png",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Sami Callihan working full-time with AEW - Wrestling-Online.com",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56dWZnZnRoUFAxbWdHTjE0MTA4cTNNdnR6WjdqUWR0UlhScHFVdl9ETktaZ1BQcVZXaU5Temo2RXV5bjJxRUFoLVFJSXhfaU4yaXpuZl9jRC1leDRfRVhaUENlR2ZwVFNpZ2U5blVjcDJXenNUbE5ONkZ5S1huaFk?oc=5",
+      "title": "AEW Revolution surpasses 18,000 tickets distributed for SoFi Stadium - POST Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3pyWVhxZnJkT3dsQmJXb3VsN2JYWWxSaENDNE1VMTNOMVFkSWRZOFF6WXlYckpLX09GVVlMVWVJbHRzTWVsRzZpZ0NpNjhyeklCUTlORDdzQ3doZ3JTYXMwdFo4UXpUOWk5N3c5NkE1ZnZYamlPWWozZGtWRmI2T1FhOUUzMHdBbzhkd283MVUxdHd1TTVmWWY4bDVBQjB1M2RlRjJMTFdXcmRIY1E?oc=5",
       "source": "AEW Web Wire",
       "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 16:58:58 GMT",
-      "summary": "Sami Callihan working full-time with AEW Wrestling-Online.com",
+      "pubDate": "Mon, 28 Dec 2026 16:57:47 GMT",
+      "summary": "AEW Revolution surpasses 18,000 tickets distributed for SoFi Stadium POST Wrestling",
       "content": [
-        "Sami Callihan working full-time with AEW Wrestling-Online.com"
+        "AEW Revolution surpasses 18,000 tickets distributed for SoFi Stadium POST Wrestling"
       ],
       "image": "",
       "type": "article",
@@ -1027,9 +1544,37 @@
       "spoiler": false
     },
     {
+      "title": "Change to Bayley’s MSG match raises more questions about her WWE status - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUDcyOWRLa2JJNEhrNU93VXh3WTgxeVFPTnh2b2EwTTB2WDVqRmdvUm84ellfcE5XN1NNV201WjE0LTNoYVFjRFBQOFFnUlVfS1NyRkFpT1lPVkl0cERUQ09Idkt1MXB4cWRYclVuSWd3a2MtS1VRclkwdTBqamdIbVdTdzMwTnAxc290V0ZZNUVMaFNIRG13ZHhiQUg1NW5EVU5IcG1DVUl3blRrRjdOZE42WS1SaFNKZFRqeDFxb18tdGNPSHczSjJxNA?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Mon, 28 Dec 2026 16:40:14 GMT",
+      "summary": "Change to Bayley’s MSG match raises more questions about her WWE status Cageside Seats",
+      "content": [
+        "Change to Bayley’s MSG match raises more questions about her WWE status Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Detroit Lions favored to cover spread against New York Giants in Monday Night Football Week 17 - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0ktcTR5enFkcWZSaGs4elBpZHhHMHl0bHRhZnBrWTJZQ2d3bTU4ZHJXWDlvZ2RJcFJ2VzZxby1zMkFiOUhfVkE5enZqNGNuZWU1YmFWRUFseENfZDlFS25NaGxIaHJfWnh0MXNlU3RYd0h2dm1VOGs2VDFxVmRpcUFJVFdFVnhXa3I2bHNwVEZmalY0bVlUMXhXYTIzdzFNVUV4dXhJYjBqcHpfMmJXVlJzbllYNUVFTXdONA?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 16:39:07 GMT",
+      "summary": "Detroit Lions favored to cover spread against New York Giants in Monday Night Football Week 17 Fox News",
+      "content": [
+        "Detroit Lions favored to cover spread against New York Giants in Monday Night Football Week 17 Fox News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ - Variety",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmFpRTk0d3hVQ3BLVW1tQ2lfV2ZVRlJLei1XMFB6cG10MFAtYjRoMFFJdlpNdXVHeFpFeGNjNDF2UXpkdExvaGZjNUtpdk0xcUhraUZDRmNnYTh1ZS1fTV9IYTRJc0RsV3ZfRXhrMnZkdGlnRS10SkRYcHhCRmNhemYzSG44VU04UGhwREUxd04yN2NLd204YQ?oc=5",
-      "source": "Marvel Trades & Comics",
+      "source": "Marvel Web Wire",
       "category": "Marvel",
       "pubDate": "Mon, 28 Dec 2026 16:34:00 GMT",
       "summary": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ Variety",
@@ -1041,42 +1586,28 @@
       "spoiler": false
     },
     {
-      "title": "AEW Revolution surpasses 18,000 tickets distributed for SoFi Stadium - POST Wrestling",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3pyWVhxZnJkT3dsQmJXb3VsN2JYWWxSaENDNE1VMTNOMVFkSWRZOFF6WXlYckpLX09GVVlMVWVJbHRzTWVsRzZpZ0NpNjhyeklCUTlORDdzQ3doZ3JTYXMwdFo4UXpUOWk5N3c5NkE1ZnZYamlPWWozZGtWRmI2T1FhOUUzMHdBbzhkd283MVUxdHd1TTVmWWY4bDVBQjB1M2RlRjJMTFdXcmRIY1E?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 16:33:01 GMT",
-      "summary": "AEW Revolution surpasses 18,000 tickets distributed for SoFi Stadium POST Wrestling",
+      "title": "Is Harrison Ford Going To Be in ‘Avengers: Secret Wars’? - Pajiba",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmJ0R09Ba19yZXl0c1JUeHZ4MmtnU1E4NTh1ZkpTUUx0VmFzbExMR0FSNE9qTTV2bjU0eXA1SHotUFV1YXFtTFhHQ09JejlSV0pMZ0t0UFBNV2xNX0VZTVZaUE1zYUZlUjh1TmhiQ3lwbDF4Y2MwbktkbTlxSWl1ZF9PWlVnVy1FX2kwYg?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 16:30:39 GMT",
+      "summary": "Is Harrison Ford Going To Be in ‘Avengers: Secret Wars’? Pajiba",
       "content": [
-        "AEW Revolution surpasses 18,000 tickets distributed for SoFi Stadium POST Wrestling"
+        "Is Harrison Ford Going To Be in ‘Avengers: Secret Wars’? Pajiba"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Comedian Tim Heidecker To Serve As Guest Commentator For AEW Halftime Havoc - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFZ0R3JtaF9LYVNNZmtsVllTU3J3ZnRiVW1qLTFaLW5PbFp5dzZ1cTlwTy1RcHlIc29VY2lpZDdRX3lSLXlEWnNMdkQ5VTNQOFJFZ1EtWWxXOHJ1Z3NGT0d4bUFUbjBqT05Md0VxZXd4VFBFMkRtLXA4QWIzUUpsSGZhd1JyVFJ6dTRrZFdTMnFIbkRUSi1ZSGluZlFrVUNqSmN4dDlFTG5hb0E?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 16:29:36 GMT",
-      "summary": "Comedian Tim Heidecker To Serve As Guest Commentator For AEW Halftime Havoc Wrestling Inc.",
-      "content": [
-        "Comedian Tim Heidecker To Serve As Guest Commentator For AEW Halftime Havoc Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Vikings vs Jets picks, predictions, odds for NFL Week 17 game Sunday - azcentral.com and The Arizona Republic",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkdCaEExX2JZaDE4RDV5WXZmcEF2YWF3R0l1bmRXX0IyUkdScE5leVF6MnJnZ05Tc04zbjFWREdPb0J4bFd3X2d0b2xLOHpiV2wzWkh1MkcwYWg5TS1xWWdGbUx2WVd0Mkp0bl9rZU9KTjRwSll0cm1UdGR0d1hNdGJkcTg2UHJyMlZYLTNBUlFCOVhJLThVckJIQW9HY015dGRfbW0wQzBXVDFYeWtOVmxidFdvUnlDZjhhVUtjRmFaendLQ1pKSDNJdUNwQQ?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
+      "title": "AVENGERS: DOOMSDAY and the Death of Cinematic Craftsmanship in the MCU - GeekTyrant",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYUMwTkRmbzdnLVFHUndXcWxiSXduUlJTV3hoaXRxNWRRSVVBMWRUdEMtXzJ2NU82aWI4M3lEaUJQVUFSdWFPOFpBalAyWmVkeHRoUHRMMk9zQkMyOFVVXzh6Y0JseGczVDJVZFo0WlhPYjJ6S1pTUnVfN3o1TUFyTzJqa3RqRWVYMEhuWnZEclEyV1B1WDZXMG9LOENiUQ?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
       "pubDate": "Mon, 28 Dec 2026 16:29:00 GMT",
-      "summary": "Vikings vs Jets picks, predictions, odds for NFL Week 17 game Sunday azcentral.com and The Arizona Republic",
+      "summary": "AVENGERS: DOOMSDAY and the Death of Cinematic Craftsmanship in the MCU GeekTyrant",
       "content": [
-        "Vikings vs Jets picks, predictions, odds for NFL Week 17 game Sunday azcentral.com and The Arizona Republic"
+        "AVENGERS: DOOMSDAY and the Death of Cinematic Craftsmanship in the MCU GeekTyrant"
       ],
       "image": "",
       "type": "article",
@@ -1092,6 +1623,20 @@
       "content": [],
       "image": "https://i3.ytimg.com/vi/zTwrWqbZVtc/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "What to Actually Watch Before 'Avengers: Doomsday' - The Bold Italic",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HbVJFanVZREZqWDgyOXVqaG9Wb1BTTnpoYnJsMHRzQWNpcXJBMl9Cckp3Rkg0UE9IM3I1Q0RvVTRiR2RMNG8wUFFMcEZGSzlPaUNUOWpKY0llX0FRS2Q1SQ?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 16:24:39 GMT",
+      "summary": "What to Actually Watch Before 'Avengers: Doomsday' The Bold Italic",
+      "content": [
+        "What to Actually Watch Before 'Avengers: Doomsday' The Bold Italic"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -1137,6 +1682,20 @@
       "spoiler": false
     },
     {
+      "title": "Will Avengers: Doomsday Get a Director’s Cut? The Russo Brothers Say... - SYFY",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1FhZEdGZHpmWHpNaFoybkstVktmeWdPWWoxTlBuNHhtSFZLOWRQeHR1WThJWmQ3ZnJVTFJZWjJjTHFvRHBPVU1UVzRxaXJDNHpmQTFEVXA0QWhCMG1xc3lDUWRTOGNwdVl1cmRQdldLbWlwamd6b2xGOHpBVDZGWnhFcUMwTFV5?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 16:08:21 GMT",
+      "summary": "Will Avengers: Doomsday Get a Director’s Cut? The Russo Brothers Say... SYFY",
+      "content": [
+        "Will Avengers: Doomsday Get a Director’s Cut? The Russo Brothers Say... SYFY"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "The Toni Storm Tapes Watch Soirée 📼💋",
       "link": "https://www.youtube.com/watch?v=LUKDkGzjeZE",
       "source": "YouTube • AEW Wrestling",
@@ -1151,20 +1710,6 @@
       "spoiler": false
     },
     {
-      "title": "The Toni Storm Tapes Watch Soirée 📼💋 - All Elite Wrestling",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vd3RDYnZLajNsdUNoTVlnYTdkeGNrMXNiZkRVTTVFV0VxdHlod3dQT0VPNHg3aVVEb0tKdVFPUkI1RF9acG54b3R1bGtOUXBWbHRlTGZIRm5TMVdiWkthUWJibGlDMlQyR2hNOUpfcGxKWW9IS3B3?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 16:00:00 GMT",
-      "summary": "The Toni Storm Tapes Watch Soirée 📼💋 All Elite Wrestling",
-      "content": [
-        "The Toni Storm Tapes Watch Soirée 📼💋 All Elite Wrestling"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Giants vs. Lions: Preview, prediction, what to watch for in Week 16 - New York Post",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUExNbTYtNEhXT0ZXM2t5WDFYQWIxYzl5MnczcG9OUHZ6dExRTlJUWGxucHBrLXRfdEpZSV9ELThKVXNKVERYRGZtd2FlaWZGWjB4MldfcjFOZ0tzTFVMblFsdDZDSTRfUDdYNzlYU3dlekRGbE1NWWFfa1luWEc1ZjM5WmRlTTlad2YtanBoQzkxY3M0ckNoWlc0eW9kXzh3bC1R?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -1173,6 +1718,20 @@
       "summary": "Giants vs. Lions: Preview, prediction, what to watch for in Week 16 New York Post",
       "content": [
         "Giants vs. Lions: Preview, prediction, what to watch for in Week 16 New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Spider-Man’s New Post-Credits Scene Confirms Which Marvel Hero Is the Multiverse Saga MVP - ComicBook.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVo5Q21BcmRmeTRVUnhrb3c1Y2M3ZHJpLVdDZlJaUTY2NmVrYkppdG1MY3ZHNHo0VFFKUnkyMElZU0g3cVF4YW9uM2trODZCLTdIOHVqa3NzblRlZU1UUVBTNWhFX0JGNHBSRHIwbXYycE5DOTBWaGV1UUZESnAtYlFpUk11cEVTUWREckM4RC1CWnVDbVVOSjdnTTVTYnIxdFlmRnR4Z192TW9ZcnliUUdNRFpQcFVJWm1wOGJVTHVyQ21V?oc=5",
+      "source": "Marvel Trades & Comics",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 15:31:00 GMT",
+      "summary": "Spider-Man’s New Post-Credits Scene Confirms Which Marvel Hero Is the Multiverse Saga MVP ComicBook.com",
+      "content": [
+        "Spider-Man’s New Post-Credits Scene Confirms Which Marvel Hero Is the Multiverse Saga MVP ComicBook.com"
       ],
       "image": "",
       "type": "article",
@@ -1207,6 +1766,20 @@
       "spoiler": false
     },
     {
+      "title": "Bayley and WWE Reportedly Still Negotiating Despite Major Match Cancellation - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNEcxTnVCWTRZRUNuVi1yVktJcnFMRnJfTjZJQlhjMDRTR2lKdy1JNTBYMU1MWXUtbFJYSERMeWU3Vlo4SExIRTE2anlNMjNmMUFGZktaWDEzLWtXY2kwaTdVbm1FUU1ESEozd1YycXZHLV9zV3ZiNzFLMUpFRWtlQW0ydWl1RU5Nb2tMa29kalctd1dDa3lqNWJROXNOX2M?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Mon, 28 Dec 2026 15:17:19 GMT",
+      "summary": "Bayley and WWE Reportedly Still Negotiating Despite Major Match Cancellation Yahoo Sports",
+      "content": [
+        "Bayley and WWE Reportedly Still Negotiating Despite Major Match Cancellation Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "a little holiday gift from marina shafir 🧦",
       "link": "https://www.youtube.com/shorts/8eQ17xOfMVI",
       "source": "YouTube • AEW Wrestling",
@@ -1218,20 +1791,6 @@
       ],
       "image": "https://i1.ytimg.com/vi/8eQ17xOfMVI/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Giants’ top 10 stories of 2026: No. 3 — NFC East title within New York’s grasp - Big Blue View",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOGpocjJBcXM2NUVUdzFRalg4SHA2WHpKcVI4MndsLTlGV2tuNk56eGVZMkxlODJ0T2JwdlZJamJIS0QzeDhpZjhpU0JHOFBFYUJTemxlUE5OY0ZlcjFzQ2xNWFJNQWlBOW1UMXZCWTd4ZFlKUUdBQTZQcHowOWFZS1JYZmVYZFNpWjFLbXpKazNXMVVMWDlrVUV5VHNiNGRJc3ZXVlNQZERmT1lzdGpubEgxdUcxdjRLVVBXVXJYZHFEWVBBaEhpVVRBYjRwUDg?oc=5",
-      "source": "Giants Beat / SNY / Post",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 15:02:45 GMT",
-      "summary": "Giants’ top 10 stories of 2026: No. 3 — NFC East title within New York’s grasp Big Blue View",
-      "content": [
-        "Giants’ top 10 stories of 2026: No. 3 — NFC East title within New York’s grasp Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -1251,8 +1810,8 @@
     {
       "title": "MJF Fires Back at AEW Critics With December Ratings Numbers - Heavy.com",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUG9kcF8zemdUcDFkNjVUSjV0b1VwQ2RITTVQWkpwbUFJMXVCYjdEaWxYWHZIbEVTZjVVYkF1THV5RVBBOHdqTXZIaFhUVlp6RTZQMk1wajFXOEpOVXIxLXhlMTlDMEVBV1lDTGg5X1dFNEk2NzJvYXBvQWZXcldhRkFoV0dtQk1USlVSZkh0OTJkZlljcG1LUFBDWW9XQjBs?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
       "pubDate": "Mon, 28 Dec 2026 15:00:12 GMT",
       "summary": "MJF Fires Back at AEW Critics With December Ratings Numbers Heavy.com",
       "content": [
@@ -1277,6 +1836,48 @@
       "spoiler": false
     },
     {
+      "title": "Expert Predictions For Detroit Lions Matchup With New York Giants - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2Nhd3Itek5FMDhYUGNZTkgycmhRYlU4MnNoTzhhXzc3NzlLZmRUNDFkS184Y0R5WHJQb2NPb1BwUWRCb09nOGllLUdIYTYyY1RnZ2VZZGl3SEttcmVQMWNqYk04OERJVTBhS3FReGxzSkF5Y2JINXk4OFhKemsyaXpQckhMV0VqejJFZXNNdHV4eVlwYk5LazhLTQ?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 14:54:03 GMT",
+      "summary": "Expert Predictions For Detroit Lions Matchup With New York Giants Sports Illustrated",
+      "content": [
+        "Expert Predictions For Detroit Lions Matchup With New York Giants Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants vs. Lions: Where to watch 'Monday Night Football' - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUl1YkZ5dDQ2X0MyUmQxSTAwWDllaGVFUkU3M0VfbEpNQXNJLVNQUjdheWJGeWxzaGZoVXNpU19qSXlDZUdldTRyaFZRZG5DcGs1Q0FxNVU3UElsN2xvQVRLaDFLdnlFbkd3UHQxWERjRU9TYTFENFp0aDhYQThHQVhaRHJVa2pmdmdkYmVxTkJZVVAwSUpLeGdmM3M?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 14:50:00 GMT",
+      "summary": "Giants vs. Lions: Where to watch 'Monday Night Football' ESPN",
+      "content": [
+        "Giants vs. Lions: Where to watch 'Monday Night Football' ESPN"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "'Avengers: Doomsday' success hits home for Atlanta actor Alex Livinalli - FOX 5 Atlanta",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGEyNUVRcmtOY2xlTkhqMVBKVTN4N1UtOWJ5UDlNanBWRk9od2FVUmxfcUxld3RDcEJLUTVzTldmcEt4S2xFaHhSR1ZZSldnbnVBaXoyWG1wMW5lLXNUeUt2OVJ1ODBkMnEzM3htVm9zWndKTkZRMDdkOTA2R0ttcWVfeWhzclhkUFkzMHNJWDFVUm9xZnZrVmdxUTl3QdIBowFBVV95cUxPSXFnVWhyTzkzbFYwMTZ1MTk5Y0tLVkZFa3AyWXpwek9FbmIyRkowT2pQcnAyd0R0c1BjbE9QbzBoLTIzWlZ2bjhqNUVxTDVqNkZSM1BTeHMzT1BLNmluWFhyNE0xSUxudllCTjkwamFTbGt4bFBfM2Q5Sm8zQnNXQ21mdmtQcFlhaTdsS2Y1emxrMDNpSEVlQjc4RWdVMjdoZjJB?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 14:48:23 GMT",
+      "summary": "'Avengers: Doomsday' success hits home for Atlanta actor Alex Livinalli FOX 5 Atlanta",
+      "content": [
+        "'Avengers: Doomsday' success hits home for Atlanta actor Alex Livinalli FOX 5 Atlanta"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "3-Round New York Jets 2027 Mock Draft: Jets make blockbuster trade for franchise quarterback and stabilize defense - A to Z Sports",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTUY3VUwwbmFaTm0xM19kMXA0Wk8yRFZNbkg4bURuckVSQjVyMnlHYmRsNEthTElVeGVhV01zNzNzQUdCMkRDX0VNckx0YnpibGVYTTB5TlVveDZfRjc2UVpjaTVONVpJTXgySTlBQjJRRHBjMVdNUEhnOVN5eVBPcG5PRjJRdkNkUklxSlVRdk5LZHZFbHFkNXhUbFk1RFpjZHBCajFMd1daVTNCbXFuNUFNOEtfZWF6WXNVcjdwSVZNRTFrSDNoSmpnNl95Q2d1WGJxSWVwMlVYdHdTSE50aFcwLTJuYWNsazJVV2xYUFlqUQ?oc=5",
       "source": "Jets Web Wire",
@@ -1285,6 +1886,34 @@
       "summary": "3-Round New York Jets 2027 Mock Draft: Jets make blockbuster trade for franchise quarterback and stabilize defense A to Z Sports",
       "content": [
         "3-Round New York Jets 2027 Mock Draft: Jets make blockbuster trade for franchise quarterback and stabilize defense A to Z Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "NY Giants injury report: Jon Runyan Jr. out, Francis Mauigoa practices in full - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeTZsNUx6SklVNS1mUXl6WW9rQWhXR3lKblhjUzFKc2U2MF9vNGpqVDhZQUVfUzBpaTFSTjE2TU4zcW4ySV9nbFA4a3cyQlA2a2hGUEdpRnA2RWRob09fSmVKR3BIWDFQR0xIWUR3WW44TVVwZEtDVkZCUk9CZ2t5ekx1S3dhSzg?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 14:45:00 GMT",
+      "summary": "NY Giants injury report: Jon Runyan Jr. out, Francis Mauigoa practices in full Yahoo Sports",
+      "content": [
+        "NY Giants injury report: Jon Runyan Jr. out, Francis Mauigoa practices in full Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cleveland’s Russo brothers dominate Christmas box office with ‘Avengers: Doomsday’ - Cleveland.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMnV4QzdpMmM0bnRJa3FLbVljeUJOOEF6NUxKaUpYWEd5VnNxcjRMdnl1d2h6ZXM4MzAwRkhaYVV2c3I5dHJ4SXdsNTNMZGZJd2RlNU94SVluVGxraTV2bEI2dGtOa3ZQekVTVWItcklQWnQ3R0l5WWtlU1ZQYUxNU3pJWDUyYy1XaS1pXzFiVEFfNjMyQ0xzOXAyN1FJc25TcXo1c3lMUmlnN3UtcElDZEk2RWZRUTlza2N1U09OZGtUUHRJOFVxN3Jiaw?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 14:42:00 GMT",
+      "summary": "Cleveland’s Russo brothers dominate Christmas box office with ‘Avengers: Doomsday’ Cleveland.com",
+      "content": [
+        "Cleveland’s Russo brothers dominate Christmas box office with ‘Avengers: Doomsday’ Cleveland.com"
       ],
       "image": "",
       "type": "article",
@@ -1417,28 +2046,14 @@
       "spoiler": false
     },
     {
-      "title": "Queen Aminata Competed in AEW Collision Hours After Learning Grandmother Passed Away - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFd3MlI3VkVUb0JtNFFRckg3Zm1QTF95cnI4TkQ4TS1qTjRuY2VVblEzOG1BMlpoMnFTMi1uSlZMY1R3UG9lV0I0ZVBhYl9JZ3ZVbWxsQ2pkTUlhaGltTk5GZGxsLURkOHNLU3Bvc2UzOTE2c0hYeGxOOWhsRVc1UG1xR1Y2WWQ1b2ZCeHNocGVMQXRadDhJLW1jcw?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 13:51:36 GMT",
-      "summary": "Queen Aminata Competed in AEW Collision Hours After Learning Grandmother Passed Away Yahoo Sports",
+      "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More - ScreenRant",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 13:50:46 GMT",
+      "summary": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More ScreenRant",
       "content": [
-        "Queen Aminata Competed in AEW Collision Hours After Learning Grandmother Passed Away Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Ranking WWE and AEW's Top 10 Promos of the Year - Bleacher Report",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUDdWOWRFRVdRX0p2Mnhyb0pMdGxENlVIaEQ0Z05DSUdiVFdqb3lUc3ZrY09sbEEzdTRmVTE4MFJOZjFQY3JoR216b3dlMWxnYnlKWEFSUzU0bW44YUh4RFA5R01ld3BmQTRLQ0NBMWxKS3BNV0ZvWWhnNUdoSnhzNjFVYVNHT0dhdGRDSw?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 13:46:22 GMT",
-      "summary": "Ranking WWE and AEW's Top 10 Promos of the Year Bleacher Report",
-      "content": [
-        "Ranking WWE and AEW's Top 10 Promos of the Year Bleacher Report"
+        "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More ScreenRant"
       ],
       "image": "",
       "type": "article",
@@ -1473,20 +2088,6 @@
       "spoiler": false
     },
     {
-      "title": "Geno Smith Injury Update Shifts Vikings vs. Jets Odds for NFL Week 17 - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWhWQVV6dFQ4Yml2aW96N01QODVVdVluak1pVkkxZG1XQXh5cnlWblUzNTV2MkRITWJqRUxtRFR0MkRkTGdpWUFVdENOSHZBUzhkZVFEdGtaZzVZNzNfSzNGM21wQnRkRzdlb0UzMjF6RHFUZmVvRGltazBVMlo0ZXhiM3doZkxDYXhlSlNvNUQ1WVNfWWcyb1d3MGc4cXNRVkE?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Mon, 28 Dec 2026 13:02:25 GMT",
-      "summary": "Geno Smith Injury Update Shifts Vikings vs. Jets Odds for NFL Week 17 Sports Illustrated",
-      "content": [
-        "Geno Smith Injury Update Shifts Vikings vs. Jets Odds for NFL Week 17 Sports Illustrated"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "The Bloodline’s 2026 wrap-up: WWE Playlist",
       "link": "https://www.youtube.com/watch?v=5-VR4SDqzNo",
       "source": "YouTube • WWE",
@@ -1498,20 +2099,6 @@
       ],
       "image": "https://i2.ytimg.com/vi/5-VR4SDqzNo/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "The Bloodline’s 2026 wrap-up: WWE Playlist - WWE",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ec3NScWhYamVIRkl2UFNaY3ZLdTUzdWNjbDNxNjRsV3lIbXpuMVBKNEV5V3lJbmNaazdmZGlSeW9OSkEyMXRUamh4Y0toOVNlajZOZzJkWEhHOUhqT1JNMUlTQWNuZnhNVjIyWVVtNUkxQm41ZFFB?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Mon, 28 Dec 2026 13:00:06 GMT",
-      "summary": "The Bloodline’s 2026 wrap-up: WWE Playlist WWE",
-      "content": [
-        "The Bloodline’s 2026 wrap-up: WWE Playlist WWE"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -1531,12 +2118,26 @@
     {
       "title": "The Giants and Jets are finally delivering the kind of gifts their fans have long wished for - New York Post",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2lPWW9JVkxVNXRBNjZsX3NwUVdNbkhYemxsa21XaGhZcjBYZzRQWWNoLXd2STh1b1oydDh6SkVza0pWUE00U2pTd1pzNkhVWVcwTGVQN3ZOUUNhV0hkZHZnODFoS3FiUzV6RW5UUGhlb1d5MUxmMGU5NHlMenpOMVg1XzZSVnk5LUNXekN2Q2hHeXpWQ2hnZ2tIeGNUdUVPdktScw?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
+      "source": "Giants Beat / SNY / Post",
+      "category": "Giants",
       "pubDate": "Mon, 28 Dec 2026 12:40:00 GMT",
       "summary": "The Giants and Jets are finally delivering the kind of gifts their fans have long wished for New York Post",
       "content": [
         "The Giants and Jets are finally delivering the kind of gifts their fans have long wished for New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Logan Paul Calls Out WWE Medical Staff, Latest Rumors on Bayley's Contract and Jade Cargill Injury - Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXZxdzR6anRaTFZfVzNaYTdGTzZkVklHVURyR0hIV0FVY1AzTjhnSkt2ZkNuaDZaaDgtQm5ZaFhfbTVKY2NETG44a0JiRnRGaDBnVnFhdzJoRkpLekpWMVJuSGt3c3dHdmIyTHBGVVBsWWpucjFqS0E4Q1JxRHhfeTZ5RG9hVURpYlgwdWp6UmhaQjZxSkh4Y3lVek43eWxUem1vR09DbUZaTnJ5cU9RRXJQdGVsSjFzbmV0eDR3N21tclJzQkVTa0dfZnA2OHp6b2VmSw?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Mon, 28 Dec 2026 12:17:33 GMT",
+      "summary": "Logan Paul Calls Out WWE Medical Staff, Latest Rumors on Bayley's Contract and Jade Cargill Injury Bleacher Report",
+      "content": [
+        "Logan Paul Calls Out WWE Medical Staff, Latest Rumors on Bayley's Contract and Jade Cargill Injury Bleacher Report"
       ],
       "image": "",
       "type": "article",
@@ -1551,6 +2152,20 @@
       "summary": "NY Jets enjoy awesome draft-race Sunday: No. 2 pick in reach Jets X-Factor",
       "content": [
         "NY Jets enjoy awesome draft-race Sunday: No. 2 pick in reach Jets X-Factor"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "5 things to watch: Lions vs. Giants - Detroit Lions",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTB0WllXUjlkMkVDd1YtcjRLbFZVbGh1cFBPd0ZCaS13eGpXMWxNUWdDZFdtUENtcDc5QlRzTUpwYjl4NHBhVkE3TjFPd181XzFaVXNtWU9VVFBBRXZfOV8wQkhKcTRqQUN1ZXZ0QkdoOXVMUHVTM1VOem1iX3Bhb1NlbGNGXzhOek1aaHg0QTN3N1k?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 12:03:40 GMT",
+      "summary": "5 things to watch: Lions vs. Giants Detroit Lions",
+      "content": [
+        "5 things to watch: Lions vs. Giants Detroit Lions"
       ],
       "image": "",
       "type": "article",
@@ -1621,20 +2236,6 @@
       "spoiler": false
     },
     {
-      "title": "Did Pats beatdown fully change the future of NY Jets’ Aaron Glenn? - Jets X-Factor",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWGNJZF9pc2NLVkJTRmpYcUtKRjVQSlpXWXlZVVBnbkJ1TzZnZE9EUUlyRGdlU3dySjBJSTM3WDlOV2ZnYXVPMmdGZmprQVdfZHdfd0Njd1RHRjVTMUhNOG9DT3lOQWp3dk9WdF93NWRPcW9nY2lHRjRkTEFBaU9PMC1ZRWVjaTJsUnB3dlo0clYwdlo0RWZFbUFNQ3RPRllieWc?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Mon, 28 Dec 2026 11:57:40 GMT",
-      "summary": "Did Pats beatdown fully change the future of NY Jets’ Aaron Glenn? Jets X-Factor",
-      "content": [
-        "Did Pats beatdown fully change the future of NY Jets’ Aaron Glenn? Jets X-Factor"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "New York Giants make key decisions on Jaxson Dart, J.J. McCarthy - Giants Wire",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVF9pTVZHenV2TUhzOTlJUlBVaEVoRnZHOTd5dVRzclk4OWY1UmhnUUhvSUk2eTdocnhYb1dpZ0g0cnpEaUNnLUVxUk03OVk4X3BSdXpzVWZQa0EzUWtuZWZyVkc2NVkxRE1qS1JaLWwyRUlESk9JVkdwZWkyamxsbVBaN0g0Q1RDTjdWNTBuNGxUVUJsSlFfVHZnbXVOWVZmX3BoT1JaMElPekVwVklfdHNCM3lQdzlIdmI0SnAwOEhWZGFaWFAtUGMxems3RTB2MHIwYw?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -1657,20 +2258,6 @@
       "summary": "WWE Raw Preview (12/28/26): Special Start Time, Match Card, How to Watch & Live Stream Sports Illustrated",
       "content": [
         "WWE Raw Preview (12/28/26): Special Start Time, Match Card, How to Watch & Live Stream Sports Illustrated"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Former WWE & TNA Wrestler Joins AEW Permanently - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TbWw3OXVMZkM2SnE3aEVWNFBjcm1BUElGVS1GWWxvS3ZEd3B4QWxUekpMNVJkSjI1NnBj?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 11:28:18 GMT",
-      "summary": "Former WWE & TNA Wrestler Joins AEW Permanently Howl.Link",
-      "content": [
-        "Former WWE & TNA Wrestler Joins AEW Permanently Howl.Link"
       ],
       "image": "",
       "type": "article",
@@ -1705,14 +2292,14 @@
       "spoiler": false
     },
     {
-      "title": "A $9.3 Billion Fund Has 44% of Its Stock Portfolio in 3 Stocks. TKO Has Jumped 23% Since Sept. 30 - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1lNV0VhSXl1VFVGT1ZyUWc1eE9QV19MN1BvakR1QWcwSjlLdVZWY2NGd3ZWS1lCZ2d5TWp5V29FVjhDUnlYVVFiMU1HTHVnenJkdXAzOVZSQlVXMmpmb2hLcExWTlZzS3B4TW5xd2p5RDR4a0VqNDNSWE9YTkN3cEQ5bG9lYVZocUx1Z2EwZEpNTHRBNm9oZUZSZVNZdUZNNGVHNmRsenZyQWtITlZiMy1pejB2X2RyMEVV?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Mon, 28 Dec 2026 11:12:49 GMT",
-      "summary": "A $9.3 Billion Fund Has 44% of Its Stock Portfolio in 3 Stocks. TKO Has Jumped 23% Since Sept. 30 TIKR.com",
+      "title": "December 30's New Marvel Comics: The Full List - Marvel.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGJlT1Z0cEhaUmFsM1BjQWtwdk41SmFIVG9CdzhuNnZMY083MDhGbXhzdEI3YnpNU0c0Y04yaHhMY284eWhjVkVscWZrdnROR1dJT2x6T2ZZWUdCRGVKd2p4MU9iVXNwek5KUXJJMllUVnhnb0FOMnk0TDVQWFQtR3ZfTUwtUTFmLVpZZ0FfMnM2bk52MEJMTldoVjQyb3M0UEI0Y0J2Yw?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 10:15:23 GMT",
+      "summary": "December 30's New Marvel Comics: The Full List Marvel.com",
       "content": [
-        "A $9.3 Billion Fund Has 44% of Its Stock Portfolio in 3 Stocks. TKO Has Jumped 23% Since Sept. 30 TIKR.com"
+        "December 30's New Marvel Comics: The Full List Marvel.com"
       ],
       "image": "",
       "type": "article",
@@ -1789,10 +2376,52 @@
       "spoiler": false
     },
     {
+      "title": "Paige On Her WWE NXT Return: ‘I Was More Nervous Doing That Than I Was ‘Mania Weirdly Enough’ - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHAxVEg4X1EyRjl3bm1oLUozNDlJZEhHeFktb09OTGJ5YnBGVVhkVFRCWk95TFZ5aTgzZy0tU0NrOUh2emZNSmZUbDBONHE0WDd0Q3NvUkJyVGttV1ljMmFXOHRXcFlUTTB4ZWVNendJSF9sQmd2SDE3a0lTTkxNNHIzclpCczV1cDJhWkc2NzJOTTFmTUdZMHcyNmZlOTNRcnlZeDM4VFNfejZCWUY5MEg5Y0VTc2hUYkRXcFJjc0pWUlk?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "WWE",
+      "pubDate": "Mon, 28 Dec 2026 08:29:05 GMT",
+      "summary": "Paige On Her WWE NXT Return: ‘I Was More Nervous Doing That Than I Was ‘Mania Weirdly Enough’ Fightful",
+      "content": [
+        "Paige On Her WWE NXT Return: ‘I Was More Nervous Doing That Than I Was ‘Mania Weirdly Enough’ Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Holiday Live Tour | Sat • Dec 26 | Madison Square Garden at New York, NY - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNk1mQ1RnXzlYSm5ORkJnTWpPbWdPWnJqUlNXcmRtZ29jbFFoZmpqUXR6Mkl1WmdTSFBaUXc3d1BUaS1iamQxMDRMaUZscXBvNU1EdFlyN2Rnb1VXRmF4RnJhVFRXV1oxb0pzMm85Vk5Xb2FFOW8zdmEweGZvQWpuWWtrcjd6d1hnMWhXcmo0Rnpwb2tTNXN0ZUlqdXluLVFfc25BVzdTTy1DZmc5aDVTYkF5LUJBMVVRZ0NLdTZOTlV1SXpwVFpIekxidjU?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Mon, 28 Dec 2026 05:00:00 GMT",
+      "summary": "WWE Holiday Live Tour | Sat • Dec 26 | Madison Square Garden at New York, NY Wrestlenomics",
+      "content": [
+        "WWE Holiday Live Tour | Sat • Dec 26 | Madison Square Garden at New York, NY Wrestlenomics"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Braelon Allen hits key milestone in style for Jets in ‘comeback year’ - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOelNxQWpkRFcwX2NVdXFoV3ZwT0ZVQkF1ZEdHbmdzSmFfYmxsSmtJMUsxSmZDSGZaUjZNbXBoWnZkVEdOUHp4ZTd2Sk83eG1hUmNyU0Nac3pqZzRVaUdYbjluUXI1YlNYaFk3U1FLNEhVbjN4eUg2OHZnSVpxX2ZlaGZ3Z29zbUZvZUV3NVlQaW9OOVFnSGYtbTRqTHUwbHl5QlNnWjdka2RkTmp4?oc=5",
+      "source": "Jets Beat / SNY / Post",
+      "category": "Jets",
+      "pubDate": "Mon, 28 Dec 2026 04:59:00 GMT",
+      "summary": "Braelon Allen hits key milestone in style for Jets in ‘comeback year’ New York Post",
+      "content": [
+        "Braelon Allen hits key milestone in style for Jets in ‘comeback year’ New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Mosh Comments After Wrestling His Final Match As The Headbangers - Fightful",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ3B5SzJiRHc4N0pYOFBJaDlZaWg0S3FELTdLUzc3VVBOUnpVTzhidDVlQWN2Nk9rZ2k5QTk3UENiUE16WDJ3N19vZUs4TnZycllPbnppOU1RcFpoVDR2LXNEQ090Uk9RT3VYR2w1SmhvN1lpLWd3cm8wNUM1T0JqTmRvQncxT1V4OTdlZ294QzJHcy1tMmdoY2dVQW5hWjMzM0E?oc=5",
       "source": "PWInsider / Fightful",
-      "category": "AEW",
+      "category": "WWE",
       "pubDate": "Mon, 28 Dec 2026 04:38:12 GMT",
       "summary": "Mosh Comments After Wrestling His Final Match As The Headbangers Fightful",
       "content": [
@@ -1951,20 +2580,6 @@
       "summary": "Giants are in NFC East drivers seat ahead of critical Lions matchup New York Post",
       "content": [
         "Giants are in NFC East drivers seat ahead of critical Lions matchup New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets-Patriots Game Recap | Green & White Dominate New England in 34-0 Shutout Win - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcjVOMEdldFBFZ0ZaRmZPTHRKTXh4cXRtTWZrckxTbUxiQUEzamtYTlR6TjdreG1SdjdWaGlCNlJFSENjV3hWNEwweFFsczN4ellNTWJHMV9ReC1VVXdPMUNnOWltX1ZQZFpBUEZ1Z3VFXzlWc0V6Qmltc2s?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Mon, 28 Dec 2026 00:45:57 GMT",
-      "summary": "Jets-Patriots Game Recap | Green & White Dominate New England in 34-0 Shutout Win New York Jets",
-      "content": [
-        "Jets-Patriots Game Recap | Green & White Dominate New England in 34-0 Shutout Win New York Jets"
       ],
       "image": "",
       "type": "article",
@@ -2139,20 +2754,6 @@
       "spoiler": false
     },
     {
-      "title": "M-E-T-H-O-D MAN had to join the post-game celly 👏 #nyjets #nfl #shorts",
-      "link": "https://www.youtube.com/shorts/dj1UtFjKgt8",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-27T23:40:09+00:00",
-      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
-      "content": [
-        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
-      ],
-      "image": "https://i1.ytimg.com/vi/dj1UtFjKgt8/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "ricochet gave darby allin EVERYTHING!!",
       "link": "https://www.youtube.com/shorts/IMmwI6q-yWA",
       "source": "YouTube • AEW Wrestling",
@@ -2178,34 +2779,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Braelon Allen Exclusive Interview right after Jets shut out Pats, RB breaks 1,000 Yard milestone",
-      "link": "https://www.youtube.com/watch?v=6p68VYHxrYY",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-27T23:19:55+00:00",
-      "summary": "SNY Jets reporter Chelsea Sherrod caught up with running back Braelon Allen following the team's 34-0 win over the New England Patriots. Allen said it was \"a blessing\" to pass the 1,000 rushing yards mark for the first time in his career. S",
-      "content": [
-        "SNY Jets reporter Chelsea Sherrod caught up with running back Braelon Allen following the team's 34-0 win over the New England Patriots. Allen said it was \"a blessing\" to pass the 1,000 rushing yards mark for the first time in his career. S"
-      ],
-      "image": "https://i3.ytimg.com/vi/6p68VYHxrYY/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Cade Klubnik on his TD Celebration 😂🕺 #nyjets #nfl #touchdown #celebration",
-      "link": "https://www.youtube.com/shorts/Ll_XjojLaj0",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-27T23:14:01+00:00",
-      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
-      "content": [
-        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
-      ],
-      "image": "https://i1.ytimg.com/vi/Ll_XjojLaj0/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -2245,90 +2818,6 @@
         "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
       ],
       "image": "https://i1.ytimg.com/vi/T9wssldyqEs/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "That's a Jets DUB #nyjets #nfl #shorts #win",
-      "link": "https://www.youtube.com/shorts/lWfCFjHrREI",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-27T22:52:44+00:00",
-      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
-      "content": [
-        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
-      ],
-      "image": "https://i1.ytimg.com/vi/lWfCFjHrREI/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Braelon Allen on first 1,000 yard season, Omar Cooper Jr. on Jets offense after Geno Smith injury",
-      "link": "https://www.youtube.com/watch?v=k6qbZytw3DU",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-27T22:46:39+00:00",
-      "summary": "Jets running back Braelon Allen reacted to his first 1,000 rushing yard season as his team blanked the Patriots 34-0. WR Omar Cooper, Jr. spoke about how the offense rebounded after starting QB Geno Smith left the game with an injury. Safet",
-      "content": [
-        "Jets running back Braelon Allen reacted to his first 1,000 rushing yard season as his team blanked the Patriots 34-0. WR Omar Cooper, Jr. spoke about how the offense rebounded after starting QB Geno Smith left the game with an injury. Safet"
-      ],
-      "image": "https://i4.ytimg.com/vi/k6qbZytw3DU/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Cade Klubnik and Jets React to Shutout Win Over Patriots | Press Pass",
-      "link": "https://www.youtube.com/watch?v=3d4AvOHfg3U",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-27T22:41:47+00:00",
-      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
-      "content": [
-        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
-      ],
-      "image": "https://i4.ytimg.com/vi/3d4AvOHfg3U/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Garrett Wilson on Cade Klubnik connection; Armand Membou, Josh Myers on hit that injured Geno Smith",
-      "link": "https://www.youtube.com/watch?v=kKmR6H6Kj5w",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-27T22:31:00+00:00",
-      "summary": "Following the Jets’ 34-0 trouncing of the Patriots in Week 16, wide receiver Garrett Wilson spoke with the media to discuss his thoughts on how rookie QB Cade Klubnik performed in relief of Geno Smith, and shared how he feels about his conn",
-      "content": [
-        "Following the Jets’ 34-0 trouncing of the Patriots in Week 16, wide receiver Garrett Wilson spoke with the media to discuss his thoughts on how rookie QB Cade Klubnik performed in relief of Geno Smith, and shared how he feels about his conn"
-      ],
-      "image": "https://i4.ytimg.com/vi/kKmR6H6Kj5w/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Connor Hughes' takeaway from Jets shut out of Pats",
-      "link": "https://www.youtube.com/shorts/otupTAae8DU",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-27T22:30:10+00:00",
-      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
-      "content": [
-        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
-      ],
-      "image": "https://i4.ytimg.com/vi/otupTAae8DU/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "New York Jets vs. New England Patriots Postgame Show | NFL | Week 16 | Jets Overtime",
-      "link": "https://www.youtube.com/watch?v=qqOH6IWHj9I",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-27T22:13:36+00:00",
-      "summary": "Live postgame show following the home game against the Patriots. #NewYorkJets #Jets #NFL Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets videos: https://bit.ly/2rkCbal For more Jets action: https://www.newyor",
-      "content": [
-        "Live postgame show following the home game against the Patriots. #NewYorkJets #Jets #NFL Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets videos: https://bit.ly/2rkCbal For more Jets action: https://www.newyor"
-      ],
-      "image": "https://i2.ytimg.com/vi/qqOH6IWHj9I/hqdefault.jpg",
       "type": "video",
       "spoiler": false
     },
@@ -2383,6 +2872,20 @@
       "summary": "Tommy DeVito benched during Jets blowout six days after Patriots heroics New York Post",
       "content": [
         "Tommy DeVito benched during Jets blowout six days after Patriots heroics New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Michelle McCool Says She Doesn’t Know When And Where Royal Rumble 2027 Is, ‘But I Do Stay Ready’ - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPalFPVFQtejVVYjY3c3hCNHlaZFhWSVVaMEZzbVlGTXpSaVBhUkN1SHBFa3JfQWRwNjRhZXhyUXJMbkZLNDkwQ3pSbkNfQW9YOTl4blVwMU5OaGJ5SjJKODBQMWw5ajFnM3c2UXQ0Q2ZVamh6bEtsUnlFV3dPSEFBZ0pKdVpXbUcxOVg5OEFkZ3Z5Vk1oZlU5TFJLeXNtZWY4YUo1bFdNcFVoTmJZdm85UzVBQVBVZGJxcjRxNFl6VVhMeHpIMngw?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 19:56:42 GMT",
+      "summary": "Michelle McCool Says She Doesn’t Know When And Where Royal Rumble 2027 Is, ‘But I Do Stay Ready’ Fightful",
+      "content": [
+        "Michelle McCool Says She Doesn’t Know When And Where Royal Rumble 2027 Is, ‘But I Do Stay Ready’ Fightful"
       ],
       "image": "",
       "type": "article",
@@ -2665,6 +3168,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Star Kazuchika Okada’s Contract Expiring—Here’s Why WWE Should Pursue Him - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbkRSVGlMMlQ1NTZnLWVnU2dFM3VzU1BmaFZTWkNlaVlwbXg5SGUwNHdFWGZRRmkydUNBYThqYVhxaFBUbVFkWm1IbU50RUp6MjZ6RUR5bjI0Ulg1R29RX2F2dWRZdnFFa3lOVU5lLTRLR09YMG9GNk9iSEJxSG9tX25HUGtFT1hUTDAzMlBnVThVaTRSQnZEeWk4dUhyUXZhSTdyNjJRVnRFWFdOS1B2SWZqdWNpQVVXSk9kOFlaek1uamFoeURwQTVZRGlqdw?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Sat, 26 Dec 2026 19:11:24 GMT",
+      "summary": "AEW Star Kazuchika Okada’s Contract Expiring—Here’s Why WWE Should Pursue Him Forbes",
+      "content": [
+        "AEW Star Kazuchika Okada’s Contract Expiring—Here’s Why WWE Should Pursue Him Forbes"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "We defeat the Lions 20-0 on November 18th 1990 #giants #shorts #nfl #football #throwback",
       "link": "https://www.youtube.com/shorts/yzLhdEIZqtU",
       "source": "YouTube • NY Giants",
@@ -2735,6 +3252,20 @@
       "spoiler": false
     },
     {
+      "title": "Multi-promotion tag team champions appear set for TNA return - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVC1xSzlrR3RGRGgzWG8ycmRIakNabjZHLUk2dkh3d1Q1dDVnQm0tckpUbXVfRFVNS1dNelBzTG11NU1jU2ZJUmtrcE1BQjRJcld6UDJpYjQyVjF3TWs0Q2NQU1FSSGZLM2tIWWpBWi0tLWtISlh3M2l6X0VuR0F2N2tJb3ZFQQ?oc=5",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 16:45:00 GMT",
+      "summary": "Multi-promotion tag team champions appear set for TNA return F4W/WON",
+      "content": [
+        "Multi-promotion tag team champions appear set for TNA return F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "AAA pleased with U.S. ticket sales, expects more events in 2027 | Exclusive - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY3Q1RW43VGhiVVJsUFpDWl9MbV9XS1JFREMwRURWaHYwOEdoUzlwblAyQmVudTU0eGJkYzMxTGdHVXZnR2NueldnbHdnUWJfYmN2QXFEdWhkOHVXRFE4bWxxa0FKeWJwQm82S2NlSWhSZWJXbGpIVlpnWC1ZV1VqY3lQaXV0bEU?oc=5",
       "source": "F4WOnline",
@@ -2799,20 +3330,6 @@
       "summary": "New York Giants mailbag: NFL draft, Tae Banks’ future, more Big Blue View",
       "content": [
         "New York Giants mailbag: NFL draft, Tae Banks’ future, more Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son - ComicBook.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVHVVR3d0TVNPUFVpVkdqZEpUVGJjYXdaejZRNWg4WWNJMkF6ZmQ3MW5oU3AxQ1NYOFBESjF1cjcwSk55czhNT2lVX3BhX3JzelByZUpHUDNha0xaU2llT2xHYlEyT3F6ZlFBUTdaZGhlR05zTTgwQ1Y3OHFUdlBHWUx1aUJEWUVrTUZKOXRhLS1pRjVERDhiQjItRTFzY2NLMlpVNUR6dlVoTVM5SkVadDNJN3lmVFlHTzR4WkJhNk5uZw?oc=5",
-      "source": "Marvel Trades & Comics",
-      "category": "Marvel",
-      "pubDate": "Sat, 26 Dec 2026 03:01:00 GMT",
-      "summary": "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son ComicBook.com",
-      "content": [
-        "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son ComicBook.com"
       ],
       "image": "",
       "type": "article",
@@ -2931,6 +3448,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Dynamite | Wed • Dec 23 | Wintrust Arena at Chicago, IL - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdVJIYks3TlR2d3U5b0Vha0VTaEd5NDVSUS15VHJKVEs2OTJsUG9GRFM4WUo4Rk1fLUxENks1Z0pfUXltODJGMVBvVktTcU56c192Q0JCM2FvN3F0TXpEanZjZE1FeURTUDM0bDVmYXd3TTFwbHpNblBkQXBqSG00THlpYlRKX2k4d0FLNm44Y1M5NmhDVXlqTXNRQlpaRW05Z2hZY290RnlkZm1hdVRmVUtzS2VMZw?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Fri, 25 Dec 2026 17:02:35 GMT",
+      "summary": "AEW Dynamite | Wed • Dec 23 | Wintrust Arena at Chicago, IL Wrestlenomics",
+      "content": [
+        "AEW Dynamite | Wed • Dec 23 | Wintrust Arena at Chicago, IL Wrestlenomics"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Avengers: Doomsday | Cast Answers Holiday Questions",
       "link": "https://www.youtube.com/watch?v=wln18pioLss",
       "source": "YouTube • Marvel Entertainment",
@@ -2998,20 +3529,6 @@
       ],
       "image": "https://i3.ytimg.com/vi/NCjSahcCAPo/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Update on Jade Cargill’s WWE absence | Exclusive - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVlRiTDZBbER4Vnh5UUVRc1p0UDFCcC1LTE9MTnZBMDB5VURJOHBYRm5ZaWM4RF9ZbUk4SDdNcWlMMmxNaHRLcGhycXpKZUhhampxRVpLaXBqXzdiWERjSjJ6YzBvRk51WHR0Zld6MG10Zko5cXdqRm1rR1U3M0N1SXp0RXZWOGg5?oc=5",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Fri, 25 Dec 2026 12:23:00 GMT",
-      "summary": "Update on Jade Cargill’s WWE absence | Exclusive F4W/WON",
-      "content": [
-        "Update on Jade Cargill’s WWE absence | Exclusive F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -3195,6 +3712,20 @@
       "spoiler": false
     },
     {
+      "title": "WWE SmackDown TV ratings down for Wrestlepalooza fallout show - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYzNMV1otVVpXUHZWb0EwdFBzczF2VGh5TU9Nd1BQR0tvVjYzQmVRd1pzYjF3Z2FaeERBZFR0eWtSZ3poSWRTTWI1R19lUk1RNkNlMmoxLWt5QVpYTHh5eTZkNVctZzE0eHBzRjZkNzV1OG9Db01KakNYUlRYa2lrTzM2LTl5R1FDMjE5LXRyd2RSOHFmOVBWbTE4TGFlUQ?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 16:37:32 GMT",
+      "summary": "WWE SmackDown TV ratings down for Wrestlepalooza fallout show F4W/WON",
+      "content": [
+        "WWE SmackDown TV ratings down for Wrestlepalooza fallout show F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Aaron Glenn Press Conference (12/28) | Week 17 | New York Jets",
       "link": "https://www.youtube.com/watch?v=tpldgqtNaOI",
       "source": "YouTube • NY Jets",
@@ -3206,6 +3737,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/tpldgqtNaOI/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0l4US04Y3NlOXEwN3Bnajl0ai1hTmFvaHY0NE9WMlk3NGdWbHp3RmhSbUNlMXV0bXhDelY2cFhEZlJ3U1RGUy1LRFp5WHRFN0MzM1ZiejB1RUNvNDkzWi1QdWNOZW16ZlJuWWJQQ0lneWF4dUZjVlFDekRVSlVMQ3ZZcUltSnNteElDWGxMeVZtVFF2cjZVY2JUTjAxRVBSekx5amxJMlNkb0JULXBKYjVwSFBzR1VuTmUwZWhhc216Uk12b0ZFSHNPR3otNlBXVHpTY2p2a2pxOEpOdHphdA?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 11:37:06 GMT",
+      "summary": "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews NewsBreak: Local News & Alerts",
+      "content": [
+        "WOR: Christmas Eve edition with AEW ticket sales questions, WWE news, Dynamite & NXT reviews NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -3331,6 +3876,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW DYNAMITE PREVIEW (12/23): Announced matches, location, ticket sales, how to watch - Pro Wrestling Torch",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFdUVFZYSmtCQVI2SzRhb1Z5Nk9zZHJEbmVPbkRLa3Z0WWpvclBIUGFTVlV1OTZiTHdFSVBteElOX3d2NTdSRXVMRk9NSEt0UGFPbnJYZjlzbVpLZEg2dDBvSl9rTGRRblNpc1Y1OEJqbF83OHBMQS0ybXFHMEk3NWVsS0VBWktHdFJLYTB0OXN0dEdlRUpOWUY4UW5xVWxSMjl5cWFUQzNyZHhZYjRLUTBZdklVZ0hCbXd4LQ?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 19:58:32 GMT",
+      "summary": "AEW DYNAMITE PREVIEW (12/23): Announced matches, location, ticket sales, how to watch Pro Wrestling Torch",
+      "content": [
+        "AEW DYNAMITE PREVIEW (12/23): Announced matches, location, ticket sales, how to watch Pro Wrestling Torch"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Trench Coat Ilja Dragunov #aew #iljadragunov #aewdynamite #newlevel #impression",
       "link": "https://www.youtube.com/shorts/NJHCxNYPHx8",
       "source": "YouTube • POST Wrestling",
@@ -3387,6 +3946,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Revolution: Revised ticket sales count paints slightly rosier picture - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPenM3ZEtoZ0VnUXVkaVM3dFM0QzFLTzZoZy0yTy1tajc1YVcxODhiclRxRE5lZlJPbElUUnFhcUkwVFd2VFQwbDI5SlNjRjBZYTUyUFFDTENYdFNfem5DUHZ3d19yTHo3aGVGYXhXZGFacHFzUGh4OHVDYnctT1ZseUJkSnhoaUlzV0plQ1NMUVZSREt3Um5TVnVBeHQtNnljdF9UNk01cGw2UjZFMEUyREZMcw?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 15:30:00 GMT",
+      "summary": "AEW Revolution: Revised ticket sales count paints slightly rosier picture Cageside Seats",
+      "content": [
+        "AEW Revolution: Revised ticket sales count paints slightly rosier picture Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE Smackdown, Dec 18 on USA Network: 1,080,000 viewers; 0.21 P18-49 rating | TV ratings analysis",
       "link": "https://wrestlenomics.com/articles/2026/wwe-smackdown-dec-18-2026-tv-ratings/",
       "source": "Wrestlenomics",
@@ -3408,6 +3981,20 @@
       "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
       "summary": "",
       "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Updated estimate of tickets distributed for AEW Revolution at SoFi Stadium - POST Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRU5BZ1k2OURDWVNqOTFGc21rR2c5ZG93ZV9xeHBqdzJIbkRzSXhIVWFtU1Zac2hGMEdDb2ROZndVelZVdkFMc2tNVGNVeUgzMzdvTFdYQTVxVmg0dU9aSnJOSEdjbE1MM1lNYXhqUVAzUTAzYWptMjJ4WXdLOXpNbjFUV2FhNFNPS2hremZNN2gwVlh3SjhPcXdHejNkODBPdk1LZm00aGRrNEk4MzFCNzFXN1pMZHp2?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Wed, 23 Dec 2026 03:11:43 GMT",
+      "summary": "Updated estimate of tickets distributed for AEW Revolution at SoFi Stadium POST Wrestling",
+      "content": [
+        "Updated estimate of tickets distributed for AEW Revolution at SoFi Stadium POST Wrestling"
+      ],
       "image": "",
       "type": "article",
       "spoiler": false
@@ -3435,20 +4022,6 @@
       "summary": "Internal Reaction To WWE Raw Error Fightful",
       "content": [
         "Internal Reaction To WWE Raw Error Fightful"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Centella Passes Away - Fightful | WWE News, AEW News, Pro Wrestling Backstage News - Fightful",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BRy1KLXJ6NHI5LXZZTDRvOU9JcUR1SV80Q1lmcEk2ZXpMMFJDLUEzRFRuSE1UOXBWaUx4bkQ0MElKcGo1UC1rdjNIcW9Ua1hEd3Zxb0FUV3hPcktkVm9pNmdCeThXQlE?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "WWE",
-      "pubDate": "Wed, 23 Dec 2026 00:17:16 GMT",
-      "summary": "Centella Passes Away - Fightful | WWE News, AEW News, Pro Wrestling Backstage News Fightful",
-      "content": [
-        "Centella Passes Away - Fightful | WWE News, AEW News, Pro Wrestling Backstage News Fightful"
       ],
       "image": "",
       "type": "article",
@@ -3576,6 +4149,48 @@
       ],
       "image": "https://i2.ytimg.com/vi/mV-l-eBpmhE/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Initial ticket sales for AEW Revolution called ‘okay’, ‘lukewarm’ - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGZyRWM0a0h1QU5YN3pQU083OThHSjBfVkxTalFVc01STEVlNlZjNUJ3em9samRMUm9uZEZuOFpOM1hBUWh0NjF3MHFOUkNuYlN4QW9CSWxicjl4M0xsU2VwMmJhU1pMS0ZRNzc4WWZKMWtIbTktYWtfdmhWa0VPVUpxSnF6RGR2bnBNWGl3dThJaVdtektYcHB1Q0dmREpEaFE?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 16:02:13 GMT",
+      "summary": "Initial ticket sales for AEW Revolution called ‘okay’, ‘lukewarm’ Cageside Seats",
+      "content": [
+        "Initial ticket sales for AEW Revolution called ‘okay’, ‘lukewarm’ Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Revolution Tops 12,000 Tickets Sold After SoFi Rally - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzhpOEZud1otUmt3NXhnN3hQX09VdkhOd2VLeFNaWnhiX0ZmZUNySXdCNGhtbll6bm5jMVdCelQyMlJSMFhHcWlUcy1YMjJrNlZBWjFLWU01dm1LakpZQzRMNFlUb3ZEbHkzUTdiLUFOaWtEZVZfLXdvRGUxbkF5TF9Md3p4YmQ5YmJLWUFSUVlObjdmdDZ3aGZ5X2lJdWRIVEk2OGpBU1BEeDRtQ1I1aVlrRWszQQ?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 15:42:17 GMT",
+      "summary": "AEW Revolution Tops 12,000 Tickets Sold After SoFi Rally NewsBreak: Local News & Alerts",
+      "content": [
+        "AEW Revolution Tops 12,000 Tickets Sold After SoFi Rally NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Bayley Files New Trademark as WWE Contract Reportedly Weeks From Expiring - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWUJVRWZCZlEzQVlveFdva2RkZDM4YkgxbTBVMEhkQ2RVSHN4YjRPM1Q4WlVsRm1ES0llVld0VVBIY3hlbXVrOHZ1UHhYVzNZaHphbWU5ZWNLNnZmTlZ3dVNmTTZfSFlUVkpuZWpDa0w2RjBaamQyNzFvQTBsdVowd0lSY2dmM0ZWVFNXTkdMbkVuQ1d3Y3pSTDdDUHU3ZC1icGdFQ2RwbXFDQ3Azc2JWQ3VhRGpYTnc?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Tue, 22 Dec 2026 14:07:02 GMT",
+      "summary": "Bayley Files New Trademark as WWE Contract Reportedly Weeks From Expiring Sports Illustrated",
+      "content": [
+        "Bayley Files New Trademark as WWE Contract Reportedly Weeks From Expiring Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -3729,20 +4344,6 @@
         "In an attempt to figure out the rightful owner of Captain America's shield, Sam Wilson, Bucky Barnes, and John Walker face off to get John to surrender the shield. Marvel Studios' The Falcon and the Winter Solder is now streaming on @disney"
       ],
       "image": "https://i1.ytimg.com/vi/8xPshvldnMY/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "NWA Podcast: The 2026 Rap-Up! | December 2026",
-      "link": "https://www.youtube.com/watch?v=ssXuHXwDQUg",
-      "source": "YouTube • POST Wrestling",
-      "category": "Business",
-      "pubDate": "2026-12-21T08:13:40+00:00",
-      "summary": "On this month's edition of The NWA Podcast, the Advocates and a few special guests gather for our annual 2026 Rap-Up, better known as the Holiday (Chrisma-Hanu-Kwanzaa-kah) Kickback! We look back at the best and worst of pro wrestling in 20",
-      "content": [
-        "On this month's edition of The NWA Podcast, the Advocates and a few special guests gather for our annual 2026 Rap-Up, better known as the Holiday (Chrisma-Hanu-Kwanzaa-kah) Kickback! We look back at the best and worst of pro wrestling in 20"
-      ],
-      "image": "https://i4.ytimg.com/vi/ssXuHXwDQUg/hqdefault.jpg",
       "type": "video",
       "spoiler": false
     },
@@ -3915,6 +4516,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Revolution 2027 Ticket Sales Off to a Huge Start, Says Tony Khan - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDBkX1ZNb2UwZVJUVzdMb2d0N3JlWWE5LTFWRW5TX3JEMEQ4SDlLS2xqSExUUGltTUE5NTBJVk1vV1ZvOHRvNzkwNmlXUGZQZVYzRDF4eXAzUGxXTlhSQWMyRFVSMDFDNGMtbFJzdGlrajhwc3ZldHlNYjRWc2FKckJUYkZKV3RLdnJCd0J2bXE5VlRRbnc?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "Business",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "summary": "AEW Revolution 2027 Ticket Sales Off to a Huge Start, Says Tony Khan Yahoo Sports",
+      "content": [
+        "AEW Revolution 2027 Ticket Sales Off to a Huge Start, Says Tony Khan Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Major Update Emerges on Leon Slater Making 2027 Jump From TNA to WWE - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR09nSldLaGYzc0QydDNEUUpuLWw5aXR5b3h3d3ZDa3otbmNHdVJNNGNvdjJLN3EzRnVXeVlPTUZZd3hmR3NwaEM1cVV6TElzeWZmMkhkYTF4Rk5WSXVvWHZ3OHEtOEprVXNrVHZWYkM4S29BYXpOclk3eUZfaWZsSzdKX2o0OXd3RE5VQ1AxUUE5VElkVmc?oc=5",
       "source": "Indie Biz Wire",
@@ -3959,7 +4574,7 @@
     {
       "title": "GCW Promoter Provides Update On Ticket Sales For AEW Revolution Weekend Indie Shows - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHpjNGVMdV9XdUZRay1wcWdDQjJNMGJJZDBlU0lzbGdCN3NwZDRSSHdwUkNoT1RDUGlkRTBud3Rjdk56ZzFIUUlvUWZEVVlrQTA1MUk1VjEwWFpUb0lkWjc1Yzh3SUJPS3U4d0M2d1hUWXpxMVJHeUJpX3FkaERySExrLXNLRWdoYVViWC15OTdndG5WMEJ2Wg?oc=5",
-      "source": "Collective & Indie Week",
+      "source": "WrestleTix Wire",
       "category": "Business",
       "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
       "summary": "GCW Promoter Provides Update On Ticket Sales For AEW Revolution Weekend Indie Shows Yahoo Sports",
@@ -4223,14 +4838,14 @@
       "spoiler": false
     },
     {
-      "title": "Historical wrestling attendance: WWE, AEW, WCW, NJPW and TNA events - Wrestlenomics",
+      "title": "Historical attendance - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aVk1wemVsUF9EYVFULXUwOGJ2TTVzeURrdzA0LXUzNVJQTTFHVW1TUkZ3eThVdGJObzA2dHVPQVVNMFMtNXBoRFpXRjVoV0Q0RWVveXNGbGxNV3J5?oc=5",
       "source": "Indie Biz Wire",
       "category": "Business",
       "pubDate": "Tue, 01 Dec 2026 16:09:19 GMT",
-      "summary": "Historical wrestling attendance: WWE, AEW, WCW, NJPW and TNA events Wrestlenomics",
+      "summary": "Historical attendance Wrestlenomics",
       "content": [
-        "Historical wrestling attendance: WWE, AEW, WCW, NJPW and TNA events Wrestlenomics"
+        "Historical attendance Wrestlenomics"
       ],
       "image": "",
       "type": "article",
