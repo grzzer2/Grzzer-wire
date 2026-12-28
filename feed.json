@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-28T03:34:30.215009+00:00",
+  "updatedAt": "2026-12-28T03:41:53.552978+00:00",
   "countsByCategory": {
     "AEW": 36,
     "Marvel": 24,
     "Jets": 24,
     "Giants": 23,
     "WWE": 29,
-    "Business": 66
+    "Business": 67
   },
   "trending": [
     {
       "label": "GCW / Indie",
       "query": "GCW",
-      "count": 24
+      "count": 26
     },
     {
       "label": "Jets",
@@ -37,12 +37,12 @@
     {
       "label": "Contracts",
       "query": "Contracts",
-      "count": 13
+      "count": 14
     },
     {
       "label": "Revolution",
       "query": "Revolution",
-      "count": 10
+      "count": 11
     }
   ],
   "ticketBanner": {
@@ -338,7 +338,7 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-28T03:34Z",
+        "t": "2026-12-28T03:41Z",
         "v": 17643
       }
     ]
@@ -424,12 +424,12 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcjVOMEdldFBFZ0ZaRmZPTHRKTXh4cXRtTWZrckxTbUxiQUEzamtYTlR6TjdreG1SdjdWaGlCNlJFSENjV3hWNEwweFFsczN4ellNTWJHMV9ReC1VVXdPMUNnOWltX1ZQZFpBUEZ1Z3VFXzlWc0V6Qmltc2s?oc=5"
     },
     {
-      "title": "How far ahead in the NFC East standings are the Giants after the Commanders game? - Big Blue View",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmRCVjd6cDZ6ZGUtSDVEazRNcE1DYjhiY1d6dGc3X1N3b2xzYnZUclFZR0RYLUFObjFNX2lJbTZVeUJEMFFpUjNCR0pZOTBNSkoxc0xPSUFEODRabGpKRnl2bGllRHcyVEM4N2lsdzFnR2htNWF3SEk1MlEtU0pLdTJURlJYSGZGVGZQaUVlUUhpS1ZyNmp5VmxwLTd1WE00M3h2ZnVEU3pQWUVpRXU1WTZhMzBQY3JUYl9ZSW9WcUtLbUswS2FIYnFnNA?oc=5"
+      "title": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdGlLLUtHSjVJQ0tLY0IwdU1wd2hReWZuSGZTR2doT3NSTFNrMUxzR0dtYmt2YlVrNU5KOFd1SDJmRm1oWVRFU2FvaUZuVnpfYUU0TkJ3SHhKQm8?oc=5"
     },
     {
-      "title": "Zack Sabre Jr. explains why he wants to remain with NJPW",
-      "link": "https://www.f4wonline.com/news/new-japan/zack-sabre-jr-explains-why-he-wants-to-remain-with-njpw/"
+      "title": "How far ahead in the NFC East standings are the Giants after the Commanders game? - Big Blue View",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmRCVjd6cDZ6ZGUtSDVEazRNcE1DYjhiY1d6dGc3X1N3b2xzYnZUclFZR0RYLUFObjFNX2lJbTZVeUJEMFFpUjNCR0pZOTBNSkoxc0xPSUFEODRabGpKRnl2bGllRHcyVEM4N2lsdzFnR2htNWF3SEk1MlEtU0pLdTJURlJYSGZGVGZQaUVlUUhpS1ZyNmp5VmxwLTd1WE00M3h2ZnVEU3pQWUVpRXU1WTZhMzBQY3JUYl9ZSW9WcUtLbUswS2FIYnFnNA?oc=5"
     }
   ],
   "items": [
@@ -655,6 +655,20 @@
       "spoiler": false
     },
     {
+      "title": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdGlLLUtHSjVJQ0tLY0IwdU1wd2hReWZuSGZTR2doT3NSTFNrMUxzR0dtYmt2YlVrNU5KOFd1SDJmRm1oWVRFU2FvaUZuVnpfYUU0TkJ3SHhKQm8?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Mon, 28 Dec 2026 00:42:58 GMT",
+      "summary": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap ESPN",
+      "content": [
+        "Jets 34-0 Patriots (Dec 27, 2026) Game Recap ESPN"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "How far ahead in the NFC East standings are the Giants after the Commanders game? - Big Blue View",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmRCVjd6cDZ6ZGUtSDVEazRNcE1DYjhiY1d6dGc3X1N3b2xzYnZUclFZR0RYLUFObjFNX2lJbTZVeUJEMFFpUjNCR0pZOTBNSkoxc0xPSUFEODRabGpKRnl2bGllRHcyVEM4N2lsdzFnR2htNWF3SEk1MlEtU0pLdTJURlJYSGZGVGZQaUVlUUhpS1ZyNmp5VmxwLTd1WE00M3h2ZnVEU3pQWUVpRXU1WTZhMzBQY3JUYl9ZSW9WcUtLbUswS2FIYnFnNA?oc=5",
       "source": "Giants Web Wire",
@@ -704,6 +718,20 @@
       "spoiler": false
     },
     {
+      "title": "WIN CAM IS BACK ‼️ #nfl #jets #football #win",
+      "link": "https://www.youtube.com/shorts/tEmBOjDFcwo",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-28T00:15:16+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i1.ytimg.com/vi/tEmBOjDFcwo/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "New York Jets Postgame Quotes 12/27 - New England Patriots",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01SFI4ZTl0LXJZYWdBUUp4OTNRTFZ6aVV2N0poa3ptOTRZdG5idXBVLTRhUWhnZzVubGVaZ01UcXdMLThYc2lEUndlZlNQSmc2cjY5V0RyRUxwa0JEMHRPbG1HTklmTEdMODVUdVBQUHlUYUE?oc=5",
       "source": "Jets Web Wire",
@@ -743,6 +771,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "\"WHO WANNA FLY WITH THEM JETS?!\" 🔥 Aaron Glenn After 34-0 Win vs Patriots",
+      "link": "https://www.youtube.com/watch?v=1DX_2u48Tqo",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-28T00:00:12+00:00",
+      "summary": "Aaron Glenn fires up the locker room after the New York Jets shut out the New England Patriots 34-0 at MetLife Stadium in Week 16. #Jets #LockerRoomSpeech #AaronGlenn #JetsVsPatriots",
+      "content": [
+        "Aaron Glenn fires up the locker room after the New York Jets shut out the New England Patriots 34-0 at MetLife Stadium in Week 16. #Jets #LockerRoomSpeech #AaronGlenn #JetsVsPatriots"
+      ],
+      "image": "https://i2.ytimg.com/vi/1DX_2u48Tqo/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -792,17 +834,17 @@
       "spoiler": false
     },
     {
-      "title": "New York Jets end 17-season drought in Patriots beat down - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVE5SS1NFSlBRUF82dGVaOHozSHhPb21JTGY5cjl2bGZqc0FMaXBkalZhYjdzVS1vZm54QTl6ZHByMDIyYWo2cU5qMk1yOUdLYVdDRklPTmhBOHFXeXFpYWp4NDM4MFdKSE9qSE9jQ0s0VFRSRXVnbmx0TTZZbzZ6eVpn?oc=5",
-      "source": "Jets Web Wire",
+      "title": "M-E-T-H-O-D MAN had to join the post-game celly 👏 #nyjets #nfl #shorts",
+      "link": "https://www.youtube.com/shorts/dj1UtFjKgt8",
+      "source": "YouTube • NY Jets",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 23:46:15 GMT",
-      "summary": "New York Jets end 17-season drought in Patriots beat down Yahoo Sports",
+      "pubDate": "2026-12-27T23:40:09+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
       "content": [
-        "New York Jets end 17-season drought in Patriots beat down Yahoo Sports"
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
       ],
-      "image": "",
-      "type": "article",
+      "image": "https://i1.ytimg.com/vi/dj1UtFjKgt8/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -817,6 +859,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "ricochet gave darby allin EVERYTHING!!",
+      "link": "https://www.youtube.com/shorts/IMmwI6q-yWA",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T23:30:16+00:00",
+      "summary": "#aew #aewdynamite #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite airs every Wednesday night 8e/7c on TBS + Simulcasted on HBO MAX ➡️ AEW",
+      "content": [
+        "#aew #aewdynamite #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite airs every Wednesday night 8e/7c on TBS + Simulcasted on HBO MAX ➡️ AEW"
+      ],
+      "image": "https://i2.ytimg.com/vi/IMmwI6q-yWA/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -904,6 +960,20 @@
       "spoiler": false
     },
     {
+      "title": "Cade Klubnik on his TD Celebration 😂🕺 #nyjets #nfl #touchdown #celebration",
+      "link": "https://www.youtube.com/shorts/Ll_XjojLaj0",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T23:14:01+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i1.ytimg.com/vi/Ll_XjojLaj0/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "John Cena Celebrates AEW Star’s Birthday in a Way Only He Can - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9ZMUtqMV83OUdFWlVBaEoweTVBSDZxSDZNa0M4VnVnNmxjWDNBS1RIM0R2YW10Q1cxUWlQa2UyWjdZR0VkWmNvS013Q3BQV0trWTJlbHE2dV95RUVhbFBMU3VHeTFZeHI2enFCeGRuR09QR0Q4b0ZMX2NnVWN5Q3BBU2RBaUphLWFWZlFzY1hGQQ?oc=5",
       "source": "WWE Web Wire",
@@ -912,20 +982,6 @@
       "summary": "John Cena Celebrates AEW Star’s Birthday in a Way Only He Can Yahoo Sports",
       "content": [
         "John Cena Celebrates AEW Star’s Birthday in a Way Only He Can Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets quarterback Geno Smith believed to have an MCL injury in left knee and will undergo tests - AP News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWZfUDN6cHRzU203QUtCTV9ta1hWRjNQbUNvcnNFSV90a3haWHV6NFE3RDg4ZHJlQzdaclp0QmxIb3dmeWp4aWlEc1hnVWZhRnR4YWNSNEJsdkdlU3Q4Wkp5ZlN6QjdFc0lmazNtWEpQZzhvS0djUVU5VjBSX2ttd0ZrN2F2OWhtZEI5aHZGRkdYcjFYbWN4eA?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 23:07:00 GMT",
-      "summary": "Jets quarterback Geno Smith believed to have an MCL injury in left knee and will undergo tests AP News",
-      "content": [
-        "Jets quarterback Geno Smith believed to have an MCL injury in left knee and will undergo tests AP News"
       ],
       "image": "",
       "type": "article",
@@ -958,6 +1014,20 @@
       "spoiler": false
     },
     {
+      "title": "That's a Jets DUB #nyjets #nfl #shorts #win",
+      "link": "https://www.youtube.com/shorts/lWfCFjHrREI",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T22:52:44+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i1.ytimg.com/vi/lWfCFjHrREI/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Game Observations: seven takeaways from the Patriots loss to the Jets in Week 16 - New England Patriots",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTEdZR21CQlJjRU8xQkxxY3lTTkZDZXFrOEUzQVpjd19QMk1fYWVWWE01OEFJQURCUVl0M1VWb2Y0cHEwRzFjVklvN1RscUpsUHhER3FVSEt0Q1ZlZF9tNUFtWFVuRW9sUmlxSjJaSmtPUzRiNC1VU3N3eUV6Nno0UWpEbnNsTFJ6MEl5YUdubWRyMDBQUHU0TG1JaGpab0FmNXprUWQ5ZDFpSW1QQnc?oc=5",
       "source": "Jets Web Wire",
@@ -980,6 +1050,48 @@
       "summary": "How to watch Detroit Lions vs New York Giants NFL game LIVE: Lions and Giants both eyeing up divisional crowns, online streams, TV channels, and kick-off time Goal.com",
       "content": [
         "How to watch Detroit Lions vs New York Giants NFL game LIVE: Lions and Giants both eyeing up divisional crowns, online streams, TV channels, and kick-off time Goal.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cade Klubnik and Jets React to Shutout Win Over Patriots | Press Pass",
+      "link": "https://www.youtube.com/watch?v=3d4AvOHfg3U",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T22:41:47+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i4.ytimg.com/vi/3d4AvOHfg3U/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "NY Jets’ Woody Johnson speaks on Aaron Glenn’s job security - Jets X-Factor",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjA4TjlZNXZCc1NmSEVldnBwZE84dUZtR1IzV0xGVllTSUpJbENGRmhKMVpMQkFHVHFmU0k5dHFPQmt6QzhYNnNZNXRuYjRqb1BlUVZDeGZOMVRxWGF1WmMzdlY1bm40S1V2RThKczJvQjdTMWNHNkcxckFEMXBFdG50RG1ITFhrOUtPeFFKSS1iOG5qZC1Sbw?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 22:39:05 GMT",
+      "summary": "NY Jets’ Woody Johnson speaks on Aaron Glenn’s job security Jets X-Factor",
+      "content": [
+        "NY Jets’ Woody Johnson speaks on Aaron Glenn’s job security Jets X-Factor"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets Are Straight-A Students on New England Patriots Report Card - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkRRX2QzVHNtZWNueFlwMnRiOGRpVjA4bHR4RkEtTEZPOUd5TFpwRjBGOEFhbDZ6R2pibDBLQXNUQ0dPUG5GOEl6c2JZSnd4X3Y0MnFmNW91YW5kVmxqX254aUlrcHpodkdld3E5Mmh3TXRJLXhRbVJ5RUNLclA1TEVVU1pUTVBtWl91YThJOHp6dw?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 22:33:18 GMT",
+      "summary": "New York Jets Are Straight-A Students on New England Patriots Report Card Yahoo Sports",
+      "content": [
+        "New York Jets Are Straight-A Students on New England Patriots Report Card Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -1056,6 +1168,20 @@
       "spoiler": false
     },
     {
+      "title": "New York Jets vs. New England Patriots Postgame Show | NFL | Week 16 | Jets Overtime",
+      "link": "https://www.youtube.com/watch?v=qqOH6IWHj9I",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T22:13:36+00:00",
+      "summary": "Live postgame show following the home game against the Patriots. #NewYorkJets #Jets #NFL Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets videos: https://bit.ly/2rkCbal For more Jets action: https://www.newyor",
+      "content": [
+        "Live postgame show following the home game against the Patriots. #NewYorkJets #Jets #NFL Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets videos: https://bit.ly/2rkCbal For more Jets action: https://www.newyor"
+      ],
+      "image": "https://i2.ytimg.com/vi/qqOH6IWHj9I/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots - New York Post",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJxYmswM2ctemVUajFTZ2NxTXZsaEUtb3RnNmFzN1pKOFAwNTZsemhYTkh5QWtBaXJ6Ykl6RTg4NkhJQ0xBNlF4Nmx3V2lqbU1vWVNCY3NZOUhzZkM2YlNReFczQ0MwNDlTRXNjMV9kRDVrUXRvUE56aUlDY3YyZ0tycUFQbVFXSll1Y1RBNnVjOHJNRUc0WUQxbm5aMGRNVS1xb0kzRjM5ZnFuYjVIOUt1U1JFa3pwb0VjeFdHUFBqZEtkc2ZN?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -1112,17 +1238,59 @@
       "spoiler": false
     },
     {
-      "title": "Patriots suffer brutal 34-0 loss to New York Jets amid push for playoff berth - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85MFc5bzl1ZldWcUtadkUwLV9OQmRyV0pzM2gxYWpJbDVkM3N6ZTVjc1Z1UFJIQVR4WkI2NmhtYS1ud18tb2NnNkFyS1hkbzNMSzJWZ1JFQWo2MzRMdloxTUJGVVN4S1dvVWxUTDg0VG9CaEdlTElXUVBUaw?oc=5",
-      "source": "Jets Web Wire",
+      "title": "Jets vs. Patriots Full Game Highlights | NFL 2026 Season Week 16",
+      "link": "https://www.youtube.com/watch?v=L3d8uRKZHUg",
+      "source": "YouTube • NY Jets",
       "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 21:31:00 GMT",
-      "summary": "Patriots suffer brutal 34-0 loss to New York Jets amid push for playoff berth CBS News",
+      "pubDate": "2026-12-27T21:41:21+00:00",
+      "summary": "New York Jets Highlights vs. New England Patriots | 2026 Regular Season Week 16, 12/27/2026 Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more ",
       "content": [
-        "Patriots suffer brutal 34-0 loss to New York Jets amid push for playoff berth CBS News"
+        "New York Jets Highlights vs. New England Patriots | 2026 Regular Season Week 16, 12/27/2026 Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more "
+      ],
+      "image": "https://i1.ytimg.com/vi/L3d8uRKZHUg/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Collision Review: The Cut and Shane Taylor Promotions Stand Tall - Bleeding Cool News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHBKTDdNdW1ZSVJNYkhsSXJBOVhNSHppZGdValFOSm5aelNnY1dPOWE0MDNKV1RndU92anVKNGMxRWdjNVRJLXVxcHBhTlprZ0VsYXNyMC0zVjc1aXNmNlhhUWZFbEdQMEswbGExN0FZc0RQaEVISG9rUWViVzZNc3d1NzBIdnlaYW1WN2tuamJGRGtTQ2kwZWZOZk4?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Sun, 27 Dec 2026 21:37:08 GMT",
+      "summary": "AEW Collision Review: The Cut and Shane Taylor Promotions Stand Tall Bleeding Cool News",
+      "content": [
+        "AEW Collision Review: The Cut and Shane Taylor Promotions Stand Tall Bleeding Cool News"
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cade Klubnik Postgame Press Conference (12/27) | New York Jets vs. New England Patriots | Week 16",
+      "link": "https://www.youtube.com/watch?v=TbzYxpIg-wk",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T21:33:04+00:00",
+      "summary": "QB Cade Klubnik speaks with reporters following the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.",
+      "content": [
+        "QB Cade Klubnik speaks with reporters following the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www."
+      ],
+      "image": "https://i1.ytimg.com/vi/TbzYxpIg-wk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Aaron Glenn Postgame Press Conference (12/27) | New York Jets vs. New England Patriots | Week 16",
+      "link": "https://www.youtube.com/watch?v=fbwe2POF_LQ",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T21:25:37+00:00",
+      "summary": "HC Aaron Glenn speaks with reporters following the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.n",
+      "content": [
+        "HC Aaron Glenn speaks with reporters following the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.n"
+      ],
+      "image": "https://i3.ytimg.com/vi/fbwe2POF_LQ/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1266,20 +1434,6 @@
       "spoiler": false
     },
     {
-      "title": "Covington police: Driver arrested after collision kills teen e-bike rider - WCPO 9 News",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHlFTVJRU0FQaGxlLVcwQjlLVmFTejJsRG5ITF9IcXNwTHROZ2JuR2kzZk4tcFI3RmlYV2cxZ2VueklfVFB1bFVheEZ1dlA3WGlSQk1HdTF2QTNTVmx1UnNERmVlUzRiLXdBZ3VvRFktanNXZjJPeWtWdXpiTjlhMlFjZzBkUGxuZFNmdDFQeHV0cmJXdmZEblpRVEFhcUxoc2Zhc0NBNUxpYkJHME9zakRtMVdtSnEtQkVwZXc5eC1wWV9TRk5SU0IyLXdhUQ?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 20:25:59 GMT",
-      "summary": "Covington police: Driver arrested after collision kills teen e-bike rider WCPO 9 News",
-      "content": [
-        "Covington police: Driver arrested after collision kills teen e-bike rider WCPO 9 News"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Major Drake Maye injury update looms over Patriots’ playoff chase - New York Post",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDBTV0QzZ0ZlMFZYSGJLWWw0R1U0RFNJakJtSFFmYmJacFZGd0tVTlFVQXR4V0hOREVodmF2emVlVklJUmNic0p6bjRFRVFWcUV6T3pZN201Zy1wUzIzTlJZV3lVa3NZVnMybHprcWZ1YjRyeTFHbi1pamtkV2VUMFVoWU5CRk5pMjV4cmNvMVZTUk8tZEFVZWhJQU5HYzY1aVAyWQ?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -1375,6 +1529,34 @@
       "spoiler": false
     },
     {
+      "title": "Method Man acting as admin today 🤳 #jets #nfl #football #touchdown",
+      "link": "https://www.youtube.com/shorts/waWvHQuAX6o",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T18:56:09+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i4.ytimg.com/vi/waWvHQuAX6o/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Isaiah Williams with the TD 🙌 #jets #nfl #touchdown #football",
+      "link": "https://www.youtube.com/shorts/hR5bAb_7rzw",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-27T18:54:05+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i1.ytimg.com/vi/hR5bAb_7rzw/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More - ScreenRant",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
       "source": "Marvel Web Wire",
@@ -1461,6 +1643,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mustafa Ali has ARRIVED!",
+      "link": "https://www.youtube.com/shorts/2_d-yRQ3lM8",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T17:30:22+00:00",
+      "summary": "#aew #aewdynamite #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite airs every Wednesday night 8e/7c on TBS + Simulcasted on HBO MAX ➡️ AEW",
+      "content": [
+        "#aew #aewdynamite #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite airs every Wednesday night 8e/7c on TBS + Simulcasted on HBO MAX ➡️ AEW"
+      ],
+      "image": "https://i3.ytimg.com/vi/2_d-yRQ3lM8/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1585,6 +1781,20 @@
       "spoiler": false
     },
     {
+      "title": "Most ELITE Moments of 2026 | AEW Top 10",
+      "link": "https://www.youtube.com/watch?v=A3UdrI6bRLs",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T16:00:33+00:00",
+      "summary": "Relive All Elite Wrestling's biggest moments and matches from 2026! #aew #allelitewrestling #aewdynamite Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite air",
+      "content": [
+        "Relive All Elite Wrestling's biggest moments and matches from 2026! #aew #allelitewrestling #aewdynamite Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite air"
+      ],
+      "image": "https://i2.ytimg.com/vi/A3UdrI6bRLs/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry' - Fox News",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnRjTGRkU3ZJQXl0UldnVDVpY25UdW5YdnpUZjJxWDBIb0l5QUpZcnlnSUxIa3Y2Ni1SbU9IY1lqN1Y1ZGFPNzExZFhBejA4enIzeld0dmRERjI2ZVFDVndoUWo1cld1b1l6LUxPaHN2ZzZScjlSVTJkazI1YlA5QmJwd3U5R0RZNEFKZzNCOXZOWWpSZWVSYkdlMFhFWHFPOFpzeWJCZi00QjNjN2tRem02WndKVXNoVXUxemdtaTc1SWQ4cVF3eA?oc=5",
       "source": "WWE Web Wire",
@@ -1694,6 +1904,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "FULL MATCH: Megan Bayne vs Thunder Rosa | AEW Worlds End 2026 Buy In",
+      "link": "https://www.youtube.com/watch?v=v2DCvUrHnpo",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T13:00:18+00:00",
+      "summary": "The Megasus clashes with former AEW Women's World Champion Thunder Rosa on the Worlds End Buy In! #aew #aewworldsend #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watc",
+      "content": [
+        "The Megasus clashes with former AEW Women's World Champion Thunder Rosa on the Worlds End Buy In! #aew #aewworldsend #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watc"
+      ],
+      "image": "https://i3.ytimg.com/vi/v2DCvUrHnpo/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1889,6 +2113,34 @@
       "spoiler": false
     },
     {
+      "title": "Death Riders get LAID OUT by Shane Taylor Promotions! | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=d-uhoJQYLY4",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T03:50:24+00:00",
+      "summary": "Jon Moxley and the Death Riders get ambushed by Shane Taylor Promotions to close out Holiday Bash 2026! #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How T",
+      "content": [
+        "Jon Moxley and the Death Riders get ambushed by Shane Taylor Promotions to close out Holiday Bash 2026! #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How T"
+      ],
+      "image": "https://i1.ytimg.com/vi/d-uhoJQYLY4/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Jon Moxley, Claudio Castagnoli & Wheeler Yuta vs The Cut | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=3gRSgqeR_Ok",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T03:45:09+00:00",
+      "summary": "The Death Riders seek retribution against members of The Cut! #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite airs eve",
+      "content": [
+        "The Death Riders seek retribution against members of The Cut! #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite airs eve"
+      ],
+      "image": "https://i4.ytimg.com/vi/3gRSgqeR_Ok/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Titus O’Neil Talks About 2016 WWE Suspension, Relationship With Vince McMahon: ‘He’s Not Racist. Like, My Relationship With Him Has Always Been Good’ - Fightful",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQakd1OVNjZlQwUURJSFo4Nl9EemtJdEZkNG5fSUdSWmNJeEFWOU42OWwzYUpud1RWS0JJLUxmRG5iWkRZM3FJWUMxSWVFd2VScThNdjlGX0xCT05kR0hDcnItQ0UxT1FpbHd0bVVXQUdnY3duU193bDJGODQtWDY2YVhqeWlQcjM2RzBSSkxYbVE1Wl9reXV1NzBvdjdaTjV1elQ4X2JwbFpfQW1rYjd3Z3hrOHY5dzRkdnQxY1h0bzZqUXQyWUlMRFFWRjcxbmNmbE9xRVZKdXcyZVc2QktjSmRJak9DY2ZGN0hNUXpZdFZhYWFFMk85SkFBRnZiOTlLZFNZenZRYVQ?oc=5",
       "source": "PWInsider / Fightful",
@@ -1900,6 +2152,48 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Divine Dominion vs Queen Aminata & Thunder Rosa | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=i_OUOpSy1kk",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T03:40:23+00:00",
+      "summary": "Megan Bayne & Lena Kross take on Thunder Rosa & TBS Champion Queen Aminata #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dyna",
+      "content": [
+        "Megan Bayne & Lena Kross take on Thunder Rosa & TBS Champion Queen Aminata #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dyna"
+      ],
+      "image": "https://i2.ytimg.com/vi/i_OUOpSy1kk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "The Rascalz vs The Swirl | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=LiA7aHECPBY",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T03:35:09+00:00",
+      "summary": "Dezmond Xavier & Myron Reed take on Lee Johnson & Blake Christian at Holiday Bash! #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ ",
+      "content": [
+        "Dezmond Xavier & Myron Reed take on Lee Johnson & Blake Christian at Holiday Bash! #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ "
+      ],
+      "image": "https://i1.ytimg.com/vi/LiA7aHECPBY/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Shane Taylor Promotions set out for DESTRUCTION! | AEW Collision: Holiday Bash 2026",
+      "link": "https://www.youtube.com/watch?v=Zb9kLwAM17Q",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2026-12-27T03:30:06+00:00",
+      "summary": "Shane Taylor Promotions STEAMROLL the competition at Holiday Bash! #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite air",
+      "content": [
+        "Shane Taylor Promotions STEAMROLL the competition at Holiday Bash! #aew #allelitewrestling #aewcollision Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV ➡️ AEW Dynamite air"
+      ],
+      "image": "https://i3.ytimg.com/vi/Zb9kLwAM17Q/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -2099,6 +2393,20 @@
       "spoiler": false
     },
     {
+      "title": "Avengers: Doomsday is the #1 movie in the world 2 weeks in a row.",
+      "link": "https://www.youtube.com/shorts/MZGapaVVriE",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-26T18:56:02+00:00",
+      "summary": "Experience the film now in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSCRIBE to Disney+ to stream all of your fa",
+      "content": [
+        "Experience the film now in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSCRIBE to Disney+ to stream all of your fa"
+      ],
+      "image": "https://i2.ytimg.com/vi/MZGapaVVriE/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "MJF: Kazuchika Okada Is Pretty Much A Wrestling God - Fightful",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOekdkY0VybnFuRldvTmpMOEc1S1NvVjFVakNtR2JpUnVzdFVobUQ4SHVicGtHN2ZNS05yTW9qQkdBVXhSNHNJN2tEc0pSN3RqbUs2QjJ0Z25HN2w4Z1lHZURUWXlnVTRTUFFjTGR1NThzbEpWWDl5c1E5S2ZYUjFVUEh3Y294OXBheEtnTHY0MA?oc=5",
       "source": "PWInsider / Fightful",
@@ -2127,6 +2435,20 @@
       "spoiler": false
     },
     {
+      "title": "For 50% off your first order, go to cookunity.yt.link/Y410Z8I and use code SCREENCRUSH50.",
+      "link": "https://www.youtube.com/shorts/--GD9U0DWwc",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-26T14:00:37+00:00",
+      "summary": "To get 50% off your first order of CookUnity meals, go to cookunity.yt.link/Y410Z8I and use SCREENCRUSH50. CookUnity connects you with top chefs from across the US, delivering their signature dishes fresh to your door. With hundreds of meal",
+      "content": [
+        "To get 50% off your first order of CookUnity meals, go to cookunity.yt.link/Y410Z8I and use SCREENCRUSH50. CookUnity connects you with top chefs from across the US, delivering their signature dishes fresh to your door. With hundreds of meal"
+      ],
+      "image": "https://i2.ytimg.com/vi/--GD9U0DWwc/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
       "source": "Giants Web Wire",
@@ -2149,6 +2471,20 @@
       "summary": "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son ComicBook.com",
       "content": [
         "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son ComicBook.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Two title matches, Cody Rhodes vs. Baron Corbin set for next WWE SmackDown - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0hGWHNqMWU1LTZrUHoxenIwbVpDM0dyM3M2SkZrSVhMSXExM3J2U212T0U4OXBXbjdfTlJyNkpuVmhEYllUck1JYjRNZnJnUWphX3gwdVpDaU85c3ZRc2dGU1NHRzMzRnB0R2I4YWRpSm8tbVR5cVREQUhyam44Y3BYdFF1SmR5Nzk0cTdsblZpano1cmlreGxOcGVPM2l0azN5QVRXaWJIS1c1?oc=5",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Sat, 26 Dec 2026 02:23:09 GMT",
+      "summary": "Two title matches, Cody Rhodes vs. Baron Corbin set for next WWE SmackDown F4W/WON",
+      "content": [
+        "Two title matches, Cody Rhodes vs. Baron Corbin set for next WWE SmackDown F4W/WON"
       ],
       "image": "",
       "type": "article",
@@ -2191,6 +2527,20 @@
       "summary": "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight WWE",
       "content": [
         "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight WWE"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnZpU0pEdHFHTzFfWUZuYTBFbHNSS2c0WlItV2JLMHdYekhBaW9saUtyOEMwY2ZHMndJaUNvd0hDXy1HUkxLNWR3RjM3am1Eem5MZkZnX2s5NWljdUVKN1NIeXVYNnliSGpVb1RCMTFtYktXZlVhQTNQYkNmeWlaTE9WSnF5MDY3cDNqVHd6VHJybEVvdXZuSEQyM0dyVWJHMEN6ZThNMjZPMVZwaUNF?oc=5",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Fri, 25 Dec 2026 20:36:51 GMT",
+      "summary": "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ F4W/WON",
+      "content": [
+        "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’ F4W/WON"
       ],
       "image": "",
       "type": "article",
@@ -2253,10 +2603,24 @@
       "spoiler": false
     },
     {
+      "title": "Avengers: Doomsday | Cast Answers Holiday Questions",
+      "link": "https://www.youtube.com/watch?v=wln18pioLss",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-25T17:00:21+00:00",
+      "summary": "Nothing like assembling for the holidays! 🎁 Avengers: Doomsday is now playing in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirma",
+      "content": [
+        "Nothing like assembling for the holidays! 🎁 Avengers: Doomsday is now playing in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirma"
+      ],
+      "image": "https://i4.ytimg.com/vi/wln18pioLss/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVG5SWmxUSlZNek9MSVd2Y0E1MWJLSE9VUG9SUm44LUdhWHpyNEpPelhFczJDWm1zQy1PVHpTSjNqTnd4QzZJWlZMQ1ZES0RoODJSWGZ4c084VHF2UmRmdGRmRmtHZHVNLUNyWmtxeHVfQklFNllsTHJXYTBiU21TWGgxSUVPSUt5cFk1dUtJajF6R1JGWWNSanlVZjBOMi1CNG1IMUNSRUhHX1VaOUFWNlktOVFHLVdnb0gwZG53QkZ4V21MZXZrQllCbjh1Uk5MQVVRdWl0RUlXX19jTmtUSElKYzNhS0pkN2NOWVgxVFRkY2h5QzNyV1BHLVFTWWNi?oc=5",
-      "source": "F4WOnline",
-      "category": "WWE",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
       "pubDate": "Fri, 25 Dec 2026 16:00:00 GMT",
       "summary": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down F4W/WON",
       "content": [
@@ -2391,6 +2755,20 @@
       "spoiler": false
     },
     {
+      "title": "More videos about this please",
+      "link": "https://www.youtube.com/shorts/VJy61oUQVnQ",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-24T20:00:31+00:00",
+      "summary": "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok.",
+      "content": [
+        "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok."
+      ],
+      "image": "https://i3.ytimg.com/vi/VJy61oUQVnQ/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "GCW’s The Collective Expands To Four Days For The Collective Hangover - PWPonderings",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHVfZ2VTS0hnYTNfSzBzMFg1dkp1WW96X2NkVWMwREtFSVRBc0Iwa0ZvUDAzeWFrQmNINzRFaFRyQ1FPUU9JMXZMSklISENiOHFUb0J0eG9OLWctT3lJZ1lGVVdLQlNpbGJJN2FBbU9RU0tYTzIxZF9RaFlTQWJjaEhCQVZnQUVRTXVzbjRSVDdaOU5zN0pUNHZYdnU1THhNUG9OYW41ejE?oc=5",
       "source": "Collective & Indie Week",
@@ -2447,6 +2825,34 @@
       "spoiler": false
     },
     {
+      "title": "BIG STEPPIN’ - Theyo",
+      "link": "https://www.youtube.com/watch?v=njOQLN1aFGU",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-24T17:00:28+00:00",
+      "summary": "IN THE WINTER TIME SUBSCRIBE: https://bit.ly/4wUu0jH WEAR OUR JOKES: https://smosh.com WHO YOU SEE Courtney Theophin // https://www.instagram.com/chocothunder6/ Selina Garcia Marcus Munguia WHO YOU DON’T SEE (usually) Director: Anders Norbe",
+      "content": [
+        "IN THE WINTER TIME SUBSCRIBE: https://bit.ly/4wUu0jH WEAR OUR JOKES: https://smosh.com WHO YOU SEE Courtney Theophin // https://www.instagram.com/chocothunder6/ Selina Garcia Marcus Munguia WHO YOU DON’T SEE (usually) Director: Anders Norbe"
+      ],
+      "image": "https://i3.ytimg.com/vi/njOQLN1aFGU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Celebrate the holidays with Marvel ☃️🎁🦌",
+      "link": "https://www.youtube.com/shorts/BTY6_-Rr_z0",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-24T17:00:20+00:00",
+      "summary": "Enjoy the Holiday season with the Super Heroes of the Marvel Cinematic Universe ❤️ All titles are now streaming on @disneyplus ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_",
+      "content": [
+        "Enjoy the Holiday season with the Super Heroes of the Marvel Cinematic Universe ❤️ All titles are now streaming on @disneyplus ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_"
+      ],
+      "image": "https://i3.ytimg.com/vi/BTY6_-Rr_z0/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "How J.J. McCarthy is learning the full intent of every Giants play call - Giants Wire",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSEc2LXdaQzVNZFAzc2ZiaU9pY2ZDRlhyeFJFSXNaSGNfVDliZmZjczVZQ2h5T1hTU2FVUTNMRXpiWjlsLU4wRUhzcExxOFJIdm5ueG41OFpONXl6eTdDcm9fXzBOVkVWNGhIelBzNDJYZzJQTTFBR0piam5KTi1SSDIwQlVkNDRmUDNtZHZpQXFrX2xRWHRqVWRLSGFyNlRPRHdEN0tjUWhpZEIwald5emdRYVdtdkNWWlNCNDdZanI5MVpZbllhajRDUWZ1TmFOdC1PZ0d3?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -2475,17 +2881,17 @@
       "spoiler": false
     },
     {
-      "title": "Blake Monroe explains why she wanted to start in WWE NXT - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQk1qanhqU1I2cHBCS01BSm50QU9JZXJtZmhFWXEyNjF5aFZnbXFvOU1uMmswM0hMVFJ5MFZxM3gydE1Fa2p6cHBacHNNWk9oRDg3ZEFRa0VkVFUtLXI3SzIwejlfblE0WXNwRllzN0VUSk9NbldyNXN0N183Mk5pbF9POEpqaHYzcWE1RHJWb09KZC1aSTI0?oc=5",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Thu, 24 Dec 2026 06:10:00 GMT",
-      "summary": "Blake Monroe explains why she wanted to start in WWE NXT F4W/WON",
+      "title": "Avengers: Doomsday | Now Playing In Theaters",
+      "link": "https://www.youtube.com/watch?v=dr8e-Ow48Cw",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-24T00:53:12+00:00",
+      "summary": "It all leads to Doom. Thank you for coming along on this journey 💚 Avengers: Doomsday is now playing in theaters everywhere. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_co",
       "content": [
-        "Blake Monroe explains why she wanted to start in WWE NXT F4W/WON"
+        "It all leads to Doom. Thank you for coming along on this journey 💚 Avengers: Doomsday is now playing in theaters everywhere. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_co"
       ],
-      "image": "",
-      "type": "article",
+      "image": "https://i1.ytimg.com/vi/dr8e-Ow48Cw/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -2515,6 +2921,32 @@
       "spoiler": false
     },
     {
+      "title": "A heartfelt exchange between Professor X and Magneto ❤️‍🩹",
+      "link": "https://www.youtube.com/shorts/GNnzPFLxbIA",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-23T22:00:20+00:00",
+      "summary": "\"I have you, Magnus. I'll always have you.\" Marvel Animation's X-Men '97 is now streaming on @disneyplus ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSC",
+      "content": [
+        "\"I have you, Magnus. I'll always have you.\" Marvel Animation's X-Men '97 is now streaming on @disneyplus ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSC"
+      ],
+      "image": "https://i4.ytimg.com/vi/GNnzPFLxbIA/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "What did you think of Percy Jackson: The Titan’s Curse??",
+      "link": "https://www.youtube.com/shorts/h9Wu-BdDNXU",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-23T21:08:27+00:00",
+      "summary": "",
+      "content": [],
+      "image": "https://i1.ytimg.com/vi/h9Wu-BdDNXU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "AEW Could Offer Bayley a Lucrative Deal as WWE Contract Nears Expiration — Report - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMk52QmctZFpmUDF3SmluMjd6Ul9CMjMwSjNaUkxWellqNnUwTE9ERk5MWWIyNm80dnhoVWRBTWtUWU9LektsTVh4aVBSLVRIcTJVNTVQb1BObWlsbnpQQVZRVnRfcE93QmxHVTdFcEhGYTJ6dTNUNGd6emlFTDVWQWdLWHNDWjhiQjJheFdLSjFiR1NoQ2c?oc=5",
       "source": "Contracts & Gates",
@@ -2526,6 +2958,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Wait... Steve's Not Worthy Anymore?",
+      "link": "https://www.youtube.com/watch?v=fuf6Tu0rSs0",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-23T20:12:19+00:00",
+      "summary": "Steve's unworthy? Jump into the Doom Strike event NOW: https://bit.ly/scmsfdec use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpart",
+      "content": [
+        "Steve's unworthy? Jump into the Doom Strike event NOW: https://bit.ly/scmsfdec use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpart"
+      ],
+      "image": "https://i3.ytimg.com/vi/fuf6Tu0rSs0/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -2568,6 +3014,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Franklin Revives Sue 🤯 The Fantastic Four: First Steps",
+      "link": "https://www.youtube.com/shorts/Xp0jO3NJPhU",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-23T18:00:07+00:00",
+      "summary": "The Fantastic Four (Mister Fantastic, Invisible Woman, The Thing, and Human Torch) defeat Galactus, almost losing Sue Storm in the process. In her last few moments, Franklin uses his abilities to bring Sue back to life. Marvel Studios' The ",
+      "content": [
+        "The Fantastic Four (Mister Fantastic, Invisible Woman, The Thing, and Human Torch) defeat Galactus, almost losing Sue Storm in the process. In her last few moments, Franklin uses his abilities to bring Sue back to life. Marvel Studios' The "
+      ],
+      "image": "https://i1.ytimg.com/vi/Xp0jO3NJPhU/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -2765,6 +3225,74 @@
       "spoiler": false
     },
     {
+      "title": "We know when The Legend of Zelda movie takes place!",
+      "link": "https://www.youtube.com/shorts/5pxGIW5ReTw",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-22T20:37:42+00:00",
+      "summary": "",
+      "content": [],
+      "image": "https://i2.ytimg.com/vi/5pxGIW5ReTw/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "The truth finally COMES OUT",
+      "link": "https://www.youtube.com/shorts/i2t8klak04k",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-22T20:00:39+00:00",
+      "summary": "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok.",
+      "content": [
+        "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok."
+      ],
+      "image": "https://i2.ytimg.com/vi/i2t8klak04k/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "A brief #MarvelComics history of Reed Richards and Doctor Doom.",
+      "link": "https://www.youtube.com/shorts/fEGEC1SlGsk",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-22T20:00:01+00:00",
+      "summary": "Watch the Countdown to Avengers: Doomsday podcast on Disney+, YouTube and wherever you get your podcasts. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBS",
+      "content": [
+        "Watch the Countdown to Avengers: Doomsday podcast on Disney+, YouTube and wherever you get your podcasts. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBS"
+      ],
+      "image": "https://i3.ytimg.com/vi/fEGEC1SlGsk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Why Avengers: SECRET WARS will be Even BETTER than Doomsday",
+      "link": "https://www.youtube.com/watch?v=PUKhEvuv5AI",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-22T19:35:30+00:00",
+      "summary": "Jump into the Doom Strike event NOW: https://bit.ly/screencrushmsfdec3 use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpartner Offi",
+      "content": [
+        "Jump into the Doom Strike event NOW: https://bit.ly/screencrushmsfdec3 use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpartner Offi"
+      ],
+      "image": "https://i1.ytimg.com/vi/PUKhEvuv5AI/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "He used to be kind. He used to be caring.",
+      "link": "https://www.youtube.com/shorts/w68LlIk8B2M",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-22T19:00:28+00:00",
+      "summary": "Avengers: Doomsday is now playing in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSCRIBE to Disney+ to stream all ",
+      "content": [
+        "Avengers: Doomsday is now playing in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSCRIBE to Disney+ to stream all "
+      ],
+      "image": "https://i4.ytimg.com/vi/w68LlIk8B2M/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History - Variety",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVkxU00yZkRvM05LbFk2aUpTbE9EZGZhMEsyZ0FxQ1NQQnZ3Ynp4OHJyblZQWVRWa1FZa0c1U3FBQTcycG1mUXE3V29GN2xPS0J1MGVJY3IzV1I4NUE0MHNkb3FROUdDdmtJLW10TFZFdkIxaDIybmFJRW1YY1NGcU9VQVFkUTM2YjkxLXpWeTlEaVlTcW42Ny1zNV95SEQ3TFBZMg?oc=5",
       "source": "Marvel Trades & Comics",
@@ -2905,6 +3433,20 @@
       "spoiler": false
     },
     {
+      "title": "What Does Avengers Doomsday's Ending Tell Us About Avengers Secret Wars? Well...",
+      "link": "https://www.youtube.com/watch?v=M0zdOXVxb3s",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-21T22:20:30+00:00",
+      "summary": "What Happens After Doomsday? Try Rocket Money’s premium features for free for 7 days with my link: https://RocketMoney.com/screencrush. Cancel anytime in the app, automatically renews after 7 days. Visit the ScreenCrush Merch Store to find ",
+      "content": [
+        "What Happens After Doomsday? Try Rocket Money’s premium features for free for 7 days with my link: https://RocketMoney.com/screencrush. Cancel anytime in the app, automatically renews after 7 days. Visit the ScreenCrush Merch Store to find "
+      ],
+      "image": "https://i2.ytimg.com/vi/M0zdOXVxb3s/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Update On When Leon Slater's TNA Contract Is Expected To Expire - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1RpZVQwWVlINXp0bDdXRHBKU0F6dkJVRlVld1E1Ri12cGxwT0JMTnBKeHV6eUNtdXpqNXlqQzlzQU10d0dueDFEN3BfaEo5TklEQkVoZDBGZTVMSTg0M1MwaGZteDFjU01wOXpZbGI0aDNRa29Td0wtOEt5Z0R3RXc3RzdzQW10dEZXWWt3?oc=5",
       "source": "Indie Biz Wire",
@@ -2919,6 +3461,20 @@
       "spoiler": false
     },
     {
+      "title": "This Cast is Delightfully Unhinged 😆",
+      "link": "https://www.youtube.com/shorts/03RhXuU3QUw",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-21T20:00:33+00:00",
+      "summary": "There's no doom and gloom on the World Premiere... well, maybe one Doom. Avengers: Doomsday is only in theaters December 18, 2026. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?",
+      "content": [
+        "There's no doom and gloom on the World Premiere... well, maybe one Doom. Avengers: Doomsday is only in theaters December 18, 2026. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?"
+      ],
+      "image": "https://i1.ytimg.com/vi/03RhXuU3QUw/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Major Update on Leon Slater's TNA Contract Status - Sports Illustrated",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeTBfdWxKeUZsVHp5TlluSjZMa29yeWU2R1RRQjVnbUVWa3J0OFJaNTRDdHpLdUZ5YkE2Vks3NDR1OXVXV0FDVENSeUFHWG1KQmVjVHcxTG1sSHprUXhKejJKWWt5UmdlbmZDb0VGWWxVOUttQ3RLV1lKMW0zQW8?oc=5",
       "source": "Indie Biz Wire",
@@ -2930,6 +3486,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Bucky and Sam Fight John Walker | The Falcon and the Winter Solder | Official Clip",
+      "link": "https://www.youtube.com/watch?v=8xPshvldnMY",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-21T14:00:39+00:00",
+      "summary": "In an attempt to figure out the rightful owner of Captain America's shield, Sam Wilson, Bucky Barnes, and John Walker face off to get John to surrender the shield. Marvel Studios' The Falcon and the Winter Solder is now streaming on @disney",
+      "content": [
+        "In an attempt to figure out the rightful owner of Captain America's shield, Sam Wilson, Bucky Barnes, and John Walker face off to get John to surrender the shield. Marvel Studios' The Falcon and the Winter Solder is now streaming on @disney"
+      ],
+      "image": "https://i1.ytimg.com/vi/8xPshvldnMY/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -2975,6 +3545,20 @@
       "spoiler": false
     },
     {
+      "title": "Stronger and better together.",
+      "link": "https://www.youtube.com/shorts/xe_5-NJqp_8",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-20T22:00:24+00:00",
+      "summary": "Avengers: Doomsday is now playing in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSCRIBE to Disney+ to stream all ",
+      "content": [
+        "Avengers: Doomsday is now playing in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSCRIBE to Disney+ to stream all "
+      ],
+      "image": "https://i1.ytimg.com/vi/xe_5-NJqp_8/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "FIRST COUNT: AEW Dynamite [UW - Milwaukee Panther Arena , Milwaukee, WI]",
       "link": "https://wrestlenomics.com/wrestletix/2026/first-count-aew-dynamite-uw-milwaukee-panther-arena-milwaukee-wi/",
       "source": "Wrestlenomics",
@@ -2984,6 +3568,20 @@
       "content": [],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Without this Scene, Spider-Man: Brand New Day Doesn't Work",
+      "link": "https://www.youtube.com/watch?v=SLvb3AU2Oy0",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-20T13:00:23+00:00",
+      "summary": "Ready to be seen this year? Head to https://zocdoc.com/screencrush to take back control of your healthcare journey. It’s fast, easy, and free. #sponsored Brand New Day was a huge success for Marvel, but without just one scene, it would have",
+      "content": [
+        "Ready to be seen this year? Head to https://zocdoc.com/screencrush to take back control of your healthcare journey. It’s fast, easy, and free. #sponsored Brand New Day was a huge success for Marvel, but without just one scene, it would have"
+      ],
+      "image": "https://i4.ytimg.com/vi/SLvb3AU2Oy0/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -3001,6 +3599,48 @@
       "spoiler": false
     },
     {
+      "title": "All hail Doom. Avengers: Doomsday is the #1 movie in the world.",
+      "link": "https://www.youtube.com/shorts/y8vFyRJViVQ",
+      "source": "YouTube • Marvel Entertainment",
+      "category": "Marvel",
+      "pubDate": "2026-12-19T20:30:21+00:00",
+      "summary": "Experience the film now playing in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSCRIBE to Disney+ to stream all of",
+      "content": [
+        "Experience the film now playing in theaters everywhere. Get tickets now. ► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1 ► SUBSCRIBE to Disney+ to stream all of"
+      ],
+      "image": "https://i2.ytimg.com/vi/y8vFyRJViVQ/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Jump into the Doom Strike event: bit.ly/scmsfs2 - use code DOCTOR to get rewards for FREE.",
+      "link": "https://www.youtube.com/shorts/udesMKjR1uA",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-19T14:00:02+00:00",
+      "summary": "Jump into the Doom Strike event NOW: bit.ly/screencrushmsfdec2 use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpartner Official MSF",
+      "content": [
+        "Jump into the Doom Strike event NOW: bit.ly/screencrushmsfdec2 use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpartner Official MSF"
+      ],
+      "image": "https://i2.ytimg.com/vi/udesMKjR1uA/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Avengers: Doomsday: SPOILER REVIEW - 1st and 2nd Reactions!",
+      "link": "https://www.youtube.com/watch?v=kjn4FkyzzJk",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-19T13:00:17+00:00",
+      "summary": "Download the Quince app for app-exclusive offers plus free shipping and 365 day returns: https://quince.onelink.me/1xSc/a4xjx9uf Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique acce",
+      "content": [
+        "Download the Quince app for app-exclusive offers plus free shipping and 365 day returns: https://quince.onelink.me/1xSc/a4xjx9uf Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique acce"
+      ],
+      "image": "https://i4.ytimg.com/vi/kjn4FkyzzJk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "The Question Marvel Must Ask Itself Now - The Hollywood Reporter",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDh0TzVLUzd6eGVLbW8yODhHelg5cFZoM3N4UkVnS3p4S3lfdFRzZl9wUUFNWTg5UVBsTG80cmQtLVZCWFdnOFQ5SWlWSDZFQkF1STAxOFlMemNpTVRIS3NpM2JxUVBPTjFTN3Qya2gyMDFSRDEzVmtVSFVtZTNRaV9QeFlwRG05amV2UGNMMWdvR0tGX2U0QnE2NF9VVml1QjdVem5jeGRUbkE?oc=5",
       "source": "Marvel Trades & Comics",
@@ -3012,6 +3652,74 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Avengers: Doomsday BREAKDOWN - Every Marvel Easter Egg You Missed!",
+      "link": "https://www.youtube.com/watch?v=mksIzpS1aHI",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-18T23:38:58+00:00",
+      "summary": "To get 50% off your first order of CookUnity meals, go to https://cookunity.yt.link/Y410Z8I and use SCREENCRUSH50. CookUnity connects you with top chefs from across the US, delivering their signature dishes fresh to your door. With hundreds",
+      "content": [
+        "To get 50% off your first order of CookUnity meals, go to https://cookunity.yt.link/Y410Z8I and use SCREENCRUSH50. CookUnity connects you with top chefs from across the US, delivering their signature dishes fresh to your door. With hundreds"
+      ],
+      "image": "https://i2.ytimg.com/vi/mksIzpS1aHI/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
+      "link": "https://www.youtube.com/watch?v=Hc4TxNAjoQM",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-18T20:13:16+00:00",
+      "summary": "Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique accessories, find your favorites. For 15% off your first order subscribe here! https://screencrushmerch.com/pages/subscribe Connect w",
+      "content": [
+        "Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique accessories, find your favorites. For 15% off your first order subscribe here! https://screencrushmerch.com/pages/subscribe Connect w"
+      ],
+      "image": "https://i1.ytimg.com/vi/Hc4TxNAjoQM/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Colton’s thoughts on Avengers: Doomsday",
+      "link": "https://www.youtube.com/shorts/qIKLnH7uZGg",
+      "source": "YouTube • ScreenCrush",
+      "category": "Marvel",
+      "pubDate": "2026-12-18T20:08:19+00:00",
+      "summary": "",
+      "content": [],
+      "image": "https://i2.ytimg.com/vi/qIKLnH7uZGg/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Smosh Winter Games 2026: The Competitions",
+      "link": "https://www.youtube.com/watch?v=ZKHcxYy81zM",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-18T17:00:01+00:00",
+      "summary": "All the games in one place! SUBSCRIBE: https://bit.ly/4wUu0jH WEAR OUR JOKES: https://smosh.com OTHER SMOSHES: Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit",
+      "content": [
+        "All the games in one place! SUBSCRIBE: https://bit.ly/4wUu0jH WEAR OUR JOKES: https://smosh.com OTHER SMOSHES: Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit"
+      ],
+      "image": "https://i3.ytimg.com/vi/ZKHcxYy81zM/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Everyone needs a SHUT UP button!",
+      "link": "https://www.youtube.com/shorts/_hFc7Ze3DX0",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-17T20:00:38+00:00",
+      "summary": "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok.",
+      "content": [
+        "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok."
+      ],
+      "image": "https://i4.ytimg.com/vi/_hFc7Ze3DX0/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -3043,17 +3751,31 @@
       "spoiler": false
     },
     {
-      "title": "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWtib29wVmNoVkNVektMcHBZZER1Z01qSndwdWU3aktSbzJBZUJPMWNHZEgzZGl6Q0lPOXVtSFJfOXBvNXJEVW1wcVJhWVR1cElLTEE0NDhRczFYTHNoN0F4VDVlNmp1a1pFZERnNmRmVW5ldzFyODRidXNYTURlUFNqRUhyeFlRUkJNdFJGVE0wY21YWExZ?oc=5",
+      "title": "Backstage Update On Numerous TNA Talent With Expiring Deals, Including Leon Slater - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3pRSzZrVmhrVlN1U2J0OFJMMDdDX0ozVHRtQ1BuVGc0NHFmTWJVQ3YxOG1VUDl6aFFsTnQ4ZmticHcwejFfZHJYM3llTmRoampSNTk1cUhXV2thaW9XSlZqNlRiMmh2aElrQ29SNUppZzY4VVl0ZGF4Vm5lVjRqRU5TeFM5U2l2WmRMTUJGdGJ4T2VvYjFhaUV3MGRiQQ?oc=5",
       "source": "Indie Biz Wire",
       "category": "Business",
       "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "summary": "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report Yahoo Sports",
+      "summary": "Backstage Update On Numerous TNA Talent With Expiring Deals, Including Leon Slater Yahoo Sports",
       "content": [
-        "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report Yahoo Sports"
+        "Backstage Update On Numerous TNA Talent With Expiring Deals, Including Leon Slater Yahoo Sports"
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "When you and bestie link up",
+      "link": "https://www.youtube.com/shorts/zh0cGMyJYNo",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-15T20:00:06+00:00",
+      "summary": "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok.",
+      "content": [
+        "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok."
+      ],
+      "image": "https://i3.ytimg.com/vi/zh0cGMyJYNo/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -3113,6 +3835,20 @@
       "spoiler": false
     },
     {
+      "title": "When he just...gets you",
+      "link": "https://www.youtube.com/shorts/0Cc7ewZRPDc",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-10T20:00:33+00:00",
+      "summary": "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok.",
+      "content": [
+        "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok."
+      ],
+      "image": "https://i1.ytimg.com/vi/0Cc7ewZRPDc/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Matt & Jeff Hardy's Future Revealed After TNA Contract Talks, Matt Calls Out AEW Fans and Rumors - Bleacher Report",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQWd6WDJNOGp5N1IxdGdWa3hRd3hjQk93TklwVGJzczBFRjZHUWF4dzZKVDdJRHRraXp5NWZhbW1pZWsxTGxBV0VndUpKMkpNaGV1X29HYUlXNXhFY2dfZ1VnZGt0VzJ5QkpkUERqcTdiVF9MQzFwZC1OQ1ZhWEtCcFhmQ21xSjZURzdYUW5kNTkwU0daRlJwdTU1R3k2eXJ3VVM5RzBvY2V2R1JMOFJfejNRVkhWTVJubURoT1loNlJrcGdXdUpXeXFpaXdXbFBmTklj?oc=5",
       "source": "Indie Biz Wire",
@@ -3127,14 +3863,42 @@
       "spoiler": false
     },
     {
-      "title": "MLW reportedly signs wrestler to multi-year deal - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON0xVU2h2UkJHSy1rUjNMRUhzYklkU2d5eDltWXVQc2Q0SWFSMUFXcDNiMUFXOEIwd2hacEhlOWQ2bl9McFk2d0pOUUlHVE1PVTRlQml2YmJEUm5rNEprbGVqdkN4UDNydVFfVnBaQUNpTmYyMzhqMjJ6Z0xtT2pKdHFmQmh2WUR2WGRUMkhuMnA3ajVBRlNEcXYyZDRuX2pKRC1XTjVIYkJQUlQ1?oc=5",
+      "title": "Report: Carlos Silva personally overseeing multiple TNA contract renewals - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUmZMSUJadFBvSXEtVlR3dVF1UTBITlp1SHJpVjRESWtfRTUwVDg5MHN6YzBZYkxLSUtvTElFaFRNU3RuS2FTdkJoNGd6Zy1oOGZUSGJydVloeGtiMXRFM2RGMEpCOGVCYjhDX0RUUUJoNXJfYXEzeGtfU3hlYThpdnlWbVRTYzJTRGwycm1SOFNOcHNuSHFTQXozVm9tRXd4a1pKVWpRdWt4Q1RLeTFlX21lMWlGNGVBWlJkdWw5Z2hiTVJpTXNYcW51TE0?oc=5",
       "source": "Indie Biz Wire",
       "category": "Business",
-      "pubDate": "Wed, 09 Dec 2026 08:31:17 GMT",
-      "summary": "MLW reportedly signs wrestler to multi-year deal NewsBreak: Local News & Alerts",
+      "pubDate": "Wed, 09 Dec 2026 06:27:35 GMT",
+      "summary": "Report: Carlos Silva personally overseeing multiple TNA contract renewals NewsBreak: Local News & Alerts",
       "content": [
-        "MLW reportedly signs wrestler to multi-year deal NewsBreak: Local News & Alerts"
+        "Report: Carlos Silva personally overseeing multiple TNA contract renewals NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "That IS awkward...",
+      "link": "https://www.youtube.com/shorts/6a6NLo7f-zQ",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-08T20:00:11+00:00",
+      "summary": "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok.",
+      "content": [
+        "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok."
+      ],
+      "image": "https://i3.ytimg.com/vi/6a6NLo7f-zQ/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Dreamwave Wrestling Added To GCW’s The Collective - PWPonderings",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnhYSDd1OHUyaUx0d25PelpTdGNqSDZMUG13c3cyT3o5eFM2eWNrQkZlc3BkMkdYQWJ2ejRFSlFkMVlZcTN2ekhFUkZoQUxwRVU0QlNvNVNaZ24tVEFoYloxQXZwTjFhdG5JV3QxQjBOd0pFSXZwRnlxYkRVZW5TQnBkZFZYczN1OUJmMVFR?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "Dreamwave Wrestling Added To GCW’s The Collective PWPonderings",
+      "content": [
+        "Dreamwave Wrestling Added To GCW’s The Collective PWPonderings"
       ],
       "image": "",
       "type": "article",
@@ -3152,6 +3916,34 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Karaoke For Charity! (Jingle Jam 2026 - Part 2)",
+      "link": "https://www.youtube.com/watch?v=J2SROtF8GpM",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-07T20:27:31+00:00",
+      "summary": "Donate: https://bit.ly/jinglejam2026",
+      "content": [
+        "Donate: https://bit.ly/jinglejam2026"
+      ],
+      "image": "https://i3.ytimg.com/vi/J2SROtF8GpM/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Karaoke For Charity! (Jingle Jam 2026 - Part 1)",
+      "link": "https://www.youtube.com/watch?v=QDHqcTPslXk",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-12-07T20:27:16+00:00",
+      "summary": "Donate: https://bit.ly/jinglejam2026",
+      "content": [
+        "Donate: https://bit.ly/jinglejam2026"
+      ],
+      "image": "https://i2.ytimg.com/vi/QDHqcTPslXk/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -3197,6 +3989,20 @@
       "spoiler": false
     },
     {
+      "title": "Kitsune Women’s Wrestling Announces Show For 2027 AEW Revolution Weekend - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGpURkpBd0JSTEZUSzh4TEdOd082ZHZSLXB4ZWFEVDdYSGhreWlHQUdtaDNEM040cTVNMTZzYUY4X2FxU2lkS09BY3BTWjZ3UVo4bzVwQ3pVa2RYX18wTnlYdTBvaklCQXdwYmpVaUtNNjRXU0JVZzEwbVo0Ui0wQkR5YjVuYk5idzVVdG90M2tYM2dnS29xNEFPREVQWkVxa2NIWTFkRzZLb3c?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "summary": "Kitsune Women’s Wrestling Announces Show For 2027 AEW Revolution Weekend Fightful",
+      "content": [
+        "Kitsune Women’s Wrestling Announces Show For 2027 AEW Revolution Weekend Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Historical wrestling attendance: WWE, AEW, WCW, NJPW and TNA events - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aVk1wemVsUF9EYVFULXUwOGJ2TTVzeURrdzA0LXUzNVJQTTFHVW1TUkZ3eThVdGJObzA2dHVPQVVNMFMtNXBoRFpXRjVoV0Q0RWVveXNGbGxNV3J5?oc=5",
       "source": "Indie Biz Wire",
@@ -3236,6 +4042,34 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Happy Thanksgiving T-Money",
+      "link": "https://www.youtube.com/shorts/9-Mx20_vbFc",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-11-26T20:00:27+00:00",
+      "summary": "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok.",
+      "content": [
+        "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok."
+      ],
+      "image": "https://i2.ytimg.com/vi/9-Mx20_vbFc/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "What happened to YouTube...",
+      "link": "https://www.youtube.com/shorts/IYwa_B9FgqE",
+      "source": "YouTube • Smosh",
+      "category": "YouTube",
+      "pubDate": "2026-11-24T20:00:36+00:00",
+      "summary": "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok.",
+      "content": [
+        "#shorts #smosh #short SUBSCRIBE Smosh: https://bit.ly/4wUu0jH Smosh Pit: https://bit.ly/4aZo6Wa Smosh Games: https://bit.ly/3TMpGVh Smosh Cast: https://bit.ly/3TvXHJr Smosh Alike: https://bit.ly/4hpe1Wd FOLLOW US TikTok: https://www.tiktok."
+      ],
+      "image": "https://i2.ytimg.com/vi/IYwa_B9FgqE/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -3295,20 +4129,6 @@
       "spoiler": false
     },
     {
-      "title": "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 - POST Wrestling",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0V1X09xMFc5TS1xdWR6MXJEZUg2UkM4TFRQMkFXVFZiUDZwa0RUbXIwQWdocUNhdHZILWl6ZGZoUWNxN1Iwam5yMnQwdjN5dEQtVTRXMm9XbWlqdzQwdlJtTkhpUWRnRE16M2hWUC00alU5TlJqSWVPdDVRTWFPdUhBU2hvR1h4NkUyYW1LVFBsVDFiNmJHWWZ2U0lLMmgxMHo3T0htQXhkUkVUaVBqOTdKWXVaVlVrNnlyWXdtNA?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
-      "summary": "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 POST Wrestling",
-      "content": [
-        "Maple Leaf Pro returns to Toronto for second-annual ‘Northern Rising’ on October 3 POST Wrestling"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Tony Khan and Scott D’Amore team up for the streaming fight - Cageside Seats",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenZZbHE1amlCNXdjX3ZHTmZjVVlGLXJxM2lLQmxBdk13dkxBZm5yYVJZQW1pcXJzak1JVVhmV0Jua3BpYkEwb0E1NmwwNjVvaVNXQWJkSkhFa0JIUWFGRG5DNDNJSm5LUjV0OWMyVTRpa0RFVFh6djc3M1hLb19Bbkl5bFFGOTNSNVdRZ3pfTVVTNFNrZ01mOEFLTzBBazdrZDFITUxlLXhQUGNXdGNJdDF3Unh4OUNPVV9PZDNZaVU?oc=5",
       "source": "Collective & Indie Week",
@@ -3317,20 +4137,6 @@
       "summary": "Tony Khan and Scott D’Amore team up for the streaming fight Cageside Seats",
       "content": [
         "Tony Khan and Scott D’Amore team up for the streaming fight Cageside Seats"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Maple Leaf Pro Weekly Show Set To Stream On MyAEW - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY25qRDNETlQwY1FESnJoUWdfRG51YjJLXy00Rm0zVk9WXzBPZDBYUmxXTTk3Ml9EM2RaY0llbXdxR3EtRmJPQkVvVkhrNVRUUU1aXzhmcDdzS3dKZHZMdE5jbGtwenh1bUx2bnV3RmJmMW5mcFQ3NFFvU01vTWwwdV9nTm1ka1JyRzdMaG9B?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
-      "summary": "Maple Leaf Pro Weekly Show Set To Stream On MyAEW Wrestling Inc.",
-      "content": [
-        "Maple Leaf Pro Weekly Show Set To Stream On MyAEW Wrestling Inc."
       ],
       "image": "",
       "type": "article",
