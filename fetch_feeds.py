@@ -28,7 +28,7 @@ SOCIAL_FEEDS: list[dict] = []
 FEEDS = [
     # --- AEW (Web-Wide + Direct) ---
     {"source": "F4WOnline", "category": "AEW", "type": "article", "url": "https://www.f4wonline.com/feed/"},
-    {"source": "AEW Web Wire", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+%22All+Elite+Wrestling%22+OR+Dynamite+OR+Collision+OR+Rampage+OR+ROH)+when:2d&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "AEW Web Wire", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+%22All+Elite+Wrestling%22+OR+%22AEW+Dynamite%22+OR+%22AEW+Collision%22+OR+%22AEW+Rampage%22+OR+%22Ring+of+Honor%22)+when:2d&hl=en-US&gl=US&ceid=US:en"},
     {"source": "PWInsider / Fightful", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=AEW+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en"},
     # --- WWE (Web-Wide + Direct) ---
     {"source": "WWE Web Wire", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=WWE+(news+OR+rumors+OR+Raw+OR+SmackDown+OR+NXT+OR+PLE)+when:2d&hl=en-US&gl=US&ceid=US:en"},
