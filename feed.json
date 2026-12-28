@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T03:29:45.819572+00:00",
+  "updatedAt": "2026-12-28T03:34:30.215009+00:00",
   "countsByCategory": {
     "AEW": 36,
     "Marvel": 24,
     "Jets": 24,
     "Giants": 23,
-    "WWE": 28,
-    "Business": 67
+    "WWE": 29,
+    "Business": 66
   },
   "trending": [
     {
@@ -32,7 +32,7 @@
     {
       "label": "Tickets / Gate",
       "query": "Tickets",
-      "count": 18
+      "count": 19
     },
     {
       "label": "Contracts",
@@ -338,7 +338,7 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-28T03:29Z",
+        "t": "2026-12-28T03:34Z",
         "v": 17643
       }
     ]
@@ -396,6 +396,10 @@
       "link": "https://www.f4wonline.com/news/aew/tim-heidecker-set-for-aew-halftime-havoc-streaming-details-announced/"
     },
     {
+      "title": "What Cedric Gray said about collision with Alontae Taylor in warmups - The Tennessean",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHVMUEpuVkJRNkZyR0JnN2N4ZTJlQWxBM3NvV1ppMEtWeWxLOHRHcVE4MGcyZkwxSnJ4d0xZLWNHRC1wU2p5RnJNa2RnTEZzRkg5R3NKa3dDd21BRTA4dUFER0JwX3pzT3FTczRuclNIR3loWDF5a2MwaVdhZTR0Y2FERkpObzNoOGRPaHAyMXYwWmYyaGs0TmNiU0dRYXRUUnl0OEhpaDcycGEzbWNUblNOZFN6cGU4SkVZYXR4eDhFZnpySEhKRlYxYy01dms?oc=5"
+    },
+    {
       "title": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns - SlashFilm",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZVp0VXllNHZYd1hlR0F5SkFLSDFqVURfczMtS1lITWhHMkZTbDhxUERoN3d3bTlUYXZRdEhZa3phTVBPcTBJQzdsYWtzLWRTVFRrOXhWRkxOTGo3Vkd6dGZoMFQ1RUFHVElLbk9aYnA0YUU1WUNSN2RrVVkzNnROU1V1RmNMM3ZReWFralBmZU1jQWdHcFEtbkQwMA?oc=5"
     },
@@ -414,10 +418,6 @@
     {
       "title": "Titus O’Neil revisits WWE suspension, says Vince McMahon ‘definitely made it up’ to him",
       "link": "https://www.f4wonline.com/news/wwe/titus-oneil-revisits-wwe-suspension-says-vince-mcmahon-definitely-made-it-up-to-him/"
-    },
-    {
-      "title": "Columbia Police Officer, Two Others Injured in Saturday Night Collision - Laker Country 104.9 WJRS",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY24tOXNGM2F3ZUNCWlNMZ0JYX1ZaeTRHdUZjRU5hZk94N0M1ODZJdkUyTG0yYWJJeGtqWkFLRFNRX05OQ1pGLUs4OTJITjVxbmxfOHJqU1NZbkozZlZFZUxlY3A4bV9udHpsNFhDMVYxQ3NTTF9fY2ZpWVYwOEJKS3dDUjZWbEVWNERWblB3dEFEdmlJMm00TGFRUnpBcHRZWUE?oc=5"
     },
     {
       "title": "Jets-Patriots Game Recap | Green & White Dominate New England in 34-0 Shutout Win - New York Jets",
@@ -550,6 +550,20 @@
       "spoiler": false
     },
     {
+      "title": "What Cedric Gray said about collision with Alontae Taylor in warmups - The Tennessean",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHVMUEpuVkJRNkZyR0JnN2N4ZTJlQWxBM3NvV1ppMEtWeWxLOHRHcVE4MGcyZkwxSnJ4d0xZLWNHRC1wU2p5RnJNa2RnTEZzRkg5R3NKa3dDd21BRTA4dUFER0JwX3pzT3FTczRuclNIR3loWDF5a2MwaVdhZTR0Y2FERkpObzNoOGRPaHAyMXYwWmYyaGs0TmNiU0dRYXRUUnl0OEhpaDcycGEzbWNUblNOZFN6cGU4SkVZYXR4eDhFZnpySEhKRlYxYy01dms?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 01:45:13 GMT",
+      "summary": "What Cedric Gray said about collision with Alontae Taylor in warmups The Tennessean",
+      "content": [
+        "What Cedric Gray said about collision with Alontae Taylor in warmups The Tennessean"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns - SlashFilm",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZVp0VXllNHZYd1hlR0F5SkFLSDFqVURfczMtS1lITWhHMkZTbDhxUERoN3d3bTlUYXZRdEhZa3phTVBPcTBJQzdsYWtzLWRTVFRrOXhWRkxOTGo3Vkd6dGZoMFQ1RUFHVElLbk9aYnA0YUU1WUNSN2RrVVkzNnROU1V1RmNMM3ZReWFralBmZU1jQWdHcFEtbkQwMA?oc=5",
       "source": "Marvel Web Wire",
@@ -623,20 +637,6 @@
         "“My relationship with him has always been good. He’s fu***** crazy. And that applies to any demographic of people. It doesn’t matter who you are and what you look like. But he literally changed my life. And he helped me change other people’s lives.”"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2025/10/titussaudi.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Columbia Police Officer, Two Others Injured in Saturday Night Collision - Laker Country 104.9 WJRS",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY24tOXNGM2F3ZUNCWlNMZ0JYX1ZaeTRHdUZjRU5hZk94N0M1ODZJdkUyTG0yYWJJeGtqWkFLRFNRX05OQ1pGLUs4OTJITjVxbmxfOHJqU1NZbkozZlZFZUxlY3A4bV9udHpsNFhDMVYxQ3NTTF9fY2ZpWVYwOEJKS3dDUjZWbEVWNERWblB3dEFEdmlJMm00TGFRUnpBcHRZWUE?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 00:46:56 GMT",
-      "summary": "Columbia Police Officer, Two Others Injured in Saturday Night Collision Laker Country 104.9 WJRS",
-      "content": [
-        "Columbia Police Officer, Two Others Injured in Saturday Night Collision Laker Country 104.9 WJRS"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -912,6 +912,20 @@
       "summary": "John Cena Celebrates AEW Star’s Birthday in a Way Only He Can Yahoo Sports",
       "content": [
         "John Cena Celebrates AEW Star’s Birthday in a Way Only He Can Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Jets quarterback Geno Smith believed to have an MCL injury in left knee and will undergo tests - AP News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWZfUDN6cHRzU203QUtCTV9ta1hWRjNQbUNvcnNFSV90a3haWHV6NFE3RDg4ZHJlQzdaclp0QmxIb3dmeWp4aWlEc1hnVWZhRnR4YWNSNEJsdkdlU3Q4Wkp5ZlN6QjdFc0lmazNtWEpQZzhvS0djUVU5VjBSX2ttd0ZrN2F2OWhtZEI5aHZGRkdYcjFYbWN4eA?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 23:07:00 GMT",
+      "summary": "Jets quarterback Geno Smith believed to have an MCL injury in left knee and will undergo tests AP News",
+      "content": [
+        "Jets quarterback Geno Smith believed to have an MCL injury in left knee and will undergo tests AP News"
       ],
       "image": "",
       "type": "article",
@@ -1224,20 +1238,6 @@
       "spoiler": false
     },
     {
-      "title": "Paul Heyman Details Dusty Rhodes' Brief Involvement In ECW - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFpGZUFvUmtEeG44d3c3QjRMdHA5UEtSWUJ1aU82V3RVa2hSX3F6SDdGNTlZdXBET1MyaFAwMVI4OUpUeFFyRk5LOGxsQmt3b0lHd2xuS0NoaExET1RkaFlad0l1Nk5aWGp1dDR1OHR5aHMtVEJfRmVWR3JHMEd3Z0tYWXRZanFROFVYU1R5STBRRldwRlJ3?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 21:00:00 GMT",
-      "summary": "Paul Heyman Details Dusty Rhodes' Brief Involvement In ECW Wrestling Inc.",
-      "content": [
-        "Paul Heyman Details Dusty Rhodes' Brief Involvement In ECW Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Tommy DeVito benched during Jets blowout six days after Patriots heroics - New York Post",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnRUZ3ktVGE3dzdmOC16ZUd1UW9GVTg4S1lsLXRfT0ZQN0k5QzJvTFJEU05lVkRZQWs1MWNGWWRvX21fM1FyR2NQNWNKUjNKUEw1Vmh5TGlCQk5sSWFQckhsdGhpRzVuTnhjbnFEaXdaZWRCSnVWYm1TVm96TzU4dnlXN0x0b3Ayd0lZXzVnUGZpQXpQYjA3NndyM0YwLVFyekFWOWl2cnRfM0JuaUxV?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -1314,20 +1314,6 @@
         "— Queen Aminata クィーンアミナタ (@amisylle) December 27, 2026"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/10/08_AMINATA_VS_PERSEPHONE___10_28_2026_037_large.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1lmMTQ4RlJRWW9FS0RGOHFieWJ5RTBwaVh0MmhVQ1lNRnViMDkwdmxIeEVqZndqeTdPYTh1VWF4cHB4ZEFQeXJ6MmV1N3dMYWR6SkpnOE92OWIwRmtJV3ZnME9UV3FoYXhXWU5Dbm8tT0NTdHdyN084amM2bUNPUnBlbzF4ak5tdVB4WExyZ0puSk5icXNRbg?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 19:57:00 GMT",
-      "summary": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams ESPN",
-      "content": [
-        "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams ESPN"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1432,34 +1418,6 @@
         "Persephone last wrestled at CMLL’s show at Arena Mexico on December 20, defeating Skadi. She last wrestled for AEW on the December 9 Winter Is Coming edition of Dynamite, defeating Johnnie Robbie at Arena Monterrey in Monterrey, Mexico."
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/11/04_GYPSY_MAC_VS_PERSEPHONE___11_11_2026_006_large.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "MJF Is Focused On AEW But 'Never Say Never' To WWE Run - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwVW5KaUJVUEZ3RHR0cGx3R0RrVU1lQ3gtQVUxZ3JQV0lLRERhUi1MNmZka3JWUkpPSWgtQ3p3QXM3TWJkdi1WLU5QYTVQRDJvUVk1ZllpalJSUHRkdzNmbnpaakdHOE1kMjVybmxTamN3YzZFeUE?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 18:00:00 GMT",
-      "summary": "MJF Is Focused On AEW But 'Never Say Never' To WWE Run Wrestling Inc.",
-      "content": [
-        "MJF Is Focused On AEW But 'Never Say Never' To WWE Run Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE Raw Has Rollins And Bloodline Chasing The 946 - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjlNSGwtZU5xMWlTX0pOZk0wbWUzU1Q1VHV0Ykp2bk5FdURTdGdKbzJMekR6WDJ3ZEd4MVpweVA3aFdvQmxmdTRmUmhEZTc5aUNZQlhreWl0b0JlUzlQYmJOdDlxSzhTamZudDdQdFVCS20xSHFvV05vWWowM0lVNFR4b3ZpNFk2ZGhQM3VaVE93WXQ4MWpRSlEwSUt6cUMtT1QwT0RWR1ZTOFFW?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 17:58:36 GMT",
-      "summary": "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts",
-      "content": [
-        "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1573,8 +1531,8 @@
     {
       "title": "WWE Quietly Scrubs Raw’s Rehearsal Mistake From Netflix - Heavy.com",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTGFZeU1MQjdQUnVyWlRXLUhCU1RBeHNmb1cyLTlJZzg1ME1oTzlwYnZJa0sxWkxZUDFiY3UyMXdWWGtWVC1FYVZfZFNaZW1sQUlNQmFaWlJnazhIT01qeXJvRm0yN203MzlUbC1nZTM1eGJIakNmR2VQNWdScE5rcUhBOTF5OHphOWxKVXBtRnhrd0tUbHJlaE1B?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
+      "source": "WWE Web Wire",
+      "category": "WWE",
       "pubDate": "Sun, 27 Dec 2026 16:20:48 GMT",
       "summary": "WWE Quietly Scrubs Raw’s Rehearsal Mistake From Netflix Heavy.com",
       "content": [
@@ -1624,20 +1582,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Let’s Talk About the STATE OF MARVEL After Doomsday | NR Podcast",
-      "link": "https://www.youtube.com/watch?v=WzaqVAn67Co",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-27T16:00:34+00:00",
-      "summary": "Welcome back to the NEW ROCKSTARS PODCAST! On this final Sunday of 2026, Erik Voss and Jessica Clemons react to the latest statements from Marvel Studios president Kevin Feige to talk about the future of the franchise between Doomsday and S",
-      "content": [
-        "Welcome back to the NEW ROCKSTARS PODCAST! On this final Sunday of 2026, Erik Voss and Jessica Clemons react to the latest statements from Marvel Studios president Kevin Feige to talk about the future of the franchise between Doomsday and S"
-      ],
-      "image": "https://i4.ytimg.com/vi/WzaqVAn67Co/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -1869,6 +1813,20 @@
       "summary": "Marvel May Have Just Created a Huge Problem for the MCU After Avengers: Secret Wars ComicBook.com",
       "content": [
         "Marvel May Have Just Created a Huge Problem for the MCU After Avengers: Secret Wars ComicBook.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AAA Guerra de Titanes Week Two Results (12/26) - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObFJMTmFyZFFfaGpUdHFrU3g2WXBHSmZqSVBwZVpVVUVUQlZ0LTFESmZtRVRwekJ0d3lraVJKMGFqcjA2ZDdvM3I5X1JrUUF2YkJBN05rWEhHaGNnN3BiRVQtTERPLWloLUQ4V0RGbG5qUXRwbHdodUNUMGNzWmpFX0tjdjNlYTg?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 08:30:06 GMT",
+      "summary": "AAA Guerra de Titanes Week Two Results (12/26) Fightful",
+      "content": [
+        "AAA Guerra de Titanes Week Two Results (12/26) Fightful"
       ],
       "image": "",
       "type": "article",
@@ -2169,34 +2127,6 @@
       "spoiler": false
     },
     {
-      "title": "We Need to Talk About LOKI in Avengers Doomsday",
-      "link": "https://www.youtube.com/watch?v=R55JBrg8fK4",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-26T16:00:09+00:00",
-      "summary": "What’s Loki DOING? Thanks to #bbtheaters for sponsoring today’s video! Grab a ticket to see Avengers: Doomsday in SCREEN X at your local theater now: https://www.bbtheatres.com/ @bbtheaters @screenxusa After two incredible seasons, Loki’s r",
-      "content": [
-        "What’s Loki DOING? Thanks to #bbtheaters for sponsoring today’s video! Grab a ticket to see Avengers: Doomsday in SCREEN X at your local theater now: https://www.bbtheatres.com/ @bbtheaters @screenxusa After two incredible seasons, Loki’s r"
-      ],
-      "image": "https://i3.ytimg.com/vi/R55JBrg8fK4/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "For 50% off your first order, go to cookunity.yt.link/Y410Z8I and use code SCREENCRUSH50.",
-      "link": "https://www.youtube.com/shorts/--GD9U0DWwc",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-26T14:00:37+00:00",
-      "summary": "To get 50% off your first order of CookUnity meals, go to cookunity.yt.link/Y410Z8I and use SCREENCRUSH50. CookUnity connects you with top chefs from across the US, delivering their signature dishes fresh to your door. With hundreds of meal",
-      "content": [
-        "To get 50% off your first order of CookUnity meals, go to cookunity.yt.link/Y410Z8I and use SCREENCRUSH50. CookUnity connects you with top chefs from across the US, delivering their signature dishes fresh to your door. With hundreds of meal"
-      ],
-      "image": "https://i2.ytimg.com/vi/--GD9U0DWwc/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
       "source": "Giants Web Wire",
@@ -2295,20 +2225,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Announces Raw Returns of Oba Femi and John Cena - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWxSVnpYTWJVeW9Fd3JlLUREOEMzTXdNaFNQWTFqU2M0ZXA1REFEVDEzUnJVTnhfSlFwZlczNjlQRGw4blV2YzMzQWxkMHY5a3MxcjZhQUcwNkRBVDFDZklkOXFWQVlwbkhZVENhMld5Y1hqeXdHcGJWSFlyYVpOS0VLc01fY21YQ1JsNW9jLUczX0RHT2hNaVpB?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Fri, 25 Dec 2026 17:43:19 GMT",
-      "summary": "WWE Announces Raw Returns of Oba Femi and John Cena Sports Illustrated",
-      "content": [
-        "WWE Announces Raw Returns of Oba Femi and John Cena Sports Illustrated"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Giants QB Jaxson Dart, Eagles’ Big Dom spotted together at NJ steakhouse - New York Post",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUtDM1NSc1NuVXA5eFFRZkxRTWRvbUhVMXQtbElvbjJaUjdYd2RaMHI1SjRrTXg5SnZweFFHcS1aRzlJZUFqU3ptZjhkSVBCc0l4REZhbXN4UVY4eENCT28wOEkyWFZERVV3ay1STE0xQVNReFYwcF8xcTdFZTZKc3BCa0U2ZGdheThkTGhjZEVKd282aTlTTFJFUmdieGRnUkFCSE1JWWdlemJp?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -2334,20 +2250,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "How Doctor Doom Got SPIDER-MAN in Avengers Doomsday Explained!",
-      "link": "https://www.youtube.com/watch?v=r-OsyqYkTxk",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-25T16:00:03+00:00",
-      "summary": "Merry Christmas! Here’s how Doctor Doom found Spider-Man in Doomsday the same way Santa found your house! ✨Welcome the New Year with a taste of Japan! Celebrate with TokyoTreat: https://team.tokyotreat.com/newrockstars-TT2612 and Sakuraco h",
-      "content": [
-        "Merry Christmas! Here’s how Doctor Doom found Spider-Man in Doomsday the same way Santa found your house! ✨Welcome the New Year with a taste of Japan! Celebrate with TokyoTreat: https://team.tokyotreat.com/newrockstars-TT2612 and Sakuraco h"
-      ],
-      "image": "https://i3.ytimg.com/vi/r-OsyqYkTxk/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -2427,6 +2329,20 @@
       "summary": "Logan Paul blasts WWE fans for ‘herd mentality’ F4W/WON",
       "content": [
         "Logan Paul blasts WWE fans for ‘herd mentality’ F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Royal Rumble 2027 Surpasses Major Ticket Sales Milestone - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblZ3YzJ0MUJXNW95V0w1a3A2VkNXVDczLXViRHdLVlRqWWk3TnFHbkFjSkpaX2NBaTVvTDZGWm9sd0VnaUJNamxvRGZnb1pCeDByMTNtYjluaktkN1FMVGdaSUlRSlJaTWFVdGlEUzEwZ2s0eUJIZjlndkZ4WWNKWHV5TGdCWnZzUkh0U1k1RlNoaThOWllJX3NHUzFKdjlzem8xVEZlSTVzLW1jT01jOWQ4VG1sMktHU2hTV2lpOC1idE0?oc=5",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
+      "pubDate": "Fri, 25 Dec 2026 02:59:07 GMT",
+      "summary": "WWE Royal Rumble 2027 Surpasses Major Ticket Sales Milestone NewsBreak: Local News & Alerts",
+      "content": [
+        "WWE Royal Rumble 2027 Surpasses Major Ticket Sales Milestone NewsBreak: Local News & Alerts"
       ],
       "image": "",
       "type": "article",
@@ -2531,20 +2447,6 @@
       "spoiler": false
     },
     {
-      "title": "Avengers Doomsday GOD EMPEROR DOOM Court Details We Missed!",
-      "link": "https://www.youtube.com/watch?v=LTPkuNsUjco",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-24T16:57:01+00:00",
-      "summary": "Is that CYCLOPS in the court of God Emperor Doom in Avengers Doomsday? 🔥 Play Watcher of Realms x The Wonderful Wizard of Oz: US: https://kzn.gg/nrsus Non US: https://kzn.gg/nrswor 🌪️ Experience the Oz story as an interactive journey: https",
-      "content": [
-        "Is that CYCLOPS in the court of God Emperor Doom in Avengers Doomsday? 🔥 Play Watcher of Realms x The Wonderful Wizard of Oz: US: https://kzn.gg/nrsus Non US: https://kzn.gg/nrswor 🌪️ Experience the Oz story as an interactive journey: https"
-      ],
-      "image": "https://i1.ytimg.com/vi/LTPkuNsUjco/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "How J.J. McCarthy is learning the full intent of every Giants play call - Giants Wire",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSEc2LXdaQzVNZFAzc2ZiaU9pY2ZDRlhyeFJFSXNaSGNfVDliZmZjczVZQ2h5T1hTU2FVUTNMRXpiWjlsLU4wRUhzcExxOFJIdm5ueG41OFpONXl6eTdDcm9fXzBOVkVWNGhIelBzNDJYZzJQTTFBR0piam5KTi1SSDIwQlVkNDRmUDNtZHZpQXFrX2xRWHRqVWRLSGFyNlRPRHdEN0tjUWhpZEIwald5emdRYVdtdkNWWlNCNDdZanI5MVpZbllhajRDUWZ1TmFOdC1PZ0d3?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -2613,32 +2515,6 @@
       "spoiler": false
     },
     {
-      "title": "THE LEGEND OF ZELDA MOVIE TRAILER BREAKDOWN! | Easter Eggs & Details You Missed",
-      "link": "https://www.youtube.com/watch?v=yh432D7CTc0",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-23T21:57:13+00:00",
-      "summary": "From Ocarina of Time to Breath of the Wild, this movie looks like its a love letter to ALL things Legend of Zelda! Thanks to #bbtheaters for sponsoring today’s video! Grab a ticket to see Avengers: Doomsday in SCREEN X at your local theater",
-      "content": [
-        "From Ocarina of Time to Breath of the Wild, this movie looks like its a love letter to ALL things Legend of Zelda! Thanks to #bbtheaters for sponsoring today’s video! Grab a ticket to see Avengers: Doomsday in SCREEN X at your local theater"
-      ],
-      "image": "https://i2.ytimg.com/vi/yh432D7CTc0/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "What did you think of Percy Jackson: The Titan’s Curse??",
-      "link": "https://www.youtube.com/shorts/h9Wu-BdDNXU",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-23T21:08:27+00:00",
-      "summary": "",
-      "content": [],
-      "image": "https://i1.ytimg.com/vi/h9Wu-BdDNXU/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "AEW Could Offer Bayley a Lucrative Deal as WWE Contract Nears Expiration — Report - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMk52QmctZFpmUDF3SmluMjd6Ul9CMjMwSjNaUkxWellqNnUwTE9ERk5MWWIyNm80dnhoVWRBTWtUWU9LektsTVh4aVBSLVRIcTJVNTVQb1BObWlsbnpQQVZRVnRfcE93QmxHVTdFcEhGYTJ6dTNUNGd6emlFTDVWQWdLWHNDWjhiQjJheFdLSjFiR1NoQ2c?oc=5",
       "source": "Contracts & Gates",
@@ -2650,20 +2526,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Wait... Steve's Not Worthy Anymore?",
-      "link": "https://www.youtube.com/watch?v=fuf6Tu0rSs0",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-23T20:12:19+00:00",
-      "summary": "Steve's unworthy? Jump into the Doom Strike event NOW: https://bit.ly/scmsfdec use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpart",
-      "content": [
-        "Steve's unworthy? Jump into the Doom Strike event NOW: https://bit.ly/scmsfdec use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpart"
-      ],
-      "image": "https://i3.ytimg.com/vi/fuf6Tu0rSs0/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -2805,6 +2667,20 @@
       "spoiler": false
     },
     {
+      "title": "Clint Eastwood Passes Away At 96 - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01cTZDUzR4QkVYaHZYMENGaEdCd211UHlZTXplbWpIbW5qWndfcFZyQzRHYmZpUllCdzhoV2FLdXdUeURuLW1YNnd0QUpMdXhTYW9QUEpDQ1k0dmVhWllpQkhRRUdMbUQwempZdFpkdVFCRXlFbDlv?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "WWE",
+      "pubDate": "Wed, 23 Dec 2026 03:13:16 GMT",
+      "summary": "Clint Eastwood Passes Away At 96 Fightful",
+      "content": [
+        "Clint Eastwood Passes Away At 96 Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Updated estimate of tickets distributed for AEW Revolution at SoFi Stadium - POST Wrestling",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRU5BZ1k2OURDWVNqOTFGc21rR2c5ZG93ZV9xeHBqdzJIbkRzSXhIVWFtU1Zac2hGMEdDb2ROZndVelZVdkFMc2tNVGNVeUgzMzdvTFdYQTVxVmg0dU9aSnJOSEdjbE1MM1lNYXhqUVAzUTAzYWptMjJ4WXdLOXpNbjFUV2FhNFNPS2hremZNN2gwVlh3SjhPcXdHejNkODBPdk1LZm00aGRrNEk4MzFCNzFXN1pMZHp2?oc=5",
       "source": "WrestleTix Wire",
@@ -2875,20 +2751,6 @@
       "spoiler": false
     },
     {
-      "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
-      "link": "https://www.youtube.com/watch?v=7nvgbJi1cqE",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-22T21:21:30+00:00",
-      "summary": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% O",
-      "content": [
-        "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% O"
-      ],
-      "image": "https://i4.ytimg.com/vi/7nvgbJi1cqE/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "WWE Raw in Perth records 1.8 million viewers on Netflix, John Cena Classic not in global top 10 - POST Wrestling",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNFRGSW5jUjJUcXNTb0ROdzRBN21tMjh1STF4RDc4MThIbUdTcG9KQmtmMG5pR0pHalIzSW9FeEtDZ3dWOHBJRGU1elBXREFyTExFTHNxSHBVMXJtYlRHTWcyY2xXd201ZXpwOWN2TFBmOUZmMktLTGhKY2VlNXRsUVcyQVdpY21rQURWQmZkVWdYNXo2WjRGXzJOeGJRYjhCRnhvR2UxUUFMM0V0Qjg4c0ZHMTBXOXlHbkxqN01jRE14QmstNUpWNEk5SmJhUDBXLVE?oc=5",
       "source": "Pro Wrestling Biz",
@@ -2900,32 +2762,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "We know when The Legend of Zelda movie takes place!",
-      "link": "https://www.youtube.com/shorts/5pxGIW5ReTw",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-22T20:37:42+00:00",
-      "summary": "",
-      "content": [],
-      "image": "https://i2.ytimg.com/vi/5pxGIW5ReTw/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Why Avengers: SECRET WARS will be Even BETTER than Doomsday",
-      "link": "https://www.youtube.com/watch?v=PUKhEvuv5AI",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-22T19:35:30+00:00",
-      "summary": "Jump into the Doom Strike event NOW: https://bit.ly/screencrushmsfdec3 use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpartner Offi",
-      "content": [
-        "Jump into the Doom Strike event NOW: https://bit.ly/screencrushmsfdec3 use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpartner Offi"
-      ],
-      "image": "https://i1.ytimg.com/vi/PUKhEvuv5AI/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3027,6 +2863,20 @@
       "spoiler": false
     },
     {
+      "title": "WWE SmackDown Spoilers For 12/25 (Taped On 12/21) - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEhLQkxSYlFzcUppWDFiRlhfbjY1T0tHbmIzd0FXNk1GTlpJTDdMeHNaZ1I5eGpBb2dsS0xkdElhcjNiM09lRU1obWFEbE1ITGV1VC1YMmMxdWpTWWM1bjBGclBkVXh1eHRSdzdwNDZKUy1XMF9NbGN5U0VKaG0yTENQUUFjSkZPMlBR?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "WWE",
+      "pubDate": "Tue, 22 Dec 2026 11:51:19 GMT",
+      "summary": "WWE SmackDown Spoilers For 12/25 (Taped On 12/21) Fightful",
+      "content": [
+        "WWE SmackDown Spoilers For 12/25 (Taped On 12/21) Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WOR: AEW Revolution ticket sales, MJF in New Japan, Will Ospreay’s Tokyo Dome status - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONTZpR2JBamZBZnRzNENyMWVZbUJYdURQeXRJVWlhejRLUnRyaFpOMmZ2aXh4OWJZUFFvU2JNVWp4WlpianhhQXp6Q1VNajU5dU1FNHdZQ2JFdzRQYWM1c2tpR0VlMEJHYVJsVEZ1WTRDS0oxR2NiMWgwLU5UQUNDT3ViV0xtZUVsd1Z1RG9LZllYa0M2RFlEeGVoVEgtT1dLYklmRTk4UjVVejlRZHFyMkFqSWFMTDB3NUZCSzF0VVJXWmg2ekg5YUR3VS11ZlA2QlVTRTBDSzM?oc=5",
       "source": "WrestleTix Wire",
@@ -3052,48 +2902,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "DUNE PART 3 BREAKDOWN | Details You Missed",
-      "link": "https://www.youtube.com/watch?v=giYIZc4DoIg",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-22T00:55:42+00:00",
-      "summary": "We loved Dune Part 3! Here’s New Rockstars’ breakdown and explanation of the film! #ad What if Paul Atreides had never been born? Explore an alternate version of Arrakis and create your own story in Dune: Awakening using this link: https://",
-      "content": [
-        "We loved Dune Part 3! Here’s New Rockstars’ breakdown and explanation of the film! #ad What if Paul Atreides had never been born? Explore an alternate version of Arrakis and create your own story in Dune: Awakening using this link: https://"
-      ],
-      "image": "https://i4.ytimg.com/vi/giYIZc4DoIg/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "What Does Avengers Doomsday's Ending Tell Us About Avengers Secret Wars? Well...",
-      "link": "https://www.youtube.com/watch?v=M0zdOXVxb3s",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-21T22:20:30+00:00",
-      "summary": "What Happens After Doomsday? Try Rocket Money’s premium features for free for 7 days with my link: https://RocketMoney.com/screencrush. Cancel anytime in the app, automatically renews after 7 days. Visit the ScreenCrush Merch Store to find ",
-      "content": [
-        "What Happens After Doomsday? Try Rocket Money’s premium features for free for 7 days with my link: https://RocketMoney.com/screencrush. Cancel anytime in the app, automatically renews after 7 days. Visit the ScreenCrush Merch Store to find "
-      ],
-      "image": "https://i2.ytimg.com/vi/M0zdOXVxb3s/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "AVENGERS DOOMSDAY Tony Stark Variant Explained!",
-      "link": "https://www.youtube.com/watch?v=M1xE140n_uA",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-21T21:45:39+00:00",
-      "summary": "Who is this mystery Tony Stark variant who showed up at the end of Avengers Doomsday? Why does Doctor Doom look like all Tony Stark variants in the Multiverse? Erik Voss explains the big question left open by Doomsday when it comes to the E",
-      "content": [
-        "Who is this mystery Tony Stark variant who showed up at the end of Avengers Doomsday? Why does Doctor Doom look like all Tony Stark variants in the Multiverse? Erik Voss explains the big question left open by Doomsday when it comes to the E"
-      ],
-      "image": "https://i2.ytimg.com/vi/M1xE140n_uA/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3167,20 +2975,6 @@
       "spoiler": false
     },
     {
-      "title": "Is Everyone WRONG About Avengers Doomsday?",
-      "link": "https://www.youtube.com/watch?v=u0XBIY8aAtE",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-20T16:00:34+00:00",
-      "summary": "Avengers Doomsday Spoiler Review! Why are the critics being so hard on this movie?? Check out our merch! http://www.NerdRiot.shop Welcome back to the New Rockstars podcast! In this episode, Erik Voss and Jessica Clemons share their spoiler ",
-      "content": [
-        "Avengers Doomsday Spoiler Review! Why are the critics being so hard on this movie?? Check out our merch! http://www.NerdRiot.shop Welcome back to the New Rockstars podcast! In this episode, Erik Voss and Jessica Clemons share their spoiler "
-      ],
-      "image": "https://i2.ytimg.com/vi/u0XBIY8aAtE/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "FIRST COUNT: AEW Dynamite [UW - Milwaukee Panther Arena , Milwaukee, WI]",
       "link": "https://wrestlenomics.com/wrestletix/2026/first-count-aew-dynamite-uw-milwaukee-panther-arena-milwaukee-wi/",
       "source": "Wrestlenomics",
@@ -3190,20 +2984,6 @@
       "content": [],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Without this Scene, Spider-Man: Brand New Day Doesn't Work",
-      "link": "https://www.youtube.com/watch?v=SLvb3AU2Oy0",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-20T13:00:23+00:00",
-      "summary": "Ready to be seen this year? Head to https://zocdoc.com/screencrush to take back control of your healthcare journey. It’s fast, easy, and free. #sponsored Brand New Day was a huge success for Marvel, but without just one scene, it would have",
-      "content": [
-        "Ready to be seen this year? Head to https://zocdoc.com/screencrush to take back control of your healthcare journey. It’s fast, easy, and free. #sponsored Brand New Day was a huge success for Marvel, but without just one scene, it would have"
-      ],
-      "image": "https://i4.ytimg.com/vi/SLvb3AU2Oy0/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3221,48 +3001,6 @@
       "spoiler": false
     },
     {
-      "title": "AVENGERS SECRET WARS: Who Will Return & In What Form?",
-      "link": "https://www.youtube.com/watch?v=1KqYJxUS9wU",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-19T23:43:27+00:00",
-      "summary": "Now that Avengers Doomsday is complete, who will return in [spoiler] in Avengers Secret Wars? Go to https://www.sheath.com to upgrade your underwear today! Spoilers ahead! Which Avengers will return in Battleworld in Avengers Secret Wars? W",
-      "content": [
-        "Now that Avengers Doomsday is complete, who will return in [spoiler] in Avengers Secret Wars? Go to https://www.sheath.com to upgrade your underwear today! Spoilers ahead! Which Avengers will return in Battleworld in Avengers Secret Wars? W"
-      ],
-      "image": "https://i2.ytimg.com/vi/1KqYJxUS9wU/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Jump into the Doom Strike event: bit.ly/scmsfs2 - use code DOCTOR to get rewards for FREE.",
-      "link": "https://www.youtube.com/shorts/udesMKjR1uA",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-19T14:00:02+00:00",
-      "summary": "Jump into the Doom Strike event NOW: bit.ly/screencrushmsfdec2 use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpartner Official MSF",
-      "content": [
-        "Jump into the Doom Strike event NOW: bit.ly/screencrushmsfdec2 use code DOCTOR to get the reworked MYTHIC Doctor Doom, Gambit + additional rewards for FREE. The Doom Strike Squad Alliance is taking on the event now! #MSFpartner Official MSF"
-      ],
-      "image": "https://i2.ytimg.com/vi/udesMKjR1uA/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Avengers: Doomsday: SPOILER REVIEW - 1st and 2nd Reactions!",
-      "link": "https://www.youtube.com/watch?v=kjn4FkyzzJk",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-19T13:00:17+00:00",
-      "summary": "Download the Quince app for app-exclusive offers plus free shipping and 365 day returns: https://quince.onelink.me/1xSc/a4xjx9uf Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique acce",
-      "content": [
-        "Download the Quince app for app-exclusive offers plus free shipping and 365 day returns: https://quince.onelink.me/1xSc/a4xjx9uf Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique acce"
-      ],
-      "image": "https://i4.ytimg.com/vi/kjn4FkyzzJk/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "The Question Marvel Must Ask Itself Now - The Hollywood Reporter",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDh0TzVLUzd6eGVLbW8yODhHelg5cFZoM3N4UkVnS3p4S3lfdFRzZl9wUUFNWTg5UVBsTG80cmQtLVZCWFdnOFQ5SWlWSDZFQkF1STAxOFlMemNpTVRIS3NpM2JxUVBPTjFTN3Qya2gyMDFSRDEzVmtVSFVtZTNRaV9QeFlwRG05amV2UGNMMWdvR0tGX2U0QnE2NF9VVml1QjdVem5jeGRUbkE?oc=5",
       "source": "Marvel Trades & Comics",
@@ -3274,88 +3012,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "AVENGERS DOOMSDAY BREAKDOWN! 300 Easter Eggs & Details You Missed!",
-      "link": "https://www.youtube.com/watch?v=vXFfFQrjWRY",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-19T02:40:41+00:00",
-      "summary": "Avengers Doomsday full movie scene by scene breakdown & analysis by New Rockstars’ Erik Voss! Start building your credit with Kikoff for as low as $1 your first month! https://getkikoff.com/newrockstars Here’s every Easter Egg you missed in",
-      "content": [
-        "Avengers Doomsday full movie scene by scene breakdown & analysis by New Rockstars’ Erik Voss! Start building your credit with Kikoff for as low as $1 your first month! https://getkikoff.com/newrockstars Here’s every Easter Egg you missed in"
-      ],
-      "image": "https://i3.ytimg.com/vi/vXFfFQrjWRY/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Avengers: Doomsday BREAKDOWN - Every Marvel Easter Egg You Missed!",
-      "link": "https://www.youtube.com/watch?v=mksIzpS1aHI",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-18T23:38:58+00:00",
-      "summary": "To get 50% off your first order of CookUnity meals, go to https://cookunity.yt.link/Y410Z8I and use SCREENCRUSH50. CookUnity connects you with top chefs from across the US, delivering their signature dishes fresh to your door. With hundreds",
-      "content": [
-        "To get 50% off your first order of CookUnity meals, go to https://cookunity.yt.link/Y410Z8I and use SCREENCRUSH50. CookUnity connects you with top chefs from across the US, delivering their signature dishes fresh to your door. With hundreds"
-      ],
-      "image": "https://i2.ytimg.com/vi/mksIzpS1aHI/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
-      "link": "https://www.youtube.com/watch?v=Hc4TxNAjoQM",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-18T20:13:16+00:00",
-      "summary": "Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique accessories, find your favorites. For 15% off your first order subscribe here! https://screencrushmerch.com/pages/subscribe Connect w",
-      "content": [
-        "Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique accessories, find your favorites. For 15% off your first order subscribe here! https://screencrushmerch.com/pages/subscribe Connect w"
-      ],
-      "image": "https://i1.ytimg.com/vi/Hc4TxNAjoQM/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Colton’s thoughts on Avengers: Doomsday",
-      "link": "https://www.youtube.com/shorts/qIKLnH7uZGg",
-      "source": "YouTube • ScreenCrush",
-      "category": "Marvel",
-      "pubDate": "2026-12-18T20:08:19+00:00",
-      "summary": "",
-      "content": [],
-      "image": "https://i2.ytimg.com/vi/qIKLnH7uZGg/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Vince McMahon doc | AEW Revolution pre-sale | TrillerTV | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=yf6FBl_QwFs",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-12-18T18:22:58+00:00",
-      "summary": "John Pollock and Brandon Thurston discuss the upcoming Vince McMahon doc series on HBO Max, early indicators for AEW Revolution at SoFi, and the impact of TrillerTV’s demise on the Indie scene. 00:00:00 Start 00:03:43 Trailer released for R",
-      "content": [
-        "John Pollock and Brandon Thurston discuss the upcoming Vince McMahon doc series on HBO Max, early indicators for AEW Revolution at SoFi, and the impact of TrillerTV’s demise on the Indie scene. 00:00:00 Start 00:03:43 Trailer released for R"
-      ],
-      "image": "https://i2.ytimg.com/vi/yf6FBl_QwFs/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "AVENGERS DOOMSDAY OPENING SCENE BREAKDOWN | Cameos Explained (Spoilers!)",
-      "link": "https://www.youtube.com/watch?v=eoZ_6fx1hXU",
-      "source": "YouTube • New Rockstars",
-      "category": "Marvel",
-      "pubDate": "2026-12-17T21:58:52+00:00",
-      "summary": "WTF Did We Just See in the Opening Scene of Avengers Doomsday! Spoilers ahead! Go to https://www.moneypilot.com/newrockstars to check what you could be owed. It's free to check and takes two minutes. Spoilers below… do not read ahead if you",
-      "content": [
-        "WTF Did We Just See in the Opening Scene of Avengers Doomsday! Spoilers ahead! Go to https://www.moneypilot.com/newrockstars to check what you could be owed. It's free to check and takes two minutes. Spoilers below… do not read ahead if you"
-      ],
-      "image": "https://i2.ytimg.com/vi/eoZ_6fx1hXU/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3457,20 +3113,6 @@
       "spoiler": false
     },
     {
-      "title": "Mark Shapiro: “No One Missed A Beat” | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=nktzyfQHhjA",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-12-11T17:31:22+00:00",
-      "summary": "John Pollock and Brandon Thurston cover Mark Shapiro’s comments about the completion of events in the Middle East and omitting the death of Jermaine Haley in an internal memo. 00:00:00 Start 00:02:49 UFC Fight Night in Riyadh 00:15:54 Mark ",
-      "content": [
-        "John Pollock and Brandon Thurston cover Mark Shapiro’s comments about the completion of events in the Middle East and omitting the death of Jermaine Haley in an internal memo. 00:00:00 Start 00:02:49 UFC Fight Night in Riyadh 00:15:54 Mark "
-      ],
-      "image": "https://i3.ytimg.com/vi/nktzyfQHhjA/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Matt & Jeff Hardy's Future Revealed After TNA Contract Talks, Matt Calls Out AEW Fans and Rumors - Bleacher Report",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQWd6WDJNOGp5N1IxdGdWa3hRd3hjQk93TklwVGJzczBFRjZHUWF4dzZKVDdJRHRraXp5NWZhbW1pZWsxTGxBV0VndUpKMkpNaGV1X29HYUlXNXhFY2dfZ1VnZGt0VzJ5QkpkUERqcTdiVF9MQzFwZC1OQ1ZhWEtCcFhmQ21xSjZURzdYUW5kNTkwU0daRlJwdTU1R3k2eXJ3VVM5RzBvY2V2R1JMOFJfejNRVkhWTVJubURoT1loNlJrcGdXdUpXeXFpaXdXbFBmTklj?oc=5",
       "source": "Indie Biz Wire",
@@ -3503,7 +3145,7 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbmxQNEJpbnAzOVdRUFpwRzlJOHViVkM0MlpPbDg3d3NHOGMwRTl5S2FURm83Qk1RS1lCTjFFd0xPdW5fblVJNjJwZlh4TGUxVGh5RVpWSEF4a2o4N1NYYzVIdXJKREFENFBWM0NHUmpKVDJvLU1fZEpXVTVpQUc1bFBTY3ZjNXZiUU11dFFvSDdoamRGUVFjU05HS1RuQzF3UWx6OUxQVTZUMy1DZXpkbGVzY0dpaHAwa1BLM3lnLUJTTlFOYjlv?oc=5",
       "source": "Collective & Indie Week",
       "category": "Business",
-      "pubDate": "Mon, 07 Dec 2026 17:58:38 GMT",
+      "pubDate": "Mon, 07 Dec 2026 21:54:52 GMT",
       "summary": "DEFY Wrestling joins GCW’s The Collective during AEW Revolution week NewsBreak: Local News & Alerts",
       "content": [
         "DEFY Wrestling joins GCW’s The Collective during AEW Revolution week NewsBreak: Local News & Alerts"
@@ -3555,34 +3197,6 @@
       "spoiler": false
     },
     {
-      "title": "The Death of Bronson Reed (Jermaine Haley) | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=SpVbTri4Ens",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-12-04T15:39:23+00:00",
-      "summary": "John Pollock and Brandon Thurston cover the death of Bronson Reed (Jermaine Haley) and the many questions surrounding it, AEW booking SoFi Stadium in April, and the major news of the week. 00:00:00 Start 00:06:55 Jermaine Haley, a.k.a. Bron",
-      "content": [
-        "John Pollock and Brandon Thurston cover the death of Bronson Reed (Jermaine Haley) and the many questions surrounding it, AEW booking SoFi Stadium in April, and the major news of the week. 00:00:00 Start 00:06:55 Jermaine Haley, a.k.a. Bron"
-      ],
-      "image": "https://i4.ytimg.com/vi/SpVbTri4Ens/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Visit the new wrestlenomics.com",
-      "link": "https://www.youtube.com/watch?v=6eiCJeiv3lU",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-12-03T15:08:41+00:00",
-      "summary": "Go now: https://wrestlenomics.com/ We worked for months on these new attendance & PPV records. Every data point attributed. We believe these are the most complete of their kind ever assembled, in one accessible table. WWE, WCW/JCP, AEW, NJP",
-      "content": [
-        "Go now: https://wrestlenomics.com/ We worked for months on these new attendance & PPV records. Every data point attributed. We believe these are the most complete of their kind ever assembled, in one accessible table. WWE, WCW/JCP, AEW, NJP"
-      ],
-      "image": "https://i3.ytimg.com/vi/6eiCJeiv3lU/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Historical wrestling attendance: WWE, AEW, WCW, NJPW and TNA events - Wrestlenomics",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aVk1wemVsUF9EYVFULXUwOGJ2TTVzeURrdzA0LXUzNVJQTTFHVW1TUkZ3eThVdGJObzA2dHVPQVVNMFMtNXBoRFpXRjVoV0Q0RWVveXNGbGxNV3J5?oc=5",
       "source": "Indie Biz Wire",
@@ -3625,62 +3239,6 @@
       "spoiler": false
     },
     {
-      "title": "Ring boy lawsuit major update | Survivor Series | Ali Revival Act | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=KKelaaL6llg",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-11-27T05:59:13+00:00",
-      "summary": "John Pollock and Brandon Thurston go through a major development in the ring boy lawsuit filed against Vince & Linda McMahon and WWE, ticket movement for the Survivor Series, and the Ali Revival Act passes the Senate. Topics this week inclu",
-      "content": [
-        "John Pollock and Brandon Thurston go through a major development in the ring boy lawsuit filed against Vince & Linda McMahon and WWE, ticket movement for the Survivor Series, and the Ali Revival Act passes the Senate. Topics this week inclu"
-      ],
-      "image": "https://i4.ytimg.com/vi/KKelaaL6llg/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Bill Watts Passes Away | WON Hall of Fame | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=hfYs0r1XKYs",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-11-20T17:00:57+00:00",
-      "summary": "John Pollock and Brandon Thurston chat about the career and legacy of Bill Watts, who died this past week at 87. David Bixenspan of Between the Sheets joins the show to unpack the good and the bad from Watts’ legacy, from headline attractio",
-      "content": [
-        "John Pollock and Brandon Thurston chat about the career and legacy of Bill Watts, who died this past week at 87. David Bixenspan of Between the Sheets joins the show to unpack the good and the bad from Watts’ legacy, from headline attractio"
-      ],
-      "image": "https://i1.ytimg.com/vi/hfYs0r1XKYs/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Saudi Arabia Fallout | AEW vs. NXT | Full Gear Media Call | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=Ej_BVtbuRU0",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-11-13T17:33:11+00:00",
-      "summary": "John Pollock and Brandon Thurston chat about the fallout from Crown Jewel, Uncrowned’s article on TKO’s internal dissent, and AEW’s big head-to-head victory. 00:00:00 Start 00:01:09 Who owns Bloodsport? 00:14:55 Missile attacks in Riyadh af",
-      "content": [
-        "John Pollock and Brandon Thurston chat about the fallout from Crown Jewel, Uncrowned’s article on TKO’s internal dissent, and AEW’s big head-to-head victory. 00:00:00 Start 00:01:09 Who owns Bloodsport? 00:14:55 Missile attacks in Riyadh af"
-      ],
-      "image": "https://i2.ytimg.com/vi/Ej_BVtbuRU0/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "TKO Q3 Earnings | Shapiro Q&A | HOF Ballots | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=eEScAKMu_10",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-11-06T15:02:30+00:00",
-      "summary": "John Pollock and Brandon Thurston dive into TKO’s third-quarter earnings, UFC’s big quarter, and WWE’s live event decline, along with Mark Shapiro’s Q&A comments. 00:00:00 Start 00:01:31 Texas bids farewell to Ken Paxton & Greg Abbott 00:07",
-      "content": [
-        "John Pollock and Brandon Thurston dive into TKO’s third-quarter earnings, UFC’s big quarter, and WWE’s live event decline, along with Mark Shapiro’s Q&A comments. 00:00:00 Start 00:01:31 Texas bids farewell to Ken Paxton & Greg Abbott 00:07"
-      ],
-      "image": "https://i2.ytimg.com/vi/eEScAKMu_10/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVZWaktrWHFkQkNWaXUyNDBISUt0LTdBb0M0SGxsM3N0SXAzeGk0dGh2S2JDRXNNVnB4OXc3cmJaSURuNUJoWXk3aFdlc3U2dGVNOGs5MVd4QTUwLWdpdF9PZGFJaVFKRmRWUjd5MUJOQ0J6UVdUZjBobEdEZGlPMTRZbDZaeFhmSVBz?oc=5",
       "source": "Collective & Indie Week",
@@ -3695,34 +3253,6 @@
       "spoiler": false
     },
     {
-      "title": "Crown Jewel 2019 Revisited | Location change in Saudi | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=Ld1ULdPYE7s",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-10-30T14:30:03+00:00",
-      "summary": "John Pollock and Brandon Thurston dive into the 2019 plane incident after Crown Jewel, WWE’s venue change in Saudi Arabia, and a court unredacted a WWE contract. 00:00:00 Start 00:03:25 Riyadh under “aerial hostile threat” 00:04:25 Riyadh S",
-      "content": [
-        "John Pollock and Brandon Thurston dive into the 2019 plane incident after Crown Jewel, WWE’s venue change in Saudi Arabia, and a court unredacted a WWE contract. 00:00:00 Start 00:03:25 Riyadh under “aerial hostile threat” 00:04:25 Riyadh S"
-      ],
-      "image": "https://i1.ytimg.com/vi/Ld1ULdPYE7s/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Ring boy lawsuit continues | Netflix Upheaval | NXT vs. Blood & Guts | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=UW5zkNDPw40",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-10-23T14:04:50+00:00",
-      "summary": "John Pollock and Brandon Thurston are back for another week to chat about a Maryland judge denying an attempt to have the ring boy lawsuit thrown out. Netflix has a tumultuous week of layoffs, its earnings report, and a new chief content of",
-      "content": [
-        "John Pollock and Brandon Thurston are back for another week to chat about a Maryland judge denying an attempt to have the ring boy lawsuit thrown out. Netflix has a tumultuous week of layoffs, its earnings report, and a new chief content of"
-      ],
-      "image": "https://i2.ytimg.com/vi/UW5zkNDPw40/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Ex-WWE Referee Raves About Maple Leaf Pro Wrestling’s Potential - Heavy.com",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmFRdEt2MFhBeEVabDVLRDY4QnJ2eDFUcWRsYVpzWHZQeHVaT256Y01WVnlFX1lQN0VaeG9PZGtCcEhSVlJYSUUza3hvXzdMWjlqNEoxdUtNUUxYRFhiWkRrZFpOb0tXNXpkMmJFM2k4TWRGYmotakdBY1pxY29YUHBHeEEzcTFkcHc?oc=5",
       "source": "Collective & Indie Week",
@@ -3734,34 +3264,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE’s Saudi Arabia Dilemma | WrestleMania 42 Ticket Sales | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=dpxqVsy-zFg",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-10-16T14:29:58+00:00",
-      "summary": "John Pollock and Brandon Thurston cover WWE’s Crown Jewel dilemma in Saudi Arabia, WrestleMania 42 ticket sales, and TNA's firing of Max Caster. 00:00:00 Start 00:01:51 WrestleMania 42 gates 00:08:47 WWE ticket price movement 00:24:30 Attac",
-      "content": [
-        "John Pollock and Brandon Thurston cover WWE’s Crown Jewel dilemma in Saudi Arabia, WrestleMania 42 ticket sales, and TNA's firing of Max Caster. 00:00:00 Start 00:01:51 WrestleMania 42 gates 00:08:47 WWE ticket price movement 00:24:30 Attac"
-      ],
-      "image": "https://i1.ytimg.com/vi/dpxqVsy-zFg/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Skydance | WON Hall of Fame Ballot | Engagement Index | Pollock & Thurston",
-      "link": "https://www.youtube.com/watch?v=OP2sSfAiVlc",
-      "source": "YouTube • Wrestlenomics",
-      "category": "Business",
-      "pubDate": "2026-10-09T14:20:33+00:00",
-      "summary": "John Pollock and Brandon Thurston cover the closing of Paramount’s deal to acquire WBD and its long-term impact, preview this year’s Observer Hall of Fame candidates, and introduce the Wrestlenomics Engagement Index. 00:00:00 Start 00:02:55",
-      "content": [
-        "John Pollock and Brandon Thurston cover the closing of Paramount’s deal to acquire WBD and its long-term impact, preview this year’s Observer Hall of Fame candidates, and introduce the Wrestlenomics Engagement Index. 00:00:00 Start 00:02:55"
-      ],
-      "image": "https://i4.ytimg.com/vi/OP2sSfAiVlc/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
