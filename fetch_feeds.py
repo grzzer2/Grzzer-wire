@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Fetch web-wide RSS & YouTube feeds across all desks, track all AEW & WWE TV/PPV/PLE
-ticket sales, sort newest-first, log hourly snapshots, and write feed.json."""
+"""Fetch web-wide RSS & YouTube feeds across all desks, optional social/X RSS bridge
+feeds, track all AEW & WWE TV/PPV/PLE ticket sales, sort newest-first, log hourly
+snapshots, and write feed.json."""
 
 import copy
 import datetime as dt
@@ -16,8 +17,18 @@ from pathlib import Path
 
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.6)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.7)"
 TIMEOUT = 15
+
+# Optional RSS/Atom bridge feeds for the X Timeline rail card.
+# Supports either a list of {"handle": "@WrestleTix", "tag": "Tickets", "url": "..."}
+# or a JSON array in GRZZER_SOCIAL_FEEDS_JSON (GitHub Actions secret/variable).
+SOCIAL_FEEDS: list[dict] = [
+    # Example (paste RSS.app / self-hosted Nitter / bridge RSS URLs when ready):
+    # {"handle": "@WrestleTix", "tag": "Tickets", "url": "https://example.com/wrestletix.rss"},
+    # {"handle": "@AEWTicketMap", "tag": "Tickets", "url": "https://example.com/aewticketmap.rss"},
+    # {"handle": "@wrestlenomics", "tag": "Business", "url": "https://example.com/wrestlenomics.rss"},
+]
 
 FEEDS = [
     # --- AEW (Web-Wide + Direct) ---
@@ -546,7 +557,7 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
 
 
 def sort_key(item: dict) -> float:
-    raw = item.get("pubDate", "")
+    raw = item.get("pubDate", "") or item.get("time", "")
     try:
         return parsedate_to_datetime(raw).timestamp()
     except Exception:
@@ -556,7 +567,62 @@ def sort_key(item: dict) -> float:
             return 0.0
 
 
-def write_summary(health_rows: list[str], total: int, ticket_events: list[dict]) -> None:
+def get_social_feeds() -> list[dict]:
+    feeds = list(SOCIAL_FEEDS)
+    env_json = os.environ.get("GRZZER_SOCIAL_FEEDS_JSON", "").strip()
+    if env_json:
+        try:
+            parsed = json.loads(env_json)
+            if isinstance(parsed, list):
+                feeds.extend(parsed)
+        except Exception as exc:
+            print(f"[WARN] Invalid GRZZER_SOCIAL_FEEDS_JSON: {exc}")
+    return feeds
+
+
+def fetch_social_feeds(health_rows: list[str], limit_per_feed: int = 8, max_total: int = 30) -> list[dict]:
+    social_items: list[dict] = []
+    seen_links: set[str] = set()
+
+    for s_cfg in get_social_feeds():
+        url = (s_cfg.get("url") or "").strip()
+        if not url:
+            continue
+        handle = (s_cfg.get("handle") or s_cfg.get("source") or "@Social").strip()
+        if not handle.startswith("@"):
+            handle = f"@{handle}"
+        tag = (s_cfg.get("tag") or s_cfg.get("category") or "Social").strip()
+        cfg = {"source": handle, "category": tag, "type": "social", "url": url}
+
+        try:
+            fetched = parse_feed(cfg, limit=limit_per_feed)
+            print(f"[OK] Social {handle} ({tag}): {len(fetched)} items")
+            health_rows.append(f"| {handle} | Social | OK | {len(fetched)} |")
+            for row in fetched:
+                link = row.get("link", "")
+                text = clean_text(row.get("title") or row.get("summary") or "")
+                if not text:
+                    continue
+                dedupe_key = link or f"{handle}:{text.lower()}"
+                if dedupe_key in seen_links:
+                    continue
+                seen_links.add(dedupe_key)
+                social_items.append({
+                    "handle": handle,
+                    "tag": tag,
+                    "text": text,
+                    "link": link,
+                    "time": row.get("pubDate") or dt.datetime.now(dt.timezone.utc).isoformat(),
+                })
+        except Exception as exc:
+            print(f"[WARN] Social feed {handle} failed: {exc}")
+            health_rows.append(f"| {handle} | Social | WARN | 0 |")
+
+    social_items.sort(key=sort_key, reverse=True)
+    return social_items[:max_total]
+
+
+def write_summary(health_rows: list[str], total: int, social_total: int, ticket_events: list[dict]) -> None:
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not summary_path:
         return
@@ -566,8 +632,8 @@ def write_summary(health_rows: list[str], total: int, ticket_events: list[dict])
         if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
-        "### Grzzer Wire v4.6 Hourly Feed & Ticket Sync",
-        f"Total unique items written: **{total}**",
+        "### Grzzer Wire v4.7 Hourly Feed & Ticket Sync",
+        f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
         "",
         "#### Active / Tracked Ticket Counts",
         *tix_lines,
@@ -602,6 +668,7 @@ def main() -> None:
             health_rows.append(f"| {cfg['source']} | {cfg['category']} | WARN | 0 |")
 
     all_items.sort(key=sort_key, reverse=True)
+    social_items = fetch_social_feeds(health_rows, limit_per_feed=8, max_total=30)
 
     counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
     ticket_events = parse_ticket_updates(all_items, load_previous_tickets())
@@ -615,6 +682,7 @@ def main() -> None:
         "ticketBanner": ticket_events[0],
         "ticketEvents": ticket_events,
         "ticketHistory": ticket_history,
+        "social": social_items,
         "ticker": [
             {"title": x["title"], "link": x["link"]}
             for x in all_items
@@ -624,8 +692,8 @@ def main() -> None:
     }
 
     OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
-    write_summary(health_rows, len(all_items), ticket_events)
-    print(f"Wrote {len(all_items)} unique items to {OUT_FILE}")
+    write_summary(health_rows, len(all_items), len(social_items), ticket_events)
+    print(f"Wrote {len(all_items)} unique items and {len(social_items)} social items to {OUT_FILE}")
 
 
 if __name__ == "__main__":
