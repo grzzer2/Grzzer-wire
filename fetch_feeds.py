@@ -17,10 +17,11 @@ from pathlib import Path
 
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.8)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.9)"
 TIMEOUT = 15
 
 # Optional RSS/Atom bridge feeds for the X Timeline rail card.
+# Supports either entries here or a JSON array in GRZZER_SOCIAL_FEEDS_JSON.
 SOCIAL_FEEDS: list[dict] = []
 
 FEEDS = [
@@ -239,11 +240,12 @@ TREND_KEYWORDS = [
     ("Contracts", r"\b(?:contract|expir\w*|re-sign\w*)\b"),
 ]
 
+# AEW Revolution 2027 is pinned FIRST so it is always the default active tab.
 DEFAULT_TICKET_EVENTS = [
+    {"id": "rev2027", "promo": "AEW", "label": "AEW Rev", "event": "AEW Revolution 2027 • SoFi Stadium", "date": "Apr 10, 2027", "distributed": "17,643", "setup": "25,358", "available": "7,715", "getIn": "$78.95", "delta": "+699"},
     # AEW PPVs & Specials
     {"id": "aew-dynasty-27", "promo": "AEW", "label": "Dynasty", "event": "AEW Dynasty • M&S Bank Arena (Liverpool)", "date": "Feb 7, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-grandslam-uk-27", "promo": "AEW", "label": "Grand Slam", "event": "AEW Grand Slam: London • The O2 Arena", "date": "Feb 10, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "rev2027", "promo": "AEW", "label": "AEW Rev", "event": "AEW Revolution 2027 • SoFi Stadium", "date": "Apr 10, 2027", "distributed": "17,643", "setup": "25,358", "available": "7,715", "getIn": "$78.95", "delta": "+699"},
     {"id": "aew-don-27", "promo": "AEW", "label": "DoN", "event": "AEW Double or Nothing 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-allin-27", "promo": "AEW", "label": "All In", "event": "AEW All In 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-fullgear-27", "promo": "AEW", "label": "Full Gear", "event": "AEW Full Gear 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
@@ -272,9 +274,9 @@ DEFAULT_TICKET_EVENTS = [
 CANONICAL_IDS = {ev["id"] for ev in DEFAULT_TICKET_EVENTS}
 
 KNOWN_EVENTS = [
+    ("rev2027", r"revolution.*(?:sofi|2027|inglewood)|aew\s+revolution"),
     ("aew-dynasty-27", r"\baew\s+dynasty\b"),
     ("aew-grandslam-uk-27", r"\bgrand\s+slam\b"),
-    ("rev2027", r"revolution.*(?:sofi|2027|inglewood)|aew\s+revolution"),
     ("aew-don-27", r"\bdouble\s+or\s+nothing\b"),
     ("aew-allin-27", r"\baew\s+all\s+in\b"),
     ("aew-fullgear-27", r"\bfull\s+gear\b"),
@@ -408,7 +410,6 @@ def sanitize_ticket_history(history: dict[str, list[dict]], events: list[dict]) 
         dist_raw = str(ev.get("distributed", "")).replace(",", "")
         if dist_raw.isdigit() and series:
             current_val = int(dist_raw)
-            # Drop one-off outlier spikes/dips > 35% below the current count when only 1-2 points exist.
             filtered = [
                 pt for pt in series
                 if not (len(series) <= 3 and isinstance(pt.get("v"), (int, float)) and pt["v"] < current_val * 0.65)
@@ -654,7 +655,7 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
         if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
-        "### Grzzer Wire v4.8 Hourly Feed & Ticket Sync",
+        "### Grzzer Wire v4.9 Hourly Feed & Ticket Sync",
         f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
         "",
         "#### Active / Tracked Ticket Counts",
