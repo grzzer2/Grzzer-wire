@@ -499,9 +499,4 @@ def main() -> None:
         "ticker": [{"title": x["title"], "link": x["link"]} for x in all_items if x["type"] == "article"][:16],
         "items": all_items,
     }
-    OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
-    write_summary(health_rows, len(all_items), len(social_items), ticket_events)
-
-
-if __name__ == "__main__":
-    main()
+    OUT_FILE.write
