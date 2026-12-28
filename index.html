@@ -441,7 +441,10 @@
     } catch (_) {}
 
     const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
-    const isVideo = it => it && (it.type === "video" || /youtube\.com|youtu\.be/i.test(it.link || ""));
+    const isVideo = it => it && (
+      String(it.type || "").toLowerCase() === "video" ||
+      /youtube\.com|youtu\.be|i\.ytimg\.com/i.test(`${it.link || ""} ${it.image || ""}`)
+    );
     const ytId = u => (String(u || "").match(/[?&]v=([^&]+)/) || String(u || "").match(/youtu\.be\/([^?&]+)/) || [])[1] || "";
 
     function openVideoModal(url, title) {
