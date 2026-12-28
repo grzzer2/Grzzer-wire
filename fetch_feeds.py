@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Fetch web-wide RSS & YouTube feeds across all desks, optional social/X RSS bridge
-feeds (with social_posts.json fallback), track AEW & WWE ticket sales, sort
-newest-first, log hourly snapshots, and write feed.json."""
+feeds (with social_posts.json fallback), auto-track AEW & WWE PLE/PPV/special-event
+ticket sales via per-event Google News queries, sort newest-first, log hourly
+snapshots, and write feed.json."""
 
 import copy
 import datetime as dt
@@ -9,6 +10,7 @@ import html
 import json
 import os
 import re
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
@@ -18,11 +20,11 @@ from pathlib import Path
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
 SOCIAL_FALLBACK_FILE = Path("social_posts.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.9)"
+OVERRIDE_FILE = Path("tickets_override.json")
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.2)"
 TIMEOUT = 15
 
 # Optional RSS/Atom bridge feeds for the X Timeline rail card.
-# Supports entries here, a JSON array in GRZZER_SOCIAL_FEEDS_JSON, or social_posts.json.
 SOCIAL_FEEDS: list[dict] = []
 
 FEEDS = [
@@ -36,7 +38,7 @@ FEEDS = [
     {"source": "Cageside Seats", "category": "WWE", "type": "article", "url": "https://www.cagesideseats.com/rss/current"},
     {"source": "F4WOnline", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=site:f4wonline.com+WWE&hl=en-US&gl=US&ceid=US:en"},
     # --- Dedicated Ticket Sales Wire ---
-    {"source": "WrestleTix Wire", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE+OR+Dynamite+OR+Collision+OR+Raw+OR+SmackDown+OR+NXT)+(WrestleTix+OR+%22tickets+distributed%22+OR+%22tickets+sold%22+OR+%22ticket+sales%22)+when:14d&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "WrestleTix Wire", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE+OR+WrestleTix)+(tickets+OR+distributed+OR+attendance+OR+sellout+OR+gate)+when:30d&hl=en-US&gl=US&ceid=US:en"},
     # --- NY Jets ---
     {"source": "Jets Web Wire", "category": "Jets", "type": "article", "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en"},
     {"source": "Jets Beat / SNY / Post", "category": "Jets", "type": "article", "url": "https://news.google.com/rss/search?q=Jets+(site:jetsxfactor.com+OR+site:ganggreennation.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en"},
@@ -85,29 +87,29 @@ TREND_KEYWORDS = [
 
 # AEW Revolution 2027 is pinned FIRST so it is always the default active tab.
 DEFAULT_TICKET_EVENTS = [
-    {"id": "rev2027", "promo": "AEW", "label": "AEW Rev", "event": "AEW Revolution 2027 • SoFi Stadium", "date": "Apr 10, 2027", "distributed": "17,643", "setup": "25,358", "available": "7,715", "getIn": "$78.95", "delta": "+699"},
-    {"id": "aew-dynasty-27", "promo": "AEW", "label": "Dynasty", "event": "AEW Dynasty • M&S Bank Arena (Liverpool)", "date": "Feb 7, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-grandslam-uk-27", "promo": "AEW", "label": "Grand Slam", "event": "AEW Grand Slam: London • The O2 Arena", "date": "Feb 10, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-don-27", "promo": "AEW", "label": "DoN", "event": "AEW Double or Nothing 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-allin-27", "promo": "AEW", "label": "All In", "event": "AEW All In 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-fullgear-27", "promo": "AEW", "label": "Full Gear", "event": "AEW Full Gear 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-worldsend-27", "promo": "AEW", "label": "Worlds End", "event": "AEW Worlds End 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-dynamite", "promo": "AEW", "label": "Dynamite", "event": "AEW Dynamite (Weekly TV / Specials)", "date": "Wednesdays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-collision", "promo": "AEW", "label": "Collision", "event": "AEW Collision (Weekly TV / Specials)", "date": "Saturdays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-roh", "promo": "AEW", "label": "ROH", "event": "Ring of Honor (Weekly / HonorClub)", "date": "Weekly", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-shockwave", "promo": "AEW", "label": "Shockwave", "event": "AEW Shockwave", "date": "TBA", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-rumble-27", "promo": "WWE", "label": "Rumble", "event": "WWE Royal Rumble • State Farm Stadium", "date": "Feb 6, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-chamber-27", "promo": "WWE", "label": "Chamber", "event": "WWE Elimination Chamber • Prudential Center", "date": "Feb 27, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-snme-27", "promo": "WWE", "label": "SNME", "event": "Saturday Night's Main Event • Orlando", "date": "Mar 6, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wm43", "promo": "WWE", "label": "WM 43", "event": "WWE WrestleMania 43 • Riyadh", "date": "Apr 10–11, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "nxt-stand-27", "promo": "WWE", "label": "Stand&Del", "event": "NXT Stand & Deliver • MSG Infosys Theater", "date": "Apr 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-mexico-27", "promo": "WWE", "label": "Mexico", "event": "WWE in Mexico City • Estadio Banorte", "date": "Jun 12, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-mitb-27", "promo": "WWE", "label": "MITB", "event": "WWE Money in the Bank 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-summerslam-27", "promo": "WWE", "label": "S'Slam", "event": "WWE SummerSlam 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-survivor-27", "promo": "WWE", "label": "Survivor", "event": "WWE Survivor Series 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-raw", "promo": "WWE", "label": "Raw", "event": "WWE Raw (Weekly Broadcast)", "date": "Mondays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-nxt", "promo": "WWE", "label": "NXT", "event": "WWE NXT (Weekly Broadcast)", "date": "Tuesdays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-smackdown", "promo": "WWE", "label": "SmackDown", "event": "WWE SmackDown (Weekly Broadcast)", "date": "Fridays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "rev2027", "promo": "AEW", "label": "AEW Rev", "event": "AEW Revolution 2027 • SoFi Stadium", "date": "2027-04-10T19:00:00-07:00", "query": '"AEW Revolution" 2027', "distributed": "17,643", "setup": "25,358", "available": "7,715", "getIn": "$78.95", "delta": "+699"},
+    {"id": "aew-dynasty-27", "promo": "AEW", "label": "Dynasty", "event": "AEW Dynasty • M&S Bank Arena (Liverpool)", "date": "2027-02-07T17:00:00Z", "query": '"AEW Dynasty" Liverpool', "distributed": "—", "setup": "10,297", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-grandslam-uk-27", "promo": "AEW", "label": "Grand Slam", "event": "AEW Grand Slam: London • The O2 Arena", "date": "2027-02-10T19:00:00Z", "query": '"Grand Slam" AEW London', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-don-27", "promo": "AEW", "label": "DoN", "event": "AEW Double or Nothing 2027", "date": "TBA 2027", "query": '"Double or Nothing" AEW 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-allin-27", "promo": "AEW", "label": "All In", "event": "AEW All In 2027", "date": "TBA 2027", "query": '"AEW All In" 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-fullgear-27", "promo": "AEW", "label": "Full Gear", "event": "AEW Full Gear 2027", "date": "TBA 2027", "query": '"AEW Full Gear" 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-worldsend-27", "promo": "AEW", "label": "Worlds End", "event": "AEW Worlds End 2027", "date": "TBA 2027", "query": '"Worlds End" AEW 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-dynamite", "promo": "AEW", "label": "Dynamite", "event": "AEW Dynamite (Weekly TV / Specials)", "date": "Wednesdays", "query": '"AEW Dynamite" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-collision", "promo": "AEW", "label": "Collision", "event": "AEW Collision (Weekly TV / Specials)", "date": "Saturdays", "query": '"AEW Collision" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-roh", "promo": "AEW", "label": "ROH", "event": "Ring of Honor (Weekly / HonorClub)", "date": "Weekly", "query": '"Ring of Honor" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "aew-shockwave", "promo": "AEW", "label": "Shockwave", "event": "AEW Shockwave", "date": "TBA", "query": '"AEW Shockwave" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-rumble-27", "promo": "WWE", "label": "Rumble", "event": "WWE Royal Rumble • State Farm Stadium", "date": "2027-02-06T15:30:00-07:00", "query": '"Royal Rumble" 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-chamber-27", "promo": "WWE", "label": "Chamber", "event": "WWE Elimination Chamber • Bell Centre", "date": "2027-02-27T19:00:00-05:00", "query": '"Elimination Chamber" 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-snme-27", "promo": "WWE", "label": "SNME", "event": "Saturday Night's Main Event • Orlando", "date": "2027-03-06T19:00:00-05:00", "query": '"Saturday Night\'s Main Event" 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wm43", "promo": "WWE", "label": "WM 43", "event": "WWE WrestleMania 43 • Riyadh", "date": "2027-04-10T19:00:00+03:00", "query": '"WrestleMania 43" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "nxt-stand-27", "promo": "WWE", "label": "Stand&Del", "event": "NXT Stand & Deliver • MSG Infosys Theater", "date": "Apr 2027", "query": '"Stand & Deliver" NXT 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-mexico-27", "promo": "WWE", "label": "Mexico", "event": "WWE in Mexico City • Estadio Banorte", "date": "2027-06-12T19:00:00-06:00", "query": 'WWE "Mexico City" 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-mitb-27", "promo": "WWE", "label": "MITB", "event": "WWE Money in the Bank 2027", "date": "TBA 2027", "query": '"Money in the Bank" WWE 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-summerslam-27", "promo": "WWE", "label": "S'Slam", "event": "WWE SummerSlam 2027", "date": "TBA 2027", "query": '"SummerSlam" WWE 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-survivor-27", "promo": "WWE", "label": "Survivor", "event": "WWE Survivor Series 2027", "date": "TBA 2027", "query": '"Survivor Series" WWE 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-raw", "promo": "WWE", "label": "Raw", "event": "WWE Raw (Weekly Broadcast)", "date": "Mondays", "query": '"WWE Raw" tickets WrestleTix', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-nxt", "promo": "WWE", "label": "NXT", "event": "WWE NXT (Weekly Broadcast)", "date": "Tuesdays", "query": '"WWE NXT" tickets WrestleTix', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
+    {"id": "wwe-smackdown", "promo": "WWE", "label": "SmackDown", "event": "WWE SmackDown (Weekly Broadcast)", "date": "Fridays", "query": '"SmackDown" tickets WrestleTix', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
 ]
 
 CANONICAL_IDS = {ev["id"] for ev in DEFAULT_TICKET_EVENTS}
@@ -142,6 +144,23 @@ KNOWN_EVENTS = [
 CORRECTION_RE = re.compile(r"\b(?:corrected|revised|refund|cancelled|postponed|lowered|drop(?:ped)?\s+to)\b", re.I)
 
 
+def build_event_ticket_feeds() -> list[dict]:
+    feeds: list[dict] = []
+    for ev in DEFAULT_TICKET_EVENTS:
+        q = ev.get("query")
+        if not q:
+            continue
+        encoded = urllib.parse.quote_plus(f"({q}) (tickets OR WrestleTix OR attendance OR distributed OR setup) when:30d")
+        feeds.append({
+            "source": f"Tix • {ev['label']}",
+            "category": "Business",
+            "type": "article",
+            "event_id": ev["id"],
+            "url": f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en",
+        })
+    return feeds
+
+
 def merge_default_tickets(prev_events: list[dict]) -> list[dict]:
     prev_by_id = {ev["id"]: ev for ev in prev_events if ev.get("id") in CANONICAL_IDS}
     merged: list[dict] = []
@@ -153,7 +172,7 @@ def merge_default_tickets(prev_events: list[dict]) -> list[dict]:
             floor = MIN_TRUSTED_COUNTS.get(d["id"])
             stale_old = floor is not None and old_dist_raw.isdigit() and int(old_dist_raw) < floor
             if not stale_old:
-                for k in ("distributed", "setup", "available", "getIn", "delta"):
+                for k in ("distributed", "setup", "available", "getIn", "delta", "status"):
                     val = old.get(k)
                     if val and val != "—":
                         ev[k] = val
@@ -181,10 +200,11 @@ def parse_count_token(num_str: str, suffix: str | None) -> int:
 
 def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict]:
     dist_patterns = [
-        re.compile(r"(?:tickets?\s+)?(?:distributed|sold|out)[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
-        re.compile(r"([\d,]+(?:\.\d+)?)\s*(k)?\s+tickets?\s+(?:distributed|sold|out)", re.I),
+        re.compile(r"(?:tickets?\s+)?(?:distributed|sold|out|moved|moving|drawn)[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
+        re.compile(r"([\d,]+(?:\.\d+)?)\s*(k)?\s+(?:tickets?|seats?)\s+(?:distributed|sold|out|moved)", re.I),
+        re.compile(r"(?:attendance|crowd)\s+(?:of|is|at|:)?\s*([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
     ]
-    ticket_context_re = re.compile(r"\b(?:wrestletix|tickets?\s+distributed|tickets?\s+sold|gate|sellout|attendance|presale)\b", re.I)
+    ticket_context_re = re.compile(r"\b(?:wrestletix|tickets?|distributed|sold|gate|sellout|attendance|presale|setup|available)\b", re.I)
     setup_pat = re.compile(r"(?:current\s+)?setup[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
     avail_pat = re.compile(r"available(?:\s+tickets)?[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
     getin_pat = re.compile(r"(?:cheapest|get[- ]in|from)[^$]{0,20}(\$[\d,]+(?:\.\d{2})?)", re.I)
@@ -199,34 +219,57 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
             m = pat.search(blob)
             if m:
                 candidate = parse_count_token(m.group(1), m.group(2))
-                if candidate >= 500:
+                if 500 <= candidate <= 120000:
                     new_dist = candidate
                     break
         if new_dist is None:
             continue
-        matched_ev = next((by_id[ev_id] for ev_id, regex in KNOWN_EVENTS if re.search(regex, blob, re.I) and ev_id in by_id), None)
-        if matched_ev is None:
-            continue
-        floor = MIN_TRUSTED_COUNTS.get(matched_ev["id"])
-        if floor is not None and new_dist < floor and not CORRECTION_RE.search(blob):
-            continue
-        old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
-        if old_dist_str.isdigit():
-            old_dist = int(old_dist_str)
-            if new_dist < old_dist and not CORRECTION_RE.search(blob):
+
+        matched_ids = [ev_id for ev_id, regex in KNOWN_EVENTS if re.search(regex, blob, re.I) and ev_id in by_id]
+        if not matched_ids and item.get("_ticket_event_id") in by_id:
+            matched_ids = [item["_ticket_event_id"]]
+
+        for ev_id in matched_ids:
+            matched_ev = by_id[ev_id]
+            floor = MIN_TRUSTED_COUNTS.get(ev_id)
+            if floor is not None and new_dist < floor and not CORRECTION_RE.search(blob):
                 continue
-            if new_dist != old_dist:
-                diff = new_dist - old_dist
-                matched_ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
-        elif old_dist_str == "—":
-            matched_ev["delta"] = "Live"
-        matched_ev["distributed"] = f"{new_dist:,}"
-        if m_setup := setup_pat.search(blob):
-            matched_ev["setup"] = f"{parse_count_token(m_setup.group(1), m_setup.group(2)):,}"
-        if m_avail := avail_pat.search(blob):
-            matched_ev["available"] = f"{parse_count_token(m_avail.group(1), m_avail.group(2)):,}"
-        if m_getin := getin_pat.search(blob):
-            matched_ev["getIn"] = m_getin.group(1)
+            old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
+            if old_dist_str.isdigit():
+                old_dist = int(old_dist_str)
+                if new_dist < old_dist and not CORRECTION_RE.search(blob):
+                    continue
+                if new_dist != old_dist:
+                    diff = new_dist - old_dist
+                    matched_ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
+            elif old_dist_str == "—":
+                matched_ev["delta"] = "Live"
+            matched_ev["distributed"] = f"{new_dist:,}"
+            if m_setup := setup_pat.search(blob):
+                matched_ev["setup"] = f"{parse_count_token(m_setup.group(1), m_setup.group(2)):,}"
+            if m_avail := avail_pat.search(blob):
+                matched_ev["available"] = f"{parse_count_token(m_avail.group(1), m_avail.group(2)):,}"
+            if m_getin := getin_pat.search(blob):
+                matched_ev["getIn"] = m_getin.group(1)
+    return events
+
+
+def apply_ticket_overrides(events: list[dict]) -> list[dict]:
+    if not OVERRIDE_FILE.exists():
+        return events
+    try:
+        overrides = json.loads(OVERRIDE_FILE.read_text(encoding="utf-8"))
+        if not isinstance(overrides, dict):
+            return events
+    except Exception as exc:
+        print(f"[WARN] Could not read {OVERRIDE_FILE}: {exc}")
+        return events
+    by_id = {ev["id"]: ev for ev in events}
+    for ev_id, patch in overrides.items():
+        if ev_id in by_id and isinstance(patch, dict):
+            for k in ("status", "distributed", "setup", "available", "getIn", "delta", "event", "date"):
+                if k in patch and patch[k] not in (None, ""):
+                    by_id[ev_id][k] = str(patch[k])
     return events
 
 
@@ -328,6 +371,7 @@ def extract_image(item: ET.Element, raw_html: str) -> str:
 def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
     items = []
     root = fetch_xml(cfg["url"])
+    ev_id = cfg.get("event_id")
     if local_name(root.tag) == "feed":
         for entry in [el for el in root if local_name(el.tag) == "entry"][:limit]:
             title = link = pub = summary = image = ""
@@ -347,7 +391,10 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
                         elif sln == "thumbnail" and sub.attrib.get("url"):
                             image = sub.attrib["url"]
             if title and link:
-                items.append({"title": title, "link": link, "source": cfg["source"], "category": cfg["category"], "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": [summary] if summary else [], "image": image, "type": cfg["type"], "spoiler": False})
+                row = {"title": title, "link": link, "source": cfg["source"], "category": cfg["category"], "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": [summary] if summary else [], "image": image, "type": cfg["type"], "spoiler": False}
+                if ev_id:
+                    row["_ticket_event_id"] = ev_id
+                items.append(row)
         return items
 
     for it in [el for el in root.iter() if local_name(el.tag) == "item"][:limit]:
@@ -369,7 +416,10 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
         rich_html = encoded_html or desc_html
         paras = extract_paragraphs(rich_html, max_chars=1500)
         summary = " ".join(paras)[:320] if paras else clean_text(desc_html)[:320]
-        items.append({"title": title, "link": link, "source": cfg["source"], "category": cfg["category"], "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": paras or ([summary] if summary else []), "image": extract_image(it, rich_html), "type": cfg["type"], "spoiler": False})
+        row = {"title": title, "link": link, "source": cfg["source"], "category": cfg["category"], "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": paras or ([summary] if summary else []), "image": extract_image(it, rich_html), "type": cfg["type"], "spoiler": False}
+        if ev_id:
+            row["_ticket_event_id"] = ev_id
+        items.append(row)
     return items
 
 
@@ -451,7 +501,7 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
         for ev in ticket_events if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
-        "### Grzzer Wire v4.9 Hourly Feed & Ticket Sync",
+        "### Grzzer Wire v5.2 Hourly Feed & Ticket Sync",
         f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
         "",
         "#### Active / Tracked Ticket Counts",
@@ -469,6 +519,7 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
 def main() -> None:
     seen_titles: set[str] = set()
     all_items: list[dict] = []
+    ticket_items: list[dict] = []
     health_rows: list[str] = []
 
     for cfg in FEEDS:
@@ -484,25 +535,36 @@ def main() -> None:
             print(f"[WARN] {cfg['source']} failed: {exc}")
             health_rows.append(f"| {cfg['source']} | {cfg['category']} | WARN | 0 |")
 
+    for t_cfg in build_event_ticket_feeds():
+        try:
+            fetched = parse_feed(t_cfg, limit=6)
+            ticket_items.extend(fetched)
+        except Exception as exc:
+            print(f"[WARN] {t_cfg['source']} failed: {exc}")
+
     all_items.sort(key=sort_key, reverse=True)
     social_items = fetch_social_feeds(health_rows, limit_per_feed=8, max_total=30)
     counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
-    ticket_events = parse_ticket_updates(all_items, load_previous_tickets())
+
+    ticket_events = parse_ticket_updates(ticket_items + all_items, load_previous_tickets())
+    ticket_events = apply_ticket_overrides(ticket_events)
     ticket_history = update_ticket_history(ticket_events)
+
+    clean_events = [{k: v for k, v in ev.items() if k != "query"} for ev in ticket_events]
 
     output = {
         "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
         "countsByCategory": counts_by_cat,
         "trending": compute_trending(all_items),
-        "ticketBanner": ticket_events[0],
-        "ticketEvents": ticket_events,
+        "ticketBanner": clean_events[0],
+        "ticketEvents": clean_events,
         "ticketHistory": ticket_history,
         "social": social_items,
         "ticker": [{"title": x["title"], "link": x["link"]} for x in all_items if x["type"] == "article"][:16],
         "items": all_items,
     }
     OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
-    write_summary(health_rows, len(all_items), len(social_items), ticket_events)
+    write_summary(health_rows, len(all_items), len(social_items), clean_events)
 
 
 if __name__ == "__main__":
