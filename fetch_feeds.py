@@ -56,6 +56,8 @@ FEEDS = [
     {"source": "YouTube • AEW Wrestling", "category": "AEW", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA"},
     {"source": "YouTube • WWE", "category": "WWE", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg"},
     {"source": "YouTube • Marvel Entertainment", "category": "Marvel", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA"},
+    {"source": "YouTube • ScreenCrush", "category": "Marvel", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgMJGv4cQl8-q71AyFeFmtg"},
+    {"source": "YouTube • New Rockstars", "category": "Marvel", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7yRILFFJ2QZCykymr8LPwA"},
     {"source": "YouTube • Smosh", "category": "YouTube", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg"},
     {"source": "YouTube • NY Jets", "category": "Jets", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCROj9vBjc4ZW3AL4cd_BjHg"},
     {"source": "YouTube • NY Jets 2", "category": "Jets", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL_OEjsHTwsHK6WKWs7s7Uw"},
@@ -499,4 +501,9 @@ def main() -> None:
         "ticker": [{"title": x["title"], "link": x["link"]} for x in all_items if x["type"] == "article"][:16],
         "items": all_items,
     }
-    OUT_FILE.write
+    OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
+    write_summary(health_rows, len(all_items), len(social_items), ticket_events)
+
+
+if __name__ == "__main__":
+    main()
