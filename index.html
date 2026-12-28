@@ -426,6 +426,7 @@
     const BIZ_RE = /\b(ratings?|demo|viewers?|wrestlenomics|wrestletix|ticket|gate|sellout|attendance|media\s*rights|wbd|warner|skydance|tko|netflix|valuation|revenue|contract|deal|streaming|triller|collective)\b/i;
 
     let feed = FALLBACK;
+    let fallbackSocial = [];
     let view = "Home", filter = "All", tixPromo = "ALL", tixIdx = 0, drawerIdx = -1;
     let saved = new Set();
 
@@ -448,6 +449,19 @@
     function closeVideoModal() {
       document.getElementById("videoModal").classList.remove("open");
       document.getElementById("videoFrame").innerHTML = "";
+    }
+
+    async function loadFallbackSocial() {
+      try {
+        const res = await fetch(`./social_posts.json?t=${Date.now()}`, { cache: "no-store" });
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data)) {
+            fallbackSocial = data;
+            render();
+          }
+        }
+      } catch (_) {}
     }
 
     async function loadFeed() {
@@ -530,13 +544,13 @@
     }
 
     function renderXTimeline() {
-      const posts = Array.isArray(feed.social) ? feed.social : [];
+      const posts = (Array.isArray(feed.social) && feed.social.length) ? feed.social : fallbackSocial;
       if (!posts.length) {
         return `
           <div class="rail-card">
             <h4>X Timeline • @grzzer1</h4>
             <div style="font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:10px;">
-              Live X embeds are currently stalled or blocked by X/browser shields. Add an RSS bridge URL to <code>SOCIAL_FEEDS</code> in <code>fetch_feeds.py</code> to stream posts here.
+              No bridge feed configured yet. Add a JSON array to <code>social_posts.json</code> or <code>GRZZER_SOCIAL_FEEDS_JSON</code> to populate posts.
             </div>
             <div style="display:flex;flex-wrap:wrap;gap:6px;">
               <a class="btn" style="text-decoration:none;" href="https://x.com/grzzer1" target="_blank" rel="noopener">@grzzer1 ↗</a>
@@ -818,6 +832,7 @@
       else if (drawerIdx >= 0 && (e.key === "ArrowLeft" || e.key.toLowerCase() === "k")) stepDrawer(-1);
     });
 
+    loadFallbackSocial();
     loadFeed();
   </script>
 </body>
