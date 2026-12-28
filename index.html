@@ -623,6 +623,8 @@
         ? allEvents
         : allEvents.filter(e => (e.promo || "").toUpperCase() === tixPromo);
       const list = events.length ? events : allEvents;
+      const revPos = list.findIndex(e => e.id === "rev2027");
+      if (tixIdx === 0 && revPos > 0 && tixPromo === "ALL") tixIdx = revPos;
       if (tixIdx >= list.length) tixIdx = 0;
       const t = list[tixIdx];
       const dist = parseInt(String(t.distributed || "").replace(/,/g, ""), 10);
