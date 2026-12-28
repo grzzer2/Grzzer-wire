@@ -273,6 +273,10 @@ DEFAULT_TICKET_EVENTS = [
 
 CANONICAL_IDS = {ev["id"] for ev in DEFAULT_TICKET_EVENTS}
 
+MIN_TRUSTED_COUNTS = {
+    "rev2027": 16944,
+}
+
 KNOWN_EVENTS = [
     ("rev2027", r"revolution.*(?:sofi|2027|inglewood)|aew\s+revolution"),
     ("aew-dynasty-27", r"\baew\s+dynasty\b"),
@@ -309,10 +313,18 @@ def merge_default_tickets(prev_events: list[dict]) -> list[dict]:
         ev = copy.deepcopy(d)
         old = prev_by_id.get(d["id"])
         if old:
-            for k in ("distributed", "setup", "available", "getIn", "delta"):
-                val = old.get(k)
-                if val and val != "—":
-                    ev[k] = val
+            old_dist_raw = str(old.get("distributed", "")).replace(",", "")
+            floor = MIN_TRUSTED_COUNTS.get(d["id"])
+            stale_old = (
+                floor is not None
+                and old_dist_raw.isdigit()
+                and int(old_dist_raw) < floor
+            )
+            if not stale_old:
+                for k in ("distributed", "setup", "available", "getIn", "delta"):
+                    val = old.get(k)
+                    if val and val != "—":
+                        ev[k] = val
         merged.append(ev)
     return merged
 
@@ -376,10 +388,13 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
         if matched_ev is None:
             continue
 
+        floor = MIN_TRUSTED_COUNTS.get(matched_ev["id"])
+        if floor is not None and new_dist < floor and not CORRECTION_RE.search(blob):
+            continue
+
         old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
         if old_dist_str.isdigit():
             old_dist = int(old_dist_str)
-            # Reject stale/noisy lower parses unless explicitly flagged as a correction/drop.
             if new_dist < old_dist and not CORRECTION_RE.search(blob):
                 continue
             if new_dist != old_dist:
@@ -407,6 +422,12 @@ def sanitize_ticket_history(history: dict[str, list[dict]], events: list[dict]) 
     for ev in events:
         ev_id = ev["id"]
         series = history.get(ev_id) or []
+        floor = MIN_TRUSTED_COUNTS.get(ev_id)
+        if floor is not None:
+            series = [
+                pt for pt in series
+                if isinstance(pt.get("v"), (int, float)) and pt["v"] >= floor
+            ]
         dist_raw = str(ev.get("distributed", "")).replace(",", "")
         if dist_raw.isdigit() and series:
             current_val = int(dist_raw)
@@ -440,6 +461,13 @@ def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
         if not series or series[-1].get("t", "")[:13] != now_iso[:13] or series[-1].get("v") != dist_val:
             series.append({"t": now_iso, "v": dist_val})
         history[ev["id"]] = series[-48:]
+
+    for ev_id, floor in MIN_TRUSTED_COUNTS.items():
+        if ev_id in history:
+            history[ev_id] = [
+                pt for pt in history[ev_id]
+                if isinstance(pt.get("v"), (int, float)) and pt["v"] >= floor
+            ]
 
     HISTORY_FILE.write_text(json.dumps(history, indent=2), encoding="utf-8")
     return history
