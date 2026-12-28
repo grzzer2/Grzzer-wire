@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T02:06:27.573357+00:00",
+  "updatedAt": "2026-12-28T02:15:48.406811+00:00",
   "countsByCategory": {
     "AEW": 36,
-    "Giants": 12,
+    "Giants": 23,
     "Jets": 23,
+    "Marvel": 24,
     "Business": 68,
-    "WWE": 30,
-    "Marvel": 12
+    "WWE": 30
   },
   "trending": [
     {
@@ -20,44 +20,56 @@
       "count": 22
     },
     {
-      "label": "Tickets / Gate",
-      "query": "Tickets",
-      "count": 18
-    },
-    {
-      "label": "Contracts",
-      "query": "Contracts",
-      "count": 13
-    },
-    {
-      "label": "Revolution",
-      "query": "Revolution",
-      "count": 11
-    },
-    {
       "label": "Giants",
       "query": "Giants",
-      "count": 11
+      "count": 22
+    },
+    {
+      "label": "Tickets / Gate",
+      "query": "Tickets",
+      "count": 19
     },
     {
       "label": "Doomsday / MCU",
       "query": "Doomsday",
-      "count": 9
+      "count": 19
+    },
+    {
+      "label": "Contracts",
+      "query": "Contracts",
+      "count": 14
+    },
+    {
+      "label": "Revolution",
+      "query": "Revolution",
+      "count": 10
     }
   ],
   "ticketBanner": {
-    "id": "aew-dynasty-27",
+    "id": "rev2027",
     "promo": "AEW",
-    "label": "Dynasty",
-    "event": "AEW Dynasty • M&S Bank Arena (Liverpool)",
-    "date": "Feb 7, 2027",
-    "distributed": "—",
-    "setup": "—",
-    "available": "—",
-    "getIn": "—",
-    "delta": "Tracking"
+    "label": "AEW Rev",
+    "event": "AEW Revolution 2027 • SoFi Stadium",
+    "date": "Apr 10, 2027",
+    "distributed": "12,000",
+    "setup": "25,358",
+    "available": "7,715",
+    "getIn": "$78.95",
+    "delta": "-5,643"
   },
   "ticketEvents": [
+    {
+      "id": "rev2027",
+      "promo": "AEW",
+      "label": "AEW Rev",
+      "event": "AEW Revolution 2027 • SoFi Stadium",
+      "date": "Apr 10, 2027",
+      "distributed": "12,000",
+      "setup": "25,358",
+      "available": "7,715",
+      "getIn": "$78.95",
+      "delta": "-5,643"
+    },
     {
       "id": "aew-dynasty-27",
       "promo": "AEW",
@@ -81,18 +93,6 @@
       "available": "—",
       "getIn": "—",
       "delta": "Tracking"
-    },
-    {
-      "id": "rev2027",
-      "promo": "AEW",
-      "label": "AEW Rev",
-      "event": "AEW Revolution 2027 • SoFi Stadium",
-      "date": "Apr 10, 2027",
-      "distributed": "12,000",
-      "setup": "25,358",
-      "available": "7,715",
-      "getIn": "$78.95",
-      "delta": "-5,643"
     },
     {
       "id": "aew-don-27",
@@ -338,7 +338,7 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-28T02:06Z",
+        "t": "2026-12-28T02:15Z",
         "v": 12000
       }
     ]
@@ -348,6 +348,10 @@
     {
       "title": "Tim Heidecker set for AEW Halftime Havoc, streaming details announced",
       "link": "https://www.f4wonline.com/news/aew/tim-heidecker-set-for-aew-halftime-havoc-streaming-details-announced/"
+    },
+    {
+      "title": "How to watch Detroit Lions vs. New York Giants Week 16 game - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEZfNXJ3WC1GaHZjcWxIcEdHaUlXek5aLVVPREVHaV8xelZub3RaeUNzZmFqTm15VUFvdlJDQVAwbldSLVFoOXBubUhadlNYUUcyS0k0bV95MWdzYVhmY1hqa2hwMzNiNEMwdTFDQUtFZmhaSVZMR20tNmlXQXU2TmtFYzlINHdIeUpF?oc=5"
     },
     {
       "title": "Giants are in NFC East drivers seat ahead of critical Lions matchup - New York Post",
@@ -362,16 +366,16 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcjVOMEdldFBFZ0ZaRmZPTHRKTXh4cXRtTWZrckxTbUxiQUEzamtYTlR6TjdreG1SdjdWaGlCNlJFSENjV3hWNEwweFFsczN4ellNTWJHMV9ReC1VVXdPMUNnOWltX1ZQZFpBUEZ1Z3VFXzlWc0V6Qmltc2s?oc=5"
     },
     {
-      "title": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdGlLLUtHSjVJQ0tLY0IwdU1wd2hReWZuSGZTR2doT3NSTFNrMUxzR0dtYmt2YlVrNU5KOFd1SDJmRm1oWVRFU2FvaUZuVnpfYUU0TkJ3SHhKQm8?oc=5"
-    },
-    {
       "title": "How far ahead in the NFC East standings are the Giants after the Commanders game? - Big Blue View",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmRCVjd6cDZ6ZGUtSDVEazRNcE1DYjhiY1d6dGc3X1N3b2xzYnZUclFZR0RYLUFObjFNX2lJbTZVeUJEMFFpUjNCR0pZOTBNSkoxc0xPSUFEODRabGpKRnl2bGllRHcyVEM4N2lsdzFnR2htNWF3SEk1MlEtU0pLdTJURlJYSGZGVGZQaUVlUUhpS1ZyNmp5VmxwLTd1WE00M3h2ZnVEU3pQWUVpRXU1WTZhMzBQY3JUYl9ZSW9WcUtLbUswS2FIYnFnNA?oc=5"
     },
     {
       "title": "Zack Sabre Jr. explains why he wants to remain with NJPW",
       "link": "https://www.f4wonline.com/news/new-japan/zack-sabre-jr-explains-why-he-wants-to-remain-with-njpw/"
+    },
+    {
+      "title": "After Watching Avengers: Doomsday, There’s One MCU Project I Really Wish We Would’ve Gotten First - Cinemablend",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm9rNURiRnU0azdmTlVzU3pLUkVxZjNXdEdCQTJHSFcybjRFbXhVNGVFbWNMc1VTOUpyRmUwV2ZzUG01OWtyd3dKQm5mTkFDYTNDY2xqck5jU2NHN2dEeXlCaGxIdUZVUmI3SXBxeF94X3Jsc1NuNTRDN2Y3cHV2c0xCOUNLelZCd0liejh5cEZFUWE5ejJJOVdCWTczZFhtUWd1aFZhaXIzMzhZ?oc=5"
     },
     {
       "title": "New York Jets Postgame Quotes 12/27 - New England Patriots",
@@ -398,16 +402,12 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVE5SS1NFSlBRUF82dGVaOHozSHhPb21JTGY5cjl2bGZqc0FMaXBkalZhYjdzVS1vZm54QTl6ZHByMDIyYWo2cU5qMk1yOUdLYVdDRklPTmhBOHFXeXFpYWp4NDM4MFdKSE9qSE9jQ0s0VFRSRXVnbmx0TTZZbzZ6eVpn?oc=5"
     },
     {
-      "title": "Daniel Jones flounders in first start for Falcons - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEN0dTNlRU1HdVpYQTVZWEg0UDNIN3BsZ1NpM3F4dWNVZlNUMjg2QVZUaDkyX3ZWaXdGOHlUVVBOc0VKWnM3TFpadU1wZXg5WkwxTUdXNTB5WjR0R0puaGk4bXZyU2Y3WnZsSUxwVWNlRTRrSnY1U1g3TnlHRC1EbVBnclI0anUtQ3M5Zkg5dHA?oc=5"
+      "title": "‘Avengers: Doomsday’ US box office climbs to $637m as 2026 eyes $10.5bn - Screen Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakRzZFBwRjQwb3NTS2xhY0Z3dFQ5eGg3clBEcnM2cUQtbmJ1ZWdCVmFGcXpVUnZmbFZ6R0VfMnJtU1BtN0xYZ0JZclgwYXVXa0Y3N3VoWDBTdTJRb25aZk5zaXc2a196SjFRbmh6LWJUR25mUnFHVDBqZlRMRGlmNTFuZE9XWDRYN1Y4cEp2OGZwQUNBSEVGbVlpNUVaWVBhdEQ4bzJtVWtORUJjTmM0ekowZDNJdw?oc=5"
     },
     {
-      "title": "Daily Update: Tessa Blanchard & Esfinge marry, WWE MSG & AAA house show notes",
-      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-tessa-blanchard-esfinge-marry-wwe-msg-aaa-house-show-notes/"
-    },
-    {
-      "title": "WOL Sunday: A deep dive into the first six months of the pro wrestling year",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-2026-pro-wrestling-year-review-aew-wwe-tna-japan-mexico/"
+      "title": "Experts release new Giants vs. Lions MNF predictions after Paulson Adebo and Deonte Banks ruled out - SILive.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdEh6WXpsaC1BTkhBcGNFeXJjODU1UzJrQjBTblBoLUFWLXRzUTg2anV0ZzgxQXlhUS1Ib0J6a0dDaVI1alM1MjFab09XTzZRV0JlRjZZcVE5UXZPYUZXQVFiNWxqQXd5YjgzNURuYXdZcHp2Y1E1MUg1Ul9pdEsyVmxGSW1ValhBS3h5OFdzTnVnT3prZHE1dlQ0M3VwUExMNm9FLURMQlliUmJUYnR2clRNb2JzLThtcG10ZTN4azRFMUJZWF8zX05Vc0sweDBROHZXUHJlSUFnZw?oc=5"
     }
   ],
   "items": [
@@ -426,6 +426,20 @@
         "AEW announced the participants following Saturday’s Collision. David Finlay, Clark Connors, Ace Austin, Shane Taylor, Trish Adora, Shawn Dean & Carlie Bravo will take on Jon Moxley, Marina Shafir, Claudio Castagnoli, Wheeler Yuta, Orange Cassidy, Roderick Strong & Kyle O’Reilly."
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/HahCfrCXcAAjyBH.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "How to watch Detroit Lions vs. New York Giants Week 16 game - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEZfNXJ3WC1GaHZjcWxIcEdHaUlXek5aLVVPREVHaV8xelZub3RaeUNzZmFqTm15VUFvdlJDQVAwbldSLVFoOXBubUhadlNYUUcyS0k0bV95MWdzYVhmY1hqa2hwMzNiNEMwdTFDQUtFZmhaSVZMR20tNmlXQXU2TmtFYzlINHdIeUpF?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 01:29:10 GMT",
+      "summary": "How to watch Detroit Lions vs. New York Giants Week 16 game CBS News",
+      "content": [
+        "How to watch Detroit Lions vs. New York Giants Week 16 game CBS News"
+      ],
+      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -493,23 +507,9 @@
       "spoiler": false
     },
     {
-      "title": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdGlLLUtHSjVJQ0tLY0IwdU1wd2hReWZuSGZTR2doT3NSTFNrMUxzR0dtYmt2YlVrNU5KOFd1SDJmRm1oWVRFU2FvaUZuVnpfYUU0TkJ3SHhKQm8?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Mon, 28 Dec 2026 00:42:58 GMT",
-      "summary": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap ESPN",
-      "content": [
-        "Jets 34-0 Patriots (Dec 27, 2026) Game Recap ESPN"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "How far ahead in the NFC East standings are the Giants after the Commanders game? - Big Blue View",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmRCVjd6cDZ6ZGUtSDVEazRNcE1DYjhiY1d6dGc3X1N3b2xzYnZUclFZR0RYLUFObjFNX2lJbTZVeUJEMFFpUjNCR0pZOTBNSkoxc0xPSUFEODRabGpKRnl2bGllRHcyVEM4N2lsdzFnR2htNWF3SEk1MlEtU0pLdTJURlJYSGZGVGZQaUVlUUhpS1ZyNmp5VmxwLTd1WE00M3h2ZnVEU3pQWUVpRXU1WTZhMzBQY3JUYl9ZSW9WcUtLbUswS2FIYnFnNA?oc=5",
-      "source": "Giants Beat / SNY / Post",
+      "source": "Giants Web Wire",
       "category": "Giants",
       "pubDate": "Mon, 28 Dec 2026 00:36:00 GMT",
       "summary": "How far ahead in the NFC East standings are the Giants after the Commanders game? Big Blue View",
@@ -553,6 +553,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/Lsfpl028uis/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "After Watching Avengers: Doomsday, There’s One MCU Project I Really Wish We Would’ve Gotten First - Cinemablend",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm9rNURiRnU0azdmTlVzU3pLUkVxZjNXdEdCQTJHSFcybjRFbXhVNGVFbWNMc1VTOUpyRmUwV2ZzUG01OWtyd3dKQm5mTkFDYTNDY2xqck5jU2NHN2dEeXlCaGxIdUZVUmI3SXBxeF94X3Jsc1NuNTRDN2Y3cHV2c0xCOUNLelZCd0liejh5cEZFUWE5ejJJOVdCWTczZFhtUWd1aFZhaXIzMzhZ?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 00:21:39 GMT",
+      "summary": "After Watching Avengers: Doomsday, There’s One MCU Project I Really Wish We Would’ve Gotten First Cinemablend",
+      "content": [
+        "After Watching Avengers: Doomsday, There’s One MCU Project I Really Wish We Would’ve Gotten First Cinemablend"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -714,6 +728,20 @@
       "spoiler": false
     },
     {
+      "title": "‘Avengers: Doomsday’ US box office climbs to $637m as 2026 eyes $10.5bn - Screen Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakRzZFBwRjQwb3NTS2xhY0Z3dFQ5eGg3clBEcnM2cUQtbmJ1ZWdCVmFGcXpVUnZmbFZ6R0VfMnJtU1BtN0xYZ0JZclgwYXVXa0Y3N3VoWDBTdTJRb25aZk5zaXc2a196SjFRbmh6LWJUR25mUnFHVDBqZlRMRGlmNTFuZE9XWDRYN1Y4cEp2OGZwQUNBSEVGbVlpNUVaWVBhdEQ4bzJtVWtORUJjTmM0ekowZDNJdw?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 23:31:17 GMT",
+      "summary": "‘Avengers: Doomsday’ US box office climbs to $637m as 2026 eyes $10.5bn Screen Daily",
+      "content": [
+        "‘Avengers: Doomsday’ US box office climbs to $637m as 2026 eyes $10.5bn Screen Daily"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "ricochet gave darby allin EVERYTHING!!",
       "link": "https://www.youtube.com/shorts/IMmwI6q-yWA",
       "source": "YouTube • AEW Wrestling",
@@ -725,6 +753,34 @@
       ],
       "image": "https://i2.ytimg.com/vi/IMmwI6q-yWA/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Experts release new Giants vs. Lions MNF predictions after Paulson Adebo and Deonte Banks ruled out - SILive.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdEh6WXpsaC1BTkhBcGNFeXJjODU1UzJrQjBTblBoLUFWLXRzUTg2anV0ZzgxQXlhUS1Ib0J6a0dDaVI1alM1MjFab09XTzZRV0JlRjZZcVE5UXZPYUZXQVFiNWxqQXd5YjgzNURuYXdZcHp2Y1E1MUg1Ul9pdEsyVmxGSW1ValhBS3h5OFdzTnVnT3prZHE1dlQ0M3VwUExMNm9FLURMQlliUmJUYnR2clRNb2JzLThtcG10ZTN4azRFMUJZWF8zX05Vc0sweDBROHZXUHJlSUFnZw?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 23:30:00 GMT",
+      "summary": "Experts release new Giants vs. Lions MNF predictions after Paulson Adebo and Deonte Banks ruled out SILive.com",
+      "content": [
+        "Experts release new Giants vs. Lions MNF predictions after Paulson Adebo and Deonte Banks ruled out SILive.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Giants' Jaxson Dart Rumors Were Always Ridiculous - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmd5M3JRbEsxTl9tczF5eGFvZ0FyX3RBY25BMFJ4a3RwcDZ3QUp6Slp5bW1WUkFzM3Y0enRwTG1lR3FQSVpRd3gyN3NqNVJiWUwxa0JuV2luelNIYTgyMENqTFk5NmQtQktXUmFGbWZfX0NObjdScDcyaC1GX2h5Q2RyaHFiWEdfQy0w?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 23:24:49 GMT",
+      "summary": "New York Giants' Jaxson Dart Rumors Were Always Ridiculous Yahoo Sports",
+      "content": [
+        "New York Giants' Jaxson Dart Rumors Were Always Ridiculous Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -866,6 +922,20 @@
       "spoiler": false
     },
     {
+      "title": "AAA’s Mystery Masked Man Speculation Takes Another Turn After Donovan Dijak’s Tweet - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVFFGb3h0SjFDcVZUM0FzR2g5R0FISWNUV1dpQm5pUkFYWVpaNy1rLWxJb1hJRGhkUWxyaTBOalR0SkU0V0JZeVF4bEtnNlVDWDV4eFc0WkJWSk5BY1dySG05ajNmekJqbmhkRTFWMUlSVk55WHlHZkZEUVg5Si1EWC1KYnJGdGdUakRnVXlKU1lSXzRjVWt6b1hkaDBHRk9UX2plUWd1NWpIcmZTTmhNTDYxYW9lWDhSLVVvMU9FRnQtMVNnMzlaRG5WMHB6bWZUejByZUNZbmgyelU5em1scXRR?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Sun, 27 Dec 2026 22:58:50 GMT",
+      "summary": "AAA’s Mystery Masked Man Speculation Takes Another Turn After Donovan Dijak’s Tweet NewsBreak: Local News & Alerts",
+      "content": [
+        "AAA’s Mystery Masked Man Speculation Takes Another Turn After Donovan Dijak’s Tweet NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "That's a Jets DUB #nyjets #nfl #shorts #win",
       "link": "https://www.youtube.com/shorts/lWfCFjHrREI",
       "source": "YouTube • NY Jets",
@@ -936,6 +1006,20 @@
       "spoiler": false
     },
     {
+      "title": "How to watch Detroit Lions vs New York Giants NFL game LIVE: Lions and Giants both eyeing up divisional crowns, online streams, TV channels, and kick-off time - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFJKUlNxcXUzcXk3Vk40SkR4Yi03MFlTWDNVdWs4MTlMUDgzQl9nemtYekppcHVtcTNYVDRQM3VUaVpXaFRtSlpxemFzajE0YndvTC1kS040c3k0RzU0Sm1JMTR4a1FEbTljWWZJYy1ST3RKTUlJTXp5ckstcGZhN1FLSkVESTZENnJJYktWU2FpODhOLUx5THBRei1LM1hJc1RxaTc5R1NTVjFuNVFxdVNvenBmUDVWNlB5Nw?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 22:42:36 GMT",
+      "summary": "How to watch Detroit Lions vs New York Giants NFL game LIVE: Lions and Giants both eyeing up divisional crowns, online streams, TV channels, and kick-off time Goal.com",
+      "content": [
+        "How to watch Detroit Lions vs New York Giants NFL game LIVE: Lions and Giants both eyeing up divisional crowns, online streams, TV channels, and kick-off time Goal.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Cade Klubnik and Jets React to Shutout Win Over Patriots | Press Pass",
       "link": "https://www.youtube.com/watch?v=3d4AvOHfg3U",
       "source": "YouTube • NY Jets",
@@ -947,6 +1031,48 @@
       ],
       "image": "https://i4.ytimg.com/vi/3d4AvOHfg3U/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "NY Jets’ Woody Johnson speaks on Aaron Glenn’s job security - Jets X-Factor",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjA4TjlZNXZCc1NmSEVldnBwZE84dUZtR1IzV0xGVllTSUpJbENGRmhKMVpMQkFHVHFmU0k5dHFPQmt6QzhYNnNZNXRuYjRqb1BlUVZDeGZOMVRxWGF1WmMzdlY1bm40S1V2RThKczJvQjdTMWNHNkcxckFEMXBFdG50RG1ITFhrOUtPeFFKSS1iOG5qZC1Sbw?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 22:39:05 GMT",
+      "summary": "NY Jets’ Woody Johnson speaks on Aaron Glenn’s job security Jets X-Factor",
+      "content": [
+        "NY Jets’ Woody Johnson speaks on Aaron Glenn’s job security Jets X-Factor"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets Are Straight-A Students on New England Patriots Report Card - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkRRX2QzVHNtZWNueFlwMnRiOGRpVjA4bHR4RkEtTEZPOUd5TFpwRjBGOEFhbDZ6R2pibDBLQXNUQ0dPUG5GOEl6c2JZSnd4X3Y0MnFmNW91YW5kVmxqX254aUlrcHpodkdld3E5Mmh3TXRJLXhRbVJ5RUNLclA1TEVVU1pUTVBtWl91YThJOHp6dw?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 22:33:18 GMT",
+      "summary": "New York Jets Are Straight-A Students on New England Patriots Report Card Yahoo Sports",
+      "content": [
+        "New York Jets Are Straight-A Students on New England Patriots Report Card Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark - Entertainment Weekly",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 22:31:49 GMT",
+      "summary": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark Entertainment Weekly",
+      "content": [
+        "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark Entertainment Weekly"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -992,6 +1118,34 @@
       "spoiler": false
     },
     {
+      "title": "NFL playoff picture: How the Giants can clinch the NFC East in Week 16 - SB Nation",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXVDMUNPOGdsUVo4dzRBbzJfandGQWh4WGQzMU5URWZaSHdTR1QyX0o0THg0clQtNVlyZlBIdHF6bVEwX1ViUlpERWliMjhuTG9EcnNGTFlqNDhJZ3ZBSElLUzh0dm9xZWY1aEtQNlNvNG8zQ1loVU5kSFlfMTVCV1Q3aWc2NlpnQlBNUkt4VXVMODBBa19ETGRJZHRwbU9U?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 22:30:02 GMT",
+      "summary": "NFL playoff picture: How the Giants can clinch the NFC East in Week 16 SB Nation",
+      "content": [
+        "NFL playoff picture: How the Giants can clinch the NFC East in Week 16 SB Nation"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. - KSAT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb284WEhUNlpMNF9MTWlXVWFKWTRzNjROUGJwaFJDQl9fd0U4WXpMOHNzclRCN3ZOYmszS0ZxN1cwS1hDREgzRkZVYzFrUGh2dF9hMXJSMG5sdzJRZmdHVVRFUWRvcVVtejNKRG8tZmtBNGdNNFp3aXNqcWxqRjNfUWZtai1HR291VUt0OVFMYnZkVVhuNUxGQ1I4OGtuLU9mUkRvTmp3bWRfTjBCcnE3XzdjclBqZmdOTS1OZ3kya1NqQ25NWUdDVFN1R2Z1SWM?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 22:29:30 GMT",
+      "summary": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. KSAT",
+      "content": [
+        "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S. KSAT"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "The Unfortunate Reality For WWE's Seth Rollins - Bleacher Report",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0daa2habi1Yd010WFRUTHhDampKY2pIdlBQd01iamlMbG9sRncwR2tOYXFLcF9FdXExRjBvellmMWlfci00d1ZyWTZ6T3FYU242dE96Y3JseDJ1a21vMU0wZk1JU2toRVRHQ1o4ZXVvZnZMYnAwbXE2NTdTOW9BN1Q4RWs5WVJraUE?oc=5",
       "source": "WWE Web Wire",
@@ -1028,6 +1182,34 @@
       "summary": "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots New York Post",
       "content": [
         "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Is Marvel’s Most Devastating Movie if You’re a Parent - Polygon.com",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZkdnTG1vX1JBZk9vSk1IR2lpVnNTX1VaSzRvSlJOMzFQWXVNU2NNdzdqTDhBYkdETVBYMjB4QmJmZlpBSzVzMGRySkw0MnNneE5xSWxpTV9iZEQ5SGh0aHBDQWJZaXhs?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 22:00:17 GMT",
+      "summary": "‘Avengers: Doomsday’ Is Marvel’s Most Devastating Movie if You’re a Parent Polygon.com",
+      "content": [
+        "‘Avengers: Doomsday’ Is Marvel’s Most Devastating Movie if You’re a Parent Polygon.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "\"Avengers: Doomsday\" is a Multiverse of Mediocrity and Missed Opportunities - Cinemasters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekY5d2dBV2Zid0JlZld5UjJJZDVFUng2UkZDQ3JnN3E4RVA3Z3h5VWZYdnpHS3hYYi1FVFp4enpybVhuZ19hMG1GWXE1SWd2TEFUbjVBcnJpZnNCQkhMeEozcTRqdzN6dUVtbExPX3lxbXJqZTlQaXJVazk0eUtSdFh2cEJNc2doQlVFSUNDSFZNdkhEWmMxVm1TNnROZEVDRFlLbW5ZY18?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 21:58:02 GMT",
+      "summary": "\"Avengers: Doomsday\" is a Multiverse of Mediocrity and Missed Opportunities Cinemasters",
+      "content": [
+        "\"Avengers: Doomsday\" is a Multiverse of Mediocrity and Missed Opportunities Cinemasters"
       ],
       "image": "",
       "type": "article",
@@ -1146,20 +1328,6 @@
       "spoiler": false
     },
     {
-      "title": "Patriots at Jets Full Game Highlights | NFL Week 16 - New England Patriots",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNW1zX0JmaE9fbmJvOC16TkJMQVFaR0hDYTdwclBqU2gzb3ZFckdNSi15YXF0SnFYbHZrOF9HX1JVeXNXbkxrQVBHRUxiUlNFZm5kTUIxNVlINGxSV2w5NHlhSkMxQXJRZ1ZFc192bkx2ZUNDeGh6RlEwQktoelNZX2RYc3gyZ0U?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sun, 27 Dec 2026 21:28:05 GMT",
-      "summary": "Patriots at Jets Full Game Highlights | NFL Week 16 New England Patriots",
-      "content": [
-        "Patriots at Jets Full Game Highlights | NFL Week 16 New England Patriots"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Aaron Glenn Postgame Press Conference (12/27) | New York Jets vs. New England Patriots | Week 16",
       "link": "https://www.youtube.com/watch?v=fbwe2POF_LQ",
       "source": "YouTube • NY Jets",
@@ -1185,6 +1353,20 @@
       ],
       "image": "https://i4.ytimg.com/vi/Kfd5x2np-IQ/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "'Avengers: Doomsday' second weekend box office – How did it hold up? - The Daily Telegram",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0w1MldDMVU3eXZPTDZ3bk13VkNQdUxGR0U2OTlTVF9ETUdaQUpkVHRQSnJHeTdYdzlOeDZKckxWNmgzZ2xPMVJZRHpsQVBqOUE0MzlGalBFbXJjVmFEQmllelJGSFFMS29uQXZJWVkwRHdRV2hGVjFBYnVzdGFhZEE1RkNacmt0UkR5SmFMQnNVcmk3MndIOENVMjFMV3RUNHEtVExWWmRRd1RFTW9MV3N0SGhQTGhCYWZfRHJ3?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 21:20:00 GMT",
+      "summary": "'Avengers: Doomsday' second weekend box office – How did it hold up? The Daily Telegram",
+      "content": [
+        "'Avengers: Doomsday' second weekend box office – How did it hold up? The Daily Telegram"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -1314,6 +1496,34 @@
       "spoiler": false
     },
     {
+      "title": "NY Giants reportedly decide QB plan with JJ McCarthy, Jaxson Dart for 2026 and 2027 - Bolavip US",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkRNSTRYMTZGQlBHMVRsTHlFcWM3aWZicWpISkFINkZoQlVHSzFCYmdpMVh4cGx5SEI2RDZXaFF5TDg3a0NIRlB6TE5uZU5mUS10NHRUSHVBekFtVzVJTjFMUkkxTV9BS2hsbHJnTDg2cm9kWEFrVkx4TDkzMXRDVW00djhBVE15emQtT00wMjVLVWFtTHIweUM4M3UxWHVmemd5SUp3VF9vUktWR0HSAbMBQVVfeXFMUDdVendMWUplQU10ak92QWVKVG1nbHppNl9iZkRLbjFQalFDNlZMMFI5bi1FNE8xSjdFT2R2RnhMd09CMlNRNGpNLXpXRkgyMENVS2QxR2l3QlBha004cWp6MlM5RXU5MWNEcmNSSld3a0dXMHN2QmVJV3NTVl9oSWk1cklyRXVjaUg0aUVRZngwVXBmbmZ2UG10emMySVd6cE1oRkdoc0lfRWtKU2lCSGpTZmc?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 20:46:16 GMT",
+      "summary": "NY Giants reportedly decide QB plan with JJ McCarthy, Jaxson Dart for 2026 and 2027 Bolavip US",
+      "content": [
+        "NY Giants reportedly decide QB plan with JJ McCarthy, Jaxson Dart for 2026 and 2027 Bolavip US"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office - The Hollywood Reporter",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2t4MURQUmxtU01VWllKNkppQ2FyMWtsQkJXSDJ5Qy15cVdpeVVVOWJKNTBGLXJsWlpobW1OV3lKVHJvOUtaQkwtc1RMaHp4T21QaUFnRkhGMk1oTkl5dlBocVVsTENwbUdnSXhodkNPR002aVViQTNOUjBZMHB5RTFxMU5ObWpGanZzc2N2NHdBUE1oLS02VjU4UUxsQ3J0dWpMZ0Q3cXpidlFTTXNpelV2MmsxTG1GM1Aydg?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 20:28:20 GMT",
+      "summary": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office The Hollywood Reporter",
+      "content": [
+        "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office The Hollywood Reporter"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Covington police: Driver arrested after collision kills teen e-bike rider - WCPO 9 News",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHlFTVJRU0FQaGxlLVcwQjlLVmFTejJsRG5ITF9IcXNwTHROZ2JuR2kzZk4tcFI3RmlYV2cxZ2VueklfVFB1bFVheEZ1dlA3WGlSQk1HdTF2QTNTVmx1UnNERmVlUzRiLXdBZ3VvRFktanNXZjJPeWtWdXpiTjlhMlFjZzBkUGxuZFNmdDFQeHV0cmJXdmZEblpRVEFhcUxoc2Zhc0NBNUxpYkJHME9zakRtMVdtSnEtQkVwZXc5eC1wWV9TRk5SU0IyLXdhUQ?oc=5",
       "source": "AEW Web Wire",
@@ -1376,6 +1586,20 @@
         "— Queen Aminata クィーンアミナタ (@amisylle) December 27, 2026"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/10/08_AMINATA_VS_PERSEPHONE___10_28_2026_037_large.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "3 Detroit Lions Under Most Pressure Against New York Giants - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzVBZFlOcmVhY00ydnhYd1FOX3NydmllMHlEVHRWNFpsRFVVWEQ4aFp6emkwb292Ym1xdXIxSEpYb0lkdnB4am5MM1hCU0xvc2s0RWNDMDRpdGFZM3NKNTB5SDY3cElycnpMQ3dOdVJwc19aay0wdVJNZ3hlSXA4VVJoSkJjUk1BRjFCa3BISmJXZnNCcU9iMmtfd2c?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 19:34:31 GMT",
+      "summary": "3 Detroit Lions Under Most Pressure Against New York Giants Sports Illustrated",
+      "content": [
+        "3 Detroit Lions Under Most Pressure Against New York Giants Sports Illustrated"
+      ],
+      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1465,6 +1689,34 @@
       "spoiler": false
     },
     {
+      "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More - ScreenRant",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 18:43:42 GMT",
+      "summary": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More ScreenRant",
+      "content": [
+        "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More ScreenRant"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Might Be the Marvel Fanfic Revival We’ve Been Waiting For - Cosmopolitan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkFmUU5KUWhYeFdGdm9USmdvdWpmOTZLcHpSeUFfajY4MTBlNTNMOFZPMjRtR3ppQWFCVjZOSHYxamVMR3JuWjVQZ0YtUHJqMXY5Rl9CREgzUEtHVHlnbmFwWHVKemxpbUZoMkl4UFA2REMxVjFIVXlETlFBeEhMZmpjSnBtZUdlVDJ4a0p2SnFIaG1Ya2VTNzlqV2tGUWJzcU9YaGNB?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 18:33:56 GMT",
+      "summary": "‘Avengers: Doomsday’ Might Be the Marvel Fanfic Revival We’ve Been Waiting For Cosmopolitan",
+      "content": [
+        "‘Avengers: Doomsday’ Might Be the Marvel Fanfic Revival We’ve Been Waiting For Cosmopolitan"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Former WWE Superstar Athena Shatters Hulk Hogan's Championship Milestone - Complex",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2ZOM3FHemZOUFFLTDVub0NQVUF2VmVaaGxxaHNEYjl2TmNHZmczSWRzWHM4ekRPUm5RaV9GbjN4YnRlVnBONmprNUhiSmdCQmJwU2E2N0xXZkhnUGJSQmFVczBoeDlrdGwwNVN1Qmx2VnQtcUZGQnR3T05kR2RXMHctT2RlSGViRU0zOWhBc1pTM2ZPSkJjUHdsd2JUQTF1akVhNnZ3?oc=5",
       "source": "WWE Web Wire",
@@ -1512,20 +1764,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Raw Has Rollins And Bloodline Chasing The 946 - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjlNSGwtZU5xMWlTX0pOZk0wbWUzU1Q1VHV0Ykp2bk5FdURTdGdKbzJMekR6WDJ3ZEd4MVpweVA3aFdvQmxmdTRmUmhEZTc5aUNZQlhreWl0b0JlUzlQYmJOdDlxSzhTamZudDdQdFVCS20xSHFvV05vWWowM0lVNFR4b3ZpNFk2ZGhQM3VaVE93WXQ4MWpRSlEwSUt6cUMtT1QwT0RWR1ZTOFFW?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sun, 27 Dec 2026 17:58:36 GMT",
-      "summary": "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts",
-      "content": [
-        "WWE Raw Has Rollins And Bloodline Chasing The 946 NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70 - Rolling Stone",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHNqbUp5eXNJZzBCaUExVFZTdXBBNEYwUTYyYmtUTkRoa1pvQWE0QXIyN1lPVEI3Rk5zVHowRWtBcG9VU0NndUFvNFJ6T2QtazJnQloxT1JnUV9BNHl4V3B2bV9hTDRqemhQNzdNVzYyaUNhQi1kZlZEaEpHODM0ZUpsbzRMZkdpUkQ3UVAtRk9idVQxYjNzWjN6Y3JzaE9kMUF2bi1CZUxVa21zLUIxaVRzLWZibG1i?oc=5",
       "source": "AEW Web Wire",
@@ -1534,6 +1772,20 @@
       "summary": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70 Rolling Stone",
       "content": [
         "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70 Rolling Stone"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 - FOX Sports",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXdKbzZMamRpR3VQdjRuMnREbzgxRUhYNHQyb0tEZTdNSE5wNDM3dDFGQnVsSDZ3YUg5Z0JpMVVHUzZ0Nm9jbFZKc1NWN3dnWGNxYWJNUmljSlFXbUUtYTBYWXpWdVBncFdlYk1GbjBIREN0ODBkRVd2OUNiTmpnZmZrUEt2TU9GcDJmaS1BcFNpN2lDRVZveDBpRDdGQdIBngFBVV95cUxQV3NHeGVmWWh4X1Y5Q2NSZF9lUjJZcnhaemxmR3dkNDVFN0diMEpTRWNHSVlwT082NWhxc1M3ZS1Gc2VkOXRqd0hqalBURXhPQVcza29TRGxjdkdYXzZBWWVMWmUzbDNMOHNrcnliYWRQdWM1YWx4XzViVW1oMzFkdWxGZ0s4QXhiVDduRS1kenRrUmFYMW51MmZMVEI2Zw?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 17:38:24 GMT",
+      "summary": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 FOX Sports",
+      "content": [
+        "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 FOX Sports"
       ],
       "image": "",
       "type": "article",
@@ -1661,6 +1913,48 @@
       "spoiler": false
     },
     {
+      "title": "Box Office: 'Doomsday' Leads Near Record Christmas Weekend - Deadline",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb21od0J5TlNyRGN6eWJOOTRvN3JnRTNvVzRjNVVIQkhXdERKR1QyaGxQQkhvdVRBMjd2Q1VrLXZyNm42cGN3SlRjbjhQZzN2N2RDRTlBdHIwOHRLNHFXbnpxRGhsVlhyWllEbm0yYjVaZ3lWbkZqYzIzaTVfSENOWkFNckU0blhPSnFTQTFqdw?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 16:15:00 GMT",
+      "summary": "Box Office: 'Doomsday' Leads Near Record Christmas Weekend Deadline",
+      "content": [
+        "Box Office: 'Doomsday' Leads Near Record Christmas Weekend Deadline"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Predictions: Lions vs. New York Giants - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcm9SYnJRWnlLMklpcmJUaFdENmJoYTliaUxadU8xOHdBN2FvOHh5NHZ1aDh3SXJmd0lRbUswYzN5WkhteHJSQkJKYzhUUl82anBVWGxDMkk4T3dsdXk5bnE4cTNwYUZNc0pyRFM1enluaTBUbVQ0N3RLY2YwcVBoZWFlMGxPNXVOemFYWnB6MXNrVHBrTW9VWFVOY2ZlbWVHcWRYcEc2eEVJc0EzNldsQQ?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 16:13:00 GMT",
+      "summary": "Predictions: Lions vs. New York Giants The Detroit News",
+      "content": [
+        "Predictions: Lions vs. New York Giants The Detroit News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Lions vs. Giants: How to watch, listen and follow - Detroit Lions",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkpLR0RGU21aMk5TWXpndXl0bkExeDRXcExxX3Y3b0lYU3pRQmF0UjkzMHdtbGMxVjByeHFaNS03U0ozSTVnNmhHdlJjRHA4ZE5YcU1SaVR2ZnVfZmN2cS1XY2pqUFdsZEpYQUhvYmxYb0lXRllUUEJQLVN1RHEyeUZhYVdxeGM?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sun, 27 Dec 2026 16:03:34 GMT",
+      "summary": "Lions vs. Giants: How to watch, listen and follow Detroit Lions",
+      "content": [
+        "Lions vs. Giants: How to watch, listen and follow Detroit Lions"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Most ELITE Moments of 2026 | AEW Top 10",
       "link": "https://www.youtube.com/watch?v=A3UdrI6bRLs",
       "source": "YouTube • AEW Wrestling",
@@ -1697,6 +1991,20 @@
       "summary": "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry' Fox News",
       "content": [
         "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry' Fox News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Marvel Has Destroyed What’s Great About the Multiverse - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvaUMwSWo2TzlOV0ZFWkowN0NhRWhlWkUyTE5ONVV1TVhORXNSclVHekFudEZSNGtGNzF1cnhCRmo0Yzh6dGxDZy1GMUhKOWFFSDlmMmNSNkJ1TlQtbVNIN0N4bmxKTXZocFJSdVVCMDJaWW5iZWtnMmxRdm40UQ?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sun, 27 Dec 2026 15:45:00 GMT",
+      "summary": "Marvel Has Destroyed What’s Great About the Multiverse The New York Times",
+      "content": [
+        "Marvel Has Destroyed What’s Great About the Multiverse The New York Times"
       ],
       "image": "",
       "type": "article",
@@ -2010,6 +2318,20 @@
       "spoiler": false
     },
     {
+      "title": "WWE Raw Predictions (12/28/26) – 946 Destroys the World Tag Team Champions - Last Word On Sports",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZmg1MXE1OWFYUlcyYThDclNtOEhXRUJIU2FvQ090Y2o0ZDBXOHhXckxYeEp0TFlVSElMQWpnd1ppYkVKeDJ3cDVfd0tyWS1uaERjSktBNW5ZLVY1X2htMTNHZ01ZS0xHQ3NBRUV3b1I4RVZwTHNmZ0dsYjdfM3RUcjBOM2FLNTAtNGpiSDlQeDNFdGgyNk8xY2ktSmNaa2kwQi1CdGNMTW1jVmY2N3RYdWxNbTc1S3VxZnotT0tpbVFyRGZEU1dnaUNuOXg?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Sun, 27 Dec 2026 07:40:39 GMT",
+      "summary": "WWE Raw Predictions (12/28/26) – 946 Destroys the World Tag Team Champions Last Word On Sports",
+      "content": [
+        "WWE Raw Predictions (12/28/26) – 946 Destroys the World Tag Team Champions Last Word On Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Kiana James’ second AAA match announced - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11YVpodzZsRDcwUUNWdjJzMWx5QXV1U1EtZFhLbXJYNnhXejl1TmtzaktiUUVSOW02UThub3RzVnNsM1NkelNvWDNUaHJkTk55RFhtYzBvc1VyajJ2alpJTFFKMFNmVkpFYmpkUnotY3IxOEw1OEpOSFlZeGxxTU0?oc=5",
       "source": "F4WOnline",
@@ -2018,20 +2340,6 @@
       "summary": "Kiana James’ second AAA match announced F4W/WON",
       "content": [
         "Kiana James’ second AAA match announced F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWWlBSUxSZHF2NzRUN0RKN3J4OWNPeDIyMS1WdC1qY21hTlk4WmgyanY1eHJodjlMSnk4dlpaQWpLYmJUbFFUdUtvLVlHQTFQS0pKMXQ0NFV6ejZFVTQwY1R1RUxMX1BzWlpvbzUtZnhpaTY0V2V5ZldyVmlLeXJtcGhoNm4tWTlERVpBZW5Oa04wamNfM21tSERySmhQUGV6cUN2NUVGcHhMV3NrSkd4dUxydEpnQ01NVjNDZmFSTWlIMjJoU1hFUHVrcnh5SzhwQkFLWHVVcVZkNjQ?oc=5",
-      "source": "Contracts & Gates",
-      "category": "Business",
-      "pubDate": "Sun, 27 Dec 2026 05:00:00 GMT",
-      "summary": "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA Wrestlenomics",
-      "content": [
-        "WWE Holiday Live Tour | Sat • Dec 26 | Mohegan Arena at Casey Plaza at Wilkes-Barre, PA Wrestlenomics"
       ],
       "image": "",
       "type": "article",
@@ -2514,6 +2822,20 @@
       "spoiler": false
     },
     {
+      "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sat, 26 Dec 2026 08:00:00 GMT",
+      "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
+      "content": [
+        "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVHVVR3d0TVNPUFVpVkdqZEpUVGJjYXdaejZRNWg4WWNJMkF6ZmQ3MW5oU3AxQ1NYOFBESjF1cjcwSk55czhNT2lVX3BhX3JzelByZUpHUDNha0xaU2llT2xHYlEyT3F6ZlFBUTdaZGhlR05zTTgwQ1Y3OHFUdlBHWUx1aUJEWUVrTUZKOXRhLS1pRjVERDhiQjItRTFzY2NLMlpVNUR6dlVoTVM5SkVadDNJN3lmVFlHTzR4WkJhNk5uZw?oc=5",
       "source": "Marvel Trades & Comics",
@@ -2550,20 +2872,6 @@
       "summary": "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’ Deadline",
       "content": [
         "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’ Deadline"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Note On AEW Revolution Expectations Following First Four Days Of Ticket Sales - 411Mania",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQlVhNDNJV2hUZ0l5TWdvNTRsUTJ0VWRjTDh1OEV5VVBIVVE2Sld4czR0ODYtWjM2eTNwZElTMTZ0ZU82MXlRcGloY3o1QVFQN0Q4b3d3UW1YYmF4SnlVYnhsU21NOElubGJTa2NVSnJwTFh6SFFBenNxZ2ZCaTdDRmRVWQ?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "Business",
-      "pubDate": "Fri, 25 Dec 2026 22:11:01 GMT",
-      "summary": "Note On AEW Revolution Expectations Following First Four Days Of Ticket Sales 411Mania",
-      "content": [
-        "Note On AEW Revolution Expectations Following First Four Days Of Ticket Sales 411Mania"
       ],
       "image": "",
       "type": "article",
@@ -2859,6 +3167,20 @@
       ],
       "image": "https://i3.ytimg.com/vi/zLSBtJEjme8/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "WWE MSG Holiday Tour ticket sales update for December 26 show - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTDVhY003RXJSZE91VmZjZ25obVM3VUxqU2hWUENRaHd4SklNTGliWkFwWUpTY1FaVk5sM3EtY0NyYVRWVGZYWmlzcEEzMjRLd1hYRGpJejNDSWlqTDVZT2MwY3dsVnB5amhfdWxXaHJJckRQYWh0WHFmTnh2QW4takVpbVQ5dGh3UFB5NklYTUdFM0JyWmtzMmpPY3BpaU5QVmM0NjJnMXBCYkVHdnlWN0tzYTVPdWktRmUzUzBn?oc=5",
+      "source": "Pro Wrestling Biz",
+      "category": "Business",
+      "pubDate": "Thu, 24 Dec 2026 21:34:01 GMT",
+      "summary": "WWE MSG Holiday Tour ticket sales update for December 26 show NewsBreak: Local News & Alerts",
+      "content": [
+        "WWE MSG Holiday Tour ticket sales update for December 26 show NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -3934,14 +4256,28 @@
       "spoiler": false
     },
     {
-      "title": "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWtib29wVmNoVkNVektMcHBZZER1Z01qSndwdWU3aktSbzJBZUJPMWNHZEgzZGl6Q0lPOXVtSFJfOXBvNXJEVW1wcVJhWVR1cElLTEE0NDhRczFYTHNoN0F4VDVlNmp1a1pFZERnNmRmVW5ldzFyODRidXNYTURlUFNqRUhyeFlRUkJNdFJGVE0wY21YWExZ?oc=5",
+      "title": "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORjVaMEVvOVJtOGxTLXRmUmoySHo5RHNTNmZuRTZUNlU3RlBGVGduWjZZb2JZUnkxaEJHbnVzS3NrdktGR1BQOHoxRThwcTJNcjN5N2UzaDktbUtWY3JMWGVGUEgzNEt3RnZlMUxiRjVwNG9qWkhHWmlBQ1JFN1ZvMTI5cw?oc=5",
       "source": "Indie Biz Wire",
       "category": "Business",
       "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "summary": "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report Yahoo Sports",
+      "summary": "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report AOL.com",
       "content": [
-        "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report Yahoo Sports"
+        "WWE Interested in Former Star’s Return Amid TNA Contract Uncertainty — Report AOL.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Top TNA Star Could Be Headed to WWE as Contract Runs Out - heavy.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMG5RbzN4TXFMbWRoSTg1RE53THU0SXVkVXNOekVkRm85OTc0b3ltTVRlS0FnRkVhaFBVLVB2VXgxcmthQ3FpeVJYZGlSYWpSckpiSllxdFJNRHh1dWk4U3g4ZDFINVhiOWJTM3lxZU1hMmw2Y3QxUC1DR19ROWNHNGtpaXdTYkN1bUV4bWlqbk90YUQ4ZWtCUUhaR2s?oc=5",
+      "source": "Indie Biz Wire",
+      "category": "Business",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "summary": "Top TNA Star Could Be Headed to WWE as Contract Runs Out heavy.com",
+      "content": [
+        "Top TNA Star Could Be Headed to WWE as Contract Runs Out heavy.com"
       ],
       "image": "",
       "type": "article",
@@ -4127,20 +4463,6 @@
       ],
       "image": "https://i2.ytimg.com/vi/QDHqcTPslXk/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc25VcVBHYnlfUTVuM0R0eTdMOG1LWGlUdnZZZkx5ckdaeHdmVzk3MHk0LUFNU25XbFNrb2ZpSjZyRTBvaUpQSVhJT0R3dHNnUmwtQk1ZaGZDblMwZWJzOURxMnVNemFVd29MVFVMZXMxdXBDR3hBX1hmZTRROHQ5V1AxRmVvM1liUkJyTlR5Ulh6cWh3ZW5wMDJyUHNKTE9UUXA1M0tPZWJHNkpX?oc=5",
-      "source": "Indie Biz Wire",
-      "category": "Business",
-      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "summary": "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement Wrestling Inc.",
-      "content": [
-        "Streaming Platform Triller TV 'Effectively Dead' Per Report, GCW Issues Statement Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
