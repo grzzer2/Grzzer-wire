@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T21:27:02.548097+00:00",
+  "updatedAt": "2026-12-28T21:44:17.576671+00:00",
   "countsByCategory": {
+    "Marvel": 23,
     "AEW": 36,
-    "WWE": 30,
+    "WWE": 31,
     "Giants": 23,
     "Jets": 24,
-    "Marvel": 23,
-    "Business": 64
+    "Business": 65
   },
   "trending": [
     {
@@ -27,7 +27,7 @@
     {
       "label": "Giants",
       "query": "Giants",
-      "count": 23
+      "count": 22
     },
     {
       "label": "Doomsday / MCU",
@@ -338,13 +338,13 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-28T21:27Z",
+        "t": "2026-12-28T21:44Z",
         "v": 18000
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-28T21:27Z",
+        "t": "2026-12-28T21:44Z",
         "v": 2026
       }
     ]
@@ -374,8 +374,16 @@
   ],
   "ticker": [
     {
+      "title": "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars - IMDb",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EcUpldS14Slppc2thdDNLR2d3LWlsSmV5UC1SVE5Sc2xKbFRBTHUySUEtV0JiZHFfREhrRVctQjEwT2pVMW1PRFl2b3hLV3NnYTVhakRzSENBVTJOX29PMHpR?oc=5"
+    },
+    {
       "title": "WOL: AEW Revolution ticket sales, Chelsea Green’s injury update, Bayley’s future",
       "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-revolution-ticket-sales-chelsea-greens-injury-update-bayleys-future/"
+    },
+    {
+      "title": "Live WWE Raw Results & Highlights: Bayley vs. Roxanne Perez (12/28/26) - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXpPNmpmazlUNklXUVU0dE0wRXRFX0tLTWoyd3AzbVpIcmExUXQxYllwSmlzUWlGNWV3eFVLM1BiLWh3U3M0Uy0xVGNIYno4X0h4aDVOU0tQLUtEQjJnbEVPX0xjdTJPWGlyR0Y4bTVUbUU0ZFNUWEs3b0VqaFd3eTY3ZWxLSW0xMTlnOW1ycHhTVTRP?oc=5"
     },
     {
       "title": "WWE Raw Preview (12/28/26) – World Tag Team Championship Tops 4-Match Card - Last Word On Sports",
@@ -428,17 +436,23 @@
     {
       "title": "MJF vs. Takeshita & More Added to New Year’s Smash - All Elite Wrestling",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2lkMGszQk0tLVhXUVBIZWlLcGJGTlpObEVzSDktVkw2eUVUdHQxbzQzYUxJcTNBcHAxN0tSOGVoR1NkYnY0dGFwUnlEeXFhN1Jkb29uMTlkVHk0TXg1UXhYdlVKZFVPcXhvT0lEQUg2TVRhV0gxelRRdTBXY2FhSHhaUXdjVG9RMTdJYW9LNUdNWG9HVmFtNG5RQVZRbEo3MVRYNk4yRmdaY28xMkdaT1VIUGpCTk0wcGtCU2cyTV92eFphSURuVVVtVW1IUUU?oc=5"
-    },
-    {
-      "title": "Mick Foley names his AEW dream opponents - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzVEb29rbnpwamhSN2ZlNEtVTVI5c1k0UzBNY3dscG5qYjhZQ0FWU3hIYndmR0s0UnNDZDVkdUxISGJkR2hKbkx5UUpSMlpiSHBJaHRTc0xWSnROU09HVEROeXIwYS1OZmNlX0t0bUhvb0dlbTJ4dUh1N3pPUEJESlIySzI2Y3NBbVZoTXE5M1BabWxRa2JzOFdIRWJKVGx0S3c?oc=5"
-    },
-    {
-      "title": "Mick Foley names his AEW dream opponents",
-      "link": "https://www.f4wonline.com/news/aew/mick-foley-names-his-aew-dream-opponents/"
     }
   ],
   "items": [
+    {
+      "title": "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars - IMDb",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EcUpldS14Slppc2thdDNLR2d3LWlsSmV5UC1SVE5Sc2xKbFRBTHUySUEtV0JiZHFfREhrRVctQjEwT2pVMW1PRFl2b3hLV3NnYTVhakRzSENBVTJOX29PMHpR?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 21:33:45 GMT",
+      "summary": "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars IMDb",
+      "content": [
+        "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars IMDb"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "WOL: AEW Revolution ticket sales, Chelsea Green’s injury update, Bayley’s future",
       "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-revolution-ticket-sales-chelsea-greens-injury-update-bayleys-future/",
@@ -451,6 +465,20 @@
         "Subscribers Right Click Save As"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Roxanne-Pereez-vs.-Becky-Lynch.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Live WWE Raw Results & Highlights: Bayley vs. Roxanne Perez (12/28/26) - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXpPNmpmazlUNklXUVU0dE0wRXRFX0tLTWoyd3AzbVpIcmExUXQxYllwSmlzUWlGNWV3eFVLM1BiLWh3U3M0Uy0xVGNIYno4X0h4aDVOU0tQLUtEQjJnbEVPX0xjdTJPWGlyR0Y4bTVUbUU0ZFNUWEs3b0VqaFd3eTY3ZWxLSW0xMTlnOW1ycHhTVTRP?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Mon, 28 Dec 2026 21:00:00 GMT",
+      "summary": "Live WWE Raw Results & Highlights: Bayley vs. Roxanne Perez (12/28/26) Yahoo Sports",
+      "content": [
+        "Live WWE Raw Results & Highlights: Bayley vs. Roxanne Perez (12/28/26) Yahoo Sports"
+      ],
+      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -800,6 +828,20 @@
       "spoiler": false
     },
     {
+      "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 19:45:53 GMT",
+      "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
+      "content": [
+        "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Aaron Glenn Press Conference (12/30) | Week 17 | New York Jets",
       "link": "https://www.youtube.com/watch?v=1FTJIMOmMuQ",
       "source": "YouTube • NY Jets",
@@ -861,20 +903,6 @@
       "spoiler": false
     },
     {
-      "title": "Jets Week 16 Stats & Notes | Complete Effort Leads to Shutout of Patriots - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnpEc2JkaklPQ05kX1NIVjFrWnJOamlVYzBacF9zNXRrNXZydURiQkswdmw1X0V5Ql9sUDBWbVNoY21aTkxTa0NjR0ZzTWlEUzRlREJCVlR6SEYydERLQnV5Rko1U0UtaWxka1N5OElkOE94TjBYLVY2Z1dlYTY0WXRuRGN0aXZNWW90ZGNhOA?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Mon, 28 Dec 2026 19:31:24 GMT",
-      "summary": "Jets Week 16 Stats & Notes | Complete Effort Leads to Shutout of Patriots New York Jets",
-      "content": [
-        "Jets Week 16 Stats & Notes | Complete Effort Leads to Shutout of Patriots New York Jets"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit - CBS Sports",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZm5xeGR5aTNvMk9rYU5jaWxCQnFTUEdrM3B6eXFtbUZSMkl2dl9SNEhCMWEwU2E5Z1MzT3pDRDFtQ0VGUDBVMEVGVW42YWtnNmtLazFfb0dvazdIRjRXM3EzQ0NoMnN1dE1ldlExeHJTNDZqdXRvSTJoR0Y1bEdlTzUwZWYwMUZaV0lrYg?oc=5",
       "source": "Giants Web Wire",
@@ -891,8 +919,8 @@
     {
       "title": "Update On AEW Revolution 2027 Ticket Sales - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWtRaXQyR0lrR0dyYjlNM0JHNC1RekNZWmVucjVkOERzX0hxVnBVcUctenVITGlQSmhMQkVHMDJBNGJXN0F4N0NqdmM4Tmd5RnJ6VDlwV041RWNTaEs5T0dEODdDRGRCSzZOVTJPbDhRMHd5YmJUbzF4UTB2ZWFjd0xWVW9yWVVWZG43OXZhWTBmV0FB?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
+      "source": "WrestleTix Wire",
+      "category": "Business",
       "pubDate": "Mon, 28 Dec 2026 19:19:30 GMT",
       "summary": "Update On AEW Revolution 2027 Ticket Sales Wrestling Inc.",
       "content": [
@@ -905,8 +933,8 @@
     {
       "title": "Former WWE & AEW Tag Team Set For TNA Return - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb05Iekx5czFVWmNVLU4tVy1VQ0lVVVhmc3pyTWJveEdSRVhWbG1pcXctWXpMdk1QRVdMdjVwWFhneWZXRUlqT3FkdGZtNmNGRzR5ZDJaZUtUSGlYcTE3VTFYTy1HTWFOZDcyVjJZT3VXVVd4akhxdzBPY3BnVUJtMlc1LVBCelgzU1E?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
+      "source": "AEW Web Wire",
+      "category": "AEW",
       "pubDate": "Mon, 28 Dec 2026 19:18:46 GMT",
       "summary": "Former WWE & AEW Tag Team Set For TNA Return Yahoo Sports",
       "content": [
@@ -1027,6 +1055,20 @@
       "spoiler": false
     },
     {
+      "title": "Marvel Keeps Trying to Make Teen Superteams Happen, but It Already Has One That Works - ComicBook.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlE5QXRiMGhaajF4SVFUOUVJRTdfNWx6ems0MHVLNkd5dlRLV3hZQmpxVmtCbE45aUhYZkU5OG9Na3ZKZF90M3ZJbDdSY2NQTWxXckpOa1EyU3oyaS0zdmg2eTg3UHEtRHF1c0ViMHkwejhvTEV6eDM3cG9hWkk0cEJTeGp4SXVXdUR3WjdOc25hWWtaQlJoUXo4NHVESHhPX2ZuMGg2QmF2ODlRUFdtMm1jTFJiY0VYSWctUko0OA?oc=5",
+      "source": "Marvel Trades & Comics",
+      "category": "Marvel",
+      "pubDate": "Mon, 28 Dec 2026 18:56:00 GMT",
+      "summary": "Marvel Keeps Trying to Make Teen Superteams Happen, but It Already Has One That Works ComicBook.com",
+      "content": [
+        "Marvel Keeps Trying to Make Teen Superteams Happen, but It Already Has One That Works ComicBook.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Kevin Nash criticizes MJF AEW Worlds End spot: ‘Obviously you’re still a mark’",
       "link": "https://www.f4wonline.com/news/aew/kevin-nash-criticizes-mjf-aew-worlds-end-spot-obviously-youre-still-a-mark/",
       "source": "F4WOnline",
@@ -1041,20 +1083,6 @@
         "“I think it comes with the spot,” Nash responded. “I think that if you’re the top f***ing guy in the territory and you’re having a ladder match, you’re expected to do something that f***ing you can severely get hurt for. I mean, we just lost one of the guys [Bronson Reed]. I mean, I don’t know, man. I don’t know how — I look at it and I just, you’re so f***ing, like, he was so lucky. Because I don’t think he sold that like, ‘Oh, let me just sell the f*** out of this.’ I think it rocked him. I think it…"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2024/02/nashwwe.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline - Polygon.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFUtc3dNUG5PeUV2VDR0SHhHVHB6WlhXcDJvdFVZUlR6ZmtVeEFDNTljc0dWM01FdkxDWDd2cUZiTUJnbTlSb3Y3b002dEtGNkxzQ1JtZWIwOVpUWEtIODlsZndJTm5TV1ZuQzBkSG1ZbFBQT2NUMEhJcTgzYmI2MlQ1R0F3YXBMbGdLMFRn?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Mon, 28 Dec 2026 18:40:59 GMT",
-      "summary": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline Polygon.com",
-      "content": [
-        "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline Polygon.com"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1113,6 +1141,20 @@
       "summary": "Latest On Bayley's WWE Future After Last Minute Title Match Change TheSportster",
       "content": [
         "Latest On Bayley's WWE Future After Last Minute Title Match Change TheSportster"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets PFF Scores Reflect Team's Total Humiliation of New England Patriots - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFRuVjRZSUhfY3pGcHdGVmJOTTBSY2RIQ1F3WUpFbGJSUzZBSmNOZUpWVEtjSTRiRWJPeHM4TFBFR0xSQUtuXzFIV0tWSnhrWl82ZnZtNm80eTIwUG5FeWozbm53b3NIaVZvbGt1TDUwZTAwU3RMcFJiTGNQbDN0N2tmZWd6aFVo?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Mon, 28 Dec 2026 18:25:45 GMT",
+      "summary": "New York Jets PFF Scores Reflect Team's Total Humiliation of New England Patriots Yahoo Sports",
+      "content": [
+        "New York Jets PFF Scores Reflect Team's Total Humiliation of New England Patriots Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -1344,20 +1386,6 @@
       "summary": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing ESPN",
       "content": [
         "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing ESPN"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 17:27:40 GMT",
-      "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
-      "content": [
-        "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
       ],
       "image": "",
       "type": "article",
@@ -1942,6 +1970,20 @@
       "summary": "AEW, The Onion's \"Halftime Havoc\" Set for NYE Stream w/ Tim Heidecker Bleeding Cool News",
       "content": [
         "AEW, The Onion's \"Halftime Havoc\" Set for NYE Stream w/ Tim Heidecker Bleeding Cool News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Dan Campbell raves about Cam Skattebo: ‘He’ll run you over’ - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY21fNlRvYnBJMnM4U0RIb01BYjNuVzVMRDZNbkdXS19Bc2kzLUJsdE5kdlZEdnFRNllLV05HOGhmek1XZk9ZNDBwQy1tQVZUaTQyc3VPQUxSNHF6OUpHRkdWN2I5WXBVUk80LTYzeDlYTFdSMDhjNkVHSEpBYnpsb0FEQjdMZzNuQnVPX3UyVzJ2RXZBdlRUSA?oc=5",
+      "source": "Giants Beat / SNY / Post",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 14:27:00 GMT",
+      "summary": "Dan Campbell raves about Cam Skattebo: ‘He’ll run you over’ New York Post",
+      "content": [
+        "Dan Campbell raves about Cam Skattebo: ‘He’ll run you over’ New York Post"
       ],
       "image": "",
       "type": "article",
@@ -3112,20 +3154,6 @@
       "spoiler": false
     },
     {
-      "title": "5 Marvel Villains That Could Take the Spotlight in 2027 - ComicBook.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWZpZkx1V3lPa083SVRXMTJuZ2VJNjNGdlpSWF9CUzdTYUlsZW1DVEhVXzBtQ0xHV2R0ZHRtZGNLTW4tbzhrNzJ0cTdtTFpyN0hIX1Fpb3F1SDU3NE90bHZIa0FFQTFNWklyR2R6aXhTZEFMdE9RaHpqS3VOaERieC1SQ1NTLTJVMUVBUEtaVi1DU2tY?oc=5",
-      "source": "Marvel Trades & Comics",
-      "category": "Marvel",
-      "pubDate": "Sat, 26 Dec 2026 23:49:00 GMT",
-      "summary": "5 Marvel Villains That Could Take the Spotlight in 2027 ComicBook.com",
-      "content": [
-        "5 Marvel Villains That Could Take the Spotlight in 2027 ComicBook.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "What a year! #giants #nfl #football #year #yearrecap #newyorkgiants #nygiants",
       "link": "https://www.youtube.com/shorts/DA3Dns9SO48",
       "source": "YouTube • NY Giants",
@@ -3431,20 +3459,6 @@
       ],
       "image": "https://i2.ytimg.com/vi/9Goup2vFAY0/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Giants QB Jaxson Dart, Eagles’ Big Dom spotted together at NJ steakhouse - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUtDM1NSc1NuVXA5eFFRZkxRTWRvbUhVMXQtbElvbjJaUjdYd2RaMHI1SjRrTXg5SnZweFFHcS1aRzlJZUFqU3ptZjhkSVBCc0l4REZhbXN4UVY4eENCT28wOEkyWFZERVV3ay1STE0xQVNReFYwcF8xcTdFZTZKc3BCa0U2ZGdheThkTGhjZEVKd282aTlTTFJFUmdieGRnUkFCSE1JWWdlemJp?oc=5",
-      "source": "Giants Beat / SNY / Post",
-      "category": "Giants",
-      "pubDate": "Fri, 25 Dec 2026 17:16:00 GMT",
-      "summary": "Giants QB Jaxson Dart, Eagles’ Big Dom spotted together at NJ steakhouse New York Post",
-      "content": [
-        "Giants QB Jaxson Dart, Eagles’ Big Dom spotted together at NJ steakhouse New York Post"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -4022,6 +4036,20 @@
       "summary": "Internal Reaction To WWE Raw Error Fightful",
       "content": [
         "Internal Reaction To WWE Raw Error Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Centella Passes Away - Fightful | WWE News, AEW News, Pro Wrestling Backstage News - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BRy1KLXJ6NHI5LXZZTDRvOU9JcUR1SV80Q1lmcEk2ZXpMMFJDLUEzRFRuSE1UOXBWaUx4bkQ0MElKcGo1UC1rdjNIcW9Ua1hEd3Zxb0FUV3hPcktkVm9pNmdCeThXQlE?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "WWE",
+      "pubDate": "Wed, 23 Dec 2026 00:17:16 GMT",
+      "summary": "Centella Passes Away - Fightful | WWE News, AEW News, Pro Wrestling Backstage News Fightful",
+      "content": [
+        "Centella Passes Away - Fightful | WWE News, AEW News, Pro Wrestling Backstage News Fightful"
       ],
       "image": "",
       "type": "article",
