@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch web-wide RSS & YouTube feeds across all desks, optional social/X RSS bridge
-feeds, track all AEW & WWE TV/PPV/PLE ticket sales, sort newest-first, log hourly
-snapshots, and write feed.json."""
+feeds (with social_posts.json fallback), track AEW & WWE ticket sales, sort
+newest-first, log hourly snapshots, and write feed.json."""
 
 import copy
 import datetime as dt
@@ -17,210 +17,51 @@ from pathlib import Path
 
 OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
+SOCIAL_FALLBACK_FILE = Path("social_posts.json")
 USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/4.9)"
 TIMEOUT = 15
 
 # Optional RSS/Atom bridge feeds for the X Timeline rail card.
-# Supports either entries here or a JSON array in GRZZER_SOCIAL_FEEDS_JSON.
+# Supports entries here, a JSON array in GRZZER_SOCIAL_FEEDS_JSON, or social_posts.json.
 SOCIAL_FEEDS: list[dict] = []
 
 FEEDS = [
     # --- AEW (Web-Wide + Direct) ---
-    {
-        "source": "F4WOnline",
-        "category": "AEW",
-        "type": "article",
-        "url": "https://www.f4wonline.com/feed/",
-    },
-    {
-        "source": "AEW Web Wire",
-        "category": "AEW",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=(AEW+OR+%22All+Elite+Wrestling%22+OR+Dynamite+OR+Collision+OR+Rampage+OR+ROH)+when:2d&hl=en-US&gl=US&ceid=US:en",
-    },
-    {
-        "source": "PWInsider / Fightful",
-        "category": "AEW",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=AEW+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en",
-    },
+    {"source": "F4WOnline", "category": "AEW", "type": "article", "url": "https://www.f4wonline.com/feed/"},
+    {"source": "AEW Web Wire", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+%22All+Elite+Wrestling%22+OR+Dynamite+OR+Collision+OR+Rampage+OR+ROH)+when:2d&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "PWInsider / Fightful", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=AEW+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en"},
     # --- WWE (Web-Wide + Direct) ---
-    {
-        "source": "WWE Web Wire",
-        "category": "WWE",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=WWE+(news+OR+rumors+OR+Raw+OR+SmackDown+OR+NXT+OR+PLE)+when:2d&hl=en-US&gl=US&ceid=US:en",
-    },
-    {
-        "source": "PWInsider / Fightful",
-        "category": "WWE",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=WWE+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en",
-    },
-    {
-        "source": "Cageside Seats",
-        "category": "WWE",
-        "type": "article",
-        "url": "https://www.cagesideseats.com/rss/current",
-    },
-    {
-        "source": "F4WOnline",
-        "category": "WWE",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=site:f4wonline.com+WWE&hl=en-US&gl=US&ceid=US:en",
-    },
-    # --- Dedicated Ticket Sales Wire (All AEW & WWE TV, PPV & PLE) ---
-    {
-        "source": "WrestleTix Wire",
-        "category": "Business",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE+OR+Dynamite+OR+Collision+OR+Raw+OR+SmackDown+OR+NXT)+(WrestleTix+OR+%22tickets+distributed%22+OR+%22tickets+sold%22+OR+%22ticket+sales%22)+when:14d&hl=en-US&gl=US&ceid=US:en",
-    },
-    # --- NY Jets (Web-Wide + Beat Outlets) ---
-    {
-        "source": "Jets Web Wire",
-        "category": "Jets",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en",
-    },
-    {
-        "source": "Jets Beat / SNY / Post",
-        "category": "Jets",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=Jets+(site:jetsxfactor.com+OR+site:ganggreennation.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en",
-    },
-    # --- NY Giants (Web-Wide + Beat Outlets) ---
-    {
-        "source": "Giants Web Wire",
-        "category": "Giants",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en",
-    },
-    {
-        "source": "Giants Beat / SNY / Post",
-        "category": "Giants",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=Giants+(site:bigblueview.com+OR+site:giantswire.usatoday.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en",
-    },
-    # --- Marvel / MCU (Web-Wide + Trades) ---
-    {
-        "source": "Marvel Web Wire",
-        "category": "Marvel",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+%22Avengers+Doomsday%22+OR+%22Secret+Wars%22)+when:3d&hl=en-US&gl=US&ceid=US:en",
-    },
-    {
-        "source": "Marvel Trades & Comics",
-        "category": "Marvel",
-        "type": "article",
-        "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+Omnibus)+(site:variety.com+OR+site:deadline.com+OR+site:hollywoodreporter.com+OR+site:ign.com+OR+site:comicbook.com)&hl=en-US&gl=US&ceid=US:en",
-    },
-    # --- WRESTLING BUSINESS (Major + Independent) ---
-    {
-        "source": "Wrestlenomics",
-        "category": "Business",
-        "type": "article",
-        "url": "https://wrestlenomics.com/feed/",
-    },
-    {
-        "source": "Pro Wrestling Biz",
-        "category": "Business",
-        "type": "article",
-        "url": (
-            "https://news.google.com/rss/search?q="
-            "(AEW+OR+WWE+OR+TKO)+"
-            "(%22media+rights%22+OR+valuation+OR+ratings+OR+WBD+OR+Skydance+OR+Netflix+OR+%22ticket+sales%22+OR+gate+OR+revenue)"
-            "&hl=en-US&gl=US&ceid=US:en"
-        ),
-    },
-    {
-        "source": "Contracts & Gates",
-        "category": "Business",
-        "type": "article",
-        "url": (
-            "https://news.google.com/rss/search?q="
-            "(AEW+OR+WWE)+"
-            "(contract+OR+expiration+OR+attendance+OR+WrestleTix+OR+%22TV+ratings%22)"
-            "&hl=en-US&gl=US&ceid=US:en"
-        ),
-    },
-    {
-        "source": "Indie Biz Wire",
-        "category": "Business",
-        "type": "article",
-        "url": (
-            "https://news.google.com/rss/search?q="
-            "(GCW+OR+%22Game+Changer+Wrestling%22+OR+ROH+OR+TNA+OR+MLW+OR+NJPW+OR+CMLL)+"
-            "(business+OR+rights+OR+deal+OR+streaming+OR+Triller+OR+%22ticket+sales%22+OR+sellout+OR+gate+OR+venue+OR+attendance+OR+contract+OR+partnership)"
-            "&hl=en-US&gl=US&ceid=US:en"
-        ),
-    },
-    {
-        "source": "Collective & Indie Week",
-        "category": "Business",
-        "type": "article",
-        "url": (
-            "https://news.google.com/rss/search?q="
-            "(%22The+Collective%22+OR+%22Spring+Break%22+OR+DEFY+OR+%22Maple+Leaf+Pro%22+OR+Kitsune)+"
-            "(wrestling+AND+(tickets+OR+sellout+OR+venue+OR+streaming+OR+Triller+OR+deal))"
-            "&hl=en-US&gl=US&ceid=US:en"
-        ),
-    },
+    {"source": "WWE Web Wire", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=WWE+(news+OR+rumors+OR+Raw+OR+SmackDown+OR+NXT+OR+PLE)+when:2d&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "PWInsider / Fightful", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=WWE+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Cageside Seats", "category": "WWE", "type": "article", "url": "https://www.cagesideseats.com/rss/current"},
+    {"source": "F4WOnline", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=site:f4wonline.com+WWE&hl=en-US&gl=US&ceid=US:en"},
+    # --- Dedicated Ticket Sales Wire ---
+    {"source": "WrestleTix Wire", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE+OR+Dynamite+OR+Collision+OR+Raw+OR+SmackDown+OR+NXT)+(WrestleTix+OR+%22tickets+distributed%22+OR+%22tickets+sold%22+OR+%22ticket+sales%22)+when:14d&hl=en-US&gl=US&ceid=US:en"},
+    # --- NY Jets ---
+    {"source": "Jets Web Wire", "category": "Jets", "type": "article", "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Jets Beat / SNY / Post", "category": "Jets", "type": "article", "url": "https://news.google.com/rss/search?q=Jets+(site:jetsxfactor.com+OR+site:ganggreennation.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en"},
+    # --- NY Giants ---
+    {"source": "Giants Web Wire", "category": "Giants", "type": "article", "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Giants Beat / SNY / Post", "category": "Giants", "type": "article", "url": "https://news.google.com/rss/search?q=Giants+(site:bigblueview.com+OR+site:giantswire.usatoday.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en"},
+    # --- Marvel / MCU ---
+    {"source": "Marvel Web Wire", "category": "Marvel", "type": "article", "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+%22Avengers+Doomsday%22+OR+%22Secret+Wars%22)+when:3d&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Marvel Trades & Comics", "category": "Marvel", "type": "article", "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+Omnibus)+(site:variety.com+OR+site:deadline.com+OR+site:hollywoodreporter.com+OR+site:ign.com+OR+site:comicbook.com)&hl=en-US&gl=US&ceid=US:en"},
+    # --- Wrestling Business ---
+    {"source": "Wrestlenomics", "category": "Business", "type": "article", "url": "https://wrestlenomics.com/feed/"},
+    {"source": "Pro Wrestling Biz", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE+OR+TKO)+(%22media+rights%22+OR+valuation+OR+ratings+OR+WBD+OR+Skydance+OR+Netflix+OR+%22ticket+sales%22+OR+gate+OR+revenue)&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Contracts & Gates", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE)+(contract+OR+expiration+OR+attendance+OR+WrestleTix+OR+%22TV+ratings%22)&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Indie Biz Wire", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(GCW+OR+%22Game+Changer+Wrestling%22+OR+ROH+OR+TNA+OR+MLW+OR+NJPW+OR+CMLL)+(business+OR+rights+OR+deal+OR+streaming+OR+Triller+OR+%22ticket+sales%22+OR+sellout+OR+gate+OR+venue+OR+attendance+OR+contract+OR+partnership)&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Collective & Indie Week", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(%22The+Collective%22+OR+%22Spring+Break%22+OR+DEFY+OR+%22Maple+Leaf+Pro%22+OR+Kitsune)+(wrestling+AND+(tickets+OR+sellout+OR+venue+OR+streaming+OR+Triller+OR+deal))&hl=en-US&gl=US&ceid=US:en"},
     # --- YouTube Channels ---
-    {
-        "source": "YouTube • AEW Wrestling",
-        "category": "AEW",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA",
-    },
-    {
-        "source": "YouTube • WWE",
-        "category": "WWE",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg",
-    },
-    {
-        "source": "YouTube • Marvel Entertainment",
-        "category": "Marvel",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA",
-    },
-    {
-        "source": "YouTube • Smosh",
-        "category": "YouTube",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg",
-    },
-    {
-        "source": "YouTube • NY Jets",
-        "category": "Jets",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCROj9vBjc4ZW3AL4cd_BjHg",
-    },
-    {
-        "source": "YouTube • NY Jets 2",
-        "category": "Jets",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL_OEjsHTwsHK6WKWs7s7Uw",
-    },
-    {
-        "source": "YouTube • NY Giants",
-        "category": "Giants",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk2FqoG8dN5EAz5WU3A0D7A",
-    },
-    {
-        "source": "YouTube • Wrestlenomics",
-        "category": "Business",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCD_WfonwdEwz91hcv3Mhsog",
-    },
-    {
-        "source": "YouTube • POST Wrestling",
-        "category": "Business",
-        "type": "video",
-        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChHKLv3oQQT4hwWtZjXbfyg",
-    },
+    {"source": "YouTube • AEW Wrestling", "category": "AEW", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA"},
+    {"source": "YouTube • WWE", "category": "WWE", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg"},
+    {"source": "YouTube • Marvel Entertainment", "category": "Marvel", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA"},
+    {"source": "YouTube • Smosh", "category": "YouTube", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg"},
+    {"source": "YouTube • NY Jets", "category": "Jets", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCROj9vBjc4ZW3AL4cd_BjHg"},
+    {"source": "YouTube • NY Jets 2", "category": "Jets", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL_OEjsHTwsHK6WKWs7s7Uw"},
+    {"source": "YouTube • NY Giants", "category": "Giants", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk2FqoG8dN5EAz5WU3A0D7A"},
+    {"source": "YouTube • Wrestlenomics", "category": "Business", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCD_WfonwdEwz91hcv3Mhsog"},
+    {"source": "YouTube • POST Wrestling", "category": "Business", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChHKLv3oQQT4hwWtZjXbfyg"},
 ]
 
 TAG_RE = re.compile(r"<[^>]+>")
@@ -243,19 +84,16 @@ TREND_KEYWORDS = [
 # AEW Revolution 2027 is pinned FIRST so it is always the default active tab.
 DEFAULT_TICKET_EVENTS = [
     {"id": "rev2027", "promo": "AEW", "label": "AEW Rev", "event": "AEW Revolution 2027 • SoFi Stadium", "date": "Apr 10, 2027", "distributed": "17,643", "setup": "25,358", "available": "7,715", "getIn": "$78.95", "delta": "+699"},
-    # AEW PPVs & Specials
     {"id": "aew-dynasty-27", "promo": "AEW", "label": "Dynasty", "event": "AEW Dynasty • M&S Bank Arena (Liverpool)", "date": "Feb 7, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-grandslam-uk-27", "promo": "AEW", "label": "Grand Slam", "event": "AEW Grand Slam: London • The O2 Arena", "date": "Feb 10, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-don-27", "promo": "AEW", "label": "DoN", "event": "AEW Double or Nothing 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-allin-27", "promo": "AEW", "label": "All In", "event": "AEW All In 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-fullgear-27", "promo": "AEW", "label": "Full Gear", "event": "AEW Full Gear 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-worldsend-27", "promo": "AEW", "label": "Worlds End", "event": "AEW Worlds End 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    # AEW TV & Specials
     {"id": "aew-dynamite", "promo": "AEW", "label": "Dynamite", "event": "AEW Dynamite (Weekly TV / Specials)", "date": "Wednesdays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-collision", "promo": "AEW", "label": "Collision", "event": "AEW Collision (Weekly TV / Specials)", "date": "Saturdays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-roh", "promo": "AEW", "label": "ROH", "event": "Ring of Honor (Weekly / HonorClub)", "date": "Weekly", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-shockwave", "promo": "AEW", "label": "Shockwave", "event": "AEW Shockwave", "date": "TBA", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    # WWE PLEs & Specials
     {"id": "wwe-rumble-27", "promo": "WWE", "label": "Rumble", "event": "WWE Royal Rumble • State Farm Stadium", "date": "Feb 6, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "wwe-chamber-27", "promo": "WWE", "label": "Chamber", "event": "WWE Elimination Chamber • Prudential Center", "date": "Feb 27, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "wwe-snme-27", "promo": "WWE", "label": "SNME", "event": "Saturday Night's Main Event • Orlando", "date": "Mar 6, 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
@@ -265,17 +103,13 @@ DEFAULT_TICKET_EVENTS = [
     {"id": "wwe-mitb-27", "promo": "WWE", "label": "MITB", "event": "WWE Money in the Bank 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "wwe-summerslam-27", "promo": "WWE", "label": "S'Slam", "event": "WWE SummerSlam 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "wwe-survivor-27", "promo": "WWE", "label": "Survivor", "event": "WWE Survivor Series 2027", "date": "TBA 2027", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    # WWE TV Shows
     {"id": "wwe-raw", "promo": "WWE", "label": "Raw", "event": "WWE Raw (Weekly Broadcast)", "date": "Mondays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "wwe-nxt", "promo": "WWE", "label": "NXT", "event": "WWE NXT (Weekly Broadcast)", "date": "Tuesdays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "wwe-smackdown", "promo": "WWE", "label": "SmackDown", "event": "WWE SmackDown (Weekly Broadcast)", "date": "Fridays", "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
 ]
 
 CANONICAL_IDS = {ev["id"] for ev in DEFAULT_TICKET_EVENTS}
-
-MIN_TRUSTED_COUNTS = {
-    "rev2027": 16944,
-}
+MIN_TRUSTED_COUNTS = {"rev2027": 16944}
 
 KNOWN_EVENTS = [
     ("rev2027", r"revolution.*(?:sofi|2027|inglewood)|aew\s+revolution"),
@@ -315,11 +149,7 @@ def merge_default_tickets(prev_events: list[dict]) -> list[dict]:
         if old:
             old_dist_raw = str(old.get("distributed", "")).replace(",", "")
             floor = MIN_TRUSTED_COUNTS.get(d["id"])
-            stale_old = (
-                floor is not None
-                and old_dist_raw.isdigit()
-                and int(old_dist_raw) < floor
-            )
+            stale_old = floor is not None and old_dist_raw.isdigit() and int(old_dist_raw) < floor
             if not stale_old:
                 for k in ("distributed", "setup", "available", "getIn", "delta"):
                     val = old.get(k)
@@ -352,23 +182,16 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
         re.compile(r"(?:tickets?\s+)?(?:distributed|sold|out)[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
         re.compile(r"([\d,]+(?:\.\d+)?)\s*(k)?\s+tickets?\s+(?:distributed|sold|out)", re.I),
     ]
-    ticket_context_re = re.compile(
-        r"\b(?:wrestletix|tickets?\s+distributed|tickets?\s+sold|gate|sellout|attendance|presale)\b",
-        re.I,
-    )
+    ticket_context_re = re.compile(r"\b(?:wrestletix|tickets?\s+distributed|tickets?\s+sold|gate|sellout|attendance|presale)\b", re.I)
     setup_pat = re.compile(r"(?:current\s+)?setup[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
     avail_pat = re.compile(r"available(?:\s+tickets)?[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
     getin_pat = re.compile(r"(?:cheapest|get[- ]in|from)[^$]{0,20}(\$[\d,]+(?:\.\d{2})?)", re.I)
-
     by_id = {ev["id"]: ev for ev in events}
 
     for item in all_items:
-        title = item.get("title", "")
-        content_blob = " ".join(item.get("content") or [])
-        blob = f"{title} {item.get('summary', '')} {content_blob}"
+        blob = f"{item.get('title', '')} {item.get('summary', '')} {' '.join(item.get('content') or [])}"
         if not ticket_context_re.search(blob):
             continue
-
         new_dist = None
         for pat in dist_patterns:
             m = pat.search(blob)
@@ -379,19 +202,12 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
                     break
         if new_dist is None:
             continue
-
-        matched_ev = None
-        for ev_id, regex in KNOWN_EVENTS:
-            if re.search(regex, blob, re.I) and ev_id in by_id:
-                matched_ev = by_id[ev_id]
-                break
+        matched_ev = next((by_id[ev_id] for ev_id, regex in KNOWN_EVENTS if re.search(regex, blob, re.I) and ev_id in by_id), None)
         if matched_ev is None:
             continue
-
         floor = MIN_TRUSTED_COUNTS.get(matched_ev["id"])
         if floor is not None and new_dist < floor and not CORRECTION_RE.search(blob):
             continue
-
         old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
         if old_dist_str.isdigit():
             old_dist = int(old_dist_str)
@@ -403,17 +219,12 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
         elif old_dist_str == "—":
             matched_ev["delta"] = "Live"
         matched_ev["distributed"] = f"{new_dist:,}"
-
-        m_setup = setup_pat.search(blob)
-        if m_setup:
+        if m_setup := setup_pat.search(blob):
             matched_ev["setup"] = f"{parse_count_token(m_setup.group(1), m_setup.group(2)):,}"
-        m_avail = avail_pat.search(blob)
-        if m_avail:
+        if m_avail := avail_pat.search(blob):
             matched_ev["available"] = f"{parse_count_token(m_avail.group(1), m_avail.group(2)):,}"
-        m_getin = getin_pat.search(blob)
-        if m_getin:
+        if m_getin := getin_pat.search(blob):
             matched_ev["getIn"] = m_getin.group(1)
-
     return events
 
 
@@ -422,19 +233,12 @@ def sanitize_ticket_history(history: dict[str, list[dict]], events: list[dict]) 
     for ev in events:
         ev_id = ev["id"]
         series = history.get(ev_id) or []
-        floor = MIN_TRUSTED_COUNTS.get(ev_id)
-        if floor is not None:
-            series = [
-                pt for pt in series
-                if isinstance(pt.get("v"), (int, float)) and pt["v"] >= floor
-            ]
+        if (floor := MIN_TRUSTED_COUNTS.get(ev_id)) is not None:
+            series = [pt for pt in series if isinstance(pt.get("v"), (int, float)) and pt["v"] >= floor]
         dist_raw = str(ev.get("distributed", "")).replace(",", "")
         if dist_raw.isdigit() and series:
             current_val = int(dist_raw)
-            filtered = [
-                pt for pt in series
-                if not (len(series) <= 3 and isinstance(pt.get("v"), (int, float)) and pt["v"] < current_val * 0.65)
-            ]
+            filtered = [pt for pt in series if not (len(series) <= 3 and isinstance(pt.get("v"), (int, float)) and pt["v"] < current_val * 0.65)]
             if filtered:
                 cleaned[ev_id] = filtered[-48:]
         elif series:
@@ -449,7 +253,6 @@ def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
             history = json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
         except Exception:
             history = {}
-
     history = sanitize_ticket_history(history, events)
     now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     for ev in events:
@@ -461,14 +264,9 @@ def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
         if not series or series[-1].get("t", "")[:13] != now_iso[:13] or series[-1].get("v") != dist_val:
             series.append({"t": now_iso, "v": dist_val})
         history[ev["id"]] = series[-48:]
-
     for ev_id, floor in MIN_TRUSTED_COUNTS.items():
         if ev_id in history:
-            history[ev_id] = [
-                pt for pt in history[ev_id]
-                if isinstance(pt.get("v"), (int, float)) and pt["v"] >= floor
-            ]
-
+            history[ev_id] = [pt for pt in history[ev_id] if isinstance(pt.get("v"), (int, float)) and pt["v"] >= floor]
     HISTORY_FILE.write_text(json.dumps(history, indent=2), encoding="utf-8")
     return history
 
@@ -480,8 +278,7 @@ def compute_trending(all_items: list[dict]) -> list[dict]:
         pat = re.compile(regex, re.I)
         count = sum(1 for a in articles if pat.search(f"{a.get('title', '')} {a.get('summary', '')}"))
         if count >= 2:
-            query_term = label.split("/")[0].strip()
-            results.append({"label": label, "query": query_term, "count": count})
+            results.append({"label": label, "query": label.split("/")[0].strip(), "count": count})
     results.sort(key=lambda x: x["count"], reverse=True)
     return results[:7]
 
@@ -494,17 +291,12 @@ def extract_paragraphs(raw_html: str, max_chars: int = 1500) -> list[str]:
     if not raw_html:
         return []
     spaced = re.sub(r"</?(?:p|div|br|li|h[1-6]|blockquote)[^>]*>", "\n", raw_html, flags=re.I)
-    text = html.unescape(TAG_RE.sub(" ", spaced))
-    paras = [re.sub(r"\s+", " ", p).strip() for p in text.splitlines()]
-    paras = [p for p in paras if len(p) > 25]
-
-    out: list[str] = []
-    total = 0
+    paras = [re.sub(r"\s+", " ", p).strip() for p in html.unescape(TAG_RE.sub(" ", spaced)).splitlines() if len(p.strip()) > 25]
+    out, total = [], 0
     for p in paras:
         if total + len(p) > max_chars and out:
-            remaining = max_chars - total
-            if remaining > 80:
-                out.append(p[:remaining].rsplit(" ", 1)[0] + "…")
+            if (rem := max_chars - total) > 80:
+                out.append(p[:rem].rsplit(" ", 1)[0] + "…")
             break
         out.append(p)
         total += len(p) + 1
@@ -514,8 +306,7 @@ def extract_paragraphs(raw_html: str, max_chars: int = 1500) -> list[str]:
 def fetch_xml(url: str) -> ET.Element:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        data = resp.read()
-    return ET.fromstring(data)
+        return ET.fromstring(resp.read())
 
 
 def local_name(tag: str) -> str:
@@ -524,8 +315,7 @@ def local_name(tag: str) -> str:
 
 def extract_image(item: ET.Element, raw_html: str) -> str:
     for el in item.iter():
-        ln = local_name(el.tag)
-        if ln in ("thumbnail", "content", "enclosure"):
+        if local_name(el.tag) in ("thumbnail", "content", "enclosure"):
             url = el.attrib.get("url", "")
             if url and not url.endswith(".mp3"):
                 return url
@@ -536,10 +326,8 @@ def extract_image(item: ET.Element, raw_html: str) -> str:
 def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
     items = []
     root = fetch_xml(cfg["url"])
-
     if local_name(root.tag) == "feed":
-        entries = [el for el in root if local_name(el.tag) == "entry"]
-        for entry in entries[:limit]:
+        for entry in [el for el in root if local_name(el.tag) == "entry"][:limit]:
             title = link = pub = summary = image = ""
             for el in entry:
                 ln = local_name(el.tag)
@@ -557,22 +345,10 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
                         elif sln == "thumbnail" and sub.attrib.get("url"):
                             image = sub.attrib["url"]
             if title and link:
-                items.append({
-                    "title": title,
-                    "link": link,
-                    "source": cfg["source"],
-                    "category": cfg["category"],
-                    "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(),
-                    "summary": summary,
-                    "content": [summary] if summary else [],
-                    "image": image,
-                    "type": cfg["type"],
-                    "spoiler": False,
-                })
+                items.append({"title": title, "link": link, "source": cfg["source"], "category": cfg["category"], "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": [summary] if summary else [], "image": image, "type": cfg["type"], "spoiler": False})
         return items
 
-    channel_items = [el for el in root.iter() if local_name(el.tag) == "item"]
-    for it in channel_items[:limit]:
+    for it in [el for el in root.iter() if local_name(el.tag) == "item"][:limit]:
         title = link = pub = desc_html = encoded_html = ""
         for el in it:
             ln = local_name(el.tag)
@@ -591,19 +367,7 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
         rich_html = encoded_html or desc_html
         paras = extract_paragraphs(rich_html, max_chars=1500)
         summary = " ".join(paras)[:320] if paras else clean_text(desc_html)[:320]
-        image = extract_image(it, rich_html)
-        items.append({
-            "title": title,
-            "link": link,
-            "source": cfg["source"],
-            "category": cfg["category"],
-            "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(),
-            "summary": summary,
-            "content": paras or ([summary] if summary else []),
-            "image": image,
-            "type": cfg["type"],
-            "spoiler": False,
-        })
+        items.append({"title": title, "link": link, "source": cfg["source"], "category": cfg["category"], "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": paras or ([summary] if summary else []), "image": extract_image(it, rich_html), "type": cfg["type"], "spoiler": False})
     return items
 
 
@@ -618,10 +382,19 @@ def sort_key(item: dict) -> float:
             return 0.0
 
 
+def load_fallback_social() -> list[dict]:
+    if not SOCIAL_FALLBACK_FILE.exists():
+        return []
+    try:
+        data = json.loads(SOCIAL_FALLBACK_FILE.read_text(encoding="utf-8"))
+        return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
 def get_social_feeds() -> list[dict]:
     feeds = list(SOCIAL_FEEDS)
-    env_json = os.environ.get("GRZZER_SOCIAL_FEEDS_JSON", "").strip()
-    if env_json:
+    if env_json := os.environ.get("GRZZER_SOCIAL_FEEDS_JSON", "").strip():
         try:
             parsed = json.loads(env_json)
             if isinstance(parsed, list):
@@ -643,11 +416,8 @@ def fetch_social_feeds(health_rows: list[str], limit_per_feed: int = 8, max_tota
         if not handle.startswith("@"):
             handle = f"@{handle}"
         tag = (s_cfg.get("tag") or s_cfg.get("category") or "Social").strip()
-        cfg = {"source": handle, "category": tag, "type": "social", "url": url}
-
         try:
-            fetched = parse_feed(cfg, limit=limit_per_feed)
-            print(f"[OK] Social {handle} ({tag}): {len(fetched)} items")
+            fetched = parse_feed({"source": handle, "category": tag, "type": "social", "url": url}, limit=limit_per_feed)
             health_rows.append(f"| {handle} | Social | OK | {len(fetched)} |")
             for row in fetched:
                 link = row.get("link", "")
@@ -658,16 +428,13 @@ def fetch_social_feeds(health_rows: list[str], limit_per_feed: int = 8, max_tota
                 if dedupe_key in seen_links:
                     continue
                 seen_links.add(dedupe_key)
-                social_items.append({
-                    "handle": handle,
-                    "tag": tag,
-                    "text": text,
-                    "link": link,
-                    "time": row.get("pubDate") or dt.datetime.now(dt.timezone.utc).isoformat(),
-                })
+                social_items.append({"handle": handle, "tag": tag, "text": text, "link": link, "time": row.get("pubDate") or dt.datetime.now(dt.timezone.utc).isoformat()})
         except Exception as exc:
             print(f"[WARN] Social feed {handle} failed: {exc}")
             health_rows.append(f"| {handle} | Social | WARN | 0 |")
+
+    if not social_items:
+        social_items = load_fallback_social()
 
     social_items.sort(key=sort_key, reverse=True)
     return social_items[:max_total]
@@ -679,8 +446,7 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
         return
     tix_lines = [
         f"- **{ev['label']}**: {ev['distributed']} dist ({ev['delta']}) | Setup: {ev['setup']} | Avail: {ev['available']} | Get-in: {ev['getIn']}"
-        for ev in ticket_events
-        if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
+        for ev in ticket_events if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
         "### Grzzer Wire v4.9 Hourly Feed & Ticket Sync",
@@ -706,45 +472,35 @@ def main() -> None:
     for cfg in FEEDS:
         try:
             fetched = parse_feed(cfg, limit=12)
-            print(f"[OK] {cfg['source']} ({cfg['category']}): {len(fetched)} items")
             health_rows.append(f"| {cfg['source']} | {cfg['category']} | OK | {len(fetched)} |")
             for item in fetched:
                 key = item["title"].lower().strip()
-                if key in seen_titles:
-                    continue
-                seen_titles.add(key)
-                all_items.append(item)
+                if key not in seen_titles:
+                    seen_titles.add(key)
+                    all_items.append(item)
         except Exception as exc:
             print(f"[WARN] {cfg['source']} failed: {exc}")
             health_rows.append(f"| {cfg['source']} | {cfg['category']} | WARN | 0 |")
 
     all_items.sort(key=sort_key, reverse=True)
     social_items = fetch_social_feeds(health_rows, limit_per_feed=8, max_total=30)
-
     counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
     ticket_events = parse_ticket_updates(all_items, load_previous_tickets())
     ticket_history = update_ticket_history(ticket_events)
-    trending = compute_trending(all_items)
 
     output = {
         "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
         "countsByCategory": counts_by_cat,
-        "trending": trending,
+        "trending": compute_trending(all_items),
         "ticketBanner": ticket_events[0],
         "ticketEvents": ticket_events,
         "ticketHistory": ticket_history,
         "social": social_items,
-        "ticker": [
-            {"title": x["title"], "link": x["link"]}
-            for x in all_items
-            if x["type"] == "article"
-        ][:16],
+        "ticker": [{"title": x["title"], "link": x["link"]} for x in all_items if x["type"] == "article"][:16],
         "items": all_items,
     }
-
     OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
     write_summary(health_rows, len(all_items), len(social_items), ticket_events)
-    print(f"Wrote {len(all_items)} unique items and {len(social_items)} social items to {OUT_FILE}")
 
 
 if __name__ == "__main__":
