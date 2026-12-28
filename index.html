@@ -7,7 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   <style>
     :root {
       --bg: #05070b;
@@ -281,6 +280,7 @@
 
     .rail-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 14px; }
     .rail-card h4 { margin: 0 0 10px; font-family: "Barlow Condensed", sans-serif; font-size: 16px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+    .x-post:hover { background: var(--surface-3) !important; border-color: var(--line-hi) !important; }
 
     .trend-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
     .trend-lbl { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
@@ -409,6 +409,7 @@
         { id: "rev2027", promo: "AEW", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "Apr 10, 2027", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
         { id: "wm43", promo: "WWE", label: "WM 43", event: "WWE WrestleMania 43 • Riyadh", date: "Apr 10–11, 2027", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
       ],
+      social: [],
       items: [],
       ticker: []
     };
@@ -529,21 +530,32 @@
     }
 
     function renderXTimeline() {
+      const posts = Array.isArray(feed.social) ? feed.social : [];
+      if (!posts.length) {
+        return `
+          <div class="rail-card">
+            <h4>X Timeline • @grzzer1</h4>
+            <div style="font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:10px;">
+              Live X embeds are currently stalled or blocked by X/browser shields. Add an RSS bridge URL to <code>SOCIAL_FEEDS</code> in <code>fetch_feeds.py</code> to stream posts here.
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;">
+              <a class="btn" style="text-decoration:none;" href="https://x.com/grzzer1" target="_blank" rel="noopener">@grzzer1 ↗</a>
+              <a class="btn" style="text-decoration:none;" href="https://x.com/WrestleTix" target="_blank" rel="noopener">@WrestleTix ↗</a>
+              <a class="btn" style="text-decoration:none;" href="https://x.com/AEWTicketMap" target="_blank" rel="noopener">@AEWTicketMap ↗</a>
+            </div>
+          </div>`;
+      }
+
+      const rows = posts.map(p => `
+        <a class="x-post" href="${esc(p.link || "https://x.com/grzzer1")}" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;margin-bottom:8px;background:var(--surface-2);border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:5px;padding:8px 10px;">
+          <div style="font-size:10px;font-weight:800;color:var(--sky);">${esc(p.handle || "@grzzer1")}</div>
+          <div style="font-size:12px;line-height:1.4;color:#e2e8f0;">${esc(p.text || "")}</div>
+        </a>`).join("");
+
       return `
         <div class="rail-card">
           <h4>X Timeline • @grzzer1</h4>
-          <div style="border-radius:6px;overflow:hidden;background:#090d14;border:1px solid var(--line);">
-            <a class="twitter-timeline"
-               data-theme="dark"
-               data-height="420"
-               data-chrome="noheader nofooter noborders transparent"
-               href="https://twitter.com/grzzer1?ref_src=twsrc%5Etfw">
-              Loading @grzzer1 timeline…
-            </a>
-          </div>
-          <div style="margin-top:8px;text-align:right;">
-            <a class="link-btn" href="https://x.com/grzzer1" target="_blank" rel="noopener">Open @grzzer1 on X ↗</a>
-          </div>
+          <div style="max-height:360px;overflow-y:auto;padding-right:4px;">${rows}</div>
         </div>`;
     }
 
@@ -777,10 +789,6 @@
             </div>
           </aside>
         </div>`;
-
-      if (window.twttr && window.twttr.widgets) {
-        window.twttr.widgets.load(document.getElementById("app"));
-      }
     }
 
     function renderVidCard(v) {
