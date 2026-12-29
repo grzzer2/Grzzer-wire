@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Fetch web-wide RSS & YouTube feeds across all desks, optional social/X RSS bridge
-feeds (with social_posts.json fallback), auto-track AEW & WWE PLE/PPV/special-event
-ticket sales via per-event Google News queries, sort newest-first, log hourly
-snapshots, and write feed.json."""
+"""Grzzer Wire v5.3 — Fetch web-wide RSS & YouTube feeds, follow direct wrestling
+article links for full WrestleTix ticket counts, auto-update all AEW & WWE
+PLE/PPV/special events, log hourly snapshots, and write feed.json."""
 
 import copy
 import datetime as dt
@@ -21,21 +20,23 @@ OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
 SOCIAL_FALLBACK_FILE = Path("social_posts.json")
 OVERRIDE_FILE = Path("tickets_override.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.2)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.3)"
 TIMEOUT = 15
 
 # Optional RSS/Atom bridge feeds for the X Timeline rail card.
 SOCIAL_FEEDS: list[dict] = []
 
 FEEDS = [
-    # --- AEW (Web-Wide + Direct) ---
+    # --- AEW (Direct + Web-Wide) ---
     {"source": "F4WOnline", "category": "AEW", "type": "article", "url": "https://www.f4wonline.com/feed/"},
+    {"source": "411MANIA", "category": "AEW", "type": "article", "url": "https://411mania.com/feed/"},
     {"source": "AEW Web Wire", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+%22All+Elite+Wrestling%22+OR+%22AEW+Dynamite%22+OR+%22AEW+Collision%22+OR+%22AEW+Rampage%22+OR+%22Ring+of+Honor%22)+when:2d&hl=en-US&gl=US&ceid=US:en"},
     {"source": "PWInsider / Fightful", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=AEW+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en"},
-    # --- WWE (Web-Wide + Direct) ---
+    # --- WWE (Direct + Web-Wide) ---
+    {"source": "Cageside Seats", "category": "WWE", "type": "article", "url": "https://www.cagesideseats.com/rss/current"},
+    {"source": "Ringside News", "category": "WWE", "type": "article", "url": "https://www.ringsidenews.com/wwe-news/feed/"},
     {"source": "WWE Web Wire", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=WWE+(news+OR+rumors+OR+Raw+OR+SmackDown+OR+NXT+OR+PLE)+when:2d&hl=en-US&gl=US&ceid=US:en"},
     {"source": "PWInsider / Fightful", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=WWE+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "Cageside Seats", "category": "WWE", "type": "article", "url": "https://www.cagesideseats.com/rss/current"},
     {"source": "F4WOnline", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=site:f4wonline.com+WWE&hl=en-US&gl=US&ceid=US:en"},
     # --- Dedicated Ticket Sales Wire ---
     {"source": "WrestleTix Wire", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE+OR+WrestleTix)+(tickets+OR+distributed+OR+attendance+OR+sellout+OR+gate)+when:30d&hl=en-US&gl=US&ceid=US:en"},
@@ -69,6 +70,7 @@ FEEDS = [
 ]
 
 TAG_RE = re.compile(r"<[^>]+>")
+SCRIPT_STYLE_RE = re.compile(r"<(script|style)[^>]*>.*?</\1>", re.I | re.S)
 IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 
 TREND_KEYWORDS = [
@@ -87,7 +89,7 @@ TREND_KEYWORDS = [
 
 # AEW Revolution 2027 is pinned FIRST so it is always the default active tab.
 DEFAULT_TICKET_EVENTS = [
-    {"id": "rev2027", "promo": "AEW", "label": "AEW Rev", "event": "AEW Revolution 2027 • SoFi Stadium", "date": "2027-04-10T19:00:00-07:00", "query": '"AEW Revolution" 2027', "distributed": "17,643", "setup": "25,358", "available": "7,715", "getIn": "$78.95", "delta": "+699"},
+    {"id": "rev2027", "promo": "AEW", "label": "AEW Rev", "event": "AEW Revolution 2027 • SoFi Stadium", "date": "2027-04-10T19:00:00-07:00", "query": '"AEW Revolution" 2027', "distributed": "18,021", "setup": "25,358", "available": "7,337", "getIn": "$78.95", "delta": "+378"},
     {"id": "aew-dynasty-27", "promo": "AEW", "label": "Dynasty", "event": "AEW Dynasty • M&S Bank Arena (Liverpool)", "date": "2027-02-07T17:00:00Z", "query": '"AEW Dynasty" Liverpool', "distributed": "—", "setup": "10,297", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-grandslam-uk-27", "promo": "AEW", "label": "Grand Slam", "event": "AEW Grand Slam: London • The O2 Arena", "date": "2027-02-10T19:00:00Z", "query": '"Grand Slam" AEW London', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
     {"id": "aew-don-27", "promo": "AEW", "label": "DoN", "event": "AEW Double or Nothing 2027", "date": "TBA 2027", "query": '"Double or Nothing" AEW 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
@@ -142,6 +144,7 @@ KNOWN_EVENTS = [
 ]
 
 CORRECTION_RE = re.compile(r"\b(?:corrected|revised|refund|cancelled|postponed|lowered|drop(?:ped)?\s+to)\b", re.I)
+TICKET_HINT_RE = re.compile(r"\b(?:wrestletix|tickets?\s+distributed|tickets?\s+sold|ticket\s+sales|attendance|sellout|current\s+setup)\b", re.I)
 
 
 def build_event_ticket_feeds() -> list[dict]:
@@ -159,6 +162,39 @@ def build_event_ticket_feeds() -> list[dict]:
             "url": f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en",
         })
     return feeds
+
+
+def fetch_article_text(url: str) -> str:
+    """Fetch a direct wrestling-site article HTML page and return plain text."""
+    if not url or "news.google.com" in url:
+        return ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            raw = resp.read(250_000).decode("utf-8", errors="ignore")
+        raw = SCRIPT_STYLE_RE.sub(" ", raw)
+        return clean_text(raw)[:12_000]
+    except Exception:
+        return ""
+
+
+def enrich_ticket_articles(items: list[dict], max_fetches: int = 12) -> None:
+    """For direct wrestling articles mentioning tickets/WrestleTix, pull full text
+    so parse_ticket_updates() can read the exact breakdown block."""
+    fetched = 0
+    for item in items:
+        if fetched >= max_fetches:
+            break
+        link = item.get("link", "")
+        if not link or "news.google.com" in link or item.get("type") != "article":
+            continue
+        preview = f"{item.get('title', '')} {item.get('summary', '')}"
+        if not TICKET_HINT_RE.search(preview):
+            continue
+        body = fetch_article_text(link)
+        if body:
+            item["_full_text"] = body
+            fetched += 1
 
 
 def merge_default_tickets(prev_events: list[dict]) -> list[dict]:
@@ -200,18 +236,20 @@ def parse_count_token(num_str: str, suffix: str | None) -> int:
 
 def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict]:
     dist_patterns = [
+        re.compile(r"tickets?\s+distributed[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
         re.compile(r"(?:tickets?\s+)?(?:distributed|sold|out|moved|moving|drawn)[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
-        re.compile(r"([\d,]+(?:\.\d+)?)\s*(k)?\s+(?:tickets?|seats?)\s+(?:distributed|sold|out|moved)", re.I),
+        re.compile(r"([\d,]+(?:\.\d+)?)\s*(k)?\s+(?:tickets?|seats?)\s+(?:distributed|sold|out|moved|have\s+been\s+distributed)", re.I),
         re.compile(r"(?:attendance|crowd)\s+(?:of|is|at|:)?\s*([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
     ]
     ticket_context_re = re.compile(r"\b(?:wrestletix|tickets?|distributed|sold|gate|sellout|attendance|presale|setup|available)\b", re.I)
     setup_pat = re.compile(r"(?:current\s+)?setup[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
     avail_pat = re.compile(r"available(?:\s+tickets)?[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
-    getin_pat = re.compile(r"(?:cheapest|get[- ]in|from)[^$]{0,20}(\$[\d,]+(?:\.\d{2})?)", re.I)
+    delta_pat = re.compile(r"([+-]\s*[\d,]+)\s+since\s+(?:the\s+)?last\s+update", re.I)
+    getin_pat = re.compile(r"(?:cheapest|get[- ]in|standard\s+tickets?[^$]{0,20}|from)[^$]{0,20}(\$[\d,]+(?:\.\d{2})?)", re.I)
     by_id = {ev["id"]: ev for ev in events}
 
     for item in all_items:
-        blob = f"{item.get('title', '')} {item.get('summary', '')} {' '.join(item.get('content') or [])}"
+        blob = f"{item.get('title', '')} {item.get('summary', '')} {' '.join(item.get('content') or [])} {item.get('_full_text', '')}"
         if not ticket_context_re.search(blob):
             continue
         new_dist = None
@@ -245,6 +283,8 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
             elif old_dist_str == "—":
                 matched_ev["delta"] = "Live"
             matched_ev["distributed"] = f"{new_dist:,}"
+            if m_delta := delta_pat.search(blob):
+                matched_ev["delta"] = m_delta.group(1).replace(" ", "")
             if m_setup := setup_pat.search(blob):
                 matched_ev["setup"] = f"{parse_count_token(m_setup.group(1), m_setup.group(2)):,}"
             if m_avail := avail_pat.search(blob):
@@ -501,7 +541,7 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
         for ev in ticket_events if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
-        "### Grzzer Wire v5.2 Hourly Feed & Ticket Sync",
+        "### Grzzer Wire v5.3 Hourly Feed & Ticket Sync",
         f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
         "",
         "#### Active / Tracked Ticket Counts",
@@ -543,6 +583,8 @@ def main() -> None:
             print(f"[WARN] {t_cfg['source']} failed: {exc}")
 
     all_items.sort(key=sort_key, reverse=True)
+    enrich_ticket_articles(all_items, max_fetches=12)
+
     social_items = fetch_social_feeds(health_rows, limit_per_feed=8, max_total=30)
     counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
 
@@ -550,21 +592,22 @@ def main() -> None:
     ticket_events = apply_ticket_overrides(ticket_events)
     ticket_history = update_ticket_history(ticket_events)
 
+    clean_items = [{k: v for k, v in it.items() if not k.startswith("_")} for it in all_items]
     clean_events = [{k: v for k, v in ev.items() if k != "query"} for ev in ticket_events]
 
     output = {
         "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
         "countsByCategory": counts_by_cat,
-        "trending": compute_trending(all_items),
+        "trending": compute_trending(clean_items),
         "ticketBanner": clean_events[0],
         "ticketEvents": clean_events,
         "ticketHistory": ticket_history,
         "social": social_items,
-        "ticker": [{"title": x["title"], "link": x["link"]} for x in all_items if x["type"] == "article"][:16],
-        "items": all_items,
+        "ticker": [{"title": x["title"], "link": x["link"]} for x in clean_items if x["type"] == "article"][:16],
+        "items": clean_items,
     }
     OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
-    write_summary(health_rows, len(all_items), len(social_items), clean_events)
+    write_summary(health_rows, len(clean_items), len(social_items), clean_events)
 
 
 if __name__ == "__main__":
