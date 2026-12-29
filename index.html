@@ -74,15 +74,15 @@
     @media (max-width: 980px) { .hero-grid { grid-template-columns: 1fr; } }
 
     .lead { position: relative; border-radius: var(--radius); overflow: hidden; min-height: 360px; background: #0d131d; border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: flex-end; }
-    .lead img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.46) contrast(1.08); }
-    .lead::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,9,13,.12) 0%, rgba(7,9,13,.88) 78%, rgba(7,9,13,.98) 100%); }
+    .lead img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.42) contrast(1.08); }
+    .lead::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,9,13,.15) 0%, rgba(7,9,13,.78) 58%, rgba(7,9,13,.97) 100%); }
     .lead-body { position: relative; z-index: 2; padding: 22px; }
     .kicker { display: inline-flex; align-items: center; gap: 7px; font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-2); margin-bottom: 8px; }
     .lead h1 { margin: 0 0 8px; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: .98; letter-spacing: .01em; text-transform: uppercase; }
     .lead p { margin: 0 0 14px; color: #cbd5e1; font-size: 13.5px; line-height: 1.5; max-width: 62ch; }
     .lead-cta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .btn-pri { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
-    .btn-sec { background: rgba(255,255,255,.08); color: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .btn-sec { background: rgba(14,19,27,.88); color: #fff; border: 1px solid rgba(255,255,255,.18); border-radius: 8px; padding: 8px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
 
     .telemetry { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
     .tele-head { display: flex; flex-direction: column; gap: 8px; }
@@ -240,7 +240,7 @@
       ticketEvents: [
         { id: "rev2027", promo: "AEW", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "2027-04-10T19:00:00-07:00", distributed: "18,021", setup: "25,358", available: "7,337", getIn: "$78.95", delta: "+378" },
         { id: "aew-dynasty-27", promo: "AEW", label: "Dynasty", event: "AEW Dynasty • M&S Bank Arena (Liverpool)", date: "2027-02-07T17:00:00Z", distributed: "—", setup: "10,297", available: "—", getIn: "—", delta: "Tracking" },
-        { id: "aew-grandslam-uk-27", promo: "AEW", "label": "Grand Slam", event: "AEW Grand Slam: London • The O2 Arena", date: "2027-02-10T19:00:00Z", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
+        { id: "aew-grandslam-uk-27", promo: "AEW", label: "Grand Slam", event: "AEW Grand Slam: London • The O2 Arena", date: "2027-02-10T19:00:00Z", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
         { id: "wwe-rumble-27", promo: "WWE", label: "Rumble", event: "WWE Royal Rumble • State Farm Stadium", date: "2027-02-06T15:30:00-07:00", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
         { id: "wm43", promo: "WWE", label: "WM 43", event: "WWE WrestleMania 43 • Riyadh", date: "2027-04-10T19:00:00+03:00", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
       ],
