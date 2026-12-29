@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Grzzer Wire v5.3 — Fetch web-wide RSS & YouTube feeds, follow direct wrestling
-article links for full WrestleTix ticket counts, auto-update all AEW & WWE
-PLE/PPV/special events, log hourly snapshots, and write feed.json."""
+"""Grzzer Wire v5.4 — Fetch web-wide RSS & YouTube feeds, auto-reclassify
+mixed wrestling feeds (AEW/WWE/NFL/Marvel), follow direct article links for
+full WrestleTix ticket counts, log hourly snapshots, and write feed.json."""
 
 import copy
 import datetime as dt
@@ -20,7 +20,7 @@ OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
 SOCIAL_FALLBACK_FILE = Path("social_posts.json")
 OVERRIDE_FILE = Path("tickets_override.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.3)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.4)"
 TIMEOUT = 15
 
 # Optional RSS/Atom bridge feeds for the X Timeline rail card.
@@ -72,6 +72,12 @@ FEEDS = [
 TAG_RE = re.compile(r"<[^>]+>")
 SCRIPT_STYLE_RE = re.compile(r"<(script|style)[^>]*>.*?</\1>", re.I | re.S)
 IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
+
+AEW_RE = re.compile(r"\b(?:aew|all elite|dynamite|collision|rampage|ring of honor|roh|tony khan|mjf|swerve|ospreay|okada|mercedes mone|darby|hangman|revolution|dynasty|double or nothing|all in|full gear|worlds end)\b", re.I)
+WWE_RE = re.compile(r"\b(?:wwe|raw|smackdown|nxt|wrestlemania|royal rumble|elimination chamber|liv morgan|bayley|rey mysterio|cody rhodes|roman reigns|rhea ripley|gunther|tko|netflix)\b", re.I)
+NFL_JETS_RE = re.compile(r"\b(?:ny jets|new york jets|jets)\b", re.I)
+NFL_GIANTS_RE = re.compile(r"\b(?:ny giants|new york giants|giants)\b", re.I)
+MARVEL_RE = re.compile(r"\b(?:marvel|mcu|avengers|doomsday|secret wars|spider-man|x-men|fantastic four|omnibus)\b", re.I)
 
 TREND_KEYWORDS = [
     ("Revolution", r"\brevolution\b"),
@@ -145,6 +151,23 @@ KNOWN_EVENTS = [
 
 CORRECTION_RE = re.compile(r"\b(?:corrected|revised|refund|cancelled|postponed|lowered|drop(?:ped)?\s+to)\b", re.I)
 TICKET_HINT_RE = re.compile(r"\b(?:wrestletix|tickets?\s+distributed|tickets?\s+sold|ticket\s+sales|attendance|sellout|current\s+setup)\b", re.I)
+
+
+def reclassify_item(title: str, summary: str, default_cat: str) -> str:
+    text = f"{title} {summary}"
+    if NFL_JETS_RE.search(text):
+        return "Jets"
+    if NFL_GIANTS_RE.search(text):
+        return "Giants"
+    if MARVEL_RE.search(text):
+        return "Marvel"
+    wwe_hits = len(WWE_RE.findall(text))
+    aew_hits = len(AEW_RE.findall(text))
+    if wwe_hits > aew_hits:
+        return "WWE"
+    if aew_hits > wwe_hits:
+        return "AEW"
+    return default_cat
 
 
 def build_event_ticket_feeds() -> list[dict]:
@@ -428,7 +451,8 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
                         elif sln == "thumbnail" and sub.attrib.get("url"):
                             image = sub.attrib["url"]
             if title and link:
-                row = {"title": title, "link": link, "source": cfg["source"], "category": cfg["category"], "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": [summary] if summary else [], "image": image, "type": cfg["type"], "spoiler": False}
+                cat = cfg["category"] if cfg["type"] == "video" else reclassify_item(title, summary, cfg["category"])
+                row = {"title": title, "link": link, "source": cfg["source"], "category": cat, "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": [summary] if summary else [], "image": image, "type": cfg["type"], "spoiler": False}
                 if ev_id:
                     row["_ticket_event_id"] = ev_id
                 items.append(row)
@@ -453,7 +477,8 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
         rich_html = encoded_html or desc_html
         paras = extract_paragraphs(rich_html, max_chars=1500)
         summary = " ".join(paras)[:320] if paras else clean_text(desc_html)[:320]
-        row = {"title": title, "link": link, "source": cfg["source"], "category": cfg["category"], "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": paras or ([summary] if summary else []), "image": extract_image(it, rich_html), "type": cfg["type"], "spoiler": False}
+        cat = cfg["category"] if cfg["type"] == "video" else reclassify_item(title, summary, cfg["category"])
+        row = {"title": title, "link": link, "source": cfg["source"], "category": cat, "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": paras or ([summary] if summary else []), "image": extract_image(it, rich_html), "type": cfg["type"], "spoiler": False}
         if ev_id:
             row["_ticket_event_id"] = ev_id
         items.append(row)
@@ -538,7 +563,7 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
         for ev in ticket_events if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
-        "### Grzzer Wire v5.3 Hourly Feed & Ticket Sync",
+        "### Grzzer Wire v5.4 Hourly Feed & Ticket Sync",
         f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
         "",
         "#### Active / Tracked Ticket Counts",
