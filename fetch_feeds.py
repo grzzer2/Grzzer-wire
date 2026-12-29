@@ -165,7 +165,6 @@ def build_event_ticket_feeds() -> list[dict]:
 
 
 def fetch_article_text(url: str) -> str:
-    """Fetch a direct wrestling-site article HTML page and return plain text."""
     if not url or "news.google.com" in url:
         return ""
     try:
@@ -179,8 +178,6 @@ def fetch_article_text(url: str) -> str:
 
 
 def enrich_ticket_articles(items: list[dict], max_fetches: int = 12) -> None:
-    """For direct wrestling articles mentioning tickets/WrestleTix, pull full text
-    so parse_ticket_updates() can read the exact breakdown block."""
     fetched = 0
     for item in items:
         if fetched >= max_fetches:
