@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T12:23:09.465354+00:00",
+  "updatedAt": "2026-12-29T12:27:48.938608+00:00",
   "countsByCategory": {
     "Marvel": 23,
     "WWE": 86,
     "Jets": 22,
-    "AEW": 50,
     "Gaming": 35,
+    "AEW": 50,
     "Giants": 24,
     "Business": 18
   },
@@ -23,7 +23,7 @@
     {
       "label": "Jets",
       "query": "Jets",
-      "count": 21
+      "count": 22
     },
     {
       "label": "Tickets / Gate",
@@ -33,7 +33,7 @@
     {
       "label": "Contracts",
       "query": "Contracts",
-      "count": 19
+      "count": 18
     },
     {
       "label": "Doomsday / MCU",
@@ -344,67 +344,67 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 18000
       }
     ],
     "aew-dynasty-27": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 10297
       }
     ],
     "aew-worldsend-27": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 14413
       }
     ],
     "aew-dynamite": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 14413
       }
     ],
     "aew-collision": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 5607
       }
     ],
     "aew-roh": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 12300
       }
     ],
     "wwe-rumble-27": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 26675
       }
     ],
     "wwe-chamber-27": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 16800
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 14413
       }
     ],
     "wwe-nxt": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 12300
       }
     ],
     "wwe-smackdown": [
       {
-        "t": "2026-12-29T12:23Z",
+        "t": "2026-12-29T12:27Z",
         "v": 12300
       }
     ]
@@ -442,16 +442,20 @@
       "link": "https://www.f4wonline.com/news/wwe/bryan-alvarezs-wwe-raw-december-28-report-for-subscribers/"
     },
     {
-      "title": "Chad Gable Says He Wants Bring Back WWE’s Early 2000s Video Packages",
-      "link": "https://411mania.com/wrestling/chad-gable-wants-bring-back-wwe-2000s-video-packages/"
-    },
-    {
       "title": "New York Jets News: Aaron Glenn Playing Geno Smith Games Before Vikings Matchup - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQi1RU3NwYUIyOGVvQlgyLVNhX0tYZDIycW1HV1hFVUlwNUtKeFJadnluZzJXOW85WTNsZUhoeGpaTjNhRnBITzJRc1FoZE9PRjNFcDA3LXZIRWQxdzdtVzdLTXB5ZXNqOWFMTWpqUEg3TklPMTFrS2J4WGotZ3IybXcxYlF1UQ?oc=5"
     },
     {
+      "title": "3 games to play if you need a break from Grand Theft Auto 6 – best games to queue up when you've had enough of GTA - T3",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNTZJdUlDVEpfdlFZSHRwLXpyalV4eVFiTlVoOEpOSVZFc1h4bkhmZzlEdEVRc2YwUjJiMHlKWjVmOEZ2X21SZ011aTVSYjlVT2pXVHJ2SUwyeG9NQ08zYlp4Q0twREduYjdVLUxadmlZbWRoMVdUeXdzaVJJeEZ3OTRpYlAwZklhZlZ6SXMxd3NxOEVzVXd5RFFPOVBqb2Rfc1k0Si1OYzZEWlA3eXRZSHpHVEpEWVU5M3hpNW4tanRrRm9QOUZwM1JzOHhtQ3E5LTY5cU05UGQ3QQ?oc=5"
+    },
+    {
       "title": "WrestleTix: WWE Holiday Live Tour | Sun • Dec 27 | Hampton Coliseum at Hampton, VA",
       "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-wwe-holiday-live-tour-sun-dec-27-hampton-coliseum-at-hampton-va/"
+    },
+    {
+      "title": "Backstage details on Tamyra Mensah-Stock’s WWE tenure | Exclusive - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORC1qb3gwUFBYTGU0T0RPWklxNHdKM2V5MFF3T0k5cFAtT3FPWFZET3NEbUpTMGZMUThFVW1JanE2YWNIS2o1MndTNWdYVlQ2Qlc3LVVvaXJ5YWlYTXNZMFcxVkVlZFVEVGpQSGxmZkZ1QmVFdEZkOTRSM3c0VnV5QXZhdXVfZHhVQ1p6bC1wSXFWVVdEelZmdEc3dkVzcVh5LUx2cEpCbnJMeUphUGFET25PamJGRWN0ckFUcWpzMUo?oc=5"
     },
     {
       "title": "Backstage details on Tamyra Mensah-Stock’s WWE tenure | Exclusive",
@@ -462,16 +466,12 @@
       "link": "https://www.f4wonline.com/news/tna-wrestling/tna-star-confirms-decision-not-to-re-sign-with-promotion/"
     },
     {
-      "title": "A console gamer traded in a GeForce RTX 5080 for a GeForce RTX 5070 Ti with a 4K 240Hz monitor, saving $150. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU1GSXN5MWFweHRMZ1FOSmNyTkpLZ1kwNWZucmNRTVlxcGhFVEZOMXkwZ0RiSGJ0Z0xncENEQnlSMzFDTGVCY3RPMXJ2bVdNdnFJeVhwZ0FjZzJ4TG5kSlNENkRydEJkd202OE84bkc3UjV0ZGlLdGIyV0JPMDNuTjF3WlotMnBCVmM1akhTTVVhNV9EeE02SGhwN21YTnhwYlF6TncwYXdJdDRfV2h4Mkh6UEl6U2JHSlJOekRDTkNHWEJtN0NzREFlRDUwazBZZnpDT3NSWWdFZTQ?oc=5"
-    },
-    {
-      "title": "Amazon deal knocks Alienware 280Hz QHD gaming monitor to seriously tempting price - PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmJ6VGlmM2Ribnh1ekEyZ0U0aUlmMHN0R0hfWTJrSXczYkNaWXd1ZWx6eVAxMEtDVWQ0ZWFoc01fbzE4MjFELUxRTFdmMEtnMGV5MEtoUUNKMnJNWVZOc0JCM05iT3BBUS1ZZjhnVzZoM2podGc4UDVUVXdkRWRnQ1gzOFBsbjdHZV9Qb3J2bFFzRzU0a1ZUTWFRdFVIWDZ2d3RkWldyYUNoamZob0tuOFV3?oc=5"
-    },
-    {
       "title": "The Steam Deck reportedly experienced a sharp drop in sales in 2026 - overclocking.com",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTFRnamFXSTVCQ3dRd2xIRUJmeVMxWElUQ01kaFVJQVhWeFJNYzczbkRWZHk3OVlkV05HclFQMG5ibTBtU2VjU2lsanEybE9wUVpMaDF3Q1lxYXBSbHdWRjFHYU96LWdfc0dNUkNoQXh5TzhiYjJrNzBhM0pzVGdoOW5hUWJqUEd0TFRseDgyM0IwNmVzTGhfY3lwaDE?oc=5"
+    },
+    {
+      "title": "NFL: Jahmyr Gibbs stars as Detroit Lions beat New York Giants 17-10 to set up NFC North showdown against Chicago Bears - Sky Sports",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeWZxOUVVckVYWEtBYmoyd2VwazZnRFJmU3BER1ZLZzRlRENoN3NsNUxoSkQxc2xKYnJmc1pyc1pSMF9LdG93SXRzSzk4aEFsN0VoM29JU1FlWVdNZ3A4R2RKQmZ2Mi13N0diRDJFN2hISmtwc2hzT2NyM3A0bTVrU3pldW4zaENCNEtDU3VKSTBHWE9PcW5XUkg4N0F3X2ZSSkxkU2liRE9IdnAtTkFfbmo1UVpWNmlQNGNSRjdnUGZpLXpxUFNDOGRjQW50UHJhMmxaOXR2LV9xbGFENUJjdUZqQVdSazFUUkZzbGJBdEFVdk0?oc=5"
     },
     {
       "title": "WWE Raw Results: The 946 Win Tag Titles, Jacob Fatu Returns (December 28, 2026) - Yahoo Sports",
@@ -486,16 +486,16 @@
       "link": "https://www.f4wonline.com/news/wwe/report-randy-ortons-wwe-return-timeline-discussed/"
     },
     {
-      "title": "AEW 2027 Brings African LNG Deals in Focus as Global Buyers Diversify Supply - African Energy Week",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm0zcXhsdG9iTEwyUmNpaXlabDdFQmlmS0tCTEFIYmdVd2c2X0lXOVdwMnVtUFktZ2tyYjF3NVBhekNmbzU0YUtBSGpaLVRGNF9oRnFmbEFBY1FXREF3TWdxcHNlUTFMRGNHUDBISWw1MmJFUnMtUzZZSlZLQmhhcmtwVGRjcnRvXy1ndkZpbjRLX1RUN1gyOW45OA?oc=5"
-    },
-    {
       "title": "Lineup For Tonight’s WWE NXT: Last Man Standing Match, More",
       "link": "https://411mania.com/wrestling/lineup-wwe-nxt-12-29-26/"
     },
     {
       "title": "Everything Dan Campbell Said After Detroit Lions Beat New York Giants - Sports Illustrated",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHkxbzB2cXRGOWt5eDMxWHBPRDFhMkE1aVllUGxWTElGRlZxZGZTcnBCNXJIRTFhTXM5bWpWWkhlSTNqdWtyOFMwQnZXSnZfWHEtWU9QRUJrX2NTTWZVakFwV3g4QjJ4c0wtX0M3LS1WSkdCd3FVN210dXRmWk1NSTZ3X2VBMWtEZjVHNmFvVWxVbGRPNjZFY0NHV1RSWHFR?oc=5"
+    },
+    {
+      "title": "Jon Sumrall’s WWE visit has parallels with college football’s looming expanded playoff - Hail Florida Hail",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTG0zUkhRZngyUzZtX2c4UWgtUkctaXhqRnhvSUZXS1RJMmZmM1BNeC1IYUtjUjhST2t3cFUzblNMVmR1dHRuNkVMUS1BNFR0bklNMldCanMzOV9GUk90cy1nYS1adXVuUzducG5PN01Hc0ZEOFJHVllCM0VDRW4wWmtFMnZaZ3VjVzlOYlo4bUI3cWFIcjFkcFphenp3OEc2UGc5MkI0THg5bTA5RVBMeFJLWTU?oc=5"
     }
   ],
   "items": [
@@ -529,21 +529,6 @@
       "spoiler": false
     },
     {
-      "title": "Chad Gable Says He Wants Bring Back WWE’s Early 2000s Video Packages",
-      "link": "https://411mania.com/wrestling/chad-gable-wants-bring-back-wwe-2000s-video-packages/",
-      "source": "411MANIA",
-      "category": "WWE",
-      "pubDate": "Tue, 29 Dec 2026 12:00:08 +0000",
-      "summary": "Chad Gable says that WWE's video packages from the early 2000s led him to study video editing, and he's like to bring that style back. The post Chad Gable Says He Wants Bring Back WWE’s Early 2000s Video Packages appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
-      "content": [
-        "Chad Gable says that WWE's video packages from the early 2000s led him to study video editing, and he's like to bring that style back.",
-        "The post Chad Gable Says He Wants Bring Back WWE’s Early 2000s Video Packages appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "New York Jets News: Aaron Glenn Playing Geno Smith Games Before Vikings Matchup - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQi1RU3NwYUIyOGVvQlgyLVNhX0tYZDIycW1HV1hFVUlwNUtKeFJadnluZzJXOW85WTNsZUhoeGpaTjNhRnBITzJRc1FoZE9PRjNFcDA3LXZIRWQxdzdtVzdLTXB5ZXNqOWFMTWpqUEg3TklPMTFrS2J4WGotZ3IybXcxYlF1UQ?oc=5",
       "source": "Jets Web Wire",
@@ -558,6 +543,20 @@
       "spoiler": false
     },
     {
+      "title": "3 games to play if you need a break from Grand Theft Auto 6 – best games to queue up when you've had enough of GTA - T3",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNTZJdUlDVEpfdlFZSHRwLXpyalV4eVFiTlVoOEpOSVZFc1h4bkhmZzlEdEVRc2YwUjJiMHlKWjVmOEZ2X21SZ011aTVSYjlVT2pXVHJ2SUwyeG9NQ08zYlp4Q0twREduYjdVLUxadmlZbWRoMVdUeXdzaVJJeEZ3OTRpYlAwZklhZlZ6SXMxd3NxOEVzVXd5RFFPOVBqb2Rfc1k0Si1OYzZEWlA3eXRZSHpHVEpEWVU5M3hpNW4tanRrRm9QOUZwM1JzOHhtQ3E5LTY5cU05UGQ3QQ?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Tue, 29 Dec 2026 12:00:00 GMT",
+      "summary": "3 games to play if you need a break from Grand Theft Auto 6 – best games to queue up when you've had enough of GTA T3",
+      "content": [
+        "3 games to play if you need a break from Grand Theft Auto 6 – best games to queue up when you've had enough of GTA T3"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WrestleTix: WWE Holiday Live Tour | Sun • Dec 27 | Hampton Coliseum at Hampton, VA",
       "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-wwe-holiday-live-tour-sun-dec-27-hampton-coliseum-at-hampton-va/",
       "source": "Wrestlenomics",
@@ -565,6 +564,20 @@
       "pubDate": "Tue, 29 Dec 2026 12:00:00 +0000",
       "summary": "",
       "content": [],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Backstage details on Tamyra Mensah-Stock’s WWE tenure | Exclusive - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORC1qb3gwUFBYTGU0T0RPWklxNHdKM2V5MFF3T0k5cFAtT3FPWFZET3NEbUpTMGZMUThFVW1JanE2YWNIS2o1MndTNWdYVlQ2Qlc3LVVvaXJ5YWlYTXNZMFcxVkVlZFVEVGpQSGxmZkZ1QmVFdEZkOTRSM3c0VnV5QXZhdXVfZHhVQ1p6bC1wSXFWVVdEelZmdEc3dkVzcVh5LUx2cEpCbnJMeUphUGFET25PamJGRWN0ckFUcWpzMUo?oc=5",
+      "source": "Contracts & Gates",
+      "category": "WWE",
+      "pubDate": "Tue, 29 Dec 2026 11:57:24 GMT",
+      "summary": "Backstage details on Tamyra Mensah-Stock’s WWE tenure | Exclusive NewsBreak: Local News & Alerts",
+      "content": [
+        "Backstage details on Tamyra Mensah-Stock’s WWE tenure | Exclusive NewsBreak: Local News & Alerts"
+      ],
       "image": "",
       "type": "article",
       "spoiler": false
@@ -611,34 +624,6 @@
       "spoiler": false
     },
     {
-      "title": "A console gamer traded in a GeForce RTX 5080 for a GeForce RTX 5070 Ti with a 4K 240Hz monitor, saving $150. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU1GSXN5MWFweHRMZ1FOSmNyTkpLZ1kwNWZucmNRTVlxcGhFVEZOMXkwZ0RiSGJ0Z0xncENEQnlSMzFDTGVCY3RPMXJ2bVdNdnFJeVhwZ0FjZzJ4TG5kSlNENkRydEJkd202OE84bkc3UjV0ZGlLdGIyV0JPMDNuTjF3WlotMnBCVmM1akhTTVVhNV9EeE02SGhwN21YTnhwYlF6TncwYXdJdDRfV2h4Mkh6UEl6U2JHSlJOekRDTkNHWEJtN0NzREFlRDUwazBZZnpDT3NSWWdFZTQ?oc=5",
-      "source": "Hardware & Handhelds",
-      "category": "Gaming",
-      "pubDate": "Tue, 29 Dec 2026 11:42:54 GMT",
-      "summary": "A console gamer traded in a GeForce RTX 5080 for a GeForce RTX 5070 Ti with a 4K 240Hz monitor, saving $150. GameGPU",
-      "content": [
-        "A console gamer traded in a GeForce RTX 5080 for a GeForce RTX 5070 Ti with a 4K 240Hz monitor, saving $150. GameGPU"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Amazon deal knocks Alienware 280Hz QHD gaming monitor to seriously tempting price - PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmJ6VGlmM2Ribnh1ekEyZ0U0aUlmMHN0R0hfWTJrSXczYkNaWXd1ZWx6eVAxMEtDVWQ0ZWFoc01fbzE4MjFELUxRTFdmMEtnMGV5MEtoUUNKMnJNWVZOc0JCM05iT3BBUS1ZZjhnVzZoM2podGc4UDVUVXdkRWRnQ1gzOFBsbjdHZV9Qb3J2bFFzRzU0a1ZUTWFRdFVIWDZ2d3RkWldyYUNoamZob0tuOFV3?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Tue, 29 Dec 2026 11:26:30 GMT",
-      "summary": "Amazon deal knocks Alienware 280Hz QHD gaming monitor to seriously tempting price PC Guide",
-      "content": [
-        "Amazon deal knocks Alienware 280Hz QHD gaming monitor to seriously tempting price PC Guide"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "The Steam Deck reportedly experienced a sharp drop in sales in 2026 - overclocking.com",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTFRnamFXSTVCQ3dRd2xIRUJmeVMxWElUQ01kaFVJQVhWeFJNYzczbkRWZHk3OVlkV05HclFQMG5ibTBtU2VjU2lsanEybE9wUVpMaDF3Q1lxYXBSbHdWRjFHYU96LWdfc0dNUkNoQXh5TzhiYjJrNzBhM0pzVGdoOW5hUWJqUEd0TFRseDgyM0IwNmVzTGhfY3lwaDE?oc=5",
       "source": "Hardware & Handhelds",
@@ -647,6 +632,20 @@
       "summary": "The Steam Deck reportedly experienced a sharp drop in sales in 2026 overclocking.com",
       "content": [
         "The Steam Deck reportedly experienced a sharp drop in sales in 2026 overclocking.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "NFL: Jahmyr Gibbs stars as Detroit Lions beat New York Giants 17-10 to set up NFC North showdown against Chicago Bears - Sky Sports",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeWZxOUVVckVYWEtBYmoyd2VwazZnRFJmU3BER1ZLZzRlRENoN3NsNUxoSkQxc2xKYnJmc1pyc1pSMF9LdG93SXRzSzk4aEFsN0VoM29JU1FlWVdNZ3A4R2RKQmZ2Mi13N0diRDJFN2hISmtwc2hzT2NyM3A0bTVrU3pldW4zaENCNEtDU3VKSTBHWE9PcW5XUkg4N0F3X2ZSSkxkU2liRE9IdnAtTkFfbmo1UVpWNmlQNGNSRjdnUGZpLXpxUFNDOGRjQW50UHJhMmxaOXR2LV9xbGFENUJjdUZqQVdSazFUUkZzbGJBdEFVdk0?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Tue, 29 Dec 2026 11:09:47 GMT",
+      "summary": "NFL: Jahmyr Gibbs stars as Detroit Lions beat New York Giants 17-10 to set up NFC North showdown against Chicago Bears Sky Sports",
+      "content": [
+        "NFL: Jahmyr Gibbs stars as Detroit Lions beat New York Giants 17-10 to set up NFC North showdown against Chicago Bears Sky Sports"
       ],
       "image": "",
       "type": "article",
@@ -697,20 +696,6 @@
         "— Lucha Libre Online (@luchalibreonlin) December 28, 2026"
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/04/randysmack.jpeg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "AEW 2027 Brings African LNG Deals in Focus as Global Buyers Diversify Supply - African Energy Week",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm0zcXhsdG9iTEwyUmNpaXlabDdFQmlmS0tCTEFIYmdVd2c2X0lXOVdwMnVtUFktZ2tyYjF3NVBhekNmbzU0YUtBSGpaLVRGNF9oRnFmbEFBY1FXREF3TWdxcHNlUTFMRGNHUDBISWw1MmJFUnMtUzZZSlZLQmhhcmtwVGRjcnRvXy1ndkZpbjRLX1RUN1gyOW45OA?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Tue, 29 Dec 2026 11:03:37 GMT",
-      "summary": "AEW 2027 Brings African LNG Deals in Focus as Global Buyers Diversify Supply African Energy Week",
-      "content": [
-        "AEW 2027 Brings African LNG Deals in Focus as Global Buyers Diversify Supply African Energy Week"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -786,34 +771,6 @@
       "spoiler": false
     },
     {
-      "title": "Singapore Gaming Operator Latest to be Hit By Cyber Hack - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGJMRm11Uy12bkdLaEtzX0p3cHI4UUdPZWZfWG42aF9LZHBfSkstZXk0VFNaaVNCd1BvQlkxUThVTXk2VkJsaDU0a0ZteFU3NWtQT0tZUF80WWZ5SGctRGJqcHdUaGxtZ1E3YmdjMGtkTHpKS2x6cmtaeWNGOXNMUE1WeGREdkVpUDNGbTRGb21fZlVDSnFXSENDV1cxdk9mSGJOWWxLd0Njblk?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Tue, 29 Dec 2026 10:47:38 GMT",
-      "summary": "Singapore Gaming Operator Latest to be Hit By Cyber Hack Bloomberg",
-      "content": [
-        "Singapore Gaming Operator Latest to be Hit By Cyber Hack Bloomberg"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "ASRock has a Steam Machine competitor - OC3D",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLU9KaGpEdEN0dUdkUE9iazFfUjVpUE9kNDZ6djk0Q2pET1hXMF9OZFpJR19iWGlWZ3JuV2M4YzBWQW5VektjcG1fcnlEaVBCWnJubGt6SmZwQm5HWlMwUUdiNlYtYnFLUHNZQ0lEUVhwRVQ4N0doZmtXOVVCRlQ2UGI0QjlzSnQ3X09LbzJYbWhVd18zRnptYUlMZm92Q2s?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Tue, 29 Dec 2026 10:32:16 GMT",
-      "summary": "ASRock has a Steam Machine competitor OC3D",
-      "content": [
-        "ASRock has a Steam Machine competitor OC3D"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Cade Klubnik is unlike any Jets rookie QB. What does it mean for their 2027 draft plans? - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzVWSmVCMWxmOHJLRFlSOXRBeWh5eWVoeWE4aUJqOFBOcEFrRjR1MXJZVW1WUDJ3MFoxZHVvX3JqWnY1dHF5M3ZrRHJ1YUQ5RnpFQ1Q3WmxxYlZuckt6RE1vVzZRY2d1UlVyVnoxV1VKc3lQY0NjVUFmOElHR3RvaDkwTGlJV0lfQ1VFSzE0MnBnSVJFU0N0TA?oc=5",
       "source": "Jets Web Wire",
@@ -822,6 +779,20 @@
       "summary": "Cade Klubnik is unlike any Jets rookie QB. What does it mean for their 2027 draft plans? The New York Times",
       "content": [
         "Cade Klubnik is unlike any Jets rookie QB. What does it mean for their 2027 draft plans? The New York Times"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "A Complete Guide To Capturing Incredible Photos In GTA 6's Photo Studio - TheGamer",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQczBkSUxFdVRjWGExNHA0Y2VZTlNOQ3NOV0NGanBVNVR6ajZYSmVsazVPcnFmSGlUdDNIeFJCcDdRSGh2T2c0a2JESWNkU25ZZjFVdzQyM01iSEc0Skt6Snlfb2VwMXFGQUpnbHAwRTYzMHJUSlBqQWpmNFo5cDVYQ2d0bFNxdw?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Tue, 29 Dec 2026 10:30:22 GMT",
+      "summary": "A Complete Guide To Capturing Incredible Photos In GTA 6's Photo Studio TheGamer",
+      "content": [
+        "A Complete Guide To Capturing Incredible Photos In GTA 6's Photo Studio TheGamer"
       ],
       "image": "",
       "type": "article",
@@ -842,14 +813,14 @@
       "spoiler": false
     },
     {
-      "title": "Orange Cassidy TD [FD/S140-T08](Trial Deck \"AEW：Forbidden Door\") - SNKRDUNK",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfMFM0VllYWWtMandVb2k3QUVyNkJDT05JSFBUeU9aSHJEbjh0NnpTRVByQjJ3QWxZbFc5RXZZOFFPMi03dVROSEdwMzQ3TmdOemVOYnVRMA?oc=5",
+      "title": "Will Ospreay TDSP [FD/S140-T17SP](Trial Deck \"AEW：Forbidden Door\") - SNKRDUNK",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIWEYzTlZuaU5HSm1fdHNJUXVUNEdSXzhjYi1HaTlZZGU0UWdrdTUxcFdnMjlUWUlaOXJXbjdzMktaOEhUWXlwaS1oNkVpM1Z6bmozOUUwTQ?oc=5",
       "source": "AEW Web Wire",
       "category": "AEW",
       "pubDate": "Tue, 29 Dec 2026 10:22:49 GMT",
-      "summary": "Orange Cassidy TD [FD/S140-T08](Trial Deck \"AEW：Forbidden Door\") SNKRDUNK",
+      "summary": "Will Ospreay TDSP [FD/S140-T17SP](Trial Deck \"AEW：Forbidden Door\") SNKRDUNK",
       "content": [
-        "Orange Cassidy TD [FD/S140-T08](Trial Deck \"AEW：Forbidden Door\") SNKRDUNK"
+        "Will Ospreay TDSP [FD/S140-T17SP](Trial Deck \"AEW：Forbidden Door\") SNKRDUNK"
       ],
       "image": "",
       "type": "article",
@@ -884,14 +855,14 @@
       "spoiler": false
     },
     {
-      "title": "I tested 13 gaming headsets and controllers in 2026, but this is the combo I’m taking into 2027 for my PS5 - Tom's Guide",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjdqU2ZGMGZyZWRBbDZEZnlsQ1p5SlNkdVFrckkzLXBTRnlHMzFsSl9SNjRFUHJaY0N3UHBiZVJOUS1xTWRSRDNvMTBzYXJ6Tkxvcy1IRy1CeUJKX0hYbi1RSEhMZUhDejFxNV9iRW1VNmVwRXhOTzhMZVRlRTF2c2g0QkdHUGhud1ZnY2NZR1lxRm9YVzZabW8wc2w2QWM?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Tue, 29 Dec 2026 09:45:00 GMT",
-      "summary": "I tested 13 gaming headsets and controllers in 2026, but this is the combo I’m taking into 2027 for my PS5 Tom's Guide",
+      "title": "AEW 2027 to Deliver Downstream Deals as African Oil Demand Rises Beyond 6M BPD by 2050 - African Energy Week",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdjg1Qm9aMmpkUFVKMExBLTAzREh4dTA5S0JfZ0VCVlZDckxmc0pvY0wxN2lfcnVBSkt3Q0dGd2xrakJDaEswY2xnR0hyYW05SERITjlOOW5pS0JDUmcyQlJ5QzFBbWRFeGZ1WGphMFZYeERWX2RaaEhsODI2X0l1U2ZfYjI5akxoQW9qby04dGJkcUtkOUhfT2FHODV2WWdrckw4Mg?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Tue, 29 Dec 2026 09:32:45 GMT",
+      "summary": "AEW 2027 to Deliver Downstream Deals as African Oil Demand Rises Beyond 6M BPD by 2050 African Energy Week",
       "content": [
-        "I tested 13 gaming headsets and controllers in 2026, but this is the combo I’m taking into 2027 for my PS5 Tom's Guide"
+        "AEW 2027 to Deliver Downstream Deals as African Oil Demand Rises Beyond 6M BPD by 2050 African Energy Week"
       ],
       "image": "",
       "type": "article",
@@ -1126,6 +1097,20 @@
       "spoiler": false
     },
     {
+      "title": "How John Harbaugh can get these Giants over the finish line - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkRrVERZeTZsM2k2UVBjcUJHUWl4S3hoWU4tdnpSMUQybXJGblFyd1VnNHFIWVZ3LVVKUVRLSDBZS0JHdmNnRVc5dnVEa2ZrazN0MDNGQnlzZFNCTjl6UXpXYkl6Z194LVVzTzVNYU1oTUxjTm13dkRDb3JvT0FCWVAzMG9naUY0NnlscHFxdkpsYk1lR2ZiNlJfN3U2UQ?oc=5",
+      "source": "Giants Beat / SNY / Post",
+      "category": "Giants",
+      "pubDate": "Tue, 29 Dec 2026 06:47:31 GMT",
+      "summary": "How John Harbaugh can get these Giants over the finish line New York Post",
+      "content": [
+        "How John Harbaugh can get these Giants over the finish line New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Malik Nabers left frustrated by brutal drops against Lions - New York Post",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORVJzdmhtS3JicW8xcU1MNVdVeWZCOGhVSG90VXRfZHdHQVdkS2ZYSXZyd3NYXzBFN2JfUGNsVGFrQnlNTU56RjhTLTRKRHl6YzNmNFRDWndTWnhlZTBRM2lkT3ZkU1R4TkxlaEhmSTV6WnVNNFRFLVp4aEhQbXdPaXZsMTQwX3VCQjRNckk4Ni1MSTlOb1Z5WUNxbzI?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -1170,7 +1155,7 @@
     {
       "title": "Moore Threads Launches China’s Fastest Gaming GPU, MTT S180: 96 GB Memory, 7x Faster Than RTX 5080 In Local AI, & Rocks MTAGR Upscaling With Frame-Gen That Surpasses DLSS In Quality - Wccftech",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0RUaFJnV0Jnekg0c09tWFdnZmlzbEt5V2RzT1JRSzJLeDZqSWQ1REE5dXJWOFRERW00c3d3c3RjM3pNQ1NCcnRRc1YwcmM2RmVCWkhwTV9VVVhtcXZ0WEVzQUFRVGNSVS02d1RPSkJJTURFeHY5d1NaMEhyT1pLV3Y0MV9DT3Y4Qk93eWxDLW01Qk5tNEZqUkltRzRNVXl3cm8zSHdTZWRZLXBXU0thN1daVEdEcHfSAbwBQVVfeXFMTk5Icm16aHZzcjZ5LXphOTA0RjF6ejhqTHk5Q01GX0pZUFRIMDhNX2Rlc3hqOEZ4NExsWHA2NUdYWTFKS1hKcTFmOHFENkVBek1UUWJacHZRZjg1eHRwdDJlMU51RlJTN2xRTlFXZHM5c21KcGZnOXlDNl9pZ1J3Rm9ZemlfYzJzWWJrb0FWc0wzRUdXSUx5MURsR3JBSFpDSFhsTDA0LUMyT3dlZFI2am1mcmNDbVAyOE1kSVE?oc=5",
-      "source": "Gaming Web Wire",
+      "source": "Hardware & Handhelds",
       "category": "Gaming",
       "pubDate": "Tue, 29 Dec 2026 06:28:09 GMT",
       "summary": "Moore Threads Launches China’s Fastest Gaming GPU, MTT S180: 96 GB Memory, 7x Faster Than RTX 5080 In Local AI, & Rocks MTAGR Upscaling With Frame-Gen That Surpasses DLSS In Quality Wccftech",
@@ -1196,14 +1181,17 @@
       "spoiler": false
     },
     {
-      "title": "Giants Still Control Their NFC East Fate, but the Commanders Are Closing In - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUlVTUXpobjYtNkxWSURmWDhyMm12ZnZwS0kyZFVhM2pEX3pfTUFQYTBzRTlWMmRHMUpyT1l6NlJIX0x3aG5qMDBSOWdsMFBUcWlLRzVTcXJtV1lVaGZGX0pQR3dYdDlZMHZ1Q3BySW13U0lKQ2xhMjVRR1JBdktTbDQ3NjBGV3AwV3dnZ0RtM0dWMy1Qdkk0ZnlrSVNGcmN4dU10Q216bFh6R28?oc=5",
+      "title": "Detroit Lions score: The Lions beat the New York Giants, 17-10, in a Week 16 Monday Night Football showdown at Ford Field on Dec. 28. 📸 by Kimberly P. Mitchell, Detroit Free Press 📰 by Dave Birkett, Detroit Free Press ⬇️ See link below - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYlcyY3ppMWxQQVVhdmwxNjhjOTJfQzdQd096d2JpWFA4QnFGdkhiSXVGQ0t4emN2NnpSSWpWM1l6c3gwVUF6V0hTTTJCeWI5WHJjRzZoNUxBS0R6cnRIazBKQl82d041Y280d3RqbGJYeFFrQmlNNkNmTkdRSG1ZZnJlNWpETnZ6bEF3aTZ1ZG9oM3BEUWZIUGN1b3c1Qi1NSkV5Wkp6ZDJoOGoxa0hNYzc5MGplRDZFUTFPZ0owRTZ2VjlSWnVURGxUM0h5RlVxZ25acFdMb1dsQS1sSXhr?oc=5",
       "source": "Giants Web Wire",
       "category": "Giants",
-      "pubDate": "Tue, 29 Dec 2026 06:21:20 GMT",
-      "summary": "Giants Still Control Their NFC East Fate, but the Commanders Are Closing In Sports Illustrated",
+      "pubDate": "Tue, 29 Dec 2026 06:14:51 GMT",
+      "summary": "Detroit Lions score: The Lions beat the New York Giants, 17-10, in a Week 16 Monday Night Football showdown at Ford Field on Dec. 28. 📸 by Kimberly P. Mitchell, Detroit Free Press 📰 by Dave Birkett, Detroit Free Press ⬇️ See link below Facebook",
       "content": [
-        "Giants Still Control Their NFC East Fate, but the Commanders Are Closing In Sports Illustrated"
+        "Detroit Lions score: The Lions beat the New York Giants, 17-10, in a Week 16 Monday Night Football showdown at Ford Field on Dec. 28.",
+        "📸 by Kimberly P. Mitchell, Detroit Free Press",
+        "📰 by Dave Birkett, Detroit Free Press",
+        "⬇️ See link below Facebook"
       ],
       "image": "",
       "type": "article",
@@ -1254,6 +1242,20 @@
       ],
       "image": "https://i3.ytimg.com/vi/NuZmqBscW0E/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Grand Theft Auto 6: How to Find the Legendary FIB SM-69 Sniper Rifle - AltChar",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQUxqY3FTcGItSFIyY2JmVEJ5QTFJTjJPZTVPbHRnRlZqTGVhS3J1QzdmQlp6TGhoNGVTNU9ZUmFYREJQci1XVjhub0ozM2Naei1IcmtONk9HekdEa2NYS3ZnQ0stTVkxWkpsbWZsZE12a1NQTEJlbWNIUDAxT1F6U2M2dDBxd0hqQTIwZllpWk54NGlmeDFKR0l6MFhrTWkwYnMtZEF6X2FlQ0NuM09LMg?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Tue, 29 Dec 2026 05:47:00 GMT",
+      "summary": "Grand Theft Auto 6: How to Find the Legendary FIB SM-69 Sniper Rifle AltChar",
+      "content": [
+        "Grand Theft Auto 6: How to Find the Legendary FIB SM-69 Sniper Rifle AltChar"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -1779,20 +1781,6 @@
       "spoiler": false
     },
     {
-      "title": "Detroit Lions take on the New York Giants - The Detroit News",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWZvYmQ2OXZGYUF5c2FpMTJqclg1bktQSldCcVpfLXVMYklHdWc1Tm5hVGJ4blpOUWpFSXhhRnFycThJR1R5TnBRQ1NGQ0lOQjF5OHRab0Z4TDRzME94OF9JdUFRYUItSUhJc1NJRDdBUXRwQ2IyWlJfVWhxbmg0SkVzeWt5b2YtRkNoLXh5MXJSSFF3cVY3TTdCdlJjN1ZwYzJWY0ROb0FwNG1YTVk1Z1FDemVJS3BBMG1Jb0NPTnNaRjlY?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Tue, 29 Dec 2026 03:50:11 GMT",
-      "summary": "Detroit Lions take on the New York Giants The Detroit News",
-      "content": [
-        "Detroit Lions take on the New York Giants The Detroit News"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Spoiler: Title Change On 1/1 WWE SmackDown - Fightful",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2h5R0RFZkQzTUxjODQ2eGhQOUc5WlRuRHRGaU8zajZObFRrLU9QQlMyejlSZklhTHhQelJtQ2tXNXMtd1hoMk9yczlyY0JtVlVBMGd1WWtBZkw3aDlRakpLS3dDWmpIU3NlZGVxWG8wckVMV1BlSlRCazRnTzNLWXF4aw?oc=5",
       "source": "PWInsider / Fightful",
@@ -2235,6 +2223,21 @@
       "summary": "Raw highlights: Dec. 28, 2026 WWE",
       "content": [
         "Raw highlights: Dec. 28, 2026 WWE"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Cook’s WWE Raw Review 12.28.26",
+      "link": "https://411mania.com/wrestling/cooks-wwe-raw-review-12-28-26/",
+      "source": "411MANIA",
+      "category": "WWE",
+      "pubDate": "Tue, 29 Dec 2026 02:31:08 +0000",
+      "summary": "Steve Cook checks in with his review of this week's WWE Raw featuring Jacob Fatu making his return and more. The post Cook’s WWE Raw Review 12.28.26 appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "content": [
+        "Steve Cook checks in with his review of this week's WWE Raw featuring Jacob Fatu making his return and more.",
+        "The post Cook’s WWE Raw Review 12.28.26 appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
       ],
       "image": "",
       "type": "article",
@@ -2917,14 +2920,14 @@
       "spoiler": false
     },
     {
-      "title": "Man accused of burglarizing Rockford gaming business - WIFR",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnNYdXVhbWhOODZtX2E1RnlXR0ZYNjV5Mk5XQUZMbkVuaFRBb09zSHdCWXNwOHRKTUlvYVRORmJiZHp2RUlDd3Q2SGVBQkN0eWpoVlBTRU9FVFRFb0hKSGJOZUJVZ0pneGNFMEQ1aFlJTVh5dFJhWS01V0pBb04zbjl1Ulpwb25EMDdVWFlwZ0ljS3NzVlJScWhjRdIBrwFBVV95cUxPelNvZHNPX2FaUTV3SXBleWYzNlpQenRNOEV4bEFMV3RNcWNNcHFWVVpSb1VoNEgwdmFZN0poX2JXR005bVJMNjhEVnlPMGVPMVdOSE4wSllkX1JkS0c5cWFHR3I5TGliajBTTENmMGZzZGVXWEplV0pWSUVzYzJBMEdxaDlGRHpKeExNNjI0Vm82aVlEVHRxSXpLVjRGQ1JmSk5oV1ktbFplVXQ0RU9j?oc=5",
+      "title": "The Top 10 Video Games Releasing in January 2027 - Men's Journal",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LU1JhNXJ5YVc5enBTUUhmRTRjRGV5aUNqclByTFVicWwxN0FFWTByWjlGYUEtV0xOSVh0NV8tQmU5eVlQSnFtZ2xaaUpWN1pTaU16aFdGUzFTdTN5a3pxaml5NERBX3E4WnJxb25ZdUlRa2Fxb0NzM0F5ekgyUQ?oc=5",
       "source": "Gaming Web Wire",
       "category": "Gaming",
-      "pubDate": "Mon, 28 Dec 2026 20:55:00 GMT",
-      "summary": "Man accused of burglarizing Rockford gaming business WIFR",
+      "pubDate": "Mon, 28 Dec 2026 20:49:16 GMT",
+      "summary": "The Top 10 Video Games Releasing in January 2027 Men's Journal",
       "content": [
-        "Man accused of burglarizing Rockford gaming business WIFR"
+        "The Top 10 Video Games Releasing in January 2027 Men's Journal"
       ],
       "image": "",
       "type": "article",
@@ -3141,20 +3144,6 @@
       "spoiler": false
     },
     {
-      "title": "FTC Doubles Down on Children's Privacy: Gaming Company Lawsuit and COPPA Warning Letters Signal Time to Revisit Compliance Programs - Regulatory Oversight",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMURVMXhvMllVMjVGVkFZdFNyd1RhM1pBVDEyNzR6ajlPQm1ycGFfX0p2bW1VOTFMeGNnTmxXZmpQMjZKVVpXVVlPWTQyaEdKcHBLcG1leGlJVUNRUzU4Z01CNkp0cVFTbGd1UHNKd3BuWGNhdmpacU5EdkZCOTRNSFk4OUkzRlVqMFI4N2l0ejNSbW5ucWxXa2d5LXVfajdEcmI4aVJMTk5Ub1NSZkRSLWNjNE5CYzdhTk9BdGEtSlJwQ3RpVWdoVHAweGVlWU1YbDBCeThMV2Mya0VOZ1NMUUF6LTJvbEphWGpvNEd3WE9hbGhaTnBWVTdPeE82WGRiY25HNA?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Mon, 28 Dec 2026 19:20:29 GMT",
-      "summary": "FTC Doubles Down on Children's Privacy: Gaming Company Lawsuit and COPPA Warning Letters Signal Time to Revisit Compliance Programs Regulatory Oversight",
-      "content": [
-        "FTC Doubles Down on Children's Privacy: Gaming Company Lawsuit and COPPA Warning Letters Signal Time to Revisit Compliance Programs Regulatory Oversight"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Update On AEW Revolution 2027 Ticket Sales - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWtRaXQyR0lrR0dyYjlNM0JHNC1RekNZWmVucjVkOERzX0hxVnBVcUctenVITGlQSmhMQkVHMDJBNGJXN0F4N0NqdmM4Tmd5RnJ6VDlwV041RWNTaEs5T0dEODdDRGRCSzZOVTJPbDhRMHd5YmJUbzF4UTB2ZWFjd0xWVW9yWVVWZG43OXZhWTBmV0FB?oc=5",
       "source": "Pro Wrestling Biz",
@@ -3197,20 +3186,6 @@
       "spoiler": false
     },
     {
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHBHWE02cWczdWN2SngwWWRGMjBYdGlRQ2VRcWxwcUxnZWFZQ1BOdmZOSHN1R0t1NWFPMldIdXVNaWNFbHZfUXJGdHJEakxoQWJLY19oRjJzdHdpRzRqOGw4UUY3R29GWHJ0Vkd1ZS1DSzd2clktVEk5X0lvdHdrMkJYbE9lUGJOS3phdS1rRS1tZ0VBRmx30gGcAUFVX3lxTE5nV3lDU1dkbU5Wc1ZfUHZXX2NZYko2bndwOEotdXJYdDRjaHhpQUFsUnFBVkxDV0JERkNZWUJzcHNWbUp2bUpLODdDTmJvbldVUUxiUERpbldCOXByWXZna1BIUVRRT1diR1NZbUdEYmM0MVhNZlUtRm1wNWMzcy16N2xxMzhvQkY0NTZoSTZWeUdiSUhCSW1FRjYydw?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Mon, 28 Dec 2026 19:13:57 GMT",
-      "summary": "U.S. investors double down on domestic prediction markets after regulatory losses in India CNBC",
-      "content": [
-        "U.S. investors double down on domestic prediction markets after regulatory losses in India CNBC"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Terrible Lizards review for PC, PS5, Xbox - Gaming Age",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNalI5bUVMY0FBeldsbk9tWEZmQUhVYXd4bHVrQW9pNUlDVDhwcGVSb0FibW5VMWN1ZmdOUk91NWNwYm9DNHlRcDFjQUJIQWo5V3U1cFpmbDJJNzZWempBY25fR0dMRFk1N2FoWGdyaXlLbHdLbXMwOUVwdVN6YTZOYtIBgAFBVV95cUxNalI5bUVMY0FBeldsbk9tWEZmQUhVYXd4bHVrQW9pNUlDVDhwcGVSb0FibW5VMWN1ZmdOUk91NWNwYm9DNHlRcDFjQUJIQWo5V3U1cFpmbDJJNzZWempBY25fR0dMRFk1N2FoWGdyaXlLbHdLbXMwOUVwdVN6YTZOYg?oc=5",
       "source": "Hardware & Handhelds",
@@ -3236,6 +3211,20 @@
       ],
       "image": "https://i2.ytimg.com/vi/U2mIAeiVjSM/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "5 Best Video Games Like Star Fox - SVG",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16a2lBUFhkZUtkVXRTNTJtOU9kZVBrTWpCLTJ1d0V6aW9BMDFYbnlXUVJ1MnctYmpmazJSOFdubEYtU3pxSThTNlo4ejBqQjlUSU5IaFoza2o3cEVYN2VDMjRwVWxaMmlBb05F?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Mon, 28 Dec 2026 19:00:00 GMT",
+      "summary": "5 Best Video Games Like Star Fox SVG",
+      "content": [
+        "5 Best Video Games Like Star Fox SVG"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -3585,6 +3574,20 @@
       "spoiler": false
     },
     {
+      "title": "The 10 most anticipated video games of 2027 - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmdabW4wdjQ3eGl1aDAyM0JBaWMxREFLQ2VidFFsaTZoOUsyUkx5U0RYeWpoVGpzeTJWZGpYVzVPYTlnNFVINnRjR0t4QmRoSUxSTFlueHlKNTZ1bnFVNENqTEVjV3dXSExvWHNMNHB3NkpDWGdBQ2VNWlVBZExkWnY1dloxTVg0TmdzUGtYeVY4b1E?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Mon, 28 Dec 2026 16:16:00 GMT",
+      "summary": "The 10 most anticipated video games of 2027 The Guardian",
+      "content": [
+        "The 10 most anticipated video games of 2027 The Guardian"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "The Toni Storm Tapes Watch Soirée 📼💋",
       "link": "https://www.youtube.com/watch?v=LUKDkGzjeZE",
       "source": "YouTube • AEW Wrestling",
@@ -3669,20 +3672,6 @@
       "spoiler": false
     },
     {
-      "title": "Giants’ top 10 stories of 2026: No. 3 — NFC East title within New York’s grasp - Big Blue View",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOGpocjJBcXM2NUVUdzFRalg4SHA2WHpKcVI4MndsLTlGV2tuNk56eGVZMkxlODJ0T2JwdlZJamJIS0QzeDhpZjhpU0JHOFBFYUJTemxlUE5OY0ZlcjFzQ2xNWFJNQWlBOW1UMXZCWTd4ZFlKUUdBQTZQcHowOWFZS1JYZmVYZFNpWjFLbXpKazNXMVVMWDlrVUV5VHNiNGRJc3ZXVlNQZERmT1lzdGpubEgxdUcxdjRLVVBXVXJYZHFEWVBBaEhpVVRBYjRwUDg?oc=5",
-      "source": "Giants Beat / SNY / Post",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 15:02:45 GMT",
-      "summary": "Giants’ top 10 stories of 2026: No. 3 — NFC East title within New York’s grasp Big Blue View",
-      "content": [
-        "Giants’ top 10 stories of 2026: No. 3 — NFC East title within New York’s grasp Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Watch AEW Halftime Havoc This Thursday on MyAEW & YouTube - All Elite Wrestling",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOU00M0dkMy10OVBWU05IWmZMTkVFM0VvN0ZjSFQtdDdCdnNZQ2hzeG4yRkV2VmlESVBzQU1aQTB2T2lWVlVZZ1hSRTRFVU5LSm5UQlpsdlJQT2JwRldubWZNZWRqOXVfZWJ6RXRNY2phQjBkRnlDNzZnRVFWQ28xUkRwOHAtZHp1WXoydkw5QU5QZGFTZkV5LWhsVHBCaUwtUEJjOW1KUGJ6Zw?oc=5",
       "source": "AEW Web Wire",
@@ -3747,6 +3736,20 @@
       "summary": "NY Jets are on track to do something they haven’t done since 2015 Jets X-Factor",
       "content": [
         "NY Jets are on track to do something they haven’t done since 2015 Jets X-Factor"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The Ten Best Video Games of 2026 - Roger Ebert",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlUFdmSlNRN3JvTzNEOHlqZ3pvdUt2d2tWUkp4c1hZRXotVjBiVXJNbFM0Z1Q4UVREczlZM18xM2RjZHZNdVJRS1l5VTVpMDdMUFFkNzJSbTZYWGlrLVVMeTc1VURwUzlwOUxqaXVpakhneklFWWRPTktESQ?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Mon, 28 Dec 2026 14:04:43 GMT",
+      "summary": "The Ten Best Video Games of 2026 Roger Ebert",
+      "content": [
+        "The Ten Best Video Games of 2026 Roger Ebert"
       ],
       "image": "",
       "type": "article",
@@ -4055,20 +4058,6 @@
       "spoiler": false
     },
     {
-      "title": "Patriots tackle rips refs for flagging him on play that injured Geno Smith: ‘That’s the NFL for you’ - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnNoWGdheFItYzNkNmVla1g2LXZScHJyYnpzSWc2TVBjZG8yOWRnUTRmY0pRYjRuczh5ZHktT2JPU1d4Nkx4dURvajRSSXpabzdlSXR1bDFMVEFXMjZma21RUXo4dWJuODU4cEZ3cDN2emg1elYwTENFc2RQaXB5eS1KSlo1d0drcUZHOGRGczhybXRhbHB4WVpmc0pjVHBLLTZnTEZPWklPNG4zRDdXWEJn?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Mon, 28 Dec 2026 03:44:00 GMT",
-      "summary": "Patriots tackle rips refs for flagging him on play that injured Geno Smith: ‘That’s the NFL for you’ New York Post",
-      "content": [
-        "Patriots tackle rips refs for flagging him on play that injured Geno Smith: ‘That’s the NFL for you’ New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "After Avengers: Doomsday, It’s Clear Which MCU Franchise Is Actually the Best - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnV1Tk1WVDBHZkhoLVc3WGtNU095U19DZkNseDNzTGZGRFNOVlIzVEtZZjk2YTd3d0RabnNhSEtzanFfRTlPdlE1ZFlzeEZIb0RZZFpuTHZGM0EwLVZlbHpyVlItTFVVRmhDcGctSGMwdmdzMVNQa3RpemlnQTZZYlVzeVo0bG1ZNUs0dGdLQ20zTXloZUhlWVJRSkpxRzJ1ME1kLWt1MEd4S2Y3bHFNUm5R?oc=5",
       "source": "Marvel Trades & Comics",
@@ -4193,6 +4182,20 @@
       "spoiler": false
     },
     {
+      "title": "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJxYmswM2ctemVUajFTZ2NxTXZsaEUtb3RnNmFzN1pKOFAwNTZsemhYTkh5QWtBaXJ6Ykl6RTg4NkhJQ0xBNlF4Nmx3V2lqbU1vWVNCY3NZOUhzZkM2YlNReFczQ0MwNDlTRXNjMV9kRDVrUXRvUE56aUlDY3YyZ0tycUFQbVFXSll1Y1RBNnVjOHJNRUc0WUQxbm5aMGRNVS1xb0kzRjM5ZnFuYjVIOUt1U1JFa3pwb0VjeFdHUFBqZEtkc2ZN?oc=5",
+      "source": "Jets Beat / SNY / Post",
+      "category": "Jets",
+      "pubDate": "Sun, 27 Dec 2026 22:05:00 GMT",
+      "summary": "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots New York Post",
+      "content": [
+        "Cade Klubnik's wife 'so beyond proud' after rookie QB leads Jets to blowout win over Patriots New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "MJF touts AEW’s white hot ratings growth - Cageside Seats",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXA4SjNzVXJqNXNzQk8xRWdLSy11SUpRZlc3ZktXSXQ1Tkh5M050RWc4QnVMa1daN2hNMVgyUEJPVDV3YzJtaVc2cTJDQnYxR3U5VjFEaDJwZE5iV1FFZjNVRzBzVzdnOVItcldPdnNMa1dPMVRRY3BKckxranNhZllncFczS2gwNEFORy03WDFoblJE?oc=5",
       "source": "Pro Wrestling Biz",
@@ -4299,6 +4302,20 @@
       "summary": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers Tom's Hardware",
       "content": [
         "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers Tom's Hardware"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "How do faith and video games connect? BYU students are working to bridge the two. - The Salt Lake Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaV9mZTZ1d3M0V0hWVG1BbTM4ZEZBTUszWUdPQkd3eHQ4X25tMmk2MGttczRNLWI0S2N4ZGdWS2F1Ml9qVDBncmVuSnoxUFQzcmt2SXZRamFWTTJEOGZFZzA1U2k4LWVBNDdLSXltTnVQaWgzZldvZFRqeUYyVUxIajFn?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Sun, 27 Dec 2026 13:02:02 GMT",
+      "summary": "How do faith and video games connect? BYU students are working to bridge the two. The Salt Lake Tribune",
+      "content": [
+        "How do faith and video games connect? BYU students are working to bridge the two. The Salt Lake Tribune"
       ],
       "image": "",
       "type": "article",
@@ -4485,7 +4502,7 @@
     {
       "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’ - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPU05tUXU0QVlsZHhYZjMxQkxGdVZoS01sc2hSS1V4MjlSSThmUXVtNHlVWVhuUUxMQzRFM2lkRjF4NlREdjd0am1LWXcyQUhZVXlyVDBRZFdFZEVXUzFfZnRLYTc3T0tDNk14WktwVUJzUUlaRVBnMXZXUG1rNzRzeGgxUnJzSmpKNnNvOTNGbFhzR0lycjd0TWxtRk9hc3NWUWZPLWNOZDd4WFFGcVRQdHNTRjA3ampFbWVqMlF1Tk1jTEw5VkpJWEs0ZFhXM01HY0NoaEdWUmZHQXJzaExPLVFCUEJVSG5MRTNXcnJkMWhhUjg5dEZHYXBUQVFwUmR2SmlsdURjQVpwMkR1NjlwOUtDTVJqN3pPV0psUEhFZU5VODFTbW1VejBFYmF4SFdxNWZYNFh2dUp4aVJLcENXUlRwTXlzNXlwaEpKMFQ3ZGNZckhzOHFpU01zZmpTQ0JWWE9id2lFX1V6MlVPeHNORkVzRkZkZ29RUkgxNXdZQQ?oc=5",
-      "source": "PC Gamer / IGN / DF",
+      "source": "Hardware & Handhelds",
       "category": "Gaming",
       "pubDate": "Sat, 26 Dec 2026 12:15:00 GMT",
       "summary": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’ Tom's Hardware",
@@ -4965,20 +4982,6 @@
       "spoiler": false
     },
     {
-      "title": "Bayley's WWE Contract Reportedly Expires Within Weeks Despite Title Shot - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkk5SDR6QjJ0bFI0NjY1SmpXVEtxd2o5R0FIVVBySjl3THl5c1B1eEt0N2tGMlNvd1JtWHk2MjBRSmJDTHJoSkZpRG5ndmpzUzB2RDg3eDRJMFc1TDVia05UWGxESVlQbl9YOG5lQ282UDI0NmRfSkk1alUtZmZ2YTNnVXVMQUVQeWZKaTE2SFNkVEdLd1I2dmd5RmtQWEE?oc=5",
-      "source": "Contracts & Gates",
-      "category": "WWE",
-      "pubDate": "Wed, 23 Dec 2026 05:52:00 GMT",
-      "summary": "Bayley's WWE Contract Reportedly Expires Within Weeks Despite Title Shot Yahoo Sports",
-      "content": [
-        "Bayley's WWE Contract Reportedly Expires Within Weeks Despite Title Shot Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Updated estimate of tickets distributed for AEW Revolution at SoFi Stadium - POST Wrestling",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRU5BZ1k2OURDWVNqOTFGc21rR2c5ZG93ZV9xeHBqdzJIbkRzSXhIVWFtU1Zac2hGMEdDb2ROZndVelZVdkFMc2tNVGNVeUgzMzdvTFdYQTVxVmg0dU9aSnJOSEdjbE1MM1lNYXhqUVAzUTAzYWptMjJ4WXdLOXpNbjFUV2FhNFNPS2hremZNN2gwVlh3SjhPcXdHejNkODBPdk1LZm00aGRrNEk4MzFCNzFXN1pMZHp2?oc=5",
       "source": "WrestleTix Wire",
@@ -5145,20 +5148,6 @@
       "spoiler": false
     },
     {
-      "title": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjluWVI2czllWFEzNDJPWF9ta2x3Q3dsUTFkdFdKVHhiYzlaTU02Z0lzRTFPYlB1LVZVMFVJRTZwMU91cGUybFRLZ0tXZllQZVdMWnlQOXo0bEN3dGNJQkpFbm9uWGFFeFhoRloyUFFwMkJEZFFoM0FQZ3FvdGh4WGI1NF9SZUJiWEJpTENzcHpfSjJfaVIyV0NIclRXRHhyNzF1aXYyX2RRMUFTN1BBazFTbUx0alFnamNvLWRSUUVTQ0pz?oc=5",
-      "source": "WrestleTix Wire",
-      "category": "AEW",
-      "pubDate": "Tue, 22 Dec 2026 04:32:09 GMT",
-      "summary": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show Forbes",
-      "content": [
-        "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show Forbes"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "DUNE PART 3 BREAKDOWN | Details You Missed",
       "link": "https://www.youtube.com/watch?v=giYIZc4DoIg",
       "source": "YouTube • New Rockstars",
@@ -5282,6 +5271,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/8xPshvldnMY/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjluWVI2czllWFEzNDJPWF9ta2x3Q3dsUTFkdFdKVHhiYzlaTU02Z0lzRTFPYlB1LVZVMFVJRTZwMU91cGUybFRLZ0tXZllQZVdMWnlQOXo0bEN3dGNJQkpFbm9uWGFFeFhoRloyUFFwMkJEZFFoM0FQZ3FvdGh4WGI1NF9SZUJiWEJpTENzcHpfSjJfaVIyV0NIclRXRHhyNzF1aXYyX2RRMUFTN1BBazFTbUx0alFnamNvLWRSUUVTQ0pz?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "summary": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show Forbes",
+      "content": [
+        "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show Forbes"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
