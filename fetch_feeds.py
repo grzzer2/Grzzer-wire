@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Grzzer Wire v5.5 — Fetch web-wide RSS & YouTube feeds, auto-reclassify
-mixed wrestling/gaming feeds (AEW/WWE/NFL/Marvel/Gaming), follow direct
-article links for full WrestleTix ticket counts, log hourly snapshots, and
-write feed.json."""
+"""Grzzer Wire v5.6 — Fetch web-wide RSS & YouTube feeds, auto-reclassify
+mixed wrestling/gaming feeds (AEW/WWE/NFL/Marvel/Gaming), filter out
+casino/gambling/sportsbook noise, follow direct article links for full
+WrestleTix ticket counts, log hourly snapshots, and write feed.json."""
 
 import copy
 import datetime as dt
@@ -21,7 +21,7 @@ OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
 SOCIAL_FALLBACK_FILE = Path("social_posts.json")
 OVERRIDE_FILE = Path("tickets_override.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.5)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.6)"
 TIMEOUT = 15
 
 # Optional RSS/Atom bridge feeds for the X Timeline rail card.
@@ -50,9 +50,9 @@ FEEDS = [
     # --- Marvel / MCU ---
     {"source": "Marvel Web Wire", "category": "Marvel", "type": "article", "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+%22Avengers+Doomsday%22+OR+%22Secret+Wars%22)+when:3d&hl=en-US&gl=US&ceid=US:en"},
     {"source": "Marvel Trades & Comics", "category": "Marvel", "type": "article", "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+Omnibus)+(site:variety.com+OR+site:deadline.com+OR+site:hollywoodreporter.com+OR+site:ign.com+OR+site:comicbook.com)&hl=en-US&gl=US&ceid=US:en"},
-    # --- Gaming & Gaming Hardware ---
-    {"source": "Gaming Web Wire", "category": "Gaming", "type": "article", "url": "https://news.google.com/rss/search?q=(gaming+OR+%22Grand+Theft+Auto%22+OR+%22World+of+Warcraft%22+OR+%22Final+Fantasy+XIV%22)+when:3d&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "Hardware & Handhelds", "category": "Gaming", "type": "article", "url": "https://news.google.com/rss/search?q=(PS5+OR+PlayStation+OR+%22Steam+Deck%22+OR+GPU+OR+Radeon+OR+GeForce+OR+DLSS+OR+FSR)+(gaming+OR+hardware+OR+patch+OR+driver)+when:4d&hl=en-US&gl=US&ceid=US:en"},
+    # --- Gaming & Gaming Hardware (No Casino / Gambling / Sportsbook) ---
+    {"source": "Gaming Web Wire", "category": "Gaming", "type": "article", "url": "https://news.google.com/rss/search?q=(%22video+games%22+OR+%22Grand+Theft+Auto%22+OR+%22World+of+Warcraft%22+OR+%22Final+Fantasy+XIV%22)+-casino+-gambling+-betting+-sportsbook+-operator+when:3d&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Hardware & Handhelds", "category": "Gaming", "type": "article", "url": "https://news.google.com/rss/search?q=(PS5+OR+PlayStation+OR+%22Steam+Deck%22+OR+GPU+OR+Radeon+OR+GeForce+OR+DLSS+OR+FSR)+(gaming+OR+hardware+OR+patch+OR+driver)+-casino+-gambling+-betting+when:4d&hl=en-US&gl=US&ceid=US:en"},
     {"source": "PC Gamer / IGN / DF", "category": "Gaming", "type": "article", "url": "https://news.google.com/rss/search?q=(site:pcgamer.com+OR+site:eurogamer.net+OR+site:videocardz.com+OR+site:tomshardware.com)+(gaming+OR+GPU+OR+console+OR+handheld)&hl=en-US&gl=US&ceid=US:en"},
     # --- Wrestling Business ---
     {"source": "Wrestlenomics", "category": "Business", "type": "article", "url": "https://wrestlenomics.com/feed/"},
@@ -86,6 +86,7 @@ NFL_JETS_RE = re.compile(r"\b(?:ny jets|new york jets|jets)\b", re.I)
 NFL_GIANTS_RE = re.compile(r"\b(?:ny giants|new york giants|giants)\b", re.I)
 MARVEL_RE = re.compile(r"\b(?:marvel|mcu|avengers|doomsday|secret wars|spider-man|x-men|fantastic four|omnibus)\b", re.I)
 GAMING_RE = re.compile(r"\b(?:ps5|playstation|xbox|nintendo|switch|steam deck|bazzite|gpu|rtx|radeon|geforce|dlss|fsr|vram|ssd|frame rate|fps|gta vi|grand theft auto|world of warcraft|final fantasy xiv|rpg|mmorpg|console|handheld|pc gaming)\b", re.I)
+GAMING_BLOCK_RE = re.compile(r"\b(?:casino|casinos|gambling|sportsbook|wagering|poker|slots?|jackpot|gaming operator|gaming resort|macau|las vegas strip|draftkings|betmgm|bally bet)\b", re.I)
 
 TREND_KEYWORDS = [
     ("Revolution", r"\brevolution\b"),
@@ -160,6 +161,13 @@ KNOWN_EVENTS = [
 
 CORRECTION_RE = re.compile(r"\b(?:corrected|revised|refund|cancelled|postponed|lowered|drop(?:ped)?\s+to)\b", re.I)
 TICKET_HINT_RE = re.compile(r"\b(?:wrestletix|tickets?\s+distributed|tickets?\s+sold|ticket\s+sales|attendance|sellout|current\s+setup)\b", re.I)
+
+
+def is_blocked_gaming_item(title: str, summary: str, category: str) -> bool:
+    if category != "Gaming":
+        return False
+    blob = f"{title} {summary}"
+    return bool(GAMING_BLOCK_RE.search(blob) and not GAMING_RE.search(blob))
 
 
 def reclassify_item(title: str, summary: str, default_cat: str) -> str:
@@ -464,6 +472,8 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
                             image = sub.attrib["url"]
             if title and link:
                 cat = cfg["category"] if cfg["type"] == "video" else reclassify_item(title, summary, cfg["category"])
+                if is_blocked_gaming_item(title, summary, cat):
+                    continue
                 row = {"title": title, "link": link, "source": cfg["source"], "category": cat, "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": [summary] if summary else [], "image": image, "type": cfg["type"], "spoiler": False}
                 if ev_id:
                     row["_ticket_event_id"] = ev_id
@@ -490,6 +500,8 @@ def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
         paras = extract_paragraphs(rich_html, max_chars=1500)
         summary = " ".join(paras)[:320] if paras else clean_text(desc_html)[:320]
         cat = cfg["category"] if cfg["type"] == "video" else reclassify_item(title, summary, cfg["category"])
+        if is_blocked_gaming_item(title, summary, cat):
+            continue
         row = {"title": title, "link": link, "source": cfg["source"], "category": cat, "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": paras or ([summary] if summary else []), "image": extract_image(it, rich_html), "type": cfg["type"], "spoiler": False}
         if ev_id:
             row["_ticket_event_id"] = ev_id
@@ -575,7 +587,7 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
         for ev in ticket_events if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
-        "### Grzzer Wire v5.5 Hourly Feed & Ticket Sync",
+        "### Grzzer Wire v5.6 Hourly Feed & Ticket Sync",
         f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
         "",
         "#### Active / Tracked Ticket Counts",
