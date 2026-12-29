@@ -1,22 +1,17 @@
 {
-  "updatedAt": "2026-12-29T01:19:14.409092+00:00",
+  "updatedAt": "2026-12-29T01:25:15.739322+00:00",
   "countsByCategory": {
     "AEW": 46,
     "WWE": 41,
     "Marvel": 23,
+    "Giants": 23,
     "Jets": 23,
-    "Giants": 24,
     "Business": 66
   },
   "trending": [
     {
       "label": "Jets",
       "query": "Jets",
-      "count": 23
-    },
-    {
-      "label": "Giants",
-      "query": "Giants",
       "count": 23
     },
     {
@@ -27,6 +22,11 @@
     {
       "label": "GCW / Indie",
       "query": "GCW",
+      "count": 22
+    },
+    {
+      "label": "Giants",
+      "query": "Giants",
       "count": 22
     },
     {
@@ -343,67 +343,67 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 17643
       }
     ],
     "aew-dynasty-27": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 10297
       }
     ],
     "aew-worldsend-27": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 14413
       }
     ],
     "aew-dynamite": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 14413
       }
     ],
     "aew-collision": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 5607
       }
     ],
     "aew-roh": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 12300
       }
     ],
     "wwe-rumble-27": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 26675
       }
     ],
     "wwe-chamber-27": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 16800
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 14413
       }
     ],
     "wwe-nxt": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 12300
       }
     ],
     "wwe-smackdown": [
       {
-        "t": "2026-12-29T01:19Z",
+        "t": "2026-12-29T01:25Z",
         "v": 12300
       }
     ]
@@ -433,6 +433,10 @@
   ],
   "ticker": [
     {
+      "title": "Jaida Parker’s WWE main roster in-ring debut set",
+      "link": "https://www.f4wonline.com/news/wwe/jaida-parkers-main-roster-in-ring-debut-set/"
+    },
+    {
       "title": "AEW takes over The Onion Holiday Bowl with fight at midfield - New York Post",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3RzeE16a1Q1YVhOanBGeFd4dUpsYlg3MlpHM3lBbGszc3phelF1ZE5DS2FRMGlhS09vQ1h5LU5JeVREbnQwTF82cERKS1puY20xbU5qMUVuMmZPMGM1NjM2elFhT2lMOGkwcVFpcnZTbFFaV1laY2tyNHlIVU1VNldXMWJqRGtjc01rZUlpOA?oc=5"
     },
@@ -451,6 +455,10 @@
     {
       "title": "New World Tag Team Champions Crowned On WWE Raw",
       "link": "https://411mania.com/wrestling/new-world-tag-team-champions-wwe-raw-12-28-26/"
+    },
+    {
+      "title": "New York Giants @ Detroit Lions Odds - FanDuel Sportsbook",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1hFWUZwRWRiX29mRGhvcXBKMkJsbGJVV25PRGRjYVkwc0tEUVpWNlgtVjZnd1haaFU5dVpyNkpuWGpMeVpLQkRwQTVFVDU1NWFqT1hOSFhoNE00aVNYSlZ6SnduRURIVVduZWh5Q0NFWG5IMmhzaUxISlNnU0RlVG04VjA2T0QxTUNrUg?oc=5"
     },
     {
       "title": "Result of World Tag Team title match on WWE Raw",
@@ -487,17 +495,40 @@
     {
       "title": "New York Jets' updated 2027 NFL Draft position gives Darren Mougey even more flexibility after Cade Klubnik's breakout performance - A to Z Sports",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdElEY0ljNjFVVW51ZjJ1QzFGNnh2RGhNMHQ4SG5aZFozTUpzQnNlUmpuUWZQX2hDY3JCM2NzcGhBME91RTlfNFBlMVFYanBNVmdudnBrTnJLQkZqWHAxUmd6SDBfNG5LYzd2ZmFIWWM2U3hZOXFLbURmV0JiY1VaV3cwWFl4MlBlakZnTDU2RlBmOUQ4MmpTWmtndS0zZEE?oc=5"
-    },
-    {
-      "title": "Geno Smith’s injury revealed with status for rest of Jets season uncertain - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMkM1N3NXVGpBcTlJTlE4X0ZsOVNvMUhvNmExWFRtNnd0d2lnaFg2elJKNVU5amFCX3BCbzJyV0VGZ0R1S2lPSnhnUHBLWi16NGQ4UFR3UUZpdkFUa3k1enRRdFQ0RllySFEya2FQWDItZ1o3d1RfOTNacXhFb3BhWVhERC15UVNfdEhFQWhNUlVWcnFQUF9raEtUNGxBaVRJc2FJel9KTnMycXZ3b3c?oc=5"
-    },
-    {
-      "title": "Spoiler: Four More Names Revealed for WWE Women’s Intercontinental Championship Ladder Match",
-      "link": "https://www.ringsidenews.com/spoiler-four-more-names-revealed-wwe-womens-intercontinental-championship-ladder-match/"
     }
   ],
   "items": [
+    {
+      "title": "Jaida Parker’s WWE main roster in-ring debut set",
+      "link": "https://www.f4wonline.com/news/wwe/jaida-parkers-main-roster-in-ring-debut-set/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Tue, 29 Dec 2026 01:21:13 +0000",
+      "summary": "Jaida Parker’s first main roster match has been set. Parker will compete in the ladder match to crown a new Women’s Intercontinental Champion on the January 11 edition of Raw in Chicago. On Monday’s show , Parker met with Raw General Manager Adam Pearce backstage and insisted that she be part of the match. Lola Vice ar",
+      "content": [
+        "Jaida Parker’s first main roster match has been set.",
+        "Parker will compete in the ladder match to crown a new Women’s Intercontinental Champion on the January 11 edition of Raw in Chicago.",
+        "On Monday’s show , Parker met with Raw General Manager Adam Pearce backstage and insisted that she be part of the match. Lola Vice arrived, and the two soon began arguing. Pearce interjected and added Parker to the match, telling her it was time to prove herself.",
+        "Parker joins Vice, Sol Ruca, and Lyra Valkyria, who were already previously announced.",
+        "The Women’s Intercontinental Championship was vacated last week after IYO SKY was sidelined following an attack. Pearce subsequently announced that a ladder match would determine the next champion.",
+        "Parker also played a role in a title change earlier on Monday’s show, helping Carmelo Hayes and Cruz Montana defeat Je’Von Evans and Penta to win the World Tag Team titles after introducing a crowbar during the closing moments of the match."
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/HaqxtO3WQAAkUF3.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Go time!! #shorts #nfl #nygiants #giants #gameday #mnf",
+      "link": "https://www.youtube.com/shorts/1s3CMBJLijw",
+      "source": "YouTube • NY Giants",
+      "category": "Giants",
+      "pubDate": "2026-12-29T01:15:49+00:00",
+      "summary": "",
+      "content": [],
+      "image": "https://i2.ytimg.com/vi/1s3CMBJLijw/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
     {
       "title": "AEW takes over The Onion Holiday Bowl with fight at midfield - New York Post",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3RzeE16a1Q1YVhOanBGeFd4dUpsYlg3MlpHM3lBbGszc3phelF1ZE5DS2FRMGlhS09vQ1h5LU5JeVREbnQwTF82cERKS1puY20xbU5qMUVuMmZPMGM1NjM2elFhT2lMOGkwcVFpcnZTbFFaV1laY2tyNHlIVU1VNldXMWJqRGtjc01rZUlpOA?oc=5",
@@ -629,6 +660,20 @@
       "content": [
         "We have new World Tag Team Champions, with Cruz Montana and Carmelo Hayes capturing the titles on this week's WWE Raw.",
         "The post New World Tag Team Champions Crowned On WWE Raw appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Giants @ Detroit Lions Odds - FanDuel Sportsbook",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1hFWUZwRWRiX29mRGhvcXBKMkJsbGJVV25PRGRjYVkwc0tEUVpWNlgtVjZnd1haaFU5dVpyNkpuWGpMeVpLQkRwQTVFVDU1NWFqT1hOSFhoNE00aVNYSlZ6SnduRURIVVduZWh5Q0NFWG5IMmhzaUxISlNnU0RlVG04VjA2T0QxTUNrUg?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Tue, 29 Dec 2026 00:43:56 GMT",
+      "summary": "New York Giants @ Detroit Lions Odds FanDuel Sportsbook",
+      "content": [
+        "New York Giants @ Detroit Lions Odds FanDuel Sportsbook"
       ],
       "image": "",
       "type": "article",
@@ -977,7 +1022,7 @@
     {
       "title": "Giants-Lions inactives: Amon-Ra St. Brown will play for Detroit - Big Blue View",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQjBtWXVLZnRDY0V3ZFZjbV9IZHUzZWN2TFcyajk3a2x2SVNZdEtnWVdEVnZPY2lLdEZOQ3EzNWZKWHp0MHE4ZFdQaEVIcktyQUp5WTVySzVDWnBUQ0pXd2pYSHA1TGszVDVaSUtzUlBHMHc1MEpJbURxRFZkR2JkU2pfa0plaUptdmNxTXV0Y2xIbDA4U2tRaTdoTnNMNGNBSnVDMHBCTTNwUEp4WGZ2OE5mck1BbVhHWUlqN0VRVGlFUQ?oc=5",
-      "source": "Giants Beat / SNY / Post",
+      "source": "Giants Web Wire",
       "category": "Giants",
       "pubDate": "Mon, 28 Dec 2026 23:53:47 GMT",
       "summary": "Giants-Lions inactives: Amon-Ra St. Brown will play for Detroit Big Blue View",
@@ -1031,6 +1076,20 @@
       "spoiler": false
     },
     {
+      "title": "Inactives: Who's in, who's out for Giants vs. Lions on Monday Night Football - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHVwY1JDeGRvZUZiX05oelRVdkRWejNJTk9lY1B5cVZRQjNEaFZVdDROWnR2Zk9NUHBOekpLRnNPQjJrUnNtdGRNU1RGRHVyQ0V3U3lnTVRJdmZITVhmeE4xTkw4M0J2Mk9vcFYxakxRRVFWMmhBZThVYnRuN3RrUHhpZ25TSndIc1hfakgtTkVubG8yMEUxYUlWVmhKS3Q0X1UyTzF0SmgwTXdPempfd3FRZEFxc0JiTlRQcnpheVNfclJwakk4?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 23:50:50 GMT",
+      "summary": "Inactives: Who's in, who's out for Giants vs. Lions on Monday Night Football Giants.com",
+      "content": [
+        "Inactives: Who's in, who's out for Giants vs. Lions on Monday Night Football Giants.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE RAW Spoiler Lineup for December 28, 2026: Full Match Card and Backstage Notes Revealed",
       "link": "https://www.ringsidenews.com/wwe-raw-spoiler-lineup-december-28-2026-full-match-card-backstage-notes-revealed/",
       "source": "Ringside News",
@@ -1059,20 +1118,6 @@
         "Next week’s RAW will feature Liv Morgan defending the Women’s World Championship…"
       ],
       "image": "https://www.ringsidenews.com/wp-content/uploads/2026/06/wwe-raw-spoiler-lineup-for-june-8-2026-full-match-card-and-backstage-notes-revealed-37.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Detroit Lions announce inactives vs. New York Giants - Lions Wire",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVktc1RqMUxfMy1XcHBDZS1FNk12YThzdlk3eUJac0JtZkM5T1NLT3JUdGNiUlRCTHpFdG13VzRObHlvWnN1cWFsMFRScGdidU1iNjMyUmRXc2dCVTJKS1BFR05ic2lXdTZTVDF5LWhYZUt2b2dtRklNdEVMSkxLeG5sXzNwekZRVm93RkxnM0tzY1RwODBxN3VMTUhxUkZDdUZQQ2RUSlpRaTVFbjVWdnIxQUVBUUR3VEFSNA?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 23:50:00 GMT",
-      "summary": "Detroit Lions announce inactives vs. New York Giants Lions Wire",
-      "content": [
-        "Detroit Lions announce inactives vs. New York Giants Lions Wire"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1138,6 +1183,20 @@
       "spoiler": false
     },
     {
+      "title": "Giants make big change in front of J.J. McCarthy for MNF vs. Lions - ClutchPoints",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkFDak9UX3l5VnpBbzV3OGFkdzM2X1dXZzZvbUplY1hYNWgtN2liVGRENnlZdjF6dGJnWFdibHFnVVNiVG85WUhKNjRfZXRmTFJEdW1vMUtVRkZMVWRpNGFOOHpXUlBfU19vaEFhNUhDZlRpWHVXYldDTFJvU0lWWUdnSHZfVm93WmJOS3lnSmNoUk4zNVExYmFaUlo4UlVVVDJxU3JGem96MFJNczF2emcyS1Jna0hHVE5kcEVR?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 23:36:25 GMT",
+      "summary": "Giants make big change in front of J.J. McCarthy for MNF vs. Lions ClutchPoints",
+      "content": [
+        "Giants make big change in front of J.J. McCarthy for MNF vs. Lions ClutchPoints"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE RAW Results, Highlights and Key Moments for December 28, 2026",
       "link": "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-28-2026/",
       "source": "Ringside News",
@@ -1189,14 +1248,14 @@
       "spoiler": false
     },
     {
-      "title": "Giants Announce Sudden Roster Moves Hours Before Lions Game - Heavy.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcG9xal9YUm9WVFR2RDlpZnkxZzJTekJfWWU0ZV9qTUlKeDF1OTZhdGJHakcxdTloWjhKTlYyS05KRWlrQ0NldkZGd1Foa2RSNjh5aTNLQWl0YVlvMG41aVBuWHZCSUFLQmYxcDU2ZW9BMlRhemc2aFdESzBvaTNNSTJVbkRsOWM?oc=5",
+      "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
       "source": "Giants Web Wire",
       "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 23:25:00 GMT",
-      "summary": "Giants Announce Sudden Roster Moves Hours Before Lions Game Heavy.com",
+      "pubDate": "Mon, 28 Dec 2026 23:27:40 GMT",
+      "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
       "content": [
-        "Giants Announce Sudden Roster Moves Hours Before Lions Game Heavy.com"
+        "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
       ],
       "image": "",
       "type": "article",
@@ -1377,20 +1436,6 @@
       "spoiler": false
     },
     {
-      "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 22:48:37 GMT",
-      "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
-      "content": [
-        "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Spoiler On What Will Open Tonight’s WWE Raw",
       "link": "https://411mania.com/wrestling/spoiler-open-wwe-raw-12-28-26/",
       "source": "411MANIA",
@@ -1528,20 +1573,6 @@
       "spoiler": false
     },
     {
-      "title": "New York Giants Could Pursue 6-foot-4 Behemoth on One-Year Deal - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNemlhT2h5VF92M3h3SnQ5MFJaQU1wNGotMXhUTFRGdUdpaGZ4d1gtYnJMZzJJeWx3Z2owSExQdV9oNFNvSWticzdrRlRRakFRckJWaUVZMTRYLVhCMWV2UFV1TlNoaFd3QnF5TTF3MGhkX3NyejlZblc3Wkh1VnNSbGxLMnRCQQ?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 21:48:01 GMT",
-      "summary": "New York Giants Could Pursue 6-foot-4 Behemoth on One-Year Deal Yahoo Sports",
-      "content": [
-        "New York Giants Could Pursue 6-foot-4 Behemoth on One-Year Deal Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Jets Notebook | QB Geno Smith to Start vs. Minnesota Vikings If Healthy - New York Jets",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVBpUGtjY3VPLVN1cGE1NDZEUllldnVRckhrNjVXVWNQSXJ4bDBWRWIyOWl3ZVB1cE9IclJ4WnFvNWpxUTJrM0RwSHhiRnU5MG9EaE5RenFNU3VUdjkxNGJhYVZEOTJFZ2cyeGhSRjhVME8zZDh6X1dlVzNuTlhveldrWDdrOVROSEdsS09KN1pJd2ZBVF9HUldMbw?oc=5",
       "source": "Jets Web Wire",
@@ -1661,20 +1692,6 @@
         "But Steele hasn’t exactly been sitting around missing WWE since her departure. On December 25, she posted a lengthy Christmas message on Instagram…"
       ],
       "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/real-reason-wwe-released-tyra-mae-steel-12.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Giants make big change in front of J.J. McCarthy for MNF vs. Lions - ClutchPoints",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkFDak9UX3l5VnpBbzV3OGFkdzM2X1dXZzZvbUplY1hYNWgtN2liVGRENnlZdjF6dGJnWFdibHFnVVNiVG85WUhKNjRfZXRmTFJEdW1vMUtVRkZMVWRpNGFOOHpXUlBfU19vaEFhNUhDZlRpWHVXYldDTFJvU0lWWUdnSHZfVm93WmJOS3lnSmNoUk4zNVExYmFaUlo4UlVVVDJxU3JGem96MFJNczF2emcyS1Jna0hHVE5kcEVR?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 20:48:45 GMT",
-      "summary": "Giants make big change in front of J.J. McCarthy for MNF vs. Lions ClutchPoints",
-      "content": [
-        "Giants make big change in front of J.J. McCarthy for MNF vs. Lions ClutchPoints"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -2231,6 +2248,20 @@
       "spoiler": false
     },
     {
+      "title": "Olympic Champion Tamyra Mensah-Stock Shares Regrets After WWE Release - Just Women's Sports",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGVZSHZ1RVpmNk14X3Q0SGg0Um9fX2l5NWNQTm1VWUVodktrMm5iaTRlTDVaYm9ZYzEzV2VtbmtFMlpBaHI5dGRGMnlvcXZyemJxUHBfbjNhT3NOcnNNVU9JT191RnVIN2dHZEltVEp6WWg1aG96emVlOUJQZm9NX2hDX21BdFN1a0NWcDVlQXZ3eFlvQk5TZ2MzX3gxSlE3SWFv?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Mon, 28 Dec 2026 18:34:50 GMT",
+      "summary": "Olympic Champion Tamyra Mensah-Stock Shares Regrets After WWE Release Just Women's Sports",
+      "content": [
+        "Olympic Champion Tamyra Mensah-Stock Shares Regrets After WWE Release Just Women's Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Latest On Bayley's WWE Future After Last Minute Title Match Change - TheSportster",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT0RCXzJVb2pra0U3U1ozMkl3TjZnaklVVFhmZXBGdDBHVlpSSFlxTjlZSG5SdkFsUGQzUkxiMzAybC1Lb2o0V0RaSGVrU1ZzMnZ4b0JJRDFwbzRuYkt1VlpMT1hLckhISkNiaUM5MDRKNkhmVmhSdWdhY0NZZzhPYmF2S3Rnd004UEd3WUhxSWFVdHda?oc=5",
       "source": "Contracts & Gates",
@@ -2241,24 +2272,6 @@
         "Latest On Bayley's WWE Future After Last Minute Title Match Change TheSportster"
       ],
       "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Kazuchika Okada vs Will Ospreay – AEW Worlds End 2024 | WON Flashback",
-      "link": "https://www.f4wonline.com/news/aew/kazuchika-okada-vs-will-ospreay-aew-worlds-end-2024-won-flashback/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 18:20:01 +0000",
-      "summary": "December 28 2024 was the date of AEW World’s End 2024, a card that featured Kazuchika Okada vs Will Ospreay in the Continental Classic final. It was a critically lauded classic from the two former New Japan greats, getting a *****1/4 in that week’s issue of the WON. You can find Dave’s review of the matches from AEW Wo",
-      "content": [
-        "December 28 2024 was the date of AEW World’s End 2024, a card that featured Kazuchika Okada vs Will Ospreay in the Continental Classic final. It was a critically lauded classic from the two former New Japan greats, getting a *****1/4 in that week’s issue of the WON.",
-        "You can find Dave’s review of the matches from AEW World’s End 2024 in the January 6, 2025 Observer Newsletter (which you can read in full with a subscription ).",
-        "Here is some of what Dave had to say about Okada vs Ospreay from AEW Worlds End 2024:",
-        "“Will Ospreay closed his U.S. 2024 like he opened it, wrestling and losing to Kazuchika Okada, the first time at the 1/13 Battle in the Valley show and this is the finals of the Continental Classic. Ospreay met Okada in the finals after Okada had beaten Ricochet in one semifinal and Ospreay avenged a prior loss to Kyle Fletcher in the other. Both matches were incredible, to say the least, to the point it would be hard to say the overall show wasn’t very good. The PPV itself were all good matches, but aside from the tournament bouts and Mercedes Mone vs. Kris Statlander for the TBS title, the others would not be called outstanding.",
-        "“The knock on the 12/28 show in Orlando was once again, like Full Gear, it was mostly heel wins. The only face wins were the first two matches in the tournament, Ospreay over Fletcher and Okada over Ricochet, and Okada is usually a heel so no regular AEW babyfaces won other than Ospreay. There were also no title changes. Okada was probably the…"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/AEW-Worlds-End-2024-Kazuchika-Okada-vs-Will-Ospreay-Continental-Classic-Final.jpg",
       "type": "article",
       "spoiler": false
     },
@@ -3037,20 +3050,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Raw Preview (12/28/26): Special Start Time, Match Card, How to Watch & Live Stream - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOVJvLWd6Mm1VaE90M083TC15bGsxZkkxRklxSUt1YWF2bXRGSjcyN2FNRkY4dGhaYUhhTmtkRUdGbVB1b2lqcm1wdVJuM1NmWmN0NmFtVlZCSWRlOVViUnc3OUQ4RWoxZndzd2g1ZUxDUjVRMWRaM1ZNc1lMQzNDbG51Q3BFME03SWNaSHBUR3FkWHRldUtLSmo4VEpEeS1YUGNwSEJXWW03SWM5STVpd3RQOW13allteVJZ?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Mon, 28 Dec 2026 11:30:12 GMT",
-      "summary": "WWE Raw Preview (12/28/26): Special Start Time, Match Card, How to Watch & Live Stream Sports Illustrated",
-      "content": [
-        "WWE Raw Preview (12/28/26): Special Start Time, Match Card, How to Watch & Live Stream Sports Illustrated"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "4 Marvel Movies That Should Have Been Made Before Avengers: Doomsday, Like the Sequel We Were Promised - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS09fdkkzbTBTaTlDaVJONlRuQ1ByZ0pBOXpkd3JUa0czREEyeTZaaVhsRHZBSVowZUtfWldlNjNraUNOV05ZM3BzR2Y3Q1JIMkFrX21YMlpEZTRPM19pQ3pZS3pCUlkyVFRRNkRxRXZFTFFacmllNFZyWXZJMERPUmw0M2JYWW85OFpBWHRHaWhISlBrSE9mOWdrcVBkRUR5MU1yS0FYZF9nY1lJTEtWejhUN3FkVEhxU3lrUGxBQTdod1oycmMxYWlmMms2YVYt?oc=5",
       "source": "Marvel Trades & Comics",
@@ -3171,6 +3170,20 @@
       "summary": "WWE Holiday Live Tour | Sat • Dec 26 | Madison Square Garden at New York, NY Wrestlenomics",
       "content": [
         "WWE Holiday Live Tour | Sat • Dec 26 | Madison Square Garden at New York, NY Wrestlenomics"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mosh Comments After Wrestling His Final Match As The Headbangers - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ3B5SzJiRHc4N0pYOFBJaDlZaWg0S3FELTdLUzc3VVBOUnpVTzhidDVlQWN2Nk9rZ2k5QTk3UENiUE16WDJ3N19vZUs4TnZycllPbnppOU1RcFpoVDR2LXNEQ090Uk9RT3VYR2w1SmhvN1lpLWd3cm8wNUM1T0JqTmRvQncxT1V4OTdlZ294QzJHcy1tMmdoY2dVQW5hWjMzM0E?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 04:38:12 GMT",
+      "summary": "Mosh Comments After Wrestling His Final Match As The Headbangers Fightful",
+      "content": [
+        "Mosh Comments After Wrestling His Final Match As The Headbangers Fightful"
       ],
       "image": "",
       "type": "article",
@@ -3491,20 +3504,6 @@
       "summary": "MJF touts AEW’s white hot ratings growth Cageside Seats",
       "content": [
         "MJF touts AEW’s white hot ratings growth Cageside Seats"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Michelle McCool Says She Doesn’t Know When And Where Royal Rumble 2027 Is, ‘But I Do Stay Ready’ - Fightful",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPalFPVFQtejVVYjY3c3hCNHlaZFhWSVVaMEZzbVlGTXpSaVBhUkN1SHBFa3JfQWRwNjRhZXhyUXJMbkZLNDkwQ3pSbkNfQW9YOTl4blVwMU5OaGJ5SjJKODBQMWw5ajFnM3c2UXQ0Q2ZVamh6bEtsUnlFV3dPSEFBZ0pKdVpXbUcxOVg5OEFkZ3Z5Vk1oZlU5TFJLeXNtZWY4YUo1bFdNcFVoTmJZdm85UzVBQVBVZGJxcjRxNFl6VVhMeHpIMngw?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 19:56:42 GMT",
-      "summary": "Michelle McCool Says She Doesn’t Know When And Where Royal Rumble 2027 Is, ‘But I Do Stay Ready’ Fightful",
-      "content": [
-        "Michelle McCool Says She Doesn’t Know When And Where Royal Rumble 2027 Is, ‘But I Do Stay Ready’ Fightful"
       ],
       "image": "",
       "type": "article",
@@ -3882,20 +3881,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Coach Harbaugh reviews game film 🎞️ #giants #nfl #football #nygiants #coachharbaugh #filmreview",
-      "link": "https://www.youtube.com/shorts/wbuhOqSyc_8",
-      "source": "YouTube • NY Giants",
-      "category": "Giants",
-      "pubDate": "2026-12-25T20:00:28+00:00",
-      "summary": "Coach Harbaugh reviews game film 🎞️ #giants #nfl #football #nygiants #coachharbaugh #filmreview Subscribe to the Giants YouTube Channel: https://bit.ly/3dcF4jo Subscribe to our Podcast Channels: https://nygnt.co/podcasts #NYGiants #NFL #Gia",
-      "content": [
-        "Coach Harbaugh reviews game film 🎞️ #giants #nfl #football #nygiants #coachharbaugh #filmreview Subscribe to the Giants YouTube Channel: https://bit.ly/3dcF4jo Subscribe to our Podcast Channels: https://nygnt.co/podcasts #NYGiants #NFL #Gia"
-      ],
-      "image": "https://i4.ytimg.com/vi/wbuhOqSyc_8/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
