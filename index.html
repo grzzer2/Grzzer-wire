@@ -3,729 +3,384 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grzzer Wire v5.0 — Live Broadcast Desk</title>
+  <title>Grzzer Wire — v5.0 Broadcast Control</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #05070b;
-      --surface: #0c1018;
-      --surface-2: #121826;
-      --surface-3: #192235;
-      --line: rgba(255,255,255,.075);
-      --line-hi: rgba(255,255,255,.16);
-      --text: #f8fafc;
-      --muted: #8fa1ba;
-      --accent: #e11d2e;
-      --accent-soft: rgba(225,29,46,.16);
-      --gold: #f59e0b;
-      --green: #10b981;
+      --bg: #07090d;
+      --panel: #0e131b;
+      --panel-2: #131a25;
+      --line: rgba(255,255,255,.09);
+      --text: #eef2f7;
+      --muted: #8b96a8;
+      --accent: #e11d48;
+      --accent-2: #fb7185;
       --sky: #38bdf8;
+      --ok: #10b981;
+      --warn: #f59e0b;
+      --radius: 12px;
+      --max: 1400px;
     }
-    body[data-desk="AEW"] { --accent: #e11d2e; --accent-soft: rgba(225,29,46,.18); }
-    body[data-desk="WWE"] { --accent: #f59e0b; --accent-soft: rgba(245,158,11,.17); }
-    body[data-desk="NFL"], body[data-desk="Jets"], body[data-desk="Giants"] { --accent: #0ea5e9; --accent-soft: rgba(14,165,233,.18); }
-    body[data-desk="Marvel"], body[data-desk="Breakdowns"] { --accent: #a855f7; --accent-soft: rgba(168,85,247,.18); }
-    body[data-desk="Business"] { --accent: #10b981; --accent-soft: rgba(16,185,129,.18); }
-
     * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; }
-    body {
-      background:
-        radial-gradient(1200px 420px at 18% -10%, var(--accent-soft), transparent 62%),
-        radial-gradient(900px 360px at 90% -10%, rgba(14,165,233,.10), transparent 58%),
-        var(--bg);
-      color: var(--text);
-      font-family: "Inter", system-ui, sans-serif;
-      min-height: 100vh;
-      -webkit-font-smoothing: antialiased;
-      position: relative;
-    }
-    body::after {
-      content: "";
-      position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: .035;
-      background-image: radial-gradient(rgba(255,255,255,.8) 0.5px, transparent 0.5px);
-      background-size: 3px 3px;
-    }
-    .wrap { max-width: 1460px; margin: 0 auto; padding: 0 18px; position: relative; z-index: 2; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, sans-serif; }
+    a { color: inherit; text-decoration: none; }
     .num { font-variant-numeric: tabular-nums; }
 
-    /* Spotlight glow */
-    .spot { position: relative; overflow: hidden; }
-    .spot::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
-      opacity: 0; transition: opacity .22s ease;
-      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.09), transparent 70%);
-    }
-    .spot:hover::before { opacity: 1; }
+    .masthead { position: sticky; top: 0; z-index: 60; background: rgba(7,9,13,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .masthead-in { max-width: var(--max); margin: 0 auto; padding: 0 16px; height: 56px; display: flex; align-items: center; gap: 14px; }
+    .brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .brand-badge { background: var(--accent); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 20px; letter-spacing: .04em; padding: 4px 9px; border-radius: 6px; }
+    .brand-title { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; line-height: 1; }
+    .brand-sub { font-size: 9.5px; color: var(--muted); letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
 
-    /* Staggered entry */
-    @keyframes riseIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .rise { animation: riseIn .28s cubic-bezier(.2,.8,.2,1) both; }
+    .nav { display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; flex: 1; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav button { background: none; border: 0; color: var(--muted); font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 15px; letter-spacing: .06em; text-transform: uppercase; padding: 8px 10px; cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; }
+    .nav button:hover { color: #fff; }
+    .nav button.active { color: #fff; border-bottom-color: var(--accent); }
 
-    /* Broadcast Masthead */
-    .masthead {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(6, 9, 14, 0.86);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--line-hi);
-      box-shadow: 0 10px 34px rgba(0,0,0,.5);
-    }
-    .masthead::before {
-      content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px;
-      background: linear-gradient(90deg, var(--accent), var(--gold), var(--sky), var(--accent));
-      background-size: 240% 100%;
-      animation: barShift 9s linear infinite;
-    }
-    @keyframes barShift { 0% { background-position: 0% 50%; } 100% { background-position: 240% 50%; } }
-    .mast-inner {
-      display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      min-height: 60px; flex-wrap: wrap;
-    }
-    .brand { display: flex; align-items: center; gap: 11px; cursor: pointer; }
-    .brand-mark {
-      background: var(--accent); color: #fff;
-      font-family: "Barlow Condensed", sans-serif; font-style: italic; font-weight: 800; font-size: 23px;
-      padding: 2px 11px; border-radius: 3px; letter-spacing: .04em; transform: skewX(-10deg);
-      box-shadow: 0 0 22px var(--accent-soft);
-    }
-    .brand-mark span { display: inline-block; transform: skewX(10deg); }
-    .brand-text strong {
-      display: block; font-family: "Barlow Condensed", sans-serif;
-      font-size: 22px; font-weight: 800; letter-spacing: .03em; line-height: 1;
-    }
-    .brand-text small {
-      display: block; font-size: 9.5px; font-weight: 800; letter-spacing: .16em;
-      text-transform: uppercase; color: var(--muted); margin-top: 2px;
-    }
+    .mast-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .pill-btn { background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 6px 10px; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .pill-btn:hover { border-color: rgba(255,255,255,.24); }
+    .pill-btn.active { border-color: var(--accent); background: rgba(225,29,72,.16); color: #fff; }
+    .kbd { font-size: 9.5px; color: var(--muted); background: rgba(255,255,255,.06); padding: 1px 5px; border-radius: 4px; }
 
-    .nav { display: flex; gap: 2px; flex-wrap: wrap; }
-    .nav button {
-      background: none; border: none; color: #cbd5e1;
-      font-family: "Barlow Condensed", sans-serif; font-size: 17px; font-weight: 800;
-      letter-spacing: .05em; text-transform: uppercase; padding: 10px 13px; cursor: pointer;
-      position: relative; transition: color .15s ease;
-    }
-    .nav button:hover, .nav button.active { color: #fff; }
-    .nav button.active::after {
-      content: ""; position: absolute; left: 10px; right: 10px; bottom: 0; height: 3px;
-      background: var(--accent); border-radius: 2px 2px 0 0;
-      box-shadow: 0 0 12px var(--accent);
-    }
-
-    .mast-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
-    .btn {
-      background: var(--surface-2); color: #f1f5f9; border: 1px solid var(--line-hi);
-      border-radius: 4px; padding: 6px 10px; font-size: 10.5px; font-weight: 800;
-      text-transform: uppercase; letter-spacing: .05em; cursor: pointer;
-      transition: background .15s, border-color .15s, transform .1s;
-    }
-    .btn:hover { background: var(--surface-3); border-color: rgba(255,255,255,.32); }
-    .btn:active { transform: scale(.97); }
-    .btn.shield-on { background: rgba(168,85,247,.22); border-color: #c084fc; color: #f3e8ff; }
-    .kbd { font-size: 9.5px; color: var(--muted); border: 1px solid var(--line-hi); padding: 1px 4px; border-radius: 3px; margin-left: 4px; }
-
-    /* Breaking Ticker */
-    .ticker-strip {
-      display: flex; align-items: stretch; margin: 12px 0 14px;
-      background: var(--surface); border: 1px solid var(--line-hi); border-radius: 5px; overflow: hidden;
-    }
-    .ticker-flag {
-      display: flex; align-items: center; gap: 7px; background: var(--accent); color: #fff;
-      font-family: "Barlow Condensed", sans-serif; font-style: italic; font-size: 14px; font-weight: 800;
-      letter-spacing: .08em; text-transform: uppercase; padding: 0 14px; flex: 0 0 auto;
-    }
-    .pulse { width: 7px; height: 7px; border-radius: 50%; background: #fff; animation: pulse 1.4s infinite; }
-    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
-    .ticker-viewport { overflow: hidden; white-space: nowrap; flex: 1; padding: 8px 0; }
-    .ticker-track { display: inline-flex; gap: 34px; padding-left: 16px; animation: scrollWire 125s linear infinite; }
+    .ticker { background: #0b0f16; border-bottom: 1px solid var(--line); overflow: hidden; }
+    .ticker-in { max-width: var(--max); margin: 0 auto; height: 34px; display: flex; align-items: center; }
+    .ticker-tag { background: var(--accent); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 0 11px; height: 100%; display: flex; align-items: center; flex-shrink: 0; }
+    .ticker-track { display: flex; align-items: center; gap: 28px; padding-left: 18px; white-space: nowrap; animation: marquee 42s linear infinite; }
     .ticker-track:hover { animation-play-state: paused; }
-    .ticker-track a { color: #e2e8f0; text-decoration: none; font-size: 12.5px; font-weight: 600; }
-    .ticker-track a:hover { color: var(--gold); }
-    @keyframes scrollWire { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .ticker-item { font-size: 12px; color: #cbd5e1; display: inline-flex; align-items: center; gap: 8px; }
+    .ticker-item::before { content: "•"; color: var(--accent-2); }
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
-    /* Controls */
-    .control-bar {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      flex-wrap: wrap; margin-bottom: 14px;
-    }
-    .desk-pills { display: flex; gap: 6px; flex-wrap: wrap; }
-    .pill {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: var(--surface); border: 1px solid var(--line); color: var(--muted);
-      padding: 6px 11px; border-radius: 4px; font-size: 11px; font-weight: 800;
-      text-transform: uppercase; letter-spacing: .04em; cursor: pointer; transition: all .14s ease;
-    }
-    .pill:hover { border-color: var(--line-hi); color: #fff; }
-    .pill.active { background: var(--accent); border-color: var(--accent); color: #fff; }
-    .pill .cnt { font-size: 10px; opacity: .85; background: rgba(0,0,0,.3); padding: 1px 5px; border-radius: 3px; }
-    .search-input {
-      background: var(--surface); border: 1px solid var(--line-hi); border-radius: 4px;
-      padding: 7px 12px; color: #fff; font-size: 12.5px; width: min(320px, 100%); outline: none;
-    }
-    .search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 14px 16px 56px; }
+    .filterbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .desk-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .desk-tab { background: var(--panel); border: 1px solid var(--line); color: var(--muted); border-radius: 8px; padding: 6px 11px; font-size: 11.5px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .desk-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .desk-tab .cnt { font-size: 10px; opacity: .8; }
+    .search { background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 7px 12px; font-size: 12.5px; width: 230px; outline: none; }
+    .search:focus { border-color: var(--sky); }
 
-    /* Spoiler Shield */
-    .spoiler-blur .spoiler-target { filter: blur(8px); transition: filter .2s ease; }
-    .spoiler-blur .spoiler-target.revealed { filter: none; }
-    .spoiler-badge {
-      display: none; font-size: 9.5px; font-weight: 800; text-transform: uppercase;
-      letter-spacing: .08em; color: #e9d5ff; background: rgba(168,85,247,.25);
-      border: 1px solid rgba(192,132,252,.45); padding: 2px 6px; border-radius: 3px;
-    }
-    .spoiler-blur .spoiler-badge { display: inline-block; }
+    .trendbar { display: flex; align-items: center; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 12px; scrollbar-width: none; }
+    .trend-lbl { font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); flex-shrink: 0; margin-right: 2px; }
+    .trend-chip { background: rgba(255,255,255,.04); border: 1px solid var(--line); color: #cbd5e1; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .trend-chip:hover, .trend-chip.active { border-color: var(--sky); color: #fff; background: rgba(56,189,248,.14); }
 
-    /* Bento */
-    .bento {
-      display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(330px, 1fr);
-      gap: 14px; margin-bottom: 18px;
-    }
-    .lead-card {
-      position: relative; min-height: 375px; border-radius: 10px; overflow: hidden;
-      background: radial-gradient(circle at 82% 18%, var(--accent-soft), transparent 55%), linear-gradient(135deg, #131b2d 0%, #090d14 100%);
-      border: 1px solid var(--line-hi); display: flex; flex-direction: column; justify-content: flex-end; cursor: pointer;
-    }
-    .lead-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
-    .lead-card:hover img { transform: scale(1.03); }
-    .lead-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,7,11,.15) 0%, rgba(5,7,11,.74) 55%, rgba(5,7,11,.97) 100%); }
-    .lead-content { position: relative; z-index: 2; padding: 24px; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 7px; font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; flex-wrap: wrap; }
-    .tag-solid { background: var(--accent); color: #fff; padding: 3px 8px; border-radius: 3px; }
-    .tag-dim { background: rgba(255,255,255,.12); color: #e2e8f0; padding: 3px 8px; border-radius: 3px; }
-    .lead-content h1 { margin: 0 0 8px; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-style: italic; font-size: clamp(28px, 3.2vw, 42px); line-height: 1.02; }
-    .lead-content p { margin: 0 0 14px; color: #cbd5e1; font-size: 13.5px; line-height: 1.48; max-width: 68ch; }
-    .lead-foot { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .hero-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 14px; margin-bottom: 16px; }
+    @media (max-width: 980px) { .hero-grid { grid-template-columns: 1fr; } }
 
-    /* Telemetry */
-    .telemetry {
-      background: linear-gradient(180deg, rgba(16,22,35,.95), rgba(10,14,22,.98));
-      border: 1px solid var(--line-hi); border-radius: 10px; padding: 16px;
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .tele-head { display: flex; flex-direction: column; gap: 8px; border-bottom: 2px solid var(--accent); padding-bottom: 9px; margin-bottom: 11px; }
-    .tele-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    .tele-head h3 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-style: italic; font-size: 19px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
-    .countdown { font-size: 10px; font-weight: 800; color: var(--gold); background: rgba(245,158,11,.12); border: 1px solid rgba(245,158,11,.35); padding: 2px 7px; border-radius: 99px; }
-    .tix-tabs { display: flex; gap: 5px; flex-wrap: wrap; }
-    .tix-tab {
-      background: var(--surface-2); border: 1px solid var(--line); color: var(--muted);
-      font-size: 9.5px; font-weight: 800; text-transform: uppercase; padding: 3px 7px; border-radius: 3px; cursor: pointer;
-    }
-    .tix-tab:hover { border-color: var(--line-hi); color: #fff; }
+    .lead { position: relative; border-radius: var(--radius); overflow: hidden; min-height: 360px; background: #0d131d; border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: flex-end; }
+    .lead img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.46) contrast(1.08); }
+    .lead::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,9,13,.12) 0%, rgba(7,9,13,.88) 78%, rgba(7,9,13,.98) 100%); }
+    .lead-body { position: relative; z-index: 2; padding: 22px; }
+    .kicker { display: inline-flex; align-items: center; gap: 7px; font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-2); margin-bottom: 8px; }
+    .lead h1 { margin: 0 0 8px; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: .98; letter-spacing: .01em; text-transform: uppercase; }
+    .lead p { margin: 0 0 14px; color: #cbd5e1; font-size: 13.5px; line-height: 1.5; max-width: 62ch; }
+    .lead-cta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn-pri { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
+    .btn-sec { background: rgba(255,255,255,.08); color: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
+
+    .telemetry { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .tele-head { display: flex; flex-direction: column; gap: 8px; }
+    .tele-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .tele-head h3 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-size: 18px; letter-spacing: .06em; text-transform: uppercase; }
+    .countdown { font-size: 10.5px; font-weight: 800; color: var(--warn); background: rgba(245,158,11,.14); border: 1px solid rgba(245,158,11,.35); padding: 2px 8px; border-radius: 999px; }
+    .tix-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+    .tix-tab { background: rgba(255,255,255,.05); border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: 3px 7px; font-size: 10px; font-weight: 800; cursor: pointer; text-transform: uppercase; }
     .tix-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
-    .tix-tab.promo-wwe.active { background: #d97706; border-color: #d97706; }
-
-    .tele-event { font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 9px; }
-    .tele-hero { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
-    .tele-big { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-    .tele-big strong { font-family: "Barlow Condensed", sans-serif; font-size: 42px; font-weight: 800; line-height: 1; }
-    .tele-delta { font-size: 11.5px; font-weight: 800; color: #34d399; background: rgba(16,185,129,.14); border: 1px solid rgba(16,185,129,.35); padding: 3px 8px; border-radius: 3px; }
-    .ring-wrap { position: relative; width: 54px; height: 54px; flex: 0 0 auto; }
-    .ring-label { position: absolute; inset: 0; display: grid; place-items: center; font-size: 10.5px; font-weight: 800; color: #fff; }
-
-    .chart-box {
-      position: relative; background: rgba(5,7,11,.78); border: 1px solid var(--line);
-      border-radius: 7px; padding: 8px; margin-bottom: 11px;
-    }
-    .chart-tip {
-      position: fixed; pointer-events: none; z-index: 95; display: none;
-      background: rgba(8,12,20,.96); border: 1px solid var(--line-hi); border-radius: 6px;
-      padding: 6px 9px; font-size: 11px; box-shadow: 0 10px 26px rgba(0,0,0,.6);
-    }
+    .tix-tab.promo-aew:not(.active) { border-color: rgba(56,189,248,.28); color: #bae6fd; }
+    .tix-tab.promo-wwe:not(.active) { border-color: rgba(251,113,133,.28); color: #fecdd3; }
+    .tele-event { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .tele-hero { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .tele-big { display: flex; align-items: baseline; gap: 10px; }
+    .tele-big strong { font-family: "Barlow Condensed", sans-serif; font-size: 46px; font-weight: 800; line-height: 1; }
+    .tele-delta { font-size: 12px; font-weight: 800; color: #34d399; background: rgba(16,185,129,.14); padding: 3px 8px; border-radius: 6px; }
+    .ring-wrap { position: relative; width: 54px; height: 54px; flex-shrink: 0; }
+    .ring-label { position: inset: 0; position: absolute; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; }
+    .chart-box { position: relative; background: #090d14; border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
+    .chart-tip { font-size: 10.5px; color: var(--muted); margin-bottom: 4px; display: flex; justify-content: space-between; }
     .tele-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-    .tstat { background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 8px; }
-    .tstat strong { display: block; font-size: 15px; }
-    .tstat span { font-size: 9.5px; color: var(--muted); text-transform: uppercase; font-weight: 800; }
+    .tstat { background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+    .tstat strong { display: block; font-size: 15px; font-weight: 800; }
+    .tstat span { font-size: 9.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 
-    /* Sections & Cards */
-    .sec-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 20px 0 11px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
-    .sec-head h2 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-style: italic; font-size: 22px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; display: flex; align-items: center; gap: 9px; }
-    .sec-head h2::before { content: ""; width: 5px; height: 18px; background: var(--accent); transform: skewX(-12deg); display: inline-block; }
+    .sec-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+    .sec-head h2 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-size: 20px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
+    .sec-head h2::before { content: ""; width: 4px; height: 18px; background: var(--accent); border-radius: 2px; }
+    .sec-link { font-size: 11px; font-weight: 800; color: var(--sky); text-transform: uppercase; letter-spacing: .06em; }
 
-    .vid-rail { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-bottom: 20px; }
-    .vcard { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: transform .16s, border-color .16s; }
-    .vcard:hover { transform: translateY(-3px); border-color: var(--line-hi); }
-    .vthumb { position: relative; aspect-ratio: 16/9; background: #0d1320; overflow: hidden; cursor: pointer; }
+    .video-rail { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    @media (max-width: 1100px) { .video-rail { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .video-rail { grid-template-columns: 1fr; } }
+    .vcard { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+    .vthumb { position: relative; aspect-ratio: 16/9; background: #05070b; overflow: hidden; }
     .vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .vplay { position: absolute; left: 9px; bottom: 9px; z-index: 2; background: var(--accent); color: #fff; font-size: 10px; font-weight: 800; padding: 3px 8px; border-radius: 3px; }
-    .vbody { padding: 11px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-    .vtitle { margin: 0; font-size: 13.5px; font-weight: 800; line-height: 1.3; cursor: pointer; }
-    .vtitle:hover { color: var(--gold); }
+    .vplay { position: absolute; left: 8px; bottom: 8px; background: rgba(7,9,13,.88); border: 1px solid rgba(255,255,255,.22); color: #fff; font-size: 10px; font-weight: 800; padding: 3px 7px; border-radius: 5px; }
+    .vbody { padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .vmeta { font-size: 10px; font-weight: 800; color: var(--sky); text-transform: uppercase; letter-spacing: .05em; }
+    .vtitle { font-size: 12.5px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
-    .lower-split { display: grid; grid-template-columns: minmax(0, 1fr) 316px; gap: 16px; padding-bottom: 84px; }
-    .wire-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 10px; }
-    .wrow { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 7px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; transition: background .15s, border-color .15s, transform .15s; }
-    .wrow:hover { background: var(--surface-2); border-color: var(--line-hi); border-left-color: var(--accent); transform: translateY(-1px); }
-    .wrow-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
-    .wrow-title { margin: 0; font-size: 14.5px; font-weight: 800; line-height: 1.32; cursor: pointer; }
-    .wrow-title:hover { color: var(--gold); }
-    .wrow-foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 4px; }
+    .body-grid { display: grid; grid-template-columns: 1.85fr 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 1024px) { .body-grid { grid-template-columns: 1fr; } }
+    .wire-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (max-width: 640px) { .wire-grid { grid-template-columns: 1fr; } }
+    .wcard { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 13px 14px; display: flex; flex-direction: column; gap: 7px; }
+    .wcard-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--accent-2); }
+    .wcard h3 { margin: 0; font-size: 14px; line-height: 1.35; font-weight: 700; }
+    .wcard-foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 6px; border-top: 1px solid rgba(255,255,255,.05); font-size: 11px; color: var(--muted); }
+    .mini-btn { background: none; border: 0; color: var(--sky); font-size: 11px; font-weight: 700; cursor: pointer; padding: 0; }
 
-    .rail-card { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; padding: 14px; margin-bottom: 14px; }
-    .rail-card h4 { margin: 0 0 10px; font-family: "Barlow Condensed", sans-serif; font-size: 16px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
-    .trend-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
-    .trend-lbl { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
-    .link-btn { background: none; border: none; color: var(--sky); font-size: 11px; font-weight: 800; cursor: pointer; padding: 0; text-decoration: none; }
-    .empty { background: var(--surface); border: 1px dashed var(--line-hi); border-radius: 8px; padding: 30px; text-align: center; color: var(--muted); }
+    .rail { display: flex; flex-direction: column; gap: 14px; }
+    .rail-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+    .rail-card h3 { margin: 0 0 10px; font-family: "Barlow Condensed", sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; }
+    .x-item { padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.06); font-size: 12.5px; line-height: 1.42; }
+    .x-item:last-child { border-bottom: 0; }
+    .x-handle { font-size: 10.5px; font-weight: 800; color: var(--sky); }
+    .status-row { display: flex; justify-content: space-between; font-size: 12px; padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,.05); }
+    .status-row:last-child { border-bottom: 0; }
 
-    /* Drawer + Progress */
-    .backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.74); backdrop-filter: blur(5px); display: none; z-index: 60; }
-    .backdrop.open { display: block; }
-    .drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(580px, 100vw); background: #0c111b; border-left: 1px solid var(--line-hi); z-index: 70; transform: translateX(100%); transition: transform .22s ease; display: flex; flex-direction: column; }
-    .drawer.open { transform: translateX(0); }
-    .read-bar { height: 3px; width: 0%; background: linear-gradient(90deg, var(--accent), var(--gold)); transition: width .08s linear; }
-    .drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 13px 18px; border-bottom: 1px solid var(--line); }
-    .drawer-body { padding: 18px; overflow-y: auto; flex: 1; line-height: 1.68; }
-    .drawer-body img { width: 100%; border-radius: 6px; margin-bottom: 14px; }
-
-    /* Video Modal & PiP */
-    .modal-bg { position: fixed; inset: 0; background: rgba(0,0,0,.84); backdrop-filter: blur(6px); display: none; z-index: 80; align-items: center; justify-content: center; padding: 16px; }
-    .modal-bg.open { display: flex; }
-    .modal-box { width: min(920px, 100%); background: var(--surface); border: 1px solid var(--line-hi); border-radius: 10px; overflow: hidden; }
-    .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
-    .modal-frame { position: relative; aspect-ratio: 16/9; background: #000; }
-    .modal-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-
-    .pip-dock {
-      position: fixed; right: 18px; bottom: 74px; width: min(350px, 88vw); z-index: 85;
-      background: #0b101b; border: 1px solid var(--line-hi); border-radius: 10px;
-      box-shadow: 0 18px 46px rgba(0,0,0,.75); display: none; overflow: hidden;
-    }
-    .pip-dock.open { display: block; }
-    .pip-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; background: var(--surface-2); border-bottom: 1px solid var(--line); cursor: grab; user-select: none; }
-    .pip-frame { position: relative; aspect-ratio: 16/9; background: #000; }
-    .pip-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-
-    /* Command Palette */
-    .cmd-box { width: min(520px, 100%); background: var(--surface); border: 1px solid var(--line-hi); border-radius: 10px; overflow: hidden; }
-    .cmd-input { width: 100%; background: transparent; border: none; border-bottom: 1px solid var(--line); padding: 14px 16px; color: #fff; font-size: 14px; outline: none; }
-    .cmd-list { max-height: 300px; overflow-y: auto; padding: 6px; }
-    .cmd-item { display: flex; justify-content: space-between; width: 100%; background: none; border: none; color: #e2e8f0; padding: 9px 12px; border-radius: 5px; cursor: pointer; font-size: 13px; text-align: left; }
-    .cmd-item:hover { background: var(--surface-2); color: #fff; }
-
-    /* Mobile Bottom Dock */
-    .mobile-dock {
-      display: none; position: fixed; left: 10px; right: 10px; bottom: 10px; z-index: 55;
-      background: rgba(9, 13, 21, 0.92); backdrop-filter: blur(16px);
-      border: 1px solid var(--line-hi); border-radius: 12px; padding: 5px;
-      box-shadow: 0 12px 32px rgba(0,0,0,.65);
-    }
-    .mobile-dock button {
-      flex: 1; background: none; border: none; color: var(--muted);
-      font-family: "Barlow Condensed", sans-serif; font-size: 14px; font-weight: 800;
-      text-transform: uppercase; padding: 7px 4px; border-radius: 8px; cursor: pointer;
-    }
-    .mobile-dock button.active { background: var(--accent); color: #fff; }
-
-    @media (max-width: 1080px) {
-      .bento, .lower-split { grid-template-columns: 1fr; }
-      .wire-list { grid-template-columns: 1fr; }
-      .mobile-dock { display: flex; gap: 3px; }
-      body { padding-bottom: 68px; }
-    }
+    .spoiler-blur { filter: blur(7px); user-select: none; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.76); backdrop-filter: blur(6px); z-index: 100; display: none; align-items: center; justify-content: center; padding: 16px; }
+    .modal-backdrop.open { display: flex; }
+    .modal { width: min(760px, 100%); max-height: 86vh; overflow: auto; background: var(--panel); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; padding: 20px; }
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 14px; }
+    .modal-body p { margin: 0 0 12px; line-height: 1.65; color: #dbe4f0; font-size: 14.5px; }
+    .spot { position: relative; overflow: hidden; }
+    .spot::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.055), transparent 70%); opacity: 0; transition: opacity .25s ease; }
+    .spot:hover::after { opacity: 1; }
   </style>
 </head>
-<body data-desk="Home">
+<body>
   <header class="masthead">
-    <div class="wrap mast-inner">
-      <div class="brand" onclick="setView('Home')">
-        <div class="brand-mark"><span>GW</span></div>
-        <div class="brand-text">
-          <strong>GRZZER WIRE</strong>
-          <small>v5.0 Broadcast Control</small>
-        </div>
-      </div>
-
+    <div class="masthead-in">
+      <a class="brand" href="#top" onclick="setDesk('ALL');return false;">
+        <span class="brand-badge">GW</span>
+        <span>
+          <div class="brand-title">Grzzer Wire</div>
+          <div class="brand-sub">v5.0 Broadcast Control</div>
+        </span>
+      </a>
       <nav class="nav" id="topNav">
-        <button class="active" data-v="Home" onclick="setView('Home')">Home</button>
-        <button data-v="AEW" onclick="setView('AEW')">AEW</button>
-        <button data-v="WWE" onclick="setView('WWE')">WWE</button>
-        <button data-v="NFL" onclick="setView('NFL')">NFL</button>
-        <button data-v="Marvel" onclick="setView('Marvel')">Marvel</button>
-        <button data-v="Business" onclick="setView('Business')">Business</button>
-        <button data-v="YouTube" onclick="setView('YouTube')">YouTube</button>
-        <button data-v="Breakdowns" onclick="setView('Breakdowns')">Breakdowns</button>
-        <button data-v="Saved" onclick="setView('Saved')">Saved</button>
+        <button class="active" data-desk="ALL">Home</button>
+        <button data-desk="AEW">AEW</button>
+        <button data-desk="WWE">WWE</button>
+        <button data-desk="Jets">NFL</button>
+        <button data-desk="Marvel">Marvel</button>
+        <button data-desk="Business">Business</button>
+        <button data-desk="YouTube">YouTube</button>
+        <button data-view="breakdowns">Breakdowns</button>
+        <button data-view="saved">Saved</button>
       </nav>
-
       <div class="mast-actions">
-        <button id="shieldBtn" class="btn" onclick="toggleShield()">🛡 Spoiler Shield</button>
-        <button class="btn" onclick="openCmd()">Jump <span class="kbd">Ctrl+K</span></button>
-        <button id="syncBtn" class="btn" onclick="loadFeed()">↻ Sync</button>
+        <button class="pill-btn" id="spoilerBtn" onclick="toggleSpoiler()">Spoiler Shield</button>
+        <button class="pill-btn" onclick="openJump()">Jump <span class="kbd">Ctrl+K</span></button>
+        <button class="pill-btn" id="syncBtn" onclick="syncNow()">↻ Sync</button>
       </div>
     </div>
   </header>
 
-  <div class="wrap">
-    <div class="ticker-strip">
-      <div class="ticker-flag"><span class="pulse"></span>Breaking</div>
-      <div class="ticker-viewport"><div class="ticker-track" id="tickerTrack"></div></div>
+  <div class="ticker">
+    <div class="ticker-in">
+      <div class="ticker-tag">Breaking</div>
+      <div class="ticker-track" id="tickerTrack"></div>
     </div>
-
-    <div class="control-bar">
-      <div class="desk-pills" id="deskPills"></div>
-      <input id="search" class="search-input" type="search" placeholder="Filter headlines, Wrestlenomics, Jets, Giants… (/)" oninput="render()" />
-    </div>
-
-    <div id="trendRow" class="trend-row"></div>
-    <div id="app"><div class="empty">Loading live wire…</div></div>
   </div>
 
-  <!-- Hover Chart Tooltip -->
-  <div id="chartTip" class="chart-tip num"></div>
-
-  <!-- Reader Drawer -->
-  <div id="backdrop" class="backdrop" onclick="closeDrawer()"></div>
-  <aside id="drawer" class="drawer">
-    <div id="readBar" class="read-bar"></div>
-    <div class="drawer-head">
-      <strong id="drawerMeta" style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);"></strong>
-      <div style="display:flex;gap:6px;">
-        <button class="btn" onclick="copyDrawerLink()">Copy Link</button>
-        <button class="btn" onclick="stepDrawer(-1)">←</button>
-        <button class="btn" onclick="stepDrawer(1)">→</button>
-        <button class="btn" onclick="closeDrawer()">✕</button>
-      </div>
+  <main class="wrap" id="top">
+    <div class="filterbar">
+      <div class="desk-tabs" id="deskTabs"></div>
+      <input class="search" id="search" type="search" placeholder="Search wire, wrestlers, NFL, MCU…" oninput="render()" />
     </div>
-    <div id="drawerBody" class="drawer-body" onscroll="updateReadBar()"></div>
-  </aside>
+    <div class="trendbar" id="trendBar"></div>
+    <div id="app"></div>
+  </main>
 
-  <!-- Video Modal -->
-  <div id="videoModal" class="modal-bg" onclick="if(event.target===this)closeVideoModal()">
-    <div class="modal-box">
+  <div class="modal-backdrop" id="readerModal" onclick="if(event.target===this)closeReader()">
+    <div class="modal">
       <div class="modal-head">
-        <strong id="videoTitle" style="font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"></strong>
-        <div style="display:flex;gap:8px;">
-          <button class="btn" onclick="popOutPip()">⧉ Pop Out</button>
-          <a id="videoExt" class="btn" href="#" target="_blank" rel="noopener" style="text-decoration:none;">YouTube ↗</a>
-          <button class="btn" onclick="closeVideoModal()">✕</button>
+        <div>
+          <div class="kicker" id="readerMeta"></div>
+          <h2 id="readerTitle" style="margin:0;font-family:'Barlow Condensed',sans-serif;font-size:28px;text-transform:uppercase;"></h2>
         </div>
+        <button class="btn-sec" onclick="closeReader()">✕</button>
       </div>
-      <div class="modal-frame" id="videoFrame"></div>
+      <div class="modal-body" id="readerBody"></div>
+      <div style="display:flex;gap:10px;margin-top:14px;">
+        <a class="btn-pri" id="readerOrig" href="#" target="_blank" rel="noopener">Open Original Source ↗</a>
+        <button class="btn-sec" id="readerSave" onclick="toggleSaveCurrent()">Save Story</button>
+      </div>
     </div>
   </div>
 
-  <!-- Draggable PiP Mini-Player -->
-  <section id="pipDock" class="pip-dock">
-    <div id="pipHead" class="pip-head">
-      <strong id="pipTitle" style="font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">PiP</strong>
-      <div style="display:flex;gap:5px;flex:0 0 auto;">
-        <button class="btn" style="padding:3px 7px;" onclick="restoreFromPip()">Expand</button>
-        <button class="btn" style="padding:3px 7px;" onclick="closePip()">✕</button>
+  <div class="modal-backdrop" id="jumpModal" onclick="if(event.target===this)closeJump()">
+    <div class="modal" style="max-width:520px;">
+      <div class="modal-head">
+        <h2 style="margin:0;font-family:'Barlow Condensed',sans-serif;font-size:24px;text-transform:uppercase;">Command Jump</h2>
+        <button class="btn-sec" onclick="closeJump()">✕</button>
       </div>
+      <input class="search" id="jumpInput" style="width:100%;margin-bottom:12px;" placeholder="Type a desk, show, or creator…" oninput="renderJumpList()" />
+      <div id="jumpList" style="display:flex;flex-direction:column;gap:6px;"></div>
     </div>
-    <div id="pipFrame" class="pip-frame"></div>
-  </section>
-
-  <!-- Command Palette -->
-  <div id="cmdModal" class="modal-bg" onclick="if(event.target===this)closeCmd()">
-    <div class="cmd-box">
-      <input id="cmdInput" class="cmd-input" type="text" placeholder="Jump to desk, toggle shield, sync…" oninput="renderCmd()" />
-      <div class="cmd-list" id="cmdList"></div>
-    </div>
-  </div>
-
-  <!-- Mobile Bottom Dock -->
-  <div class="mobile-dock" id="mobileDock">
-    <button class="active" data-v="Home" onclick="setView('Home')">Home</button>
-    <button data-v="AEW" onclick="setView('AEW')">AEW</button>
-    <button data-v="Breakdowns" onclick="setView('Breakdowns')">Breakdowns</button>
-    <button data-v="YouTube" onclick="setView('YouTube')">YT</button>
-    <button data-v="Saved" onclick="setView('Saved')">Saved</button>
   </div>
 
   <script>
+    const FEED_URL = "./feed.json";
     const FALLBACK = {
       updatedAt: new Date().toISOString(),
-      trending: [],
-      ticketHistory: {},
+      trending: [
+        { label: "Revolution", query: "Revolution", count: 14 },
+        { label: "Tickets / Gate", query: "ticket", count: 12 },
+        { label: "Jets", query: "Jets", count: 9 },
+        { label: "Giants", query: "Giants", count: 9 }
+      ],
       ticketEvents: [
-        { id: "rev2027", promo: "AEW", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "2027-04-10T19:00:00-07:00", distributed: "17,643", setup: "25,358", available: "7,715", getIn: "$78.95", delta: "+699" },
+        { id: "rev2027", promo: "AEW", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "2027-04-10T19:00:00-07:00", distributed: "18,021", setup: "25,358", available: "7,337", getIn: "$78.95", delta: "+378" },
+        { id: "aew-dynasty-27", promo: "AEW", label: "Dynasty", event: "AEW Dynasty • M&S Bank Arena (Liverpool)", date: "2027-02-07T17:00:00Z", distributed: "—", setup: "10,297", available: "—", getIn: "—", delta: "Tracking" },
+        { id: "aew-grandslam-uk-27", promo: "AEW", "label": "Grand Slam", event: "AEW Grand Slam: London • The O2 Arena", date: "2027-02-10T19:00:00Z", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
+        { id: "wwe-rumble-27", promo: "WWE", label: "Rumble", event: "WWE Royal Rumble • State Farm Stadium", date: "2027-02-06T15:30:00-07:00", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
         { id: "wm43", promo: "WWE", label: "WM 43", event: "WWE WrestleMania 43 • Riyadh", date: "2027-04-10T19:00:00+03:00", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
       ],
-      social: [], items: [], ticker: []
+      ticketHistory: { rev2027: [{ t: "2026-12-28T20:00Z", v: 18021 }] },
+      social: [
+        { handle: "@WrestleTix", tag: "AEW", text: "AEW Revolution 2027 (SoFi Stadium) • 18,021 distributed (+378), 25,358 setup, 7,337 available, $78.95 get-in.", link: "https://x.com/WrestleTix" },
+        { handle: "@AEWTicketMap", tag: "AEW", text: "Tracking Revolution 2027 seating chart adjustments and upcoming Dynasty / Grand Slam UK presale maps.", link: "https://x.com/AEWTicketMap" },
+        { handle: "@grzzer1", tag: "Wire", text: "Broadcast desk monitoring AEW, WWE, Jets/Giants, Marvel, and wrestling business wire updates.", link: "https://x.com/grzzer1" }
+      ],
+      items: []
     };
 
+    let feed = FALLBACK;
+    let activeDesk = "ALL";
+    let activeView = "home";
+    let activeTrend = "";
+    let tixPromo = "ALL";
+    let tixIdx = 0;
+    let spoilerShield = localStorage.getItem("gw_spoiler") === "1";
+    let savedLinks = JSON.parse(localStorage.getItem("gw_saved") || "[]");
+    let currentReaderItem = null;
+    let lastSyncLabel = "Pending";
+
     const DESKS = [
-      { id: "All", label: "All Desks" }, { id: "AEW", label: "AEW" }, { id: "WWE", label: "WWE" },
-      { id: "Jets", label: "NY Jets" }, { id: "Giants", label: "NY Giants" },
-      { id: "Marvel", label: "Marvel" }, { id: "Business", label: "Wrestling Biz" }
-    ];
-    const BIZ_RE = /\b(ratings?|demo|viewers?|wrestlenomics|wrestletix|ticket|gate|sellout|attendance|media\s*rights|wbd|warner|skydance|tko|netflix|valuation|revenue|contract|deal|streaming|triller|collective)\b/i;
-    const SPOILER_RE = /\b(results?|winners?|recap|post-show|spoilers?|debuts?|returns?|champ(?:ion)?s?|main event recap)\b/i;
-    const BREAKDOWN_CHANNELS = [
-      { id: "ALL", label: "Both Channels", match: /screencrush|new rockstars|UCgMJGv4cQl8-q71AyFeFmtg|UC7yRILFFJ2QZCykymr8LPwA/i },
-      { id: "SC", label: "ScreenCrush", match: /screencrush|UCgMJGv4cQl8-q71AyFeFmtg/i },
-      { id: "NR", label: "New Rockstars", match: /new rockstars|UC7yRILFFJ2QZCykymr8LPwA/i }
+      { id: "ALL", label: "All Desks" },
+      { id: "AEW", label: "AEW" },
+      { id: "WWE", label: "WWE" },
+      { id: "Jets", label: "NY Jets" },
+      { id: "Giants", label: "NY Giants" },
+      { id: "Marvel", label: "Marvel" },
+      { id: "Business", label: "Wrestling Biz" }
     ];
 
-    let feed = FALLBACK, fallbackSocial = [];
-    let view = "Home", filter = "All", breakdownChannel = "ALL", tixPromo = "ALL", tixIdx = 0, drawerIdx = -1;
-    let activeDrawerLink = "", activeVideo = null, spoilerShield = false;
-    let saved = new Set(), lastTelemetryVal = null;
-
-    try { saved = new Set(JSON.parse(localStorage.getItem("gw_saved_v2") || "[]")); } catch (_) {}
-
-    const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
-    const isVideo = it => it && (String(it.type || "").toLowerCase() === "video" || /youtube\.com|youtu\.be|i\.ytimg\.com/i.test(`${it.link || ""} ${it.image || ""}`));
-    const ytId = u => (String(u || "").match(/[?&]v=([^&]+)/) || String(u || "").match(/youtu\.be\/([^?&]+)/) || [])[1] || "";
-    const isSpoiler = it => spoilerShield && SPOILER_RE.test(`${it?.title || ""} ${it?.summary || ""}`);
-
-    // Spotlight cursor tracker
-    document.addEventListener("pointermove", e => {
-      const card = e.target.closest(".spot");
-      if (!card) return;
-      const r = card.getBoundingClientRect();
-      card.style.setProperty("--mx", `${e.clientX - r.left}px`);
-      card.style.setProperty("--my", `${e.clientY - r.top}px`);
-    }, { passive: true });
-
-    function toggleShield() {
-      spoilerShield = !spoilerShield;
-      document.body.classList.toggle("spoiler-blur", spoilerShield);
-      document.getElementById("shieldBtn").classList.toggle("shield-on", spoilerShield);
-      render();
-    }
-
-    function openVideoModal(url, title) {
-      const id = ytId(url);
-      if (!id) { window.open(url, "_blank", "noopener"); return; }
-      activeVideo = { url, title: title || "Video", id };
-      closePip();
-      document.getElementById("videoTitle").textContent = activeVideo.title;
-      document.getElementById("videoExt").href = url;
-      document.getElementById("videoFrame").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-      document.getElementById("videoModal").classList.add("open");
-    }
-    function closeVideoModal() {
-      document.getElementById("videoModal").classList.remove("open");
-      document.getElementById("videoFrame").innerHTML = "";
-    }
-    function popOutPip() {
-      if (!activeVideo) return;
-      closeVideoModal();
-      document.getElementById("pipTitle").textContent = activeVideo.title;
-      document.getElementById("pipFrame").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(activeVideo.id)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-      document.getElementById("pipDock").classList.add("open");
-    }
-    function restoreFromPip() {
-      if (!activeVideo) return;
-      const v = activeVideo;
-      closePip();
-      openVideoModal(v.url, v.title);
-    }
-    function closePip() {
-      document.getElementById("pipDock").classList.remove("open");
-      document.getElementById("pipFrame").innerHTML = "";
-    }
-
-    // Drag PiP dock
-    (() => {
-      const dock = document.getElementById("pipDock"), head = document.getElementById("pipHead");
-      let dx = 0, dy = 0, dragging = false;
-      head.addEventListener("pointerdown", e => {
-        if (e.target.tagName === "BUTTON") return;
-        dragging = true;
-        const r = dock.getBoundingClientRect();
-        dx = e.clientX - r.left; dy = e.clientY - r.top;
-        dock.style.right = "auto"; dock.style.bottom = "auto";
-        dock.style.left = `${r.left}px`; dock.style.top = `${r.top}px`;
-      });
-      document.addEventListener("pointermove", e => {
-        if (!dragging) return;
-        dock.style.left = `${Math.max(8, Math.min(window.innerWidth - dock.offsetWidth - 8, e.clientX - dx))}px`;
-        dock.style.top = `${Math.max(8, Math.min(window.innerHeight - dock.offsetHeight - 8, e.clientY - dy))}px`;
-      });
-      document.addEventListener("pointerup", () => { dragging = false; });
-    })();
-
-    async function loadFallbackSocial() {
-      try {
-        const res = await fetch(`./social_posts.json?t=${Date.now()}`, { cache: "no-store" });
-        if (res.ok) { const d = await res.json(); if (Array.isArray(d)) { fallbackSocial = d; render(); } }
-      } catch (_) {}
-    }
-    async function loadFeed() {
-      const btn = document.getElementById("syncBtn");
-      if (btn) btn.textContent = "…";
-      try {
-        const res = await fetch(`./feed.json?t=${Date.now()}`, { cache: "no-store" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const d = await res.json();
-        feed = (d && typeof d === "object") ? { ...FALLBACK, ...d } : FALLBACK;
-      } catch (e) { feed = { ...FALLBACK, loadError: e.message }; }
-      finally { if (btn) btn.textContent = "↻ Sync"; render(); }
-    }
-
-    function setDeskAccent() {
-      document.body.dataset.desk = (view === "Home" || view === "YouTube") && filter !== "All" ? filter : view;
-    }
-    function setView(v) {
-      view = v;
-      if (["AEW","WWE","Marvel","Business"].includes(v)) filter = v;
-      else if (v === "Home" || v === "YouTube" || v === "Breakdowns" || v === "NFL") filter = "All";
-      document.querySelectorAll("#topNav button, #mobileDock button").forEach(b => b.classList.toggle("active", b.dataset.v === v));
-      setDeskAccent();
-      render();
-    }
-    function setFilter(f) { filter = f; setDeskAccent(); render(); }
-    function toggleSave(url) {
-      if (!url || url === "#") return;
-      saved.has(url) ? saved.delete(url) : saved.add(url);
-      try { localStorage.setItem("gw_saved_v2", JSON.stringify([...saved])); } catch (_) {}
-      render();
-    }
-
-    function matchesQ(it, q) { return !q || `${it.title || ""} ${it.source || ""} ${it.category || ""}`.toLowerCase().includes(q); }
-    function getArticles() {
-      const q = (document.getElementById("search")?.value || "").trim().toLowerCase();
-      return (Array.isArray(feed.items) ? feed.items : []).filter(it => {
-        if (!it || isVideo(it) || view === "YouTube" || view === "Breakdowns") return false;
-        const cat = String(it.category || "").toLowerCase();
-        if (view === "Saved") return saved.has(it.link) && matchesQ(it, q);
-        if (view === "NFL") return (cat === "jets" || cat === "giants") && (filter === "All" || cat === filter.toLowerCase()) && matchesQ(it, q);
-        if (["AEW","WWE","Marvel","Business"].includes(view)) return cat === view.toLowerCase() && matchesQ(it, q);
-        if (filter !== "All") return cat === filter.toLowerCase() && matchesQ(it, q);
-        return matchesQ(it, q);
-      });
-    }
-    function getVideos() {
-      const q = (document.getElementById("search")?.value || "").trim().toLowerCase();
-      const seen = new Set();
-      const topic = (view === "Home" || view === "YouTube") ? filter : view;
-      return (Array.isArray(feed.items) ? feed.items : []).filter(it => {
-        if (!it || !isVideo(it)) return false;
-        const key = String(it.title || "").trim().toLowerCase();
-        if (!key || seen.has(key)) return false;
-        seen.add(key);
-        const cat = String(it.category || "").toLowerCase(), src = String(it.source || "").toLowerCase(), title = String(it.title || "").toLowerCase();
-        if (topic === "Breakdowns") {
-          const ch = BREAKDOWN_CHANNELS.find(c => c.id === breakdownChannel) || BREAKDOWN_CHANNELS[0];
-          return ch.match.test(`${src} ${it.link || ""}`) && matchesQ(it, q);
-        }
-        if (topic === "Business") return (cat === "business" || src.includes("wrestlenomics") || src.includes("post wrestling") || BIZ_RE.test(title)) && matchesQ(it, q);
-        if (topic === "NFL") return (cat === "jets" || cat === "giants") && matchesQ(it, q);
-        if (topic !== "All" && topic !== "YouTube" && topic !== "Home" && topic !== "Saved") return (cat === topic.toLowerCase() || src.includes(topic.toLowerCase())) && matchesQ(it, q);
-        return matchesQ(it, q);
-      });
-    }
-
-    function updateReadBar() {
-      const body = document.getElementById("drawerBody");
-      const pct = body.scrollHeight > body.clientHeight ? (body.scrollTop / (body.scrollHeight - body.clientHeight)) * 100 : 0;
-      document.getElementById("readBar").style.width = `${Math.min(100, Math.max(0, pct))}%`;
-    }
-    function copyDrawerLink() {
-      if (activeDrawerLink && navigator.clipboard) navigator.clipboard.writeText(activeDrawerLink).catch(() => {});
-    }
-
-    function renderDrawerArticle(it) {
-      activeDrawerLink = it.link || "";
-      document.getElementById("drawerMeta").textContent = `${it.category || "Wire"} • ${it.source || "Desk"}`;
-      const paras = (Array.isArray(it.content) && it.content.length ? it.content : [it.summary || ""]).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join("");
-      const isGN = /news\.google\.com\/rss\/articles/i.test(it.link || "");
-      document.getElementById("drawerBody").innerHTML =
-        (it.image ? `<img src="${esc(it.image)}" alt="" onerror="this.remove()" />` : "") +
-        `<h2 style="margin:0 0 10px;font-family:'Barlow Condensed',sans-serif;font-size:30px;line-height:1.05;">${esc(it.title)}</h2>` +
-        paras +
-        (isGN ? `<p style="font-size:12px;color:var(--muted);">Google News feeds only supply short wire summaries—use the button below for the publisher's full page.</p>` : "") +
-        (it.link && it.link !== "#" ? `<p><a class="btn" style="text-decoration:none;background:var(--accent);border-color:var(--accent);" href="${esc(it.link)}" target="_blank" rel="noopener">Open Full Story ↗</a></p>` : "");
-      document.getElementById("drawerBody").scrollTop = 0;
-      updateReadBar();
-      document.getElementById("backdrop").classList.add("open");
-      document.getElementById("drawer").classList.add("open");
-    }
-    function openItem(idx) { const it = getArticles()[idx]; if (it) { drawerIdx = idx; renderDrawerArticle(it); } }
-    function openByLink(url) {
-      const it = (Array.isArray(feed.items) ? feed.items : []).find(x => x && x.link === url);
-      if (!it) { if (url && url !== "#") window.open(url, "_blank", "noopener"); return; }
-      drawerIdx = -1; renderDrawerArticle(it);
-    }
-    function stepDrawer(d) { const l = getArticles(); if (drawerIdx >= 0 && l.length) openItem((drawerIdx + d + l.length) % l.length); }
-    function closeDrawer() { drawerIdx = -1; document.getElementById("backdrop").classList.remove("open"); document.getElementById("drawer").classList.remove("open"); }
-
-    function formatCountdown(isoOrDate) {
-      const ts = Date.parse(isoOrDate || "");
-      if (!Number.isFinite(ts)) return "";
-      const diff = ts - Date.now();
-      if (diff <= 0) return "LIVE";
-      const d = Math.floor(diff / 86400000), h = Math.floor((diff % 86400000) / 3600000), m = Math.floor((diff % 3600000) / 60000);
+    const esc = s => String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    const isSpoiler = it => /\b(result|results|winner|winners|spoiler|title change|champ|champion)\b/i.test(`${it.title || ""} ${it.summary || ""}`);
+    const relTime = raw => {
+      const d = new Date(raw);
+      if (Number.isNaN(d.getTime())) return "";
+      const m = Math.max(1, Math.round((Date.now() - d.getTime()) / 60000));
+      if (m < 60) return `${m}m ago`;
+      const h = Math.round(m / 60);
+      return h < 36 ? `${h}h ago` : `${Math.round(h / 24)}d ago`;
+    };
+    const formatCountdown = raw => {
+      if (!raw) return "";
+      const target = new Date(raw).getTime();
+      if (Number.isNaN(target)) return "";
+      const diff = target - Date.now();
+      if (diff <= 0) return "Live / Done";
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
       return `${d}d ${h}h ${m}m`;
+    };
+
+    function setDesk(desk) {
+      activeDesk = desk;
+      activeView = "home";
+      const searchEl = document.getElementById("search");
+      if (searchEl) searchEl.value = "";
+      syncNav();
+      render();
     }
+    function syncNav() {
+      document.querySelectorAll("#topNav button").forEach(btn => {
+        const d = btn.dataset.desk, v = btn.dataset.view;
+        btn.classList.toggle("active", (v && activeView === v) || (d && activeView === "home" && activeDesk === d));
+      });
+      document.getElementById("spoilerBtn").classList.toggle("active", spoilerShield);
+    }
+    function toggleSpoiler() { spoilerShield = !spoilerShield; localStorage.setItem("gw_spoiler", spoilerShield ? "1" : "0"); syncNav(); render(); }
+    function toggleSave(link) {
+      if (!link) return;
+      savedLinks = savedLinks.includes(link) ? savedLinks.filter(x => x !== link) : [link, ...savedLinks];
+      localStorage.setItem("gw_saved", JSON.stringify(savedLinks));
+      render();
+    }
+    function toggleSaveCurrent() { if (currentReaderItem) { toggleSave(currentReaderItem.link); updateReaderSaveBtn(); } }
+    function updateReaderSaveBtn() {
+      if (!currentReaderItem) return;
+      document.getElementById("readerSave").textContent = savedLinks.includes(currentReaderItem.link) ? "Saved ✓" : "Save Story";
+    }
+    function openReaderByLink(link) {
+      const it = (feed.items || []).find(x => x.link === link);
+      if (!it) return;
+      currentReaderItem = it;
+      document.getElementById("readerMeta").textContent = `${it.category || "Wire"} • ${it.source || ""}`;
+      document.getElementById("readerTitle").textContent = it.title || "";
+      const paras = Array.isArray(it.content) && it.content.length ? it.content : [it.summary || "Open the original source to read the full report."];
+      document.getElementById("readerBody").innerHTML = paras.map(p => `<p>${esc(p)}</p>`).join("");
+      document.getElementById("readerOrig").href = it.link || "#";
+      updateReaderSaveBtn();
+      document.getElementById("readerModal").classList.add("open");
+    }
+    function closeReader() { document.getElementById("readerModal").classList.remove("open"); }
+    function openJump() { document.getElementById("jumpModal").classList.add("open"); const i = document.getElementById("jumpInput"); i.value = ""; renderJumpList(); setTimeout(() => i.focus(), 20); }
+    function closeJump() { document.getElementById("jumpModal").classList.remove("open"); }
+    function renderJumpList() {
+      const q = (document.getElementById("jumpInput").value || "").toLowerCase().trim();
+      const entries = [
+        ...DESKS.map(d => ({ label: `Desk: ${d.label}`, fn: () => setDesk(d.id) })),
+        { label: "View: Video Breakdowns", fn: () => { activeView = "breakdowns"; syncNav(); render(); } },
+        { label: "View: Saved Stories", fn: () => { activeView = "saved"; syncNav(); render(); } },
+        { label: "Action: Force Sync Feed", fn: () => syncNow() }
+      ].filter(e => !q || e.label.toLowerCase().includes(q));
+      document.getElementById("jumpList").innerHTML = entries.map((e, idx) => `<button class="btn-sec" style="text-align:left;" onclick="jumpExec(${idx})">${esc(e.label)}</button>`).join("");
+      window._jumpEntries = entries;
+    }
+    function jumpExec(idx) { const e = (window._jumpEntries || [])[idx]; closeJump(); if (e) e.fn(); }
 
-    function interactiveChartHtml(points, evId) {
-      if (!Array.isArray(points) || points.length < 2) {
-        return `<div style="font-size:10px;color:var(--muted);">Logging 1h snapshots… (${Array.isArray(points) ? points.length : 0} pt)</div>`;
-      }
-      const w = 300, h = 64, pad = 6;
-      const vals = points.map(p => Number(p.v) || 0);
-      const min = Math.min(...vals), max = Math.max(...vals), span = Math.max(max - min, 1);
-      const coords = vals.map((v, i) => [
-        pad + (i / (vals.length - 1)) * (w - pad * 2),
-        h - pad - ((v - min) / span) * (h - pad * 2)
-      ]);
-      const linePts = coords.map(([x,y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
-      const areaPts = `${pad},${h - pad} ${linePts} ${w - pad},${h - pad}`;
-      const [lx, ly] = coords[coords.length - 1];
-      const payload = encodeURIComponent(JSON.stringify(points.map(p => ({ t: p.t || "", v: Number(p.v) || 0 }))));
-
+    function interactiveChartHtml(hist, id) {
+      const pts = Array.isArray(hist) ? hist.filter(p => p && typeof p.v === "number") : [];
+      if (pts.length < 2) return `<div class="chart-tip"><span>Logging 1h snapshots… (${pts.length} pt)</span></div><svg viewBox="0 0 300 54" width="100%" height="54"></svg>`;
+      const vals = pts.map(p => p.v);
+      const min = Math.min(...vals), max = Math.max(...vals), span = Math.max(1, max - min);
+      const coords = pts.map((p, i) => {
+        const x = (i / (pts.length - 1)) * 292 + 4;
+        const y = 48 - ((p.v - min) / span) * 40;
+        return [x, y, p];
+      });
+      const poly = coords.map(c => `${c[0].toFixed(1)},${c[1].toFixed(1)}`).join(" ");
+      const area = `4,52 ${poly} 296,52`;
+      const last = pts[pts.length - 1];
       return `
-        <svg class="tix-chart" data-pts="${payload}" data-ev="${esc(evId)}" viewBox="0 0 ${w} ${h}" width="100%" height="${h}" style="display:block;cursor:crosshair;">
-          <defs>
-            <linearGradient id="tixArea" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="var(--accent)" stop-opacity=".35"/>
-              <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <polygon points="${areaPts}" fill="url(#tixArea)"/>
-          <polyline fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" points="${linePts}"/>
-          <line class="xhair" x1="${lx}" y1="0" x2="${lx}" y2="${h}" stroke="rgba(255,255,255,.22)" stroke-dasharray="2 2"/>
-          <circle cx="${lx}" cy="${ly}" r="3.6" fill="#fff" stroke="var(--accent)" stroke-width="2"/>
+        <div class="chart-tip" id="tip-${id}"><span>Hover velocity curve</span><span class="num">${last.v.toLocaleString()} • ${esc(last.t || "")}</span></div>
+        <svg viewBox="0 0 300 54" width="100%" height="54" onmouseleave="resetChartTip('${id}',${last.v},'${esc(last.t || "")}')">
+          <defs><linearGradient id="g-${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e11d48" stop-opacity=".42"/><stop offset="100%" stop-color="#e11d48" stop-opacity="0"/></linearGradient></defs>
+          <polygon points="${area}" fill="url(#g-${id})"/>
+          <polyline points="${poly}" fill="none" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          ${coords.map(c => `<circle cx="${c[0].toFixed(1)}" cy="${c[1].toFixed(1)}" r="3.5" fill="#fff" opacity="0" onmouseenter="setChartTip('${id}',${c[2].v},'${esc(c[2].t || "")}',this)"><animate attributeName="r" dur="0.1s"/></circle>`).join("")}
         </svg>`;
     }
-
-    function bindChartHover() {
-      const tip = document.getElementById("chartTip");
-      document.querySelectorAll(".tix-chart").forEach(svg => {
-        const pts = JSON.parse(decodeURIComponent(svg.dataset.pts || "[]"));
-        const xhair = svg.querySelector(".xhair");
-        svg.addEventListener("pointermove", e => {
-          if (!pts.length) return;
-          const r = svg.getBoundingClientRect();
-          const ratio = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
-          const idx = Math.min(pts.length - 1, Math.round(ratio * (pts.length - 1)));
-          const pt = pts[idx];
-          if (xhair) xhair.setAttribute("x1", String(ratio * 300)).setAttribute("x2", String(ratio * 300));
-          tip.style.display = "block";
-          tip.style.left = `${e.clientX + 12}px`;
-          tip.style.top = `${e.clientY - 38}px`;
-          tip.innerHTML = `<strong>${Number(pt.v).toLocaleString()}</strong> dist<br><span style="color:var(--muted);">${esc(pt.t)}</span>`;
-        });
-        svg.addEventListener("pointerleave", () => { tip.style.display = "none"; });
-      });
+    function setChartTip(id, v, t, el) {
+      const tip = document.getElementById(`tip-${id}`);
+      if (tip) tip.innerHTML = `<span>Snapshot</span><span class="num">${Number(v).toLocaleString()} • ${t}</span>`;
+      if (el) el.setAttribute("opacity", "1");
     }
-
-    function animateOdometer(el, targetText) {
-      const target = parseInt(String(targetText || "").replace(/,/g, ""), 10);
-      if (!Number.isFinite(target) || lastTelemetryVal === null || lastTelemetryVal === target) {
-        el.textContent = targetText;
-        if (Number.isFinite(target)) lastTelemetryVal = target;
-        return;
-      }
-      const start = lastTelemetryVal, dur = 420, t0 = performance.now();
-      lastTelemetryVal = target;
-      const tick = now => {
-        const p = Math.min(1, (now - t0) / dur);
-        const eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = Math.round(start + (target - start) * eased).toLocaleString();
-        if (p < 1) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
+    function resetChartTip(id, v, t) {
+      const tip = document.getElementById(`tip-${id}`);
+      if (tip) tip.innerHTML = `<span>Hover velocity curve</span><span class="num">${Number(v).toLocaleString()} • ${t}</span>`;
     }
 
     function renderTelemetry() {
@@ -733,7 +388,7 @@
       const events = tixPromo === "ALL" ? all : all.filter(e => String(e.promo || "").toUpperCase() === tixPromo);
       const list = events.length ? events : all;
       const revPos = list.findIndex(e => e && e.id === "rev2027");
-      if (tixIdx === 0 && revPos > 0 && tixPromo === "ALL") tixIdx = revPos;
+      if (tixIdx === 0 && revPos > 0) tixIdx = revPos;
       if (tixIdx >= list.length) tixIdx = 0;
       const t = list[tixIdx] || FALLBACK.ticketEvents[0];
       const dist = parseInt(String(t.distributed || "").replace(/,/g, ""), 10);
@@ -742,6 +397,16 @@
       const dash = pct !== null ? (pct / 100) * 138.2 : 0;
       const hist = (feed.ticketHistory && feed.ticketHistory[t.id]) || [];
       const cd = formatCountdown(t.date);
+
+      const hasCount = e => /^\d/.test(String(e.distributed || "").replace(/,/g, ""));
+      const renderTab = e => {
+        const i = list.indexOf(e);
+        const promoCls = String(e.promo || "").toLowerCase() === "wwe" ? "promo-wwe" : "promo-aew";
+        return `<button class="tix-tab ${promoCls} ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};render()">${esc(e.label)}</button>`;
+      };
+      const liveList = list.filter(hasCount);
+      const watchList = list.filter(e => !hasCount(e));
+      const statusBadge = t.status || (hasCount(t) ? "Live Gate" : "TBA");
 
       return `
         <aside class="telemetry spot">
@@ -756,11 +421,10 @@
                   </div>
                 </div>
               </div>
-              <div class="tix-tabs">
-                ${list.map((e, i) => `<button class="tix-tab ${String(e.promo||"").toLowerCase()==="wwe"?"promo-wwe":"promo-aew"} ${i===tixIdx?"active":""}" onclick="tixIdx=${i};render()">${esc(e.label)}</button>`).join("")}
-              </div>
+              ${liveList.length ? `<div style="font-size:9px;font-weight:800;letter-spacing:.08em;color:#34d399;text-transform:uppercase;">Live Gate</div><div class="tix-tabs">${liveList.map(renderTab).join("")}</div>` : ""}
+              ${watchList.length ? `<div style="font-size:9px;font-weight:800;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-top:4px;">Watchlist</div><div class="tix-tabs">${watchList.map(renderTab).join("")}</div>` : ""}
             </div>
-            <div class="tele-event">${esc(t.event)}</div>
+            <div class="tele-event">${esc(t.event)} <span style="font-size:9.5px;color:var(--sky);font-weight:800;text-transform:uppercase;margin-left:6px;">${esc(statusBadge)}</span></div>
             <div class="tele-hero">
               <div class="tele-big">
                 <strong id="odoCount" class="num" data-target="${esc(t.distributed)}">${esc(t.distributed)}</strong>
@@ -785,161 +449,163 @@
         </aside>`;
     }
 
-    function openCmd() { document.getElementById("cmdInput").value = ""; renderCmd(); document.getElementById("cmdModal").classList.add("open"); setTimeout(() => document.getElementById("cmdInput").focus(), 20); }
-    function closeCmd() { document.getElementById("cmdModal").classList.remove("open"); }
-    function renderCmd() {
-      const q = (document.getElementById("cmdInput").value || "").trim().toLowerCase();
-      const cmds = [
-        { l: "Home Broadcast Desk", k: "Home", r: () => setView("Home") },
-        { l: "AEW Desk", k: "AEW", r: () => setView("AEW") },
-        { l: "WWE Desk", k: "WWE", r: () => setView("WWE") },
-        { l: "NFL Desk (Jets / Giants)", k: "NFL", r: () => setView("NFL") },
-        { l: "Marvel / MCU Desk", k: "Marvel", r: () => setView("Marvel") },
-        { l: "Wrestling Business Desk", k: "Biz", r: () => setView("Business") },
-        { l: "YouTube Video Hub", k: "Video", r: () => setView("YouTube") },
-        { l: "Breakdowns (ScreenCrush / New Rockstars)", k: "MCU Vid", r: () => setView("Breakdowns") },
-        { l: "Toggle Spoiler Shield", k: "Shield", r: toggleShield },
-        { l: "Saved Reading List", k: "Saved", r: () => setView("Saved") },
-        { l: "Sync Live Feeds", k: "Fetch", r: loadFeed }
-      ].filter(c => !q || c.l.toLowerCase().includes(q) || c.k.toLowerCase().includes(q));
-      document.getElementById("cmdList").innerHTML = cmds.map((c, i) => `<button class="cmd-item" data-i="${i}"><span>${esc(c.l)}</span><span style="color:var(--muted);font-size:11px;">${esc(c.k)}</span></button>`).join("");
-      document.querySelectorAll("#cmdList .cmd-item").forEach((el, i) => { el.onclick = () => { closeCmd(); cmds[i].r(); }; });
-    }
-
-    function renderVidCard(v) {
-      const id = ytId(v.link);
-      const thumb = id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : (v.image || "");
-      const jsTitle = JSON.stringify(v.title || "Video").replace(/"/g, "&quot;");
-      const sp = isSpoiler(v);
+    function videoCardHtml(v) {
+      const blur = spoilerShield && isSpoiler(v) ? "spoiler-blur" : "";
+      const thumb = v.image || "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg";
       return `
-        <article class="vcard spot rise ${sp ? "spoiler-target" : ""}" onclick="${sp ? "this.classList.toggle('revealed');event.stopPropagation();" : ""}">
-          <div class="vthumb" onclick="openVideoModal('${esc(v.link)}', ${jsTitle})">
-            ${thumb ? `<img src="${esc(thumb)}" alt="" loading="lazy" />` : ""}
+        <a class="vcard spot" href="${esc(v.link)}" target="_blank" rel="noopener">
+          <div class="vthumb">
+            <img class="${blur}" src="${esc(thumb)}" alt="" loading="lazy" />
             <span class="vplay">▶ WATCH</span>
           </div>
           <div class="vbody">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-              <span style="font-size:10px;font-weight:800;text-transform:uppercase;color:var(--muted);">${esc(v.source || "YouTube")}</span>
-              <span class="spoiler-badge">Spoiler — Tap</span>
+            <div class="vmeta">${esc(v.source || "YouTube")}</div>
+            <div class="vtitle ${blur}">${esc(v.title)}</div>
+          </div>
+        </a>`;
+    }
+
+    function render() {
+      const items = Array.isArray(feed.items) ? feed.items : [];
+      const counts = feed.countsByCategory || {};
+      const totalArticles = items.filter(x => x.type === "article").length;
+
+      document.getElementById("deskTabs").innerHTML = DESKS.map(d => {
+        const c = d.id === "ALL" ? totalArticles : (counts[d.id] || 0);
+        return `<button class="desk-tab ${activeDesk === d.id && activeView === "home" ? "active" : ""}" onclick="setDesk('${d.id}')">${esc(d.label)} <span class="cnt num">${c}</span></button>`;
+      }).join("");
+
+      const trends = Array.isArray(feed.trending) ? feed.trending : [];
+      document.getElementById("trendBar").innerHTML = trends.length
+        ? `<span class="trend-lbl">Trending now:</span>` + trends.map(tr => `<button class="trend-chip ${activeTrend === tr.query ? "active" : ""}" onclick="activeTrend = activeTrend === '${esc(tr.query)}' ? '' : '${esc(tr.query)}';render()">${esc(tr.label)} <span class="num">${tr.count}</span></button>`).join("")
+        : "";
+
+      const tickerList = (feed.ticker && feed.ticker.length ? feed.ticker : items.filter(x => x.type === "article").slice(0, 12));
+      const tickerHtml = tickerList.map(t => `<a class="ticker-item" href="${esc(t.link)}" target="_blank" rel="noopener">${esc(t.title)}</a>`).join("");
+      document.getElementById("tickerTrack").innerHTML = tickerHtml + tickerHtml;
+
+      const q = (document.getElementById("search").value || "").toLowerCase().trim();
+      const matchFilter = it => {
+        if (activeDesk !== "ALL" && activeDesk !== "YouTube" && it.category !== activeDesk) return false;
+        if (activeTrend && !`${it.title} ${it.summary}`.toLowerCase().includes(activeTrend.toLowerCase())) return false;
+        if (q && !`${it.title} ${it.summary} ${it.source}`.toLowerCase().includes(q)) return false;
+        return true;
+      };
+
+      const articles = items.filter(x => x.type === "article" && matchFilter(x));
+      const videos = items.filter(x => x.type === "video" && matchFilter(x));
+      const app = document.getElementById("app");
+
+      if (activeView === "saved") {
+        const saved = items.filter(x => savedLinks.includes(x.link));
+        app.innerHTML = `<div class="sec-head"><h2>Saved Stories (${saved.length})</h2></div><div class="wire-grid">${saved.map(wireCardHtml).join("") || "<p style='color:var(--muted)'>No saved stories yet.</p>"}</div>`;
+        return;
+      }
+      if (activeView === "breakdowns") {
+        app.innerHTML = `<div class="sec-head"><h2>Video Breakdowns (${videos.length})</h2></div><div class="video-rail">${videos.slice(0, 24).map(videoCardHtml).join("")}</div>`;
+        return;
+      }
+
+      const lead = articles[0] || items[0];
+      const leadBlur = spoilerShield && lead && isSpoiler(lead) ? "spoiler-blur" : "";
+      const leadHtml = lead ? `
+        <article class="lead spot">
+          ${lead.image ? `<img class="bg ${leadBlur}" src="${esc(lead.image)}" alt="" />` : ""}
+          <div class="lead-body">
+            <div class="kicker">${esc(lead.category || "Wire")} • ${esc(lead.source || "")}</div>
+            <h1 class="${leadBlur}">${esc(lead.title)}</h1>
+            <p class="${leadBlur}">${esc(lead.summary || "")}</p>
+            <div class="lead-cta">
+              <button class="btn-pri" onclick="openReaderByLink('${esc(lead.link)}')">Read Lead Story →</button>
+              <button class="btn-sec" onclick="toggleSave('${esc(lead.link)}')">${savedLinks.includes(lead.link) ? "Saved ✓" : "★ Save"}</button>
             </div>
-            <h3 class="vtitle" onclick="openVideoModal('${esc(v.link)}', ${jsTitle})">${esc(v.title)}</h3>
+          </div>
+        </article>` : "";
+
+      const railVideos = (activeDesk === "YouTube" ? videos : videos.slice(0, 4));
+      const gridArticles = articles.slice(1, 25);
+      const social = Array.isArray(feed.social) ? feed.social : [];
+
+      app.innerHTML = `
+        <section class="hero-grid">${leadHtml}${renderTelemetry()}</section>
+        <div class="sec-head"><h2>Broadcast Video Feed</h2><a class="sec-link" href="#breakdowns" onclick="activeView='breakdowns';syncNav();render();return false;">Full Video Hub →</a></div>
+        <section class="video-rail">${railVideos.map(videoCardHtml).join("")}</section>
+        <div class="sec-head"><h2>Latest Wire</h2><span style="font-size:11px;color:var(--muted);" class="num">${articles.length} stories</span></div>
+        <section class="body-grid">
+          <div class="wire-grid">${gridArticles.map(wireCardHtml).join("")}</div>
+          <aside class="rail">
+            <div class="rail-card">
+              <h3>X Timeline • @grzzer1</h3>
+              ${social.slice(0, 6).map(s => `<div class="x-item"><div class="x-handle">${esc(s.handle || "@grzzer1")}</div><div>${esc(s.text || "")}</div></div>`).join("") || `<div class="x-item" style="color:var(--muted)">No social bridge items yet.</div>`}
+            </div>
+            <div class="rail-card">
+              <h3>Feed Status</h3>
+              <div class="status-row"><span>Total Items</span><strong class="num">${items.length}</strong></div>
+              <div class="status-row"><span>Articles Shown</span><strong class="num">${articles.length}</strong></div>
+              <div class="status-row"><span>Videos Matched</span><strong class="num">${videos.length}</strong></div>
+              <div class="status-row"><span>Last Sync</span><strong class="num">${esc(lastSyncLabel)}</strong></div>
+            </div>
+          </aside>
+        </section>`;
+      bindSpotlights();
+    }
+
+    function wireCardHtml(it) {
+      const blur = spoilerShield && isSpoiler(it) ? "spoiler-blur" : "";
+      const saved = savedLinks.includes(it.link);
+      return `
+        <article class="wcard spot">
+          <div class="wcard-top"><span>${esc(it.category || "Wire")} • ${esc(it.source || "")}</span><span class="num">${esc(relTime(it.pubDate))}</span></div>
+          <h3 class="${blur}"><a href="${esc(it.link)}" target="_blank" rel="noopener" onclick="openReaderByLink('${esc(it.link)}');return false;">${esc(it.title)}</a></h3>
+          <div class="wcard-foot">
+            <button class="mini-btn" onclick="toggleSave('${esc(it.link)}')">${saved ? "★ Saved" : "☆ Save"}</button>
+            <button class="mini-btn" onclick="openReaderByLink('${esc(it.link)}')">Read →</button>
           </div>
         </article>`;
     }
 
-    function renderXTimeline() {
-      const posts = (Array.isArray(feed.social) && feed.social.length) ? feed.social : fallbackSocial;
-      if (!posts.length) {
-        return `<div class="rail-card spot"><h4>X Timeline • @grzzer1</h4><div style="font-size:12px;color:var(--muted);margin-bottom:10px;">Add posts to <code>social_posts.json</code> to populate this rail.</div><div style="display:flex;flex-wrap:wrap;gap:6px;"><a class="btn" style="text-decoration:none;" href="https://x.com/grzzer1" target="_blank" rel="noopener">@grzzer1 ↗</a><a class="btn" style="text-decoration:none;" href="https://x.com/WrestleTix" target="_blank" rel="noopener">@WrestleTix ↗</a></div></div>`;
-      }
-      return `<div class="rail-card spot"><h4>X Timeline • @grzzer1</h4><div style="max-height:360px;overflow-y:auto;">${posts.map(p => `<a href="${esc(p.link || "https://x.com/grzzer1")}" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;margin-bottom:8px;background:var(--surface-2);border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:5px;padding:8px 10px;"><div style="font-size:10px;font-weight:800;color:var(--sky);">${esc(p.handle || "@grzzer1")}</div><div style="font-size:12px;line-height:1.4;color:#e2e8f0;">${esc(p.text || "")}</div></a>`).join("")}</div></div>`;
+    function bindSpotlights() {
+      document.querySelectorAll(".spot").forEach(el => {
+        el.onmousemove = e => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty("--mx", `${e.clientX - r.left}px`);
+          el.style.setProperty("--my", `${e.clientY - r.top}px`);
+        };
+      });
     }
 
-    function render() {
-      const app = document.getElementById("app");
+    async function syncNow() {
+      const btn = document.getElementById("syncBtn");
+      btn.textContent = "↻ Syncing…";
       try {
-        const items = Array.isArray(feed.items) ? feed.items : [];
-        const counts = { All: 0, AEW: 0, WWE: 0, Jets: 0, Giants: 0, Marvel: 0, Business: 0 };
-        items.forEach(it => { if (it && !isVideo(it)) { counts.All++; if (counts[it.category] !== undefined) counts[it.category]++; } });
-
-        document.getElementById("deskPills").innerHTML = DESKS.map(d => `<button class="pill ${filter === d.id ? "active" : ""}" onclick="setFilter('${d.id}')">${esc(d.label)} <span class="cnt num">${counts[d.id] ?? 0}</span></button>`).join("");
-        const wire = (Array.isArray(feed.ticker) && feed.ticker.length ? feed.ticker : items).slice(0, 16);
-        const wHtml = wire.map(x => `<a href="${esc(x.link || "#")}" onclick="event.preventDefault();openByLink('${esc(x.link || "")}')">${esc(x.title)}</a>`).join("");
-        document.getElementById("tickerTrack").innerHTML = wHtml + wHtml;
-
-        const trends = Array.isArray(feed.trending) ? feed.trending : [];
-        document.getElementById("trendRow").innerHTML = trends.length && view !== "YouTube" && view !== "Breakdowns"
-          ? `<span class="trend-lbl">Trending Now:</span>` + trends.map(t => `<button class="pill" style="padding:4px 9px;font-size:10px;" onclick="document.getElementById('search').value='${esc(t.query)}';render();">${esc(t.label)} <span class="cnt num">${t.count}</span></button>`).join("")
-          : "";
-
-        const articles = getArticles(), videos = getVideos();
-        if (view === "Breakdowns") {
-          const chips = BREAKDOWN_CHANNELS.map(ch => `<button class="pill ${breakdownChannel === ch.id ? "active" : ""}" onclick="breakdownChannel='${ch.id}';render()">${esc(ch.label)}</button>`).join("");
-          app.innerHTML = `<div class="sec-head"><h2>ScreenCrush &amp; New Rockstars Breakdowns</h2><div style="display:flex;gap:6px;flex-wrap:wrap;">${chips}</div></div>` +
-            (videos.length ? `<div class="vid-rail">${videos.map(renderVidCard).join("")}</div>` : `<div class="empty">No Breakdowns videos in <code>feed.json</code> yet—run <strong>Update Grzzer Wire Feeds</strong>.</div>`);
-          return;
-        }
-        if (view === "YouTube") {
-          app.innerHTML = `<div class="sec-head"><h2>${esc(filter === "All" ? "Latest YouTube Broadcasts" : filter + " YouTube")}</h2></div>` +
-            (videos.length ? `<div class="vid-rail">${videos.map(renderVidCard).join("")}</div>` : `<div class="empty">No YouTube broadcasts for <strong>${esc(filter)}</strong> yet.</div>`);
-          return;
-        }
-
-        const lead = articles[0], rest = articles.slice(1, 37);
-        const leadSp = lead && isSpoiler(lead);
-        const leadHtml = lead ? `
-          <section class="lead-card spot rise ${leadSp ? "spoiler-target" : ""}" onclick="${leadSp ? "this.classList.toggle('revealed');event.stopPropagation();" : "openItem(0)"}">
-            ${lead.image ? `<img src="${esc(lead.image)}" alt="" onerror="this.remove()" />` : ""}
-            <div class="lead-scrim"></div>
-            <div class="lead-content">
-              <div class="eyebrow"><span class="tag-solid">${esc(lead.category)}</span><span class="tag-dim">${esc(lead.source)}</span><span class="spoiler-badge">Spoiler — Tap</span></div>
-              <h1>${esc(lead.title)}</h1>
-              <p>${esc(lead.summary || "")}</p>
-              <div class="lead-foot">
-                <button class="btn" style="background:var(--accent);border-color:var(--accent);" onclick="event.stopPropagation();openItem(0)">Read Lead Story →</button>
-                <button class="btn" onclick="event.stopPropagation();toggleSave('${esc(lead.link)}')">${saved.has(lead.link) ? "★ Saved" : "☆ Save"}</button>
-              </div>
-            </div>
-          </section>` : `<div class="empty">${feed.loadError ? "Feed load error: " + esc(feed.loadError) : "No headlines available yet."}</div>`;
-
-        const vidSection = videos.length ? `<div class="sec-head"><h2>${esc(filter === "All" && view === "Home" ? "Broadcast Video Feed" : (view === "Home" ? filter : view) + " Videos")}</h2><button class="btn" onclick="setView('YouTube')">Full Video Hub →</button></div><div class="vid-rail">${videos.slice(0, 4).map(renderVidCard).join("")}</div>` : "";
-        const wireCards = rest.map((it, i) => {
-          const sp = isSpoiler(it);
-          return `
-            <article class="wrow spot rise ${sp ? "spoiler-target" : ""}">
-              <div class="wrow-top"><span>${esc(it.category)} • ${esc(it.source)}</span><span><span class="spoiler-badge">Spoiler</span> #${i + 2}</span></div>
-              <h3 class="wrow-title" onclick="${sp ? "this.closest('.wrow').classList.toggle('revealed');" : ""}openItem(${i + 1})">${esc(it.title)}</h3>
-              <div class="wrow-foot">
-                <button class="btn" style="padding:3px 7px;font-size:9.5px;" onclick="toggleSave('${esc(it.link)}')">${saved.has(it.link) ? "★ Saved" : "☆ Save"}</button>
-                <button class="link-btn" onclick="openItem(${i + 1})">Read →</button>
-              </div>
-            </article>`;
-        }).join("");
-
-        let syncTime = "—";
-        try { if (feed.updatedAt) syncTime = new Date(feed.updatedAt).toLocaleTimeString(); } catch (_) {}
-
-        app.innerHTML = `
-          <div class="bento">${leadHtml}${renderTelemetry()}</div>
-          ${vidSection}
-          <div class="lower-split">
-            <section>
-              <div class="sec-head"><h2>Latest Wire</h2><span style="font-size:11px;color:var(--muted);font-weight:700;" class="num">${rest.length} Headlines</span></div>
-              <div class="wire-list">${wireCards || `<div class="empty">No additional headlines.</div>`}</div>
-            </section>
-            <aside>
-              ${renderXTimeline()}
-              <div class="rail-card spot">
-                <h4>Feed Status</h4>
-                <div class="num" style="font-size:12px;color:var(--muted);line-height:1.7;">
-                  Total Items: <strong style="color:#fff;">${items.length}</strong><br>
-                  Articles Shown: <strong style="color:#fff;">${articles.length}</strong><br>
-                  Videos Matched: <strong style="color:#fff;">${videos.length}</strong><br>
-                  Last Sync: <strong style="color:#fff;">${esc(syncTime)}</strong>
-                </div>
-              </div>
-            </aside>
-          </div>`;
-
-        bindChartHover();
-        const odo = document.getElementById("odoCount");
-        if (odo) animateOdometer(odo, odo.dataset.target);
+        const res = await fetch(`${FEED_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        feed = await res.json();
+        lastSyncLabel = new Date(feed.updatedAt || Date.now()).toLocaleTimeString();
       } catch (err) {
-        if (app) app.innerHTML = `<div class="empty" style="border-color:#e11d2e;color:#fca5a5;">Render error: <code>${esc(err?.message || String(err))}</code></div>`;
+        console.warn("Feed sync fallback:", err);
+        lastSyncLabel = "Fallback";
       }
+      btn.textContent = "↻ Sync";
+      render();
     }
 
-    document.addEventListener("keydown", e => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openCmd(); return; }
-      if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); document.getElementById("search").focus(); return; }
-      if (e.key === "Escape") { closeVideoModal(); closeDrawer(); closeCmd(); }
-      else if (drawerIdx >= 0 && (e.key === "ArrowRight" || e.key.toLowerCase() === "j")) stepDrawer(1);
-      else if (drawerIdx >= 0 && (e.key === "ArrowLeft" || e.key.toLowerCase() === "k")) stepDrawer(-1);
+    document.querySelectorAll("#topNav button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.desk) setDesk(btn.dataset.desk);
+        if (btn.dataset.view) { activeView = btn.dataset.view; syncNav(); render(); }
+      });
+    });
+    window.addEventListener("keydown", e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openJump(); }
+      if (e.key === "Escape") { closeReader(); closeJump(); }
     });
 
+    const searchEl = document.getElementById("search");
+    if (searchEl) searchEl.value = "";
+    syncNav();
     render();
-    loadFallbackSocial();
-    loadFeed();
+    syncNow();
   </script>
 </body>
 </html>
