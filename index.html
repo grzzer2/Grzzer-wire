@@ -170,6 +170,7 @@
         <button data-desk="WWE">WWE</button>
         <button data-desk="Jets">NFL</button>
         <button data-desk="Marvel">Marvel</button>
+        <button data-desk="Gaming">Gaming</button>
         <button data-desk="Business">Business</button>
         <button data-desk="YouTube">YouTube</button>
         <button data-view="breakdowns">Breakdowns</button>
@@ -193,7 +194,7 @@
   <main class="wrap" id="top">
     <div class="filterbar">
       <div class="desk-tabs" id="deskTabs"></div>
-      <input class="search" id="search" type="search" placeholder="Search wire, wrestlers, NFL, MCU…" oninput="render()" />
+      <input class="search" id="search" type="search" placeholder="Search wire, gaming, GPUs, NFL, MCU…" oninput="render()" />
     </div>
     <div class="trendbar" id="trendBar"></div>
     <div id="app"></div>
@@ -233,6 +234,7 @@
       updatedAt: new Date().toISOString(),
       trending: [
         { label: "Revolution", query: "Revolution", count: 14 },
+        { label: "Gaming / HW", query: "PS5", count: 12 },
         { label: "Tickets / Gate", query: "ticket", count: 12 },
         { label: "Jets", query: "Jets", count: 9 },
         { label: "Giants", query: "Giants", count: 9 }
@@ -248,7 +250,7 @@
       social: [
         { handle: "@WrestleTix", tag: "AEW", text: "AEW Revolution 2027 (SoFi Stadium) • 18,021 distributed (+378), 25,358 setup, 7,337 available, $78.95 get-in.", link: "https://x.com/WrestleTix" },
         { handle: "@AEWTicketMap", tag: "AEW", text: "Tracking Revolution 2027 seating chart adjustments and upcoming Dynasty / Grand Slam UK presale maps.", link: "https://x.com/AEWTicketMap" },
-        { handle: "@grzzer1", tag: "Wire", text: "Broadcast desk monitoring AEW, WWE, Jets/Giants, Marvel, and wrestling business wire updates.", link: "https://x.com/grzzer1" }
+        { handle: "@grzzer1", tag: "Wire", text: "Broadcast desk monitoring AEW, WWE, Jets/Giants, Marvel, Gaming/Hardware, and wrestling business wire updates.", link: "https://x.com/grzzer1" }
       ],
       items: []
     };
@@ -271,6 +273,7 @@
       { id: "Jets", label: "NY Jets" },
       { id: "Giants", label: "NY Giants" },
       { id: "Marvel", label: "Marvel" },
+      { id: "Gaming", label: "Gaming & HW" },
       { id: "Business", label: "Wrestling Biz" }
     ];
 
