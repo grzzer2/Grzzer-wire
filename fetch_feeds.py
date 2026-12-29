@@ -1,636 +1,615 @@
-#!/usr/bin/env python3
-"""Grzzer Wire v5.4 — Fetch web-wide RSS & YouTube feeds, auto-reclassify
-mixed wrestling feeds (AEW/WWE/NFL/Marvel), follow direct article links for
-full WrestleTix ticket counts, log hourly snapshots, and write feed.json."""
-
-import copy
-import datetime as dt
-import html
-import json
-import os
-import re
-import urllib.parse
-import urllib.request
-import xml.etree.ElementTree as ET
-from collections import Counter
-from email.utils import parsedate_to_datetime
-from pathlib import Path
-
-OUT_FILE = Path("feed.json")
-HISTORY_FILE = Path("ticket_history.json")
-SOCIAL_FALLBACK_FILE = Path("social_posts.json")
-OVERRIDE_FILE = Path("tickets_override.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.4)"
-TIMEOUT = 15
-
-# Optional RSS/Atom bridge feeds for the X Timeline rail card.
-SOCIAL_FEEDS: list[dict] = []
-
-FEEDS = [
-    # --- AEW (Direct + Web-Wide) ---
-    {"source": "F4WOnline", "category": "AEW", "type": "article", "url": "https://www.f4wonline.com/feed/"},
-    {"source": "411MANIA", "category": "AEW", "type": "article", "url": "https://411mania.com/feed/"},
-    {"source": "AEW Web Wire", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+%22All+Elite+Wrestling%22+OR+%22AEW+Dynamite%22+OR+%22AEW+Collision%22+OR+%22AEW+Rampage%22+OR+%22Ring+of+Honor%22)+when:2d&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "PWInsider / Fightful", "category": "AEW", "type": "article", "url": "https://news.google.com/rss/search?q=AEW+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en"},
-    # --- WWE (Direct + Web-Wide) ---
-    {"source": "Cageside Seats", "category": "WWE", "type": "article", "url": "https://www.cagesideseats.com/rss/current"},
-    {"source": "Ringside News", "category": "WWE", "type": "article", "url": "https://www.ringsidenews.com/wwe-news/feed/"},
-    {"source": "WWE Web Wire", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=WWE+(news+OR+rumors+OR+Raw+OR+SmackDown+OR+NXT+OR+PLE)+when:2d&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "PWInsider / Fightful", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=WWE+(site:pwinsider.com+OR+site:fightful.com+OR+site:ringsidenews.com+OR+site:wrestlinginc.com)&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "F4WOnline", "category": "WWE", "type": "article", "url": "https://news.google.com/rss/search?q=site:f4wonline.com+WWE&hl=en-US&gl=US&ceid=US:en"},
-    # --- Dedicated Ticket Sales Wire ---
-    {"source": "WrestleTix Wire", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE+OR+WrestleTix)+(tickets+OR+distributed+OR+attendance+OR+sellout+OR+gate)+when:30d&hl=en-US&gl=US&ceid=US:en"},
-    # --- NY Jets ---
-    {"source": "Jets Web Wire", "category": "Jets", "type": "article", "url": "https://news.google.com/rss/search?q=%22New+York+Jets%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "Jets Beat / SNY / Post", "category": "Jets", "type": "article", "url": "https://news.google.com/rss/search?q=Jets+(site:jetsxfactor.com+OR+site:ganggreennation.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en"},
-    # --- NY Giants ---
-    {"source": "Giants Web Wire", "category": "Giants", "type": "article", "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+(news+OR+rumors+OR+injury+OR+roster+OR+odds)+when:2d&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "Giants Beat / SNY / Post", "category": "Giants", "type": "article", "url": "https://news.google.com/rss/search?q=Giants+(site:bigblueview.com+OR+site:giantswire.usatoday.com+OR+site:sny.tv+OR+site:nypost.com)&hl=en-US&gl=US&ceid=US:en"},
-    # --- Marvel / MCU ---
-    {"source": "Marvel Web Wire", "category": "Marvel", "type": "article", "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+%22Avengers+Doomsday%22+OR+%22Secret+Wars%22)+when:3d&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "Marvel Trades & Comics", "category": "Marvel", "type": "article", "url": "https://news.google.com/rss/search?q=(Marvel+OR+MCU+OR+Omnibus)+(site:variety.com+OR+site:deadline.com+OR+site:hollywoodreporter.com+OR+site:ign.com+OR+site:comicbook.com)&hl=en-US&gl=US&ceid=US:en"},
-    # --- Wrestling Business ---
-    {"source": "Wrestlenomics", "category": "Business", "type": "article", "url": "https://wrestlenomics.com/feed/"},
-    {"source": "Pro Wrestling Biz", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE+OR+TKO)+(%22media+rights%22+OR+valuation+OR+ratings+OR+WBD+OR+Skydance+OR+Netflix+OR+%22ticket+sales%22+OR+gate+OR+revenue)&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "Contracts & Gates", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(AEW+OR+WWE)+(contract+OR+expiration+OR+attendance+OR+WrestleTix+OR+%22TV+ratings%22)&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "Indie Biz Wire", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(GCW+OR+%22Game+Changer+Wrestling%22+OR+ROH+OR+TNA+OR+MLW+OR+NJPW+OR+CMLL)+(business+OR+rights+OR+deal+OR+streaming+OR+Triller+OR+%22ticket+sales%22+OR+sellout+OR+gate+OR+venue+OR+attendance+OR+contract+OR+partnership)&hl=en-US&gl=US&ceid=US:en"},
-    {"source": "Collective & Indie Week", "category": "Business", "type": "article", "url": "https://news.google.com/rss/search?q=(%22The+Collective%22+OR+%22Spring+Break%22+OR+DEFY+OR+%22Maple+Leaf+Pro%22+OR+Kitsune)+(wrestling+AND+(tickets+OR+sellout+OR+venue+OR+streaming+OR+Triller+OR+deal))&hl=en-US&gl=US&ceid=US:en"},
-    # --- YouTube Channels ---
-    {"source": "YouTube • AEW Wrestling", "category": "AEW", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFN4JkGP_bVhAdBsoV9xftA"},
-    {"source": "YouTube • WWE", "category": "WWE", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5v_MCY6GNUBTO8-D3XoAg"},
-    {"source": "YouTube • Marvel Entertainment", "category": "Marvel", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvC4D8onUfXzvjTOM-dBfEA"},
-    {"source": "YouTube • ScreenCrush", "category": "Marvel", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgMJGv4cQl8-q71AyFeFmtg"},
-    {"source": "YouTube • New Rockstars", "category": "Marvel", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7yRILFFJ2QZCykymr8LPwA"},
-    {"source": "YouTube • Smosh", "category": "YouTube", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY30JRSgfhYXA6i6xX1erWg"},
-    {"source": "YouTube • NY Jets", "category": "Jets", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCROj9vBjc4ZW3AL4cd_BjHg"},
-    {"source": "YouTube • NY Jets 2", "category": "Jets", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL_OEjsHTwsHK6WKWs7s7Uw"},
-    {"source": "YouTube • NY Giants", "category": "Giants", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk2FqoG8dN5EAz5WU3A0D7A"},
-    {"source": "YouTube • Wrestlenomics", "category": "Business", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCD_WfonwdEwz91hcv3Mhsog"},
-    {"source": "YouTube • POST Wrestling", "category": "Business", "type": "video", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChHKLv3oQQT4hwWtZjXbfyg"},
-]
-
-TAG_RE = re.compile(r"<[^>]+>")
-SCRIPT_STYLE_RE = re.compile(r"<(script|style)[^>]*>.*?</\1>", re.I | re.S)
-IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
-
-AEW_RE = re.compile(r"\b(?:aew|all elite|dynamite|collision|rampage|ring of honor|roh|tony khan|mjf|swerve|ospreay|okada|mercedes mone|darby|hangman|revolution|dynasty|double or nothing|all in|full gear|worlds end)\b", re.I)
-WWE_RE = re.compile(r"\b(?:wwe|raw|smackdown|nxt|wrestlemania|royal rumble|elimination chamber|liv morgan|bayley|rey mysterio|cody rhodes|roman reigns|rhea ripley|gunther|tko|netflix)\b", re.I)
-NFL_JETS_RE = re.compile(r"\b(?:ny jets|new york jets|jets)\b", re.I)
-NFL_GIANTS_RE = re.compile(r"\b(?:ny giants|new york giants|giants)\b", re.I)
-MARVEL_RE = re.compile(r"\b(?:marvel|mcu|avengers|doomsday|secret wars|spider-man|x-men|fantastic four|omnibus)\b", re.I)
-
-TREND_KEYWORDS = [
-    ("Revolution", r"\brevolution\b"),
-    ("WrestleMania", r"\bwrestlemania\b"),
-    ("WBD / Skydance", r"\b(?:wbd|warner|skydance)\b"),
-    ("TKO / Netflix", r"\b(?:tko|netflix)\b"),
-    ("Ratings", r"\b(?:ratings?|viewers?|demo)\b"),
-    ("Tickets / Gate", r"\b(?:wrestletix|ticket|gate|sellout|attendance)\b"),
-    ("GCW / Indie", r"\b(?:gcw|triller|collective|roh|tna|njpw|cmll)\b"),
-    ("Doomsday / MCU", r"\b(?:doomsday|avengers|secret wars|mcu)\b"),
-    ("Jets", r"\bjets\b"),
-    ("Giants", r"\bgiants\b"),
-    ("Contracts", r"\b(?:contract|expir\w*|re-sign\w*)\b"),
-]
-
-# AEW Revolution 2027 is pinned FIRST so it is always the default active tab.
-DEFAULT_TICKET_EVENTS = [
-    {"id": "rev2027", "promo": "AEW", "label": "AEW Rev", "event": "AEW Revolution 2027 • SoFi Stadium", "date": "2027-04-10T19:00:00-07:00", "query": '"AEW Revolution" 2027', "distributed": "18,021", "setup": "25,358", "available": "7,337", "getIn": "$78.95", "delta": "+378"},
-    {"id": "aew-dynasty-27", "promo": "AEW", "label": "Dynasty", "event": "AEW Dynasty • M&S Bank Arena (Liverpool)", "date": "2027-02-07T17:00:00Z", "query": '"AEW Dynasty" Liverpool', "distributed": "—", "setup": "10,297", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-grandslam-uk-27", "promo": "AEW", "label": "Grand Slam", "event": "AEW Grand Slam: London • The O2 Arena", "date": "2027-02-10T19:00:00Z", "query": '"Grand Slam" AEW London', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-don-27", "promo": "AEW", "label": "DoN", "event": "AEW Double or Nothing 2027", "date": "TBA 2027", "query": '"Double or Nothing" AEW 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-allin-27", "promo": "AEW", "label": "All In", "event": "AEW All In 2027", "date": "TBA 2027", "query": '"AEW All In" 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-fullgear-27", "promo": "AEW", "label": "Full Gear", "event": "AEW Full Gear 2027", "date": "TBA 2027", "query": '"AEW Full Gear" 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-worldsend-27", "promo": "AEW", "label": "Worlds End", "event": "AEW Worlds End 2027", "date": "TBA 2027", "query": '"Worlds End" AEW 2027', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-dynamite", "promo": "AEW", "label": "Dynamite", "event": "AEW Dynamite (Weekly TV / Specials)", "date": "Wednesdays", "query": '"AEW Dynamite" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-collision", "promo": "AEW", "label": "Collision", "event": "AEW Collision (Weekly TV / Specials)", "date": "Saturdays", "query": '"AEW Collision" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-roh", "promo": "AEW", "label": "ROH", "event": "Ring of Honor (Weekly / HonorClub)", "date": "Weekly", "query": '"Ring of Honor" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "aew-shockwave", "promo": "AEW", "label": "Shockwave", "event": "AEW Shockwave", "date": "TBA", "query": '"AEW Shockwave" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-rumble-27", "promo": "WWE", "label": "Rumble", "event": "WWE Royal Rumble • State Farm Stadium", "date": "2027-02-06T15:30:00-07:00", "query": '"Royal Rumble" 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-chamber-27", "promo": "WWE", "label": "Chamber", "event": "WWE Elimination Chamber • Bell Centre", "date": "2027-02-27T19:00:00-05:00", "query": '"Elimination Chamber" 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-snme-27", "promo": "WWE", "label": "SNME", "event": "Saturday Night's Main Event • Orlando", "date": "2027-03-06T19:00:00-05:00", "query": '"Saturday Night\'s Main Event" 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wm43", "promo": "WWE", "label": "WM 43", "event": "WWE WrestleMania 43 • Riyadh", "date": "2027-04-10T19:00:00+03:00", "query": '"WrestleMania 43" tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "nxt-stand-27", "promo": "WWE", "label": "Stand&Del", "event": "NXT Stand & Deliver • MSG Infosys Theater", "date": "Apr 2027", "query": '"Stand & Deliver" NXT 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-mexico-27", "promo": "WWE", "label": "Mexico", "event": "WWE in Mexico City • Estadio Banorte", "date": "2027-06-12T19:00:00-06:00", "query": 'WWE "Mexico City" 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-mitb-27", "promo": "WWE", "label": "MITB", "event": "WWE Money in the Bank 2027", "date": "TBA 2027", "query": '"Money in the Bank" WWE 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-summerslam-27", "promo": "WWE", "label": "S'Slam", "event": "WWE SummerSlam 2027", "date": "TBA 2027", "query": '"SummerSlam" WWE 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-survivor-27", "promo": "WWE", "label": "Survivor", "event": "WWE Survivor Series 2027", "date": "TBA 2027", "query": '"Survivor Series" WWE 2027 tickets', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-raw", "promo": "WWE", "label": "Raw", "event": "WWE Raw (Weekly Broadcast)", "date": "Mondays", "query": '"WWE Raw" tickets WrestleTix', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-nxt", "promo": "WWE", "label": "NXT", "event": "WWE NXT (Weekly Broadcast)", "date": "Tuesdays", "query": '"WWE NXT" tickets WrestleTix', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-    {"id": "wwe-smackdown", "promo": "WWE", "label": "SmackDown", "event": "WWE SmackDown (Weekly Broadcast)", "date": "Fridays", "query": '"SmackDown" tickets WrestleTix', "distributed": "—", "setup": "—", "available": "—", "getIn": "—", "delta": "Tracking"},
-]
-
-CANONICAL_IDS = {ev["id"] for ev in DEFAULT_TICKET_EVENTS}
-MIN_TRUSTED_COUNTS = {"rev2027": 16944}
-
-KNOWN_EVENTS = [
-    ("rev2027", r"revolution.*(?:sofi|2027|inglewood)|aew\s+revolution"),
-    ("aew-dynasty-27", r"\baew\s+dynasty\b"),
-    ("aew-grandslam-uk-27", r"\bgrand\s+slam\b"),
-    ("aew-don-27", r"\bdouble\s+or\s+nothing\b"),
-    ("aew-allin-27", r"\baew\s+all\s+in\b"),
-    ("aew-fullgear-27", r"\bfull\s+gear\b"),
-    ("aew-worldsend-27", r"\bworlds\s+end\b"),
-    ("aew-dynamite", r"\baew\s+dynamite\b|\bnew\s+year'?s\s+smash\b|\bmaximum\s+carnage\b"),
-    ("aew-collision", r"\baew\s+collision\b"),
-    ("aew-roh", r"\bring\s+of\s+honor\b|\broh\b"),
-    ("aew-shockwave", r"\bshockwave\b"),
-    ("wwe-rumble-27", r"\broyal\s+rumble\b"),
-    ("wwe-chamber-27", r"\belimination\s+chamber\b"),
-    ("wwe-snme-27", r"\bsaturday\s+night'?s\s+main\s+event\b"),
-    ("wm43", r"\bwrestlemania\s*43\b"),
-    ("nxt-stand-27", r"\bstand\s*&\s*deliver\b"),
-    ("wwe-mexico-27", r"\bmexico\s+city\b|\bbanorte\b"),
-    ("wwe-mitb-27", r"\bmoney\s+in\s+the\s+bank\b"),
-    ("wwe-summerslam-27", r"\bsummerslam\b"),
-    ("wwe-survivor-27", r"\bsurvivor\s+series\b"),
-    ("wwe-raw", r"\bwwe\s+raw\b|\bmonday\s+night\s+raw\b"),
-    ("wwe-nxt", r"\bwwe\s+nxt\b"),
-    ("wwe-smackdown", r"\bsmackdown\b"),
-]
-
-CORRECTION_RE = re.compile(r"\b(?:corrected|revised|refund|cancelled|postponed|lowered|drop(?:ped)?\s+to)\b", re.I)
-TICKET_HINT_RE = re.compile(r"\b(?:wrestletix|tickets?\s+distributed|tickets?\s+sold|ticket\s+sales|attendance|sellout|current\s+setup)\b", re.I)
-
-
-def reclassify_item(title: str, summary: str, default_cat: str) -> str:
-    text = f"{title} {summary}"
-    if NFL_JETS_RE.search(text):
-        return "Jets"
-    if NFL_GIANTS_RE.search(text):
-        return "Giants"
-    if MARVEL_RE.search(text):
-        return "Marvel"
-    wwe_hits = len(WWE_RE.findall(text))
-    aew_hits = len(AEW_RE.findall(text))
-    if wwe_hits > aew_hits:
-        return "WWE"
-    if aew_hits > wwe_hits:
-        return "AEW"
-    return default_cat
-
-
-def build_event_ticket_feeds() -> list[dict]:
-    feeds: list[dict] = []
-    for ev in DEFAULT_TICKET_EVENTS:
-        q = ev.get("query")
-        if not q:
-            continue
-        encoded = urllib.parse.quote_plus(f"({q}) (tickets OR WrestleTix OR attendance OR distributed OR setup) when:30d")
-        feeds.append({
-            "source": f"Tix • {ev['label']}",
-            "category": "Business",
-            "type": "article",
-            "event_id": ev["id"],
-            "url": f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en",
-        })
-    return feeds
-
-
-def fetch_article_text(url: str) -> str:
-    if not url or "news.google.com" in url:
-        return ""
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            raw = resp.read(250_000).decode("utf-8", errors="ignore")
-        raw = SCRIPT_STYLE_RE.sub(" ", raw)
-        return clean_text(raw)[:12_000]
-    except Exception:
-        return ""
-
-
-def enrich_ticket_articles(items: list[dict], max_fetches: int = 12) -> None:
-    fetched = 0
-    for item in items:
-        if fetched >= max_fetches:
-            break
-        link = item.get("link", "")
-        if not link or "news.google.com" in link or item.get("type") != "article":
-            continue
-        preview = f"{item.get('title', '')} {item.get('summary', '')}"
-        if not TICKET_HINT_RE.search(preview):
-            continue
-        body = fetch_article_text(link)
-        if body:
-            item["_full_text"] = body
-            fetched += 1
-
-
-def merge_default_tickets(prev_events: list[dict]) -> list[dict]:
-    prev_by_id = {ev["id"]: ev for ev in prev_events if ev.get("id") in CANONICAL_IDS}
-    merged: list[dict] = []
-    for d in DEFAULT_TICKET_EVENTS:
-        ev = copy.deepcopy(d)
-        old = prev_by_id.get(d["id"])
-        if old:
-            old_dist_raw = str(old.get("distributed", "")).replace(",", "")
-            floor = MIN_TRUSTED_COUNTS.get(d["id"])
-            stale_old = floor is not None and old_dist_raw.isdigit() and int(old_dist_raw) < floor
-            if not stale_old:
-                for k in ("distributed", "setup", "available", "getIn", "delta", "status"):
-                    val = old.get(k)
-                    if val and val != "—":
-                        ev[k] = val
-        merged.append(ev)
-    return merged
-
-
-def load_previous_tickets() -> list[dict]:
-    if OUT_FILE.exists():
-        try:
-            old = json.loads(OUT_FILE.read_text(encoding="utf-8"))
-            if isinstance(old.get("ticketEvents"), list) and old["ticketEvents"]:
-                return merge_default_tickets(old["ticketEvents"])
-        except Exception:
-            pass
-    return copy.deepcopy(DEFAULT_TICKET_EVENTS)
-
-
-def parse_count_token(num_str: str, suffix: str | None) -> int:
-    val = float(num_str.replace(",", ""))
-    if suffix and suffix.lower() == "k":
-        val *= 1000
-    return int(round(val))
-
-
-def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict]:
-    dist_patterns = [
-        re.compile(r"tickets?\s+distributed[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
-        re.compile(r"(?:tickets?\s+)?(?:distributed|sold|out|moved|moving|drawn)[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
-        re.compile(r"([\d,]+(?:\.\d+)?)\s*(k)?\s+(?:tickets?|seats?)\s+(?:distributed|sold|out|moved|have\s+been\s+distributed)", re.I),
-        re.compile(r"(?:attendance|crowd)\s+(?:of|is|at|:)?\s*([\d,]+(?:\.\d+)?)\s*(k)?", re.I),
-    ]
-    ticket_context_re = re.compile(r"\b(?:wrestletix|tickets?|distributed|sold|gate|sellout|attendance|presale|setup|available)\b", re.I)
-    setup_pat = re.compile(r"(?:current\s+)?setup[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
-    avail_pat = re.compile(r"available(?:\s+tickets)?[:\s]+([\d,]+(?:\.\d+)?)\s*(k)?", re.I)
-    delta_pat = re.compile(r"([+-]\s*[\d,]+)\s+since\s+(?:the\s+)?last\s+update", re.I)
-    getin_pat = re.compile(r"(?:cheapest|get[- ]in|standard\s+tickets?[^$]{0,20}|from)[^$]{0,20}(\$[\d,]+(?:\.\d{2})?)", re.I)
-    by_id = {ev["id"]: ev for ev in events}
-
-    for item in all_items:
-        blob = f"{item.get('title', '')} {item.get('summary', '')} {' '.join(item.get('content') or [])} {item.get('_full_text', '')}"
-        if not ticket_context_re.search(blob):
-            continue
-        new_dist = None
-        for pat in dist_patterns:
-            m = pat.search(blob)
-            if m:
-                candidate = parse_count_token(m.group(1), m.group(2))
-                if 500 <= candidate <= 120000:
-                    new_dist = candidate
-                    break
-        if new_dist is None:
-            continue
-
-        matched_ids = [ev_id for ev_id, regex in KNOWN_EVENTS if re.search(regex, blob, re.I) and ev_id in by_id]
-        if not matched_ids and item.get("_ticket_event_id") in by_id:
-            matched_ids = [item["_ticket_event_id"]]
-
-        for ev_id in matched_ids:
-            matched_ev = by_id[ev_id]
-            floor = MIN_TRUSTED_COUNTS.get(ev_id)
-            if floor is not None and new_dist < floor and not CORRECTION_RE.search(blob):
-                continue
-            old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
-            if old_dist_str.isdigit():
-                old_dist = int(old_dist_str)
-                if new_dist < old_dist and not CORRECTION_RE.search(blob):
-                    continue
-                if new_dist != old_dist:
-                    diff = new_dist - old_dist
-                    matched_ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
-            elif old_dist_str == "—":
-                matched_ev["delta"] = "Live"
-            matched_ev["distributed"] = f"{new_dist:,}"
-            if m_delta := delta_pat.search(blob):
-                matched_ev["delta"] = m_delta.group(1).replace(" ", "")
-            if m_setup := setup_pat.search(blob):
-                matched_ev["setup"] = f"{parse_count_token(m_setup.group(1), m_setup.group(2)):,}"
-            if m_avail := avail_pat.search(blob):
-                matched_ev["available"] = f"{parse_count_token(m_avail.group(1), m_avail.group(2)):,}"
-            if m_getin := getin_pat.search(blob):
-                matched_ev["getIn"] = m_getin.group(1)
-    return events
-
-
-def apply_ticket_overrides(events: list[dict]) -> list[dict]:
-    if not OVERRIDE_FILE.exists():
-        return events
-    try:
-        overrides = json.loads(OVERRIDE_FILE.read_text(encoding="utf-8"))
-        if not isinstance(overrides, dict):
-            return events
-    except Exception as exc:
-        print(f"[WARN] Could not read {OVERRIDE_FILE}: {exc}")
-        return events
-    by_id = {ev["id"]: ev for ev in events}
-    for ev_id, patch in overrides.items():
-        if ev_id in by_id and isinstance(patch, dict):
-            for k in ("status", "distributed", "setup", "available", "getIn", "delta", "event", "date"):
-                if k in patch and patch[k] not in (None, ""):
-                    by_id[ev_id][k] = str(patch[k])
-    return events
-
-
-def sanitize_ticket_history(history: dict[str, list[dict]], events: list[dict]) -> dict[str, list[dict]]:
-    cleaned: dict[str, list[dict]] = {}
-    for ev in events:
-        ev_id = ev["id"]
-        series = history.get(ev_id) or []
-        if (floor := MIN_TRUSTED_COUNTS.get(ev_id)) is not None:
-            series = [pt for pt in series if isinstance(pt.get("v"), (int, float)) and pt["v"] >= floor]
-        dist_raw = str(ev.get("distributed", "")).replace(",", "")
-        if dist_raw.isdigit() and series:
-            current_val = int(dist_raw)
-            filtered = [pt for pt in series if not (len(series) <= 3 and isinstance(pt.get("v"), (int, float)) and pt["v"] < current_val * 0.65)]
-            if filtered:
-                cleaned[ev_id] = filtered[-48:]
-        elif series:
-            cleaned[ev_id] = series[-48:]
-    return cleaned
-
-
-def update_ticket_history(events: list[dict]) -> dict[str, list[dict]]:
-    history: dict[str, list[dict]] = {}
-    if HISTORY_FILE.exists():
-        try:
-            history = json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
-        except Exception:
-            history = {}
-    history = sanitize_ticket_history(history, events)
-    now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-    for ev in events:
-        dist_raw = str(ev.get("distributed", "")).replace(",", "")
-        if not dist_raw.isdigit():
-            continue
-        dist_val = int(dist_raw)
-        series = history.setdefault(ev["id"], [])
-        if not series or series[-1].get("t", "")[:13] != now_iso[:13] or series[-1].get("v") != dist_val:
-            series.append({"t": now_iso, "v": dist_val})
-        history[ev["id"]] = series[-48:]
-    for ev_id, floor in MIN_TRUSTED_COUNTS.items():
-        if ev_id in history:
-            history[ev_id] = [pt for pt in history[ev_id] if isinstance(pt.get("v"), (int, float)) and pt["v"] >= floor]
-    HISTORY_FILE.write_text(json.dumps(history, indent=2), encoding="utf-8")
-    return history
-
-
-def compute_trending(all_items: list[dict]) -> list[dict]:
-    articles = [x for x in all_items if x["type"] == "article"]
-    results = []
-    for label, regex in TREND_KEYWORDS:
-        pat = re.compile(regex, re.I)
-        count = sum(1 for a in articles if pat.search(f"{a.get('title', '')} {a.get('summary', '')}"))
-        if count >= 2:
-            results.append({"label": label, "query": label.split("/")[0].strip(), "count": count})
-    results.sort(key=lambda x: x["count"], reverse=True)
-    return results[:7]
-
-
-def clean_text(raw: str) -> str:
-    return re.sub(r"\s+", " ", html.unescape(TAG_RE.sub(" ", raw or ""))).strip()
-
-
-def extract_paragraphs(raw_html: str, max_chars: int = 1500) -> list[str]:
-    if not raw_html:
-        return []
-    spaced = re.sub(r"</?(?:p|div|br|li|h[1-6]|blockquote)[^>]*>", "\n", raw_html, flags=re.I)
-    paras = [re.sub(r"\s+", " ", p).strip() for p in html.unescape(TAG_RE.sub(" ", spaced)).splitlines() if len(p.strip()) > 25]
-    out, total = [], 0
-    for p in paras:
-        if total + len(p) > max_chars and out:
-            if (rem := max_chars - total) > 80:
-                out.append(p[:rem].rsplit(" ", 1)[0] + "…")
-            break
-        out.append(p)
-        total += len(p) + 1
-    return out
-
-
-def fetch_xml(url: str) -> ET.Element:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return ET.fromstring(resp.read())
-
-
-def local_name(tag: str) -> str:
-    return tag.split("}", 1)[-1] if "}" in tag else tag
-
-
-def extract_image(item: ET.Element, raw_html: str) -> str:
-    for el in item.iter():
-        if local_name(el.tag) in ("thumbnail", "content", "enclosure"):
-            url = el.attrib.get("url", "")
-            if url and not url.endswith(".mp3"):
-                return url
-    m = IMG_RE.search(raw_html or "")
-    return m.group(1) if m else ""
-
-
-def parse_feed(cfg: dict, limit: int = 12) -> list[dict]:
-    items = []
-    root = fetch_xml(cfg["url"])
-    ev_id = cfg.get("event_id")
-    if local_name(root.tag) == "feed":
-        for entry in [el for el in root if local_name(el.tag) == "entry"][:limit]:
-            title = link = pub = summary = image = ""
-            for el in entry:
-                ln = local_name(el.tag)
-                if ln == "title":
-                    title = clean_text(el.text or "")
-                elif ln == "link" and el.attrib.get("href"):
-                    link = el.attrib["href"]
-                elif ln in ("published", "updated") and not pub:
-                    pub = (el.text or "").strip()
-                elif ln == "group":
-                    for sub in el:
-                        sln = local_name(sub.tag)
-                        if sln == "description":
-                            summary = clean_text(sub.text or "")[:240]
-                        elif sln == "thumbnail" and sub.attrib.get("url"):
-                            image = sub.attrib["url"]
-            if title and link:
-                cat = cfg["category"] if cfg["type"] == "video" else reclassify_item(title, summary, cfg["category"])
-                row = {"title": title, "link": link, "source": cfg["source"], "category": cat, "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": [summary] if summary else [], "image": image, "type": cfg["type"], "spoiler": False}
-                if ev_id:
-                    row["_ticket_event_id"] = ev_id
-                items.append(row)
-        return items
-
-    for it in [el for el in root.iter() if local_name(el.tag) == "item"][:limit]:
-        title = link = pub = desc_html = encoded_html = ""
-        for el in it:
-            ln = local_name(el.tag)
-            if ln == "title":
-                title = clean_text(el.text or "")
-            elif ln == "link":
-                link = (el.text or "").strip()
-            elif ln == "pubDate":
-                pub = (el.text or "").strip()
-            elif ln == "description" and not desc_html:
-                desc_html = el.text or ""
-            elif ln == "encoded" and not encoded_html:
-                encoded_html = el.text or ""
-        if not title or not link:
-            continue
-        rich_html = encoded_html or desc_html
-        paras = extract_paragraphs(rich_html, max_chars=1500)
-        summary = " ".join(paras)[:320] if paras else clean_text(desc_html)[:320]
-        cat = cfg["category"] if cfg["type"] == "video" else reclassify_item(title, summary, cfg["category"])
-        row = {"title": title, "link": link, "source": cfg["source"], "category": cat, "pubDate": pub or dt.datetime.now(dt.timezone.utc).isoformat(), "summary": summary, "content": paras or ([summary] if summary else []), "image": extract_image(it, rich_html), "type": cfg["type"], "spoiler": False}
-        if ev_id:
-            row["_ticket_event_id"] = ev_id
-        items.append(row)
-    return items
-
-
-def sort_key(item: dict) -> float:
-    raw = item.get("pubDate", "") or item.get("time", "")
-    try:
-        return parsedate_to_datetime(raw).timestamp()
-    except Exception:
-        try:
-            return dt.datetime.fromisoformat(raw.replace("Z", "+00:00")).timestamp()
-        except Exception:
-            return 0.0
-
-
-def load_fallback_social() -> list[dict]:
-    if not SOCIAL_FALLBACK_FILE.exists():
-        return []
-    try:
-        data = json.loads(SOCIAL_FALLBACK_FILE.read_text(encoding="utf-8"))
-        return data if isinstance(data, list) else []
-    except Exception:
-        return []
-
-
-def get_social_feeds() -> list[dict]:
-    feeds = list(SOCIAL_FEEDS)
-    if env_json := os.environ.get("GRZZER_SOCIAL_FEEDS_JSON", "").strip():
-        try:
-            parsed = json.loads(env_json)
-            if isinstance(parsed, list):
-                feeds.extend(parsed)
-        except Exception as exc:
-            print(f"[WARN] Invalid GRZZER_SOCIAL_FEEDS_JSON: {exc}")
-    return feeds
-
-
-def fetch_social_feeds(health_rows: list[str], limit_per_feed: int = 8, max_total: int = 30) -> list[dict]:
-    social_items: list[dict] = []
-    seen_links: set[str] = set()
-
-    for s_cfg in get_social_feeds():
-        url = (s_cfg.get("url") or "").strip()
-        if not url:
-            continue
-        handle = (s_cfg.get("handle") or s_cfg.get("source") or "@Social").strip()
-        if not handle.startswith("@"):
-            handle = f"@{handle}"
-        tag = (s_cfg.get("tag") or s_cfg.get("category") or "Social").strip()
-        try:
-            fetched = parse_feed({"source": handle, "category": tag, "type": "social", "url": url}, limit=limit_per_feed)
-            health_rows.append(f"| {handle} | Social | OK | {len(fetched)} |")
-            for row in fetched:
-                link = row.get("link", "")
-                text = clean_text(row.get("title") or row.get("summary") or "")
-                if not text:
-                    continue
-                dedupe_key = link or f"{handle}:{text.lower()}"
-                if dedupe_key in seen_links:
-                    continue
-                seen_links.add(dedupe_key)
-                social_items.append({"handle": handle, "tag": tag, "text": text, "link": link, "time": row.get("pubDate") or dt.datetime.now(dt.timezone.utc).isoformat()})
-        except Exception as exc:
-            print(f"[WARN] Social feed {handle} failed: {exc}")
-            health_rows.append(f"| {handle} | Social | WARN | 0 |")
-
-    if not social_items:
-        social_items = load_fallback_social()
-
-    social_items.sort(key=sort_key, reverse=True)
-    return social_items[:max_total]
-
-
-def write_summary(health_rows: list[str], total: int, social_total: int, ticket_events: list[dict]) -> None:
-    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
-    if not summary_path:
-        return
-    tix_lines = [
-        f"- **{ev['label']}**: {ev['distributed']} dist ({ev['delta']}) | Setup: {ev['setup']} | Avail: {ev['available']} | Get-in: {ev['getIn']}"
-        for ev in ticket_events if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
-    ]
-    lines = [
-        "### Grzzer Wire v5.4 Hourly Feed & Ticket Sync",
-        f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
-        "",
-        "#### Active / Tracked Ticket Counts",
-        *tix_lines,
-        "",
-        "| Source | Category | Status | Items |",
-        "| :--- | :--- | :--- | :---: |",
-        *health_rows,
-        "",
-    ]
-    with open(summary_path, "a", encoding="utf-8") as f:
-        f.write("\n".join(lines))
-
-
-def main() -> None:
-    seen_titles: set[str] = set()
-    all_items: list[dict] = []
-    ticket_items: list[dict] = []
-    health_rows: list[str] = []
-
-    for cfg in FEEDS:
-        try:
-            fetched = parse_feed(cfg, limit=12)
-            health_rows.append(f"| {cfg['source']} | {cfg['category']} | OK | {len(fetched)} |")
-            for item in fetched:
-                key = item["title"].lower().strip()
-                if key not in seen_titles:
-                    seen_titles.add(key)
-                    all_items.append(item)
-        except Exception as exc:
-            print(f"[WARN] {cfg['source']} failed: {exc}")
-            health_rows.append(f"| {cfg['source']} | {cfg['category']} | WARN | 0 |")
-
-    for t_cfg in build_event_ticket_feeds():
-        try:
-            fetched = parse_feed(t_cfg, limit=6)
-            ticket_items.extend(fetched)
-        except Exception as exc:
-            print(f"[WARN] {t_cfg['source']} failed: {exc}")
-
-    all_items.sort(key=sort_key, reverse=True)
-    enrich_ticket_articles(all_items, max_fetches=12)
-
-    social_items = fetch_social_feeds(health_rows, limit_per_feed=8, max_total=30)
-    counts_by_cat = dict(Counter(x["category"] for x in all_items if x["type"] == "article"))
-
-    ticket_events = parse_ticket_updates(ticket_items + all_items, load_previous_tickets())
-    ticket_events = apply_ticket_overrides(ticket_events)
-    ticket_history = update_ticket_history(ticket_events)
-
-    clean_items = [{k: v for k, v in it.items() if not k.startswith("_")} for it in all_items]
-    clean_events = [{k: v for k, v in ev.items() if k != "query"} for ev in ticket_events]
-
-    output = {
-        "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "countsByCategory": counts_by_cat,
-        "trending": compute_trending(clean_items),
-        "ticketBanner": clean_events[0],
-        "ticketEvents": clean_events,
-        "ticketHistory": ticket_history,
-        "social": social_items,
-        "ticker": [{"title": x["title"], "link": x["link"]} for x in clean_items if x["type"] == "article"][:16],
-        "items": clean_items,
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grzzer Wire — v5.0 Broadcast Control</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #07090d;
+      --panel: #0e131b;
+      --panel-2: #131a25;
+      --line: rgba(255,255,255,.09);
+      --text: #eef2f7;
+      --muted: #8b96a8;
+      --accent: #e11d48;
+      --accent-2: #fb7185;
+      --sky: #38bdf8;
+      --ok: #10b981;
+      --warn: #f59e0b;
+      --radius: 12px;
+      --max: 1400px;
     }
-    OUT_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
-    write_summary(health_rows, len(clean_items), len(social_items), clean_events)
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    .num { font-variant-numeric: tabular-nums; }
 
+    .masthead { position: sticky; top: 0; z-index: 60; background: rgba(7,9,13,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .masthead-in { max-width: var(--max); margin: 0 auto; padding: 0 16px; height: 56px; display: flex; align-items: center; gap: 14px; }
+    .brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .brand-badge { background: var(--accent); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 20px; letter-spacing: .04em; padding: 4px 9px; border-radius: 6px; }
+    .brand-title { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; line-height: 1; }
+    .brand-sub { font-size: 9.5px; color: var(--muted); letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
 
-if __name__ == "__main__":
-    main()
+    .nav { display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; flex: 1; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav button { background: none; border: 0; color: var(--muted); font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 15px; letter-spacing: .06em; text-transform: uppercase; padding: 8px 10px; cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; }
+    .nav button:hover { color: #fff; }
+    .nav button.active { color: #fff; border-bottom-color: var(--accent); }
+
+    .mast-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .pill-btn { background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 6px 10px; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .pill-btn:hover { border-color: rgba(255,255,255,.24); }
+    .pill-btn.active { border-color: var(--accent); background: rgba(225,29,72,.16); color: #fff; }
+    .kbd { font-size: 9.5px; color: var(--muted); background: rgba(255,255,255,.06); padding: 1px 5px; border-radius: 4px; }
+
+    .ticker { background: #0b0f16; border-bottom: 1px solid var(--line); overflow: hidden; }
+    .ticker-in { max-width: var(--max); margin: 0 auto; height: 34px; display: flex; align-items: center; overflow: hidden; }
+    .ticker-tag { position: relative; z-index: 2; background: var(--accent); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 0 11px; height: 100%; display: flex; align-items: center; flex-shrink: 0; box-shadow: 8px 0 14px #0b0f16; }
+    .ticker-track { position: relative; z-index: 1; display: flex; align-items: center; gap: 36px; padding-left: 22px; white-space: nowrap; will-change: transform; animation: marquee 140s linear infinite; }
+    .ticker-track:hover { animation-play-state: paused; }
+    .ticker-item { font-size: 12px; color: #cbd5e1; display: inline-flex; align-items: center; gap: 8px; }
+    .ticker-item::before { content: "•"; color: var(--accent-2); }
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 14px 16px 56px; }
+    .filterbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .desk-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .desk-tab { background: var(--panel); border: 1px solid var(--line); color: var(--muted); border-radius: 8px; padding: 6px 11px; font-size: 11.5px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .desk-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .desk-tab .cnt { font-size: 10px; opacity: .8; }
+    .search { background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 7px 12px; font-size: 12.5px; width: 230px; outline: none; }
+    .search:focus { border-color: var(--sky); }
+
+    .trendbar { display: flex; align-items: center; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 12px; scrollbar-width: none; }
+    .trend-lbl { font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); flex-shrink: 0; margin-right: 2px; }
+    .trend-chip { background: rgba(255,255,255,.04); border: 1px solid var(--line); color: #cbd5e1; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .trend-chip:hover, .trend-chip.active { border-color: var(--sky); color: #fff; background: rgba(56,189,248,.14); }
+
+    .hero-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 14px; margin-bottom: 16px; }
+    @media (max-width: 980px) { .hero-grid { grid-template-columns: 1fr; } }
+
+    .lead { position: relative; border-radius: var(--radius); overflow: hidden; min-height: 360px; background: #0d131d; border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: flex-end; }
+    .lead img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.42) contrast(1.08); }
+    .lead::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,9,13,.15) 0%, rgba(7,9,13,.78) 58%, rgba(7,9,13,.97) 100%); }
+    .lead-body { position: relative; z-index: 2; padding: 22px; }
+    .kicker { display: inline-flex; align-items: center; gap: 7px; font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-2); margin-bottom: 8px; }
+    .lead h1 { margin: 0 0 8px; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: .98; letter-spacing: .01em; text-transform: uppercase; }
+    .lead p { margin: 0 0 14px; color: #cbd5e1; font-size: 13.5px; line-height: 1.5; max-width: 62ch; }
+    .lead-cta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn-pri { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
+    .btn-sec { background: rgba(14,19,27,.88); color: #fff; border: 1px solid rgba(255,255,255,.18); border-radius: 8px; padding: 8px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
+
+    .telemetry { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .tele-head { display: flex; flex-direction: column; gap: 8px; }
+    .tele-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .tele-head h3 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-size: 18px; letter-spacing: .06em; text-transform: uppercase; }
+    .countdown { font-size: 10.5px; font-weight: 800; color: var(--warn); background: rgba(245,158,11,.14); border: 1px solid rgba(245,158,11,.35); padding: 2px 8px; border-radius: 999px; }
+    .tix-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+    .tix-tab { background: rgba(255,255,255,.05); border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: 3px 7px; font-size: 10px; font-weight: 800; cursor: pointer; text-transform: uppercase; }
+    .tix-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .tix-tab.promo-aew:not(.active) { border-color: rgba(56,189,248,.28); color: #bae6fd; }
+    .tix-tab.promo-wwe:not(.active) { border-color: rgba(251,113,133,.28); color: #fecdd3; }
+    .tele-event { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .tele-hero { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .tele-big { display: flex; align-items: baseline; gap: 10px; }
+    .tele-big strong { font-family: "Barlow Condensed", sans-serif; font-size: 46px; font-weight: 800; line-height: 1; }
+    .tele-delta { font-size: 12px; font-weight: 800; color: #34d399; background: rgba(16,185,129,.14); padding: 3px 8px; border-radius: 6px; }
+    .ring-wrap { position: relative; width: 54px; height: 54px; flex-shrink: 0; }
+    .ring-label { position: inset: 0; position: absolute; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; }
+    .chart-box { position: relative; background: #090d14; border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
+    .chart-tip { font-size: 10.5px; color: var(--muted); margin-bottom: 4px; display: flex; justify-content: space-between; }
+    .tele-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .tstat { background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+    .tstat strong { display: block; font-size: 15px; font-weight: 800; }
+    .tstat span { font-size: 9.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+
+    .sec-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+    .sec-head h2 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-size: 20px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
+    .sec-head h2::before { content: ""; width: 4px; height: 18px; background: var(--accent); border-radius: 2px; }
+    .sec-link { font-size: 11px; font-weight: 800; color: var(--sky); text-transform: uppercase; letter-spacing: .06em; }
+
+    .video-rail { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    @media (max-width: 1100px) { .video-rail { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .video-rail { grid-template-columns: 1fr; } }
+    .vcard { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+    .vthumb { position: relative; aspect-ratio: 16/9; background: #05070b; overflow: hidden; }
+    .vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .vplay { position: absolute; left: 8px; bottom: 8px; background: rgba(7,9,13,.88); border: 1px solid rgba(255,255,255,.22); color: #fff; font-size: 10px; font-weight: 800; padding: 3px 7px; border-radius: 5px; }
+    .vbody { padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .vmeta { font-size: 10px; font-weight: 800; color: var(--sky); text-transform: uppercase; letter-spacing: .05em; }
+    .vtitle { font-size: 12.5px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+    .body-grid { display: grid; grid-template-columns: 1.85fr 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 1024px) { .body-grid { grid-template-columns: 1fr; } }
+    .wire-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (max-width: 640px) { .wire-grid { grid-template-columns: 1fr; } }
+    .wcard { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 13px 14px; display: flex; flex-direction: column; gap: 7px; }
+    .wcard-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--accent-2); }
+    .wcard h3 { margin: 0; font-size: 14px; line-height: 1.35; font-weight: 700; }
+    .wcard-foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 6px; border-top: 1px solid rgba(255,255,255,.05); font-size: 11px; color: var(--muted); }
+    .mini-btn { background: none; border: 0; color: var(--sky); font-size: 11px; font-weight: 700; cursor: pointer; padding: 0; }
+
+    .rail { display: flex; flex-direction: column; gap: 14px; }
+    .rail-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+    .rail-card h3 { margin: 0 0 10px; font-family: "Barlow Condensed", sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; }
+    .x-item { padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.06); font-size: 12.5px; line-height: 1.42; }
+    .x-item:last-child { border-bottom: 0; }
+    .x-handle { font-size: 10.5px; font-weight: 800; color: var(--sky); }
+    .status-row { display: flex; justify-content: space-between; font-size: 12px; padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,.05); }
+    .status-row:last-child { border-bottom: 0; }
+
+    .spoiler-blur { filter: blur(7px); user-select: none; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.76); backdrop-filter: blur(6px); z-index: 100; display: none; align-items: center; justify-content: center; padding: 16px; }
+    .modal-backdrop.open { display: flex; }
+    .modal { width: min(760px, 100%); max-height: 86vh; overflow: auto; background: var(--panel); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; padding: 20px; }
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 14px; }
+    .modal-body p { margin: 0 0 12px; line-height: 1.65; color: #dbe4f0; font-size: 14.5px; }
+    .spot { position: relative; overflow: hidden; }
+    .spot::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.055), transparent 70%); opacity: 0; transition: opacity .25s ease; }
+    .spot:hover::after { opacity: 1; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-in">
+      <a class="brand" href="#top" onclick="setDesk('ALL');return false;">
+        <span class="brand-badge">GW</span>
+        <span>
+          <div class="brand-title">Grzzer Wire</div>
+          <div class="brand-sub">v5.0 Broadcast Control</div>
+        </span>
+      </a>
+      <nav class="nav" id="topNav">
+        <button class="active" data-desk="ALL">Home</button>
+        <button data-desk="AEW">AEW</button>
+        <button data-desk="WWE">WWE</button>
+        <button data-desk="Jets">NFL</button>
+        <button data-desk="Marvel">Marvel</button>
+        <button data-desk="Gaming">Gaming</button>
+        <button data-desk="Business">Business</button>
+        <button data-desk="YouTube">YouTube</button>
+        <button data-view="breakdowns">Breakdowns</button>
+        <button data-view="saved">Saved</button>
+      </nav>
+      <div class="mast-actions">
+        <button class="pill-btn" id="spoilerBtn" onclick="toggleSpoiler()">Spoiler Shield</button>
+        <button class="pill-btn" onclick="openJump()">Jump <span class="kbd">Ctrl+K</span></button>
+        <button class="pill-btn" id="syncBtn" onclick="syncNow()">↻ Sync</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="ticker">
+    <div class="ticker-in">
+      <div class="ticker-tag">Breaking</div>
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+  </div>
+
+  <main class="wrap" id="top">
+    <div class="filterbar">
+      <div class="desk-tabs" id="deskTabs"></div>
+      <input class="search" id="search" type="search" placeholder="Search wire, gaming, GPUs, NFL, MCU…" oninput="render()" />
+    </div>
+    <div class="trendbar" id="trendBar"></div>
+    <div id="app"></div>
+  </main>
+
+  <div class="modal-backdrop" id="readerModal" onclick="if(event.target===this)closeReader()">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <div class="kicker" id="readerMeta"></div>
+          <h2 id="readerTitle" style="margin:0;font-family:'Barlow Condensed',sans-serif;font-size:28px;text-transform:uppercase;"></h2>
+        </div>
+        <button class="btn-sec" onclick="closeReader()">✕</button>
+      </div>
+      <div class="modal-body" id="readerBody"></div>
+      <div style="display:flex;gap:10px;margin-top:14px;">
+        <a class="btn-pri" id="readerOrig" href="#" target="_blank" rel="noopener">Open Original Source ↗</a>
+        <button class="btn-sec" id="readerSave" onclick="toggleSaveCurrent()">Save Story</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="jumpModal" onclick="if(event.target===this)closeJump()">
+    <div class="modal" style="max-width:520px;">
+      <div class="modal-head">
+        <h2 style="margin:0;font-family:'Barlow Condensed',sans-serif;font-size:24px;text-transform:uppercase;">Command Jump</h2>
+        <button class="btn-sec" onclick="closeJump()">✕</button>
+      </div>
+      <input class="search" id="jumpInput" style="width:100%;margin-bottom:12px;" placeholder="Type a desk, show, or creator…" oninput="renderJumpList()" />
+      <div id="jumpList" style="display:flex;flex-direction:column;gap:6px;"></div>
+    </div>
+  </div>
+
+  <script>
+    const FEED_URL = "./feed.json";
+    const FALLBACK = {
+      updatedAt: new Date().toISOString(),
+      trending: [
+        { label: "Revolution", query: "Revolution", count: 14 },
+        { label: "Gaming / HW", query: "PS5", count: 12 },
+        { label: "Tickets / Gate", query: "ticket", count: 12 },
+        { label: "Jets", query: "Jets", count: 9 },
+        { label: "Giants", query: "Giants", count: 9 }
+      ],
+      ticketEvents: [
+        { id: "rev2027", promo: "AEW", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "2027-04-10T19:00:00-07:00", distributed: "18,021", setup: "25,358", available: "7,337", getIn: "$78.95", delta: "+378" },
+        { id: "aew-dynasty-27", promo: "AEW", label: "Dynasty", event: "AEW Dynasty • M&S Bank Arena (Liverpool)", date: "2027-02-07T17:00:00Z", distributed: "—", setup: "10,297", available: "—", getIn: "—", delta: "Tracking" },
+        { id: "aew-grandslam-uk-27", promo: "AEW", label: "Grand Slam", event: "AEW Grand Slam: London • The O2 Arena", date: "2027-02-10T19:00:00Z", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
+        { id: "wwe-rumble-27", promo: "WWE", label: "Rumble", event: "WWE Royal Rumble • State Farm Stadium", date: "2027-02-06T15:30:00-07:00", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
+        { id: "wm43", promo: "WWE", label: "WM 43", event: "WWE WrestleMania 43 • Riyadh", date: "2027-04-10T19:00:00+03:00", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
+      ],
+      ticketHistory: { rev2027: [{ t: "2026-12-28T20:00Z", v: 18021 }] },
+      social: [
+        { handle: "@WrestleTix", tag: "AEW", text: "AEW Revolution 2027 (SoFi Stadium) • 18,021 distributed (+378), 25,358 setup, 7,337 available, $78.95 get-in.", link: "https://x.com/WrestleTix" },
+        { handle: "@AEWTicketMap", tag: "AEW", text: "Tracking Revolution 2027 seating chart adjustments and upcoming Dynasty / Grand Slam UK presale maps.", link: "https://x.com/AEWTicketMap" },
+        { handle: "@grzzer1", tag: "Wire", text: "Broadcast desk monitoring AEW, WWE, Jets/Giants, Marvel, Gaming/Hardware, and wrestling business wire updates.", link: "https://x.com/grzzer1" }
+      ],
+      items: []
+    };
+
+    let feed = FALLBACK;
+    let activeDesk = "ALL";
+    let activeView = "home";
+    let activeTrend = "";
+    let tixPromo = "ALL";
+    let tixIdx = 0;
+    let spoilerShield = localStorage.getItem("gw_spoiler") === "1";
+    let savedLinks = JSON.parse(localStorage.getItem("gw_saved") || "[]");
+    let currentReaderItem = null;
+    let lastSyncLabel = "Pending";
+
+    const DESKS = [
+      { id: "ALL", label: "All Desks" },
+      { id: "AEW", label: "AEW" },
+      { id: "WWE", label: "WWE" },
+      { id: "Jets", label: "NY Jets" },
+      { id: "Giants", label: "NY Giants" },
+      { id: "Marvel", label: "Marvel" },
+      { id: "Gaming", label: "Gaming & HW" },
+      { id: "Business", label: "Wrestling Biz" }
+    ];
+
+    const esc = s => String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    const isSpoiler = it => /\b(result|results|winner|winners|spoiler|title change|champ|champion)\b/i.test(`${it.title || ""} ${it.summary || ""}`);
+    const relTime = raw => {
+      const d = new Date(raw);
+      if (Number.isNaN(d.getTime())) return "";
+      const m = Math.max(1, Math.round((Date.now() - d.getTime()) / 60000));
+      if (m < 60) return `${m}m ago`;
+      const h = Math.round(m / 60);
+      return h < 36 ? `${h}h ago` : `${Math.round(h / 24)}d ago`;
+    };
+    const formatCountdown = raw => {
+      if (!raw) return "";
+      const target = new Date(raw).getTime();
+      if (Number.isNaN(target)) return "";
+      const diff = target - Date.now();
+      if (diff <= 0) return "Live / Done";
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      return `${d}d ${h}h ${m}m`;
+    };
+
+    function setDesk(desk) {
+      activeDesk = desk;
+      activeView = "home";
+      const searchEl = document.getElementById("search");
+      if (searchEl) searchEl.value = "";
+      syncNav();
+      render();
+    }
+    function syncNav() {
+      document.querySelectorAll("#topNav button").forEach(btn => {
+        const d = btn.dataset.desk, v = btn.dataset.view;
+        const isActive = (v && activeView === v) || (d && activeView === "home" && activeDesk === d);
+        btn.classList.toggle("active", Boolean(isActive));
+      });
+      document.getElementById("spoilerBtn").classList.toggle("active", spoilerShield);
+    }
+    function toggleSpoiler() { spoilerShield = !spoilerShield; localStorage.setItem("gw_spoiler", spoilerShield ? "1" : "0"); syncNav(); render(); }
+    function toggleSave(link) {
+      if (!link) return;
+      savedLinks = savedLinks.includes(link) ? savedLinks.filter(x => x !== link) : [link, ...savedLinks];
+      localStorage.setItem("gw_saved", JSON.stringify(savedLinks));
+      render();
+    }
+    function toggleSaveCurrent() { if (currentReaderItem) { toggleSave(currentReaderItem.link); updateReaderSaveBtn(); } }
+    function updateReaderSaveBtn() {
+      if (!currentReaderItem) return;
+      document.getElementById("readerSave").textContent = savedLinks.includes(currentReaderItem.link) ? "Saved ✓" : "Save Story";
+    }
+    function openReaderByLink(link) {
+      const it = (feed.items || []).find(x => x.link === link);
+      if (!it) return;
+      currentReaderItem = it;
+      document.getElementById("readerMeta").textContent = `${it.category || "Wire"} • ${it.source || ""}`;
+      document.getElementById("readerTitle").textContent = it.title || "";
+      const paras = Array.isArray(it.content) && it.content.length ? it.content : [it.summary || "Open the original source to read the full report."];
+      document.getElementById("readerBody").innerHTML = paras.map(p => `<p>${esc(p)}</p>`).join("");
+      document.getElementById("readerOrig").href = it.link || "#";
+      updateReaderSaveBtn();
+      document.getElementById("readerModal").classList.add("open");
+    }
+    function closeReader() { document.getElementById("readerModal").classList.remove("open"); }
+    function openJump() { document.getElementById("jumpModal").classList.add("open"); const i = document.getElementById("jumpInput"); i.value = ""; renderJumpList(); setTimeout(() => i.focus(), 20); }
+    function closeJump() { document.getElementById("jumpModal").classList.remove("open"); }
+    function renderJumpList() {
+      const q = (document.getElementById("jumpInput").value || "").toLowerCase().trim();
+      const entries = [
+        ...DESKS.map(d => ({ label: `Desk: ${d.label}`, fn: () => setDesk(d.id) })),
+        { label: "View: Video Breakdowns", fn: () => { activeView = "breakdowns"; syncNav(); render(); } },
+        { label: "View: Saved Stories", fn: () => { activeView = "saved"; syncNav(); render(); } },
+        { label: "Action: Force Sync Feed", fn: () => syncNow() }
+      ].filter(e => !q || e.label.toLowerCase().includes(q));
+      document.getElementById("jumpList").innerHTML = entries.map((e, idx) => `<button class="btn-sec" style="text-align:left;" onclick="jumpExec(${idx})">${esc(e.label)}</button>`).join("");
+      window._jumpEntries = entries;
+    }
+    function jumpExec(idx) { const e = (window._jumpEntries || [])[idx]; closeJump(); if (e) e.fn(); }
+
+    function interactiveChartHtml(hist, id) {
+      const pts = Array.isArray(hist) ? hist.filter(p => p && typeof p.v === "number") : [];
+      if (pts.length < 2) return `<div class="chart-tip"><span>Logging 1h snapshots… (${pts.length} pt)</span></div><svg viewBox="0 0 300 54" width="100%" height="54"></svg>`;
+      const vals = pts.map(p => p.v);
+      const min = Math.min(...vals), max = Math.max(...vals), span = Math.max(1, max - min);
+      const coords = pts.map((p, i) => {
+        const x = (i / (pts.length - 1)) * 292 + 4;
+        const y = 48 - ((p.v - min) / span) * 40;
+        return [x, y, p];
+      });
+      const poly = coords.map(c => `${c[0].toFixed(1)},${c[1].toFixed(1)}`).join(" ");
+      const area = `4,52 ${poly} 296,52`;
+      const last = pts[pts.length - 1];
+      return `
+        <div class="chart-tip" id="tip-${id}"><span>Hover velocity curve</span><span class="num">${last.v.toLocaleString()} • ${esc(last.t || "")}</span></div>
+        <svg viewBox="0 0 300 54" width="100%" height="54" onmouseleave="resetChartTip('${id}',${last.v},'${esc(last.t || "")}')">
+          <defs><linearGradient id="g-${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e11d48" stop-opacity=".42"/><stop offset="100%" stop-color="#e11d48" stop-opacity="0"/></linearGradient></defs>
+          <polygon points="${area}" fill="url(#g-${id})"/>
+          <polyline points="${poly}" fill="none" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          ${coords.map(c => `<circle cx="${c[0].toFixed(1)}" cy="${c[1].toFixed(1)}" r="3.5" fill="#fff" opacity="0" onmouseenter="setChartTip('${id}',${c[2].v},'${esc(c[2].t || "")}',this)"></circle>`).join("")}
+        </svg>`;
+    }
+    function setChartTip(id, v, t, el) {
+      const tip = document.getElementById(`tip-${id}`);
+      if (tip) tip.innerHTML = `<span>Snapshot</span><span class="num">${Number(v).toLocaleString()} • ${t}</span>`;
+      if (el) el.setAttribute("opacity", "1");
+    }
+    function resetChartTip(id, v, t) {
+      const tip = document.getElementById(`tip-${id}`);
+      if (tip) tip.innerHTML = `<span>Hover velocity curve</span><span class="num">${Number(v).toLocaleString()} • ${t}</span>`;
+    }
+
+    function renderTelemetry() {
+      const all = (Array.isArray(feed.ticketEvents) && feed.ticketEvents.length) ? feed.ticketEvents : FALLBACK.ticketEvents;
+      const events = tixPromo === "ALL" ? all : all.filter(e => String(e.promo || "").toUpperCase() === tixPromo);
+      const list = events.length ? events : all;
+      const revPos = list.findIndex(e => e && e.id === "rev2027");
+      if (tixIdx === 0 && revPos > 0) tixIdx = revPos;
+      if (tixIdx >= list.length) tixIdx = 0;
+      const t = list[tixIdx] || FALLBACK.ticketEvents[0];
+      const dist = parseInt(String(t.distributed || "").replace(/,/g, ""), 10);
+      const setup = parseInt(String(t.setup || "").replace(/,/g, ""), 10);
+      const pct = (Number.isFinite(dist) && Number.isFinite(setup) && setup > 0) ? Math.min(100, (dist / setup) * 100) : null;
+      const dash = pct !== null ? (pct / 100) * 138.2 : 0;
+      const hist = (feed.ticketHistory && feed.ticketHistory[t.id]) || [];
+      const cd = formatCountdown(t.date);
+
+      const hasCount = e => /^\d/.test(String(e.distributed || "").replace(/,/g, ""));
+      const renderTab = e => {
+        const i = list.indexOf(e);
+        const promoCls = String(e.promo || "").toLowerCase() === "wwe" ? "promo-wwe" : "promo-aew";
+        return `<button class="tix-tab ${promoCls} ${i === tixIdx ? "active" : ""}" onclick="tixIdx=${i};render()">${esc(e.label)}</button>`;
+      };
+      const liveList = list.filter(hasCount);
+      const watchList = list.filter(e => !hasCount(e));
+      const statusBadge = t.status || (hasCount(t) ? "Live Gate" : "TBA");
+
+      return `
+        <aside class="telemetry spot">
+          <div>
+            <div class="tele-head">
+              <div class="tele-top">
+                <h3>Gate &amp; Velocity</h3>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  ${cd ? `<span class="countdown num">${esc(cd)}</span>` : ""}
+                  <div style="display:flex;gap:4px;">
+                    ${["ALL","AEW","WWE"].map(p => `<button class="tix-tab ${tixPromo === p ? "active" : ""}" onclick="tixPromo='${p}';tixIdx=0;render()">${p}</button>`).join("")}
+                  </div>
+                </div>
+              </div>
+              ${liveList.length ? `<div style="font-size:9px;font-weight:800;letter-spacing:.08em;color:#34d399;text-transform:uppercase;">Live Gate</div><div class="tix-tabs">${liveList.map(renderTab).join("")}</div>` : ""}
+              ${watchList.length ? `<div style="font-size:9px;font-weight:800;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-top:4px;">Watchlist</div><div class="tix-tabs">${watchList.map(renderTab).join("")}</div>` : ""}
+            </div>
+            <div class="tele-event">${esc(t.event)} <span style="font-size:9.5px;color:var(--sky);font-weight:800;text-transform:uppercase;margin-left:6px;">${esc(statusBadge)}</span></div>
+            <div class="tele-hero">
+              <div class="tele-big">
+                <strong id="odoCount" class="num" data-target="${esc(t.distributed)}">${esc(t.distributed)}</strong>
+                <span class="tele-delta num">${esc(t.delta)}</span>
+              </div>
+              ${pct !== null ? `
+                <div class="ring-wrap" title="${pct.toFixed(1)}% sold of ${esc(t.setup)}">
+                  <svg viewBox="0 0 54 54" width="54" height="54">
+                    <circle cx="27" cy="27" r="22" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="4.5"/>
+                    <circle cx="27" cy="27" r="22" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="${dash.toFixed(1)} 138.2" transform="rotate(-90 27 27)"/>
+                  </svg>
+                  <div class="ring-label num">${Math.round(pct)}%</div>
+                </div>` : ""}
+            </div>
+            <div class="chart-box">${interactiveChartHtml(hist, t.id)}</div>
+          </div>
+          <div class="tele-stats num">
+            <div class="tstat"><strong>${esc(t.available)}</strong><span>Available</span></div>
+            <div class="tstat"><strong>${esc(t.getIn)}</strong><span>Get-In</span></div>
+            <div class="tstat"><strong>${Array.isArray(hist) ? hist.length : 0}</strong><span>1h Pts</span></div>
+          </div>
+        </aside>`;
+    }
+
+    function videoCardHtml(v) {
+      const blur = spoilerShield && isSpoiler(v) ? "spoiler-blur" : "";
+      const thumb = v.image || "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg";
+      return `
+        <a class="vcard spot" href="${esc(v.link)}" target="_blank" rel="noopener">
+          <div class="vthumb">
+            <img class="${blur}" src="${esc(thumb)}" alt="" loading="lazy" />
+            <span class="vplay">▶ WATCH</span>
+          </div>
+          <div class="vbody">
+            <div class="vmeta">${esc(v.source || "YouTube")}</div>
+            <div class="vtitle ${blur}">${esc(v.title)}</div>
+          </div>
+        </a>`;
+    }
+
+    function render() {
+      const items = Array.isArray(feed.items) ? feed.items : [];
+      const counts = feed.countsByCategory || {};
+      const totalArticles = items.filter(x => x.type === "article").length;
+
+      document.getElementById("deskTabs").innerHTML = DESKS.map(d => {
+        const c = d.id === "ALL" ? totalArticles : (counts[d.id] || 0);
+        return `<button class="desk-tab ${activeDesk === d.id && activeView === "home" ? "active" : ""}" onclick="setDesk('${d.id}')">${esc(d.label)} <span class="cnt num">${c}</span></button>`;
+      }).join("");
+
+      const trends = Array.isArray(feed.trending) ? feed.trending : [];
+      document.getElementById("trendBar").innerHTML = trends.length
+        ? `<span class="trend-lbl">Trending now:</span>` + trends.map(tr => `<button class="trend-chip ${activeTrend === tr.query ? "active" : ""}" onclick="activeTrend = activeTrend === '${esc(tr.query)}' ? '' : '${esc(tr.query)}';render()">${esc(tr.label)} <span class="num">${tr.count}</span></button>`).join("")
+        : "";
+
+      const tickerList = (feed.ticker && feed.ticker.length ? feed.ticker : items.filter(x => x.type === "article").slice(0, 12));
+      const tickerHtml = tickerList.map(t => `<a class="ticker-item" href="${esc(t.link)}" target="_blank" rel="noopener">${esc(t.title)}</a>`).join("");
+      document.getElementById("tickerTrack").innerHTML = tickerHtml + tickerHtml;
+
+      const q = (document.getElementById("search").value || "").toLowerCase().trim();
+      const matchFilter = it => {
+        if (activeDesk !== "ALL" && activeDesk !== "YouTube" && it.category !== activeDesk) return false;
+        if (activeTrend && !`${it.title} ${it.summary}`.toLowerCase().includes(activeTrend.toLowerCase())) return false;
+        if (q && !`${it.title} ${it.summary} ${it.source}`.toLowerCase().includes(q)) return false;
+        return true;
+      };
+
+      const articles = items.filter(x => x.type === "article" && matchFilter(x));
+      const videos = items.filter(x => x.type === "video" && matchFilter(x));
+      const app = document.getElementById("app");
+
+      if (activeView === "saved") {
+        const saved = items.filter(x => savedLinks.includes(x.link));
+        app.innerHTML = `<div class="sec-head"><h2>Saved Stories (${saved.length})</h2></div><div class="wire-grid">${saved.map(wireCardHtml).join("") || "<p style='color:var(--muted)'>No saved stories yet.</p>"}</div>`;
+        return;
+      }
+      if (activeView === "breakdowns") {
+        app.innerHTML = `<div class="sec-head"><h2>Video Breakdowns (${videos.length})</h2></div><div class="video-rail">${videos.slice(0, 24).map(videoCardHtml).join("")}</div>`;
+        return;
+      }
+
+      const lead = articles[0] || items[0];
+      const leadBlur = spoilerShield && lead && isSpoiler(lead) ? "spoiler-blur" : "";
+      const leadHtml = lead ? `
+        <article class="lead spot">
+          ${lead.image ? `<img class="bg ${leadBlur}" src="${esc(lead.image)}" alt="" />` : ""}
+          <div class="lead-body">
+            <div class="kicker">${esc(lead.category || "Wire")} • ${esc(lead.source || "")}</div>
+            <h1 class="${leadBlur}">${esc(lead.title)}</h1>
+            <p class="${leadBlur}">${esc(lead.summary || "")}</p>
+            <div class="lead-cta">
+              <button class="btn-pri" onclick="openReaderByLink('${esc(lead.link)}')">Read Lead Story →</button>
+              <button class="btn-sec" onclick="toggleSave('${esc(lead.link)}')">${savedLinks.includes(lead.link) ? "Saved ✓" : "★ Save"}</button>
+            </div>
+          </div>
+        </article>` : "";
+
+      const railVideos = (activeDesk === "YouTube" ? videos : videos.slice(0, 4));
+      const gridArticles = articles.slice(1, 25);
+      const social = Array.isArray(feed.social) ? feed.social : [];
+
+      app.innerHTML = `
+        <section class="hero-grid">${leadHtml}${renderTelemetry()}</section>
+        <div class="sec-head"><h2>Broadcast Video Feed</h2><a class="sec-link" href="#breakdowns" onclick="activeView='breakdowns';syncNav();render();return false;">Full Video Hub →</a></div>
+        <section class="video-rail">${railVideos.map(videoCardHtml).join("")}</section>
+        <div class="sec-head"><h2>Latest Wire</h2><span style="font-size:11px;color:var(--muted);" class="num">${articles.length} stories</span></div>
+        <section class="body-grid">
+          <div class="wire-grid">${gridArticles.map(wireCardHtml).join("")}</div>
+          <aside class="rail">
+            <div class="rail-card">
+              <h3>X Timeline • @grzzer1</h3>
+              ${social.slice(0, 6).map(s => `<div class="x-item"><div class="x-handle">${esc(s.handle || "@grzzer1")}</div><div>${esc(s.text || "")}</div></div>`).join("") || `<div class="x-item" style="color:var(--muted)">No social bridge items yet.</div>`}
+            </div>
+            <div class="rail-card">
+              <h3>Feed Status</h3>
+              <div class="status-row"><span>Total Items</span><strong class="num">${items.length}</strong></div>
+              <div class="status-row"><span>Articles Shown</span><strong class="num">${articles.length}</strong></div>
+              <div class="status-row"><span>Videos Matched</span><strong class="num">${videos.length}</strong></div>
+              <div class="status-row"><span>Last Sync</span><strong class="num">${esc(lastSyncLabel)}</strong></div>
+            </div>
+          </aside>
+        </section>`;
+      bindSpotlights();
+    }
+
+    function wireCardHtml(it) {
+      const blur = spoilerShield && isSpoiler(it) ? "spoiler-blur" : "";
+      const saved = savedLinks.includes(it.link);
+      return `
+        <article class="wcard spot">
+          <div class="wcard-top"><span>${esc(it.category || "Wire")} • ${esc(it.source || "")}</span><span class="num">${esc(relTime(it.pubDate))}</span></div>
+          <h3 class="${blur}"><a href="${esc(it.link)}" target="_blank" rel="noopener" onclick="openReaderByLink('${esc(it.link)}');return false;">${esc(it.title)}</a></h3>
+          <div class="wcard-foot">
+            <button class="mini-btn" onclick="toggleSave('${esc(it.link)}')">${saved ? "★ Saved" : "☆ Save"}</button>
+            <button class="mini-btn" onclick="openReaderByLink('${esc(it.link)}')">Read →</button>
+          </div>
+        </article>`;
+    }
+
+    function bindSpotlights() {
+      document.querySelectorAll(".spot").forEach(el => {
+        el.onmousemove = e => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty("--mx", `${e.clientX - r.left}px`);
+          el.style.setProperty("--my", `${e.clientY - r.top}px`);
+        };
+      });
+    }
+
+    async function syncNow() {
+      const btn = document.getElementById("syncBtn");
+      btn.textContent = "↻ Syncing…";
+      try {
+        const res = await fetch(`${FEED_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        feed = await res.json();
+        lastSyncLabel = new Date(feed.updatedAt || Date.now()).toLocaleTimeString();
+      } catch (err) {
+        console.warn("Feed sync fallback:", err);
+        lastSyncLabel = "Fallback";
+      }
+      btn.textContent = "↻ Sync";
+      render();
+    }
+
+    document.querySelectorAll("#topNav button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.desk) setDesk(btn.dataset.desk);
+        if (btn.dataset.view) { activeView = btn.dataset.view; syncNav(); render(); }
+      });
+    });
+    window.addEventListener("keydown", e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openJump(); }
+      if (e.key === "Escape") { closeReader(); closeJump(); }
+    });
+
+    const searchEl = document.getElementById("search");
+    if (searchEl) searchEl.value = "";
+    syncNav();
+    render();
+    syncNow();
+  </script>
+</body>
+</html>
