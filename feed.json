@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T03:48:25.879777+00:00",
+  "updatedAt": "2026-12-29T03:57:14.854640+00:00",
   "countsByCategory": {
     "AEW": 50,
     "Gaming": 34,
     "Marvel": 23,
-    "WWE": 89,
-    "Jets": 21,
+    "WWE": 88,
     "Giants": 24,
+    "Jets": 21,
     "Business": 18
   },
   "trending": [
@@ -344,67 +344,67 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 18000
       }
     ],
     "aew-dynasty-27": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 10297
       }
     ],
     "aew-worldsend-27": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 14413
       }
     ],
     "aew-dynamite": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 14413
       }
     ],
     "aew-collision": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 5607
       }
     ],
     "aew-roh": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 12300
       }
     ],
     "wwe-rumble-27": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 26675
       }
     ],
     "wwe-chamber-27": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 16800
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 14413
       }
     ],
     "wwe-nxt": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 12300
       }
     ],
     "wwe-smackdown": [
       {
-        "t": "2026-12-29T03:48Z",
+        "t": "2026-12-29T03:57Z",
         "v": 12300
       }
     ]
@@ -470,16 +470,12 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQekJ5RjEtdWpUTE1zcXhZWnlmbThiTHg1RndFeUh6US1STWhhc01NdU5GV29sMy1yV3hQMWlucDhBRDBpWGF0djk0OGxpdkItYlJwUjNkYmlYWmlWYXlYcFgyYjVDOWdnM3BOaFgydS1WS2NEb0h0M00zN2dnQ2FLRFNFdw?oc=5"
     },
     {
-      "title": "Hall’s Monday Night Raw Review – 12.28.26",
-      "link": "https://411mania.com/wrestling/halls-monday-night-raw-review-12-28-26/"
+      "title": "Hall’s WWE Raw Review 12.28.26",
+      "link": "https://411mania.com/wrestling/halls-wwe-raw-review-12-28-26/"
     },
     {
       "title": "The Onion CEO Says Holiday Bowl Was Originally Set To Be The Sickos Bowl",
       "link": "https://411mania.com/wrestling/the-onion-ceo-holiday-bowl-originally-set-sickos-bowl/"
-    },
-    {
-      "title": "WWE Hall of Famer, and local wrestling favorite, Ricky Morton in the hospital - Augusta Free Press",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFJwcFBad1RWTzREdW0wSEQ5TFE5QjBhdndRZ3NIeEpsWHpRaDJOU0Vvc0x6N01DRVdfMDNjTGZBMHp1YlMwNHozdzJURGw0Z09ERE1GVnZhSjhxQ01wckNyX1FEUGZBNGVodk9yUS1tWUxZMmdYekRLRW5LVGJsYzFuNGIxSnF3WllEQk1vbnM0Zkx5eHV0S0k0bGNFYUNneUlTdGlwOFZYdmdfd0FJ?oc=5"
     },
     {
       "title": "Nevada: Gaming regulators scheduled to finalize financial-sharing amendments - CDC Gaming",
@@ -496,6 +492,10 @@
     {
       "title": "Mike Bailey comments on Mustafa Ali joining AEW - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWlBKR0k3TFZwYjRKNEpEMHV6ZGJHVS0zMmptWjRKTjh3VWVZdmZwZjNnY3kzWkUxUjFkcEgyZktnZS0xX0NJVWQ0QUd5Q2ppTXV4T2lJeEdURXRRN3VkdDVEUkxZMmhDa191S3NETVBFbWJjMHJwYUlaR3d0MGpsWkRWUThkSkM3emlF?oc=5"
+    },
+    {
+      "title": "Raw highlights: Dec. 28, 2026 - WWE",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YZGp0enM0d1RBWkNkMGhVZy03MDN5cmI3OURRa0ctVzYxQnBqaGRJSnRKN2VhVk9CUFk5alY5c2JuOHpYSldRdmJhWk0yNTUwREVBRHloZ3BHZGJvRzFrZ3BJaFBJZw?oc=5"
     }
   ],
   "items": [
@@ -565,48 +565,6 @@
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Fallon-Henley-credits-Total-Divas-with-inspiring-her-wrestling-career.jpg",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jacob Fatu attacks Seth Rollins with the Tongan Death Grip: Raw highlights, Dec. 28, 2026",
-      "link": "https://www.youtube.com/watch?v=a6_3145x_ho",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T03:20:07+00:00",
-      "summary": "After making his return, Jacob Fatu shockingly attacks Seth Rollins, locking in the Tongan Death Grip. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. Where to watch WWE: https://wwe.com/whereto",
-      "content": [
-        "After making his return, Jacob Fatu shockingly attacks Seth Rollins, locking in the Tongan Death Grip. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. Where to watch WWE: https://wwe.com/whereto"
-      ],
-      "image": "https://i2.ytimg.com/vi/a6_3145x_ho/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Jacob Fatu RETURNS to clobber The 946: Raw highlights, Dec. 28, 2026",
-      "link": "https://www.youtube.com/watch?v=CVPAKC15qEU",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T03:15:04+00:00",
-      "summary": "Jacob Fatu makes his return, battering The 946. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/",
-      "content": [
-        "Jacob Fatu makes his return, battering The 946. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/"
-      ],
-      "image": "https://i4.ytimg.com/vi/CVPAKC15qEU/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "The Bloodline vs. The 946 | Six-Man Tag Team Match: Raw highlights, Dec. 28, 2026",
-      "link": "https://www.youtube.com/watch?v=FyRbo6T4Q3U",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T03:11:54+00:00",
-      "summary": "The Usos and Solo Sikoa collide with Royce Keys, Bronco Nima and Lucien Price of The 946 in a Six-Man Tag Team Match. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to watch WWE: ",
-      "content": [
-        "The Usos and Solo Sikoa collide with Royce Keys, Bronco Nima and Lucien Price of The 946 in a Six-Man Tag Team Match. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to watch WWE: "
-      ],
-      "image": "https://i3.ytimg.com/vi/FyRbo6T4Q3U/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -691,29 +649,15 @@
       "spoiler": false
     },
     {
-      "title": "TONGAN DEATH GRIP??? 😵 WHY JACOB?? WHY??? #WWERaw",
-      "link": "https://www.youtube.com/shorts/gswii0fphLI",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T02:53:45+00:00",
-      "summary": "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------",
-      "content": [
-        "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
-      ],
-      "image": "https://i4.ytimg.com/vi/gswii0fphLI/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Hall’s Monday Night Raw Review – 12.28.26",
-      "link": "https://411mania.com/wrestling/halls-monday-night-raw-review-12-28-26/",
+      "title": "Hall’s WWE Raw Review 12.28.26",
+      "link": "https://411mania.com/wrestling/halls-wwe-raw-review-12-28-26/",
       "source": "411MANIA",
       "category": "WWE",
       "pubDate": "Tue, 29 Dec 2026 02:49:33 +0000",
-      "summary": "411's Thomas Hall Checks Out This Week's Monday Night Raw! The post Hall’s Monday Night Raw Review – 12.28.26 appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "summary": "Thomas Hall checks in with his review of this week's WWE Raw, featuring Carmelo Hayes and Cruz Montana becoming tag team champions and more. The post Hall’s WWE Raw Review 12.28.26 appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
       "content": [
-        "411's Thomas Hall Checks Out This Week's Monday Night Raw!",
-        "The post Hall’s Monday Night Raw Review – 12.28.26 appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+        "Thomas Hall checks in with his review of this week's WWE Raw, featuring Carmelo Hayes and Cruz Montana becoming tag team champions and more.",
+        "The post Hall’s WWE Raw Review 12.28.26 appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
       ],
       "image": "",
       "type": "article",
@@ -735,20 +679,6 @@
       "spoiler": false
     },
     {
-      "title": "WWE Hall of Famer, and local wrestling favorite, Ricky Morton in the hospital - Augusta Free Press",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFJwcFBad1RWTzREdW0wSEQ5TFE5QjBhdndRZ3NIeEpsWHpRaDJOU0Vvc0x6N01DRVdfMDNjTGZBMHp1YlMwNHozdzJURGw0Z09ERE1GVnZhSjhxQ01wckNyX1FEUGZBNGVodk9yUS1tWUxZMmdYekRLRW5LVGJsYzFuNGIxSnF3WllEQk1vbnM0Zkx5eHV0S0k0bGNFYUNneUlTdGlwOFZYdmdfd0FJ?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Tue, 29 Dec 2026 02:45:34 GMT",
-      "summary": "WWE Hall of Famer, and local wrestling favorite, Ricky Morton in the hospital Augusta Free Press",
-      "content": [
-        "WWE Hall of Famer, and local wrestling favorite, Ricky Morton in the hospital Augusta Free Press"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Nevada: Gaming regulators scheduled to finalize financial-sharing amendments - CDC Gaming",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnVBTU9vbE50elEyWWJQZ1JEOVNQNERoaW4tWTctMjJZVnh3azVoM1Rkc1l4RjZkNFUtaUZRUExFRDF1d1pjY0FLMFdUcHF0eThzeEQ1UGE0UUdaVXlLWm9zX1IzS1lEME9walU5Z3A4Q29NT0U2bVZCS28yNlRKaVJyeWFSVU9YZTJpVDJGdHQyYlZRNU5ya3RtRHlzQmc?oc=5",
       "source": "Gaming Web Wire",
@@ -760,20 +690,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Liv Morgan verbally berates Roxanne Perez: Raw highlights, Dec. 28, 2026",
-      "link": "https://www.youtube.com/watch?v=RP3_F_kYRY8",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T02:40:10+00:00",
-      "summary": "After Bayley fights back against The Judgment Day and gets the better of the exchange, Liv Morgan verbally berates Roxanne Perez. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to",
-      "content": [
-        "After Bayley fights back against The Judgment Day and gets the better of the exchange, Liv Morgan verbally berates Roxanne Perez. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to"
-      ],
-      "image": "https://i3.ytimg.com/vi/RP3_F_kYRY8/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -789,20 +705,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Liv Morgan attacks Bayley during match with Roxanne Perez: Raw highlights, Dec. 28, 2026",
-      "link": "https://www.youtube.com/watch?v=ViEpuRKgDAA",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T02:37:44+00:00",
-      "summary": "During Bayley’s match against Roxanne Perez, Women’s World Champion Liv Morgan attacks the No. 1 Contender. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to watch WWE: https://ww",
-      "content": [
-        "During Bayley’s match against Roxanne Perez, Women’s World Champion Liv Morgan attacks the No. 1 Contender. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to watch WWE: https://ww"
-      ],
-      "image": "https://i3.ytimg.com/vi/ViEpuRKgDAA/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -868,20 +770,6 @@
       "spoiler": false
     },
     {
-      "title": "946 get ready for some heat because Seth Rollins is gonna BURN IT DOWN 🔥🔥🔥 #WWERaw",
-      "link": "https://www.youtube.com/shorts/oyjG5QBLEBI",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T02:25:27+00:00",
-      "summary": "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------",
-      "content": [
-        "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
-      ],
-      "image": "https://i4.ytimg.com/vi/oyjG5QBLEBI/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Spoilers From Early Rundown For WWE Smackdown Taping",
       "link": "https://411mania.com/wrestling/spoilers-early-rundown-wwe-smackdown-1-1-26/",
       "source": "411MANIA",
@@ -894,20 +782,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "You can run, but you can’t hide from the SAMOAN WEREWOLF 🐺 #WWERaw",
-      "link": "https://www.youtube.com/shorts/d7wpC2ITSGs",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T02:22:46+00:00",
-      "summary": "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------",
-      "content": [
-        "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
-      ],
-      "image": "https://i1.ytimg.com/vi/d7wpC2ITSGs/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -926,20 +800,6 @@
       ],
       "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/jacob-fatu-returns-on-wwe-raw-and-attacks-seth-rollins-30.jpg?x90124",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "OH... 😮 #WWERaw",
-      "link": "https://www.youtube.com/shorts/bKOeL068QjQ",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T02:14:50+00:00",
-      "summary": "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------",
-      "content": [
-        "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
-      ],
-      "image": "https://i3.ytimg.com/vi/bKOeL068QjQ/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -992,34 +852,6 @@
       "spoiler": false
     },
     {
-      "title": "Chad Gable assists Joe Hendry in taking down Ethan Page: Raw highlights, Dec. 28, 2026",
-      "link": "https://www.youtube.com/watch?v=fdm_hdpMBXY",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T02:04:46+00:00",
-      "summary": "Joe Hendry receives help from Intercontinental Champion Chad Gable to take down Ethan Page. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to watch WWE: https://wwe.com/wheretowat",
-      "content": [
-        "Joe Hendry receives help from Intercontinental Champion Chad Gable to take down Ethan Page. Catch WWE action on the ESPN App, Netflix, USA Network, CW Network, Peacock, Rumble and more. #WWERaw Where to watch WWE: https://wwe.com/wheretowat"
-      ],
-      "image": "https://i3.ytimg.com/vi/fdm_hdpMBXY/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "It just isn’t good enough for Liv Morgan 💔 #WWERaw",
-      "link": "https://www.youtube.com/shorts/JaPu2-PeAwM",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T02:03:18+00:00",
-      "summary": "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------",
-      "content": [
-        "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
-      ],
-      "image": "https://i3.ytimg.com/vi/JaPu2-PeAwM/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Women’s World title match, start of Rey Mysterio’s retirement tour set for next WWE Raw",
       "link": "https://www.f4wonline.com/news/wwe/womens-world-title-match-start-of-rey-mysterios-retirement-tour-set-for-next-wwe-raw/",
       "source": "F4WOnline",
@@ -1057,20 +889,6 @@
       "spoiler": false
     },
     {
-      "title": "MJF vs. Takeshita & More Added to New Year’s Smash - All Elite Wrestling",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2lkMGszQk0tLVhXUVBIZWlLcGJGTlpObEVzSDktVkw2eUVUdHQxbzQzYUxJcTNBcHAxN0tSOGVoR1NkYnY0dGFwUnlEeXFhN1Jkb29uMTlkVHk0TXg1UXhYdlVKZFVPcXhvT0lEQUg2TVRhV0gxelRRdTBXY2FhSHhaUXdjVG9RMTdJYW9LNUdNWG9HVmFtNG5RQVZRbEo3MVRYNk4yRmdaY28xMkdaT1VIUGpCTk0wcGtCU2cyTV92eFphSURuVVVtVW1IUUU?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Tue, 29 Dec 2026 02:01:25 GMT",
-      "summary": "MJF vs. Takeshita & More Added to New Year’s Smash All Elite Wrestling",
-      "content": [
-        "MJF vs. Takeshita & More Added to New Year’s Smash All Elite Wrestling"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Spoiler: WWE Title Change Planned for January 1 SmackDown",
       "link": "https://www.ringsidenews.com/spoiler-wwe-title-change-planned-january-1-smackdown/",
       "source": "Ringside News",
@@ -1090,20 +908,6 @@
       "spoiler": false
     },
     {
-      "title": "Can Bayley keep this momentum going for next week’s Women’s World Title Match? 👀 #WWERaw",
-      "link": "https://www.youtube.com/shorts/vGXA4nEflPI",
-      "source": "YouTube • WWE",
-      "category": "WWE",
-      "pubDate": "2026-12-29T01:55:44+00:00",
-      "summary": "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------",
-      "content": [
-        "Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/wwe Watch WWE on Peacock: https://pck.tv/3ZTjVE7 --------------------------------------------------------"
-      ],
-      "image": "https://i3.ytimg.com/vi/vGXA4nEflPI/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Oba Femi vs. Big Cass & More Set For January 11th WWE Raw",
       "link": "https://411mania.com/wrestling/oba-femi-vs-big-cass-more-wwe-raw-1-11-27/",
       "source": "411MANIA",
@@ -1113,6 +917,20 @@
       "content": [
         "Oba Femi's opponent for his return appearance is set for the episode of WWE Raw to take place in two weeks.",
         "The post Oba Femi vs. Big Cass & More Set For January 11th WWE Raw appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Tue, 29 Dec 2026 01:51:05 GMT",
+      "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
+      "content": [
+        "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
       ],
       "image": "",
       "type": "article",
@@ -1182,7 +1000,7 @@
     {
       "title": "Opponent set for Oba Femi’s WWE Raw return - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmk2MnZGd0I0Rk4yRi03VWhBMVNoMTZ5NEtyZVphZmNKck1mVWJ6U0ZfZC1ZZW9peDlDYVB2SUg3dG0ycWZyTEY0LVpySDZrVl8tbU1hSWR6ZmtkUlBnbmxPWTRTYmRQMlppOE0zcWVZdFc2ZWNpMWF6Y1JiQjhOb1E5Yw?oc=5",
-      "source": "F4WOnline",
+      "source": "WWE Web Wire",
       "category": "WWE",
       "pubDate": "Tue, 29 Dec 2026 01:44:11 GMT",
       "summary": "Opponent set for Oba Femi’s WWE Raw return F4W/WON",
@@ -1658,6 +1476,20 @@
       "spoiler": false
     },
     {
+      "title": "Detroit Lions take on the New York Giants - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWZvYmQ2OXZGYUF5c2FpMTJqclg1bktQSldCcVpfLXVMYklHdWc1Tm5hVGJ4blpOUWpFSXhhRnFycThJR1R5TnBRQ1NGQ0lOQjF5OHRab0Z4TDRzME94OF9JdUFRYUItSUhJc1NJRDdBUXRwQ2IyWlJfVWhxbmg0SkVzeWt5b2YtRkNoLXh5MXJSSFF3cVY3TTdCdlJjN1ZwYzJWY0ROb0FwNG1YTVk1Z1FDemVJS3BBMG1Jb0NPTnNaRjlY?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Mon, 28 Dec 2026 23:56:00 GMT",
+      "summary": "Detroit Lions take on the New York Giants The Detroit News",
+      "content": [
+        "Detroit Lions take on the New York Giants The Detroit News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Giants-Lions inactives: Amon-Ra St. Brown will play for Detroit - Big Blue View",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQjBtWXVLZnRDY0V3ZFZjbV9IZHUzZWN2TFcyajk3a2x2SVNZdEtnWVdEVnZPY2lLdEZOQ3EzNWZKWHp0MHE4ZFdQaEVIcktyQUp5WTVySzVDWnBUQ0pXd2pYSHA1TGszVDVaSUtzUlBHMHc1MEpJbURxRFZkR2JkU2pfa0plaUptdmNxTXV0Y2xIbDA4U2tRaTdoTnNMNGNBSnVDMHBCTTNwUEp4WGZ2OE5mck1BbVhHWUlqN0VRVGlFUQ?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -1669,6 +1501,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The 13 Regions of Battleworld in Avengers Secret Wars Explained!",
+      "link": "https://www.youtube.com/watch?v=khIF9cnSCeg",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-28T23:53:25+00:00",
+      "summary": "Here are the 13 divisions of Battleworld that we’re confident will be in Avengers Secret Wars! Add official props and costumes from season five of The Boys to your collection! Registration and online bidding are now open until January 5 at ",
+      "content": [
+        "Here are the 13 divisions of Battleworld that we’re confident will be in Avengers Secret Wars! Add official props and costumes from season five of The Boys to your collection! Registration and online bidding are now open until January 5 at "
+      ],
+      "image": "https://i4.ytimg.com/vi/khIF9cnSCeg/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -1714,20 +1560,6 @@
         "Next week’s RAW will feature Liv Morgan defending the Women’s World Championship…"
       ],
       "image": "https://www.ringsidenews.com/wp-content/uploads/2026/06/wwe-raw-spoiler-lineup-for-june-8-2026-full-match-card-and-backstage-notes-revealed-37.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Detroit Lions announce inactives vs. New York Giants - Lions Wire",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVktc1RqMUxfMy1XcHBDZS1FNk12YThzdlk3eUJac0JtZkM5T1NLT3JUdGNiUlRCTHpFdG13VzRObHlvWnN1cWFsMFRScGdidU1iNjMyUmRXc2dCVTJKS1BFR05ic2lXdTZTVDF5LWhYZUt2b2dtRklNdEVMSkxLeG5sXzNwekZRVm93RkxnM0tzY1RwODBxN3VMTUhxUkZDdUZQQ2RUSlpRaTVFbjVWdnIxQUVBUUR3VEFSNA?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 23:50:00 GMT",
-      "summary": "Detroit Lions announce inactives vs. New York Giants Lions Wire",
-      "content": [
-        "Detroit Lions announce inactives vs. New York Giants Lions Wire"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1811,20 +1643,6 @@
         "WWE RAW Results (12/28/26): Live Match Updates and Highlights"
       ],
       "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-raw-preview-for-december-28-2026-confirmed-matches-start-time-and-how-to-watch-40.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Week 16 Tracker: Latest news, notes & roster moves - Giants.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU8ySXlEajhrOE16VHp1c3V0ZzlvbGZ3QlJVY1NCRmZrSjE1czNqODhPUWZxY2F2dG05bG5wbXlsQ1NiTEMxd0oxbVp5TFhPU1NQWGQzeW9GNEdVQWdSZnlWN0pKVHdOT240U2NINFluaDNsb2ZlUkU3SENnTDVEOHlEMmM2M3VMVVo4ODZHSkg0cWNoVWZpZUlIaGVtQ3FzQVYxQ2M0SHN3aU8zSEx1Mm5iWVZfZVdMZ3VNWUhodDBnUQ?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Mon, 28 Dec 2026 23:27:40 GMT",
-      "summary": "Week 16 Tracker: Latest news, notes & roster moves Giants.com",
-      "content": [
-        "Week 16 Tracker: Latest news, notes & roster moves Giants.com"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -2058,20 +1876,6 @@
       "spoiler": false
     },
     {
-      "title": "On Jets Post Game Live, the guys credit Garrett Wilson for his mentality helping the Jets win",
-      "link": "https://www.youtube.com/shorts/OW4nLac56tE",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T22:00:07+00:00",
-      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
-      "content": [
-        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
-      ],
-      "image": "https://i4.ytimg.com/vi/OW4nLac56tE/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "New York Giants Could Pursue 6-foot-4 Behemoth on One-Year Deal - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNemlhT2h5VF92M3h3SnQ5MFJaQU1wNGotMXhUTFRGdUdpaGZ4d1gtYnJMZzJJeWx3Z2owSExQdV9oNFNvSWticzdrRlRRakFRckJWaUVZMTRYLVhCMWV2UFV1TlNoaFd3QnF5TTF3MGhkX3NyejlZblc3Wkh1VnNSbGxLMnRCQQ?oc=5",
       "source": "Giants Web Wire",
@@ -2185,20 +1989,6 @@
       "spoiler": false
     },
     {
-      "title": "Do the Jets already have their QB of the future? | Jets Final Drive",
-      "link": "https://www.youtube.com/watch?v=P_zrY2N2S6Q",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T20:34:27+00:00",
-      "summary": "On Jets Final Drive, SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt react to a monumental Jets win over the Patriots, as they shut out New England 34-0 in Week 16, with rookie QB Cade Klubnik stepping in for the injured Ge",
-      "content": [
-        "On Jets Final Drive, SNY NFL Insider Connor Hughes and The Athletic's Zack Rosenblatt react to a monumental Jets win over the Patriots, as they shut out New England 34-0 in Week 16, with rookie QB Cade Klubnik stepping in for the injured Ge"
-      ],
-      "image": "https://i1.ytimg.com/vi/P_zrY2N2S6Q/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Bayley’s WWE Contract Nears Expiration as AEW Interest Grows - 25YearsLaterSite.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNW51ZjVsaV9CRnFqamtoeS1CMW1NVXdYRlU4aVlLdW41SV9xdHd5NjZJbjFjNjNZTDJHZ1M4WXBabi1rZnU1RHVLY1RoWmIyZnpsRjlOYWM0LU5XR3E4ai1OdU1mZzN3MFdfYzU3Y3UwTHppcTE4eTFOVzZxc2FRRVhwazl3MDA2WXNUM21TaGVmYVV5ZUNmS0ZnUW55SXZMN1RuR3Nocw?oc=5",
       "source": "AEW Web Wire",
@@ -2224,20 +2014,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Joe Tippmann & David Onyemata on Jets’ ‘energy’ playing for Aaron Glenn, Cade Klubnik’s performance",
-      "link": "https://www.youtube.com/watch?v=XwSyU-olNS0",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T20:26:15+00:00",
-      "summary": "On the day after the Jets shutout the Patriots 34-0 behind the heroics of rookie quarterback Cade Klubnik, Joe Tippmann and David Onyemata met the media to talk about the impressive play of the rookie signal caller, plus the growing energy ",
-      "content": [
-        "On the day after the Jets shutout the Patriots 34-0 behind the heroics of rookie quarterback Cade Klubnik, Joe Tippmann and David Onyemata met the media to talk about the impressive play of the rookie signal caller, plus the growing energy "
-      ],
-      "image": "https://i1.ytimg.com/vi/XwSyU-olNS0/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -2283,31 +2059,17 @@
       "spoiler": false
     },
     {
-      "title": "Jets head coach Aaron Glenn's deployment of the challenge flag has become iconic 😭",
-      "link": "https://www.youtube.com/shorts/l8Don9-C0hw",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T20:00:45+00:00",
-      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
+      "title": "MJF vs. Takeshita & More Added to New Year’s Smash - All Elite Wrestling",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2lkMGszQk0tLVhXUVBIZWlLcGJGTlpObEVzSDktVkw2eUVUdHQxbzQzYUxJcTNBcHAxN0tSOGVoR1NkYnY0dGFwUnlEeXFhN1Jkb29uMTlkVHk0TXg1UXhYdlVKZFVPcXhvT0lEQUg2TVRhV0gxelRRdTBXY2FhSHhaUXdjVG9RMTdJYW9LNUdNWG9HVmFtNG5RQVZRbEo3MVRYNk4yRmdaY28xMkdaT1VIUGpCTk0wcGtCU2cyTV92eFphSURuVVVtVW1IUUU?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 20:01:24 GMT",
+      "summary": "MJF vs. Takeshita & More Added to New Year’s Smash All Elite Wrestling",
       "content": [
-        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
+        "MJF vs. Takeshita & More Added to New Year’s Smash All Elite Wrestling"
       ],
-      "image": "https://i1.ytimg.com/vi/l8Don9-C0hw/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Connor Hughes on path to postseason for Giants, and Big Blue’s MNF matchup with the Lions in Detroit",
-      "link": "https://www.youtube.com/watch?v=Twah9UO2bdw",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T19:55:18+00:00",
-      "summary": "SNY NFL Insider Connor Hughes breaks down the Giants possibilities of winning the NFC East in the coming weeks, while also previewing Big Blue’s Monday Night Football matchup with the Lions, including the massive challenge of stopping Jahmy",
-      "content": [
-        "SNY NFL Insider Connor Hughes breaks down the Giants possibilities of winning the NFC East in the coming weeks, while also previewing Big Blue’s Monday Night Football matchup with the Lions, including the massive challenge of stopping Jahmy"
-      ],
-      "image": "https://i1.ytimg.com/vi/Twah9UO2bdw/hqdefault.jpg",
-      "type": "video",
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -2518,20 +2280,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets head coach Aaron Glenn talks Geno Smith, Cade Klubnik, and building on big win over Patriots",
-      "link": "https://www.youtube.com/watch?v=fVLPRmakVuQ",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T18:00:31+00:00",
-      "summary": "Jets head coach Aaron Glenn met the media on Monday to deliver an update on QB Geno Smith and his status for the next game, plus he also shared his thoughts on defensive coordinator Brian Duker’s play-calling, the development of rookie quar",
-      "content": [
-        "Jets head coach Aaron Glenn met the media on Monday to deliver an update on QB Geno Smith and his status for the next game, plus he also shared his thoughts on defensive coordinator Brian Duker’s play-calling, the development of rookie quar"
-      ],
-      "image": "https://i3.ytimg.com/vi/fVLPRmakVuQ/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -2829,20 +2577,6 @@
       "spoiler": false
     },
     {
-      "title": "Cade Klubnik credits Jets' infrastructure for his growth as a player 👀",
-      "link": "https://www.youtube.com/shorts/R9lXenbwHdY",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T15:30:07+00:00",
-      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
-      "content": [
-        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
-      ],
-      "image": "https://i3.ytimg.com/vi/R9lXenbwHdY/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "This is the perfect moment for Giants’ game-wrecking star to put stamp on season - New York Post",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWmxTV0ZXMndSeUZyWUoxZ2JQTFpJVG9YZ0Y2XzllbGpGRTR1dF9VV3gybE10Q0hodkJ1dEtvVmpPZ3lrbFlmajdJWF9IdHVPMGFnRWpSWTRPU181SGVxSGNCUmFMMS14RzYyR0lsaVhNRVFLemlBRFp2YTJRZ2FPcGJBZ2lRaEl3a3AydlVaT3NuZTV0MUdsdkpiNzllQTAtbVNZdjhSRTc?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -2924,20 +2658,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Cade Klubnik 'had a blast' in Jets trouncing of Patriots 😃",
-      "link": "https://www.youtube.com/shorts/R7nsD2sewmE",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T14:38:54+00:00",
-      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
-      "content": [
-        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
-      ],
-      "image": "https://i3.ytimg.com/vi/R7nsD2sewmE/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3383,6 +3103,20 @@
       "spoiler": false
     },
     {
+      "title": "Mosh Comments After Wrestling His Final Match As The Headbangers - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ3B5SzJiRHc4N0pYOFBJaDlZaWg0S3FELTdLUzc3VVBOUnpVTzhidDVlQWN2Nk9rZ2k5QTk3UENiUE16WDJ3N19vZUs4TnZycllPbnppOU1RcFpoVDR2LXNEQ090Uk9RT3VYR2w1SmhvN1lpLWd3cm8wNUM1T0JqTmRvQncxT1V4OTdlZ294QzJHcy1tMmdoY2dVQW5hWjMzM0E?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 04:38:12 GMT",
+      "summary": "Mosh Comments After Wrestling His Final Match As The Headbangers Fightful",
+      "content": [
+        "Mosh Comments After Wrestling His Final Match As The Headbangers Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Paige On Winning AEW Women’s World Title: ‘Having That Moment At Wembley, With My Family By My Side… I Cried My Eyes Out. Very Emotional’ - Fightful",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRDVwbVZ0Sm9lZnVUb2xuWjN6cW5QY2RBSjhhZ1k2X3h0c0ZXeVVQd2R4VTU1M01odEJGcFdQYWRNTFlGRmFZdTRVV1JNREluTFVPY3l5UEVXamFZUExpNFcwMFUwLTMzYUkyMWtMTHc4MGM1WENmbFpHT1RTQkEyY1ZkbC1oLS14TnVQNUZpVWtkTllnZFlEbldySFFNR1dCQ05EeHRYZ003TGxfSnZudmMwVW1KRVlFMk9YYXZ5bWVkMDBKNlprNldISExvOUgzaVlHc1dkd3NmVTJiRTFBSURFR25NYUFMRTIyUFRpQ2Q5U3k2RFJXWEhB?oc=5",
       "source": "PWInsider / Fightful",
@@ -3408,20 +3142,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Mike Brown on Knicks' 115-104 win over Nets as New York snaps four game losing streak",
-      "link": "https://www.youtube.com/watch?v=ELz-2Gx6hqA",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T04:00:55+00:00",
-      "summary": "Knicks head coach Mike Brown reacted to his team's 115-104 win against the Brooklyn Nets. Brown said New York needs to do a better job of starting games. Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is",
-      "content": [
-        "Knicks head coach Mike Brown reacted to his team's 115-104 win against the Brooklyn Nets. Brown said New York needs to do a better job of starting games. Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is"
-      ],
-      "image": "https://i2.ytimg.com/vi/ELz-2Gx6hqA/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3492,48 +3212,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Tessa Blanchard And Esfinge Marry - Fightful",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTMFhoNC11cVVVZGI3SEtvb2JzdUlORVp3b3NaY0NiNjFMemN5YTJYcGlBVEQ2U2Z1UXpRQzVUWEdaTUJaWVlYV1hvQUEtLXZockd4ZmVWeG8zQnpkMXo2dDNzY2RNOXJXTVYwTkNLZzM4N1g0RjRMNA?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "AEW",
-      "pubDate": "Mon, 28 Dec 2026 00:30:19 GMT",
-      "summary": "Tessa Blanchard And Esfinge Marry Fightful",
-      "content": [
-        "Tessa Blanchard And Esfinge Marry Fightful"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Milton Williams on play that injured Jets QB Geno Smith: 'I don't play this game dirty'",
-      "link": "https://www.youtube.com/watch?v=Lsfpl028uis",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T00:21:46+00:00",
-      "summary": "Patriots defensive tackle Milton Williams defended his actions that led to Geno Smith leaving the game with a left knee injury. Williams said he is not a dirty player, and was frustrated he received a personal foul on the play. Subscribe to",
-      "content": [
-        "Patriots defensive tackle Milton Williams defended his actions that led to Geno Smith leaving the game with a left knee injury. Williams said he is not a dirty player, and was frustrated he received a personal foul on the play. Subscribe to"
-      ],
-      "image": "https://i1.ytimg.com/vi/Lsfpl028uis/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Cade Klubnik just made the Jets QB situation VERY interesting 👀| Jets Post Game Live",
-      "link": "https://www.youtube.com/shorts/dPniF8a56N0",
-      "source": "YouTube • NY Jets 2",
-      "category": "Jets",
-      "pubDate": "2026-12-28T00:21:38+00:00",
-      "summary": "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t",
-      "content": [
-        "Subscribe to get the latest from SNY here: https://on.sny.tv/S5RYeWN About SNY: SNY is the official home of the New York Mets, Jets and all things New York sports. SNY features unparalleled, exclusive access to the New York Mets with more t"
-      ],
-      "image": "https://i1.ytimg.com/vi/dPniF8a56N0/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3658,6 +3336,20 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Let’s Talk About the STATE OF MARVEL After Doomsday | NR Podcast",
+      "link": "https://www.youtube.com/watch?v=WzaqVAn67Co",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-27T16:00:34+00:00",
+      "summary": "Welcome back to the NEW ROCKSTARS PODCAST! On this final Sunday of 2026, Erik Voss and Jessica Clemons react to the latest statements from Marvel Studios president Kevin Feige to talk about the future of the franchise between Doomsday and S",
+      "content": [
+        "Welcome back to the NEW ROCKSTARS PODCAST! On this final Sunday of 2026, Erik Voss and Jessica Clemons react to the latest statements from Marvel Studios president Kevin Feige to talk about the future of the franchise between Doomsday and S"
+      ],
+      "image": "https://i4.ytimg.com/vi/WzaqVAn67Co/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -3811,6 +3503,20 @@
       "spoiler": false
     },
     {
+      "title": "We Need to Talk About LOKI in Avengers Doomsday",
+      "link": "https://www.youtube.com/watch?v=R55JBrg8fK4",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-26T16:00:09+00:00",
+      "summary": "What’s Loki DOING? Thanks to #bbtheaters for sponsoring today’s video! Grab a ticket to see Avengers: Doomsday in SCREEN X at your local theater now: https://www.bbtheatres.com/ @bbtheaters @screenxusa After two incredible seasons, Loki’s r",
+      "content": [
+        "What’s Loki DOING? Thanks to #bbtheaters for sponsoring today’s video! Grab a ticket to see Avengers: Doomsday in SCREEN X at your local theater now: https://www.bbtheatres.com/ @bbtheaters @screenxusa After two incredible seasons, Loki’s r"
+      ],
+      "image": "https://i3.ytimg.com/vi/R55JBrg8fK4/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "New York Giants mailbag: NFL draft, Tae Banks’ future, more - Big Blue View",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0xtX1pDSWlqeDc2UTFWa21pTk54cGxHV01JLURheWQ5c0E5OUZ1dEtGSmxjbXAyNHUwaVd3bEx0bThlcjBTckpFcVc1M3RFc2FBRjZNXzZwVDU1R0lQS0xGdlYza1FaQzJ3UHFqd3ZoeVRWT3JZMzFReERwRmNOeDVacHVxY3JDWmxiUjRZampEMXY5TDV2aTFaNHJWX0kzdTVZOTlONGRGV1pxQTFjRjBQeV9DVFZM?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -3909,6 +3615,20 @@
       "spoiler": false
     },
     {
+      "title": "How Doctor Doom Got SPIDER-MAN in Avengers Doomsday Explained!",
+      "link": "https://www.youtube.com/watch?v=r-OsyqYkTxk",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-25T16:00:03+00:00",
+      "summary": "Merry Christmas! Here’s how Doctor Doom found Spider-Man in Doomsday the same way Santa found your house! ✨Welcome the New Year with a taste of Japan! Celebrate with TokyoTreat: https://team.tokyotreat.com/newrockstars-TT2612 and Sakuraco h",
+      "content": [
+        "Merry Christmas! Here’s how Doctor Doom found Spider-Man in Doomsday the same way Santa found your house! ✨Welcome the New Year with a taste of Japan! Celebrate with TokyoTreat: https://team.tokyotreat.com/newrockstars-TT2612 and Sakuraco h"
+      ],
+      "image": "https://i3.ytimg.com/vi/r-OsyqYkTxk/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Backstage update on Stephanie Vaquer & La Hiedra situation in WWE | Exclusive - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQU40N0hRUjdaZC01SzNydVNuY0FqaG92bHZXQ0VuYTg1NmhIVzd6SFRKbER3ckpCdDByOXIzY1RVSnplZ21jWjdKZi10eXJTUXJ0c0wzeEdwektVT1lLQUlLVWYyMU1JWXFOSm4xTVFaanA5c2Z5VUt1M3pDMHRVcWtpYnEtVXpLWXZtb1VfRm9TSjBMczFJUlpCdnd2ZENB?oc=5",
       "source": "F4WOnline",
@@ -3977,6 +3697,20 @@
       "spoiler": false
     },
     {
+      "title": "Avengers Doomsday GOD EMPEROR DOOM Court Details We Missed!",
+      "link": "https://www.youtube.com/watch?v=LTPkuNsUjco",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-24T16:57:01+00:00",
+      "summary": "Is that CYCLOPS in the court of God Emperor Doom in Avengers Doomsday? 🔥 Play Watcher of Realms x The Wonderful Wizard of Oz: US: https://kzn.gg/nrsus Non US: https://kzn.gg/nrswor 🌪️ Experience the Oz story as an interactive journey: https",
+      "content": [
+        "Is that CYCLOPS in the court of God Emperor Doom in Avengers Doomsday? 🔥 Play Watcher of Realms x The Wonderful Wizard of Oz: US: https://kzn.gg/nrsus Non US: https://kzn.gg/nrswor 🌪️ Experience the Oz story as an interactive journey: https"
+      ],
+      "image": "https://i1.ytimg.com/vi/LTPkuNsUjco/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "AEW Revolution [SoFi Stadium, Inglewood, CA] update",
       "link": "https://wrestlenomics.com/wrestletix/2026/aew-revolution-sofi-stadium-inglewood-ca-update/",
       "source": "Wrestlenomics",
@@ -3986,6 +3720,20 @@
       "content": [],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "THE LEGEND OF ZELDA MOVIE TRAILER BREAKDOWN! | Easter Eggs & Details You Missed",
+      "link": "https://www.youtube.com/watch?v=yh432D7CTc0",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-23T21:57:13+00:00",
+      "summary": "From Ocarina of Time to Breath of the Wild, this movie looks like its a love letter to ALL things Legend of Zelda! Thanks to #bbtheaters for sponsoring today’s video! Grab a ticket to see Avengers: Doomsday in SCREEN X at your local theater",
+      "content": [
+        "From Ocarina of Time to Breath of the Wild, this movie looks like its a love letter to ALL things Legend of Zelda! Thanks to #bbtheaters for sponsoring today’s video! Grab a ticket to see Avengers: Doomsday in SCREEN X at your local theater"
+      ],
+      "image": "https://i2.ytimg.com/vi/yh432D7CTc0/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -4115,6 +3863,20 @@
       "spoiler": false
     },
     {
+      "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+      "link": "https://www.youtube.com/watch?v=7nvgbJi1cqE",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-22T21:21:30+00:00",
+      "summary": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% O",
+      "content": [
+        "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% O"
+      ],
+      "image": "https://i4.ytimg.com/vi/7nvgbJi1cqE/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Detroit Pistons WWE Night - December 27 vs Portland - NBA.com",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KcW9PRDdOWUtqR29xUEFFWDMwT1FGS196dTZOek1QUnFJTTQwOGJ0Zmk2clR3RXBGVTY5ZHlKQUtwZzRwRUVPN1FaLXh4RjZtYktGWDhfOFM3RTFNRmxnZnM4OVQwNGZiZEFpNWw0RWR2YmMtZFJUbEJUUW9pZw?oc=5",
       "source": "WrestleTix Wire",
@@ -4183,6 +3945,34 @@
       "spoiler": false
     },
     {
+      "title": "DUNE PART 3 BREAKDOWN | Details You Missed",
+      "link": "https://www.youtube.com/watch?v=giYIZc4DoIg",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-22T00:55:42+00:00",
+      "summary": "We loved Dune Part 3! Here’s New Rockstars’ breakdown and explanation of the film! #ad What if Paul Atreides had never been born? Explore an alternate version of Arrakis and create your own story in Dune: Awakening using this link: https://",
+      "content": [
+        "We loved Dune Part 3! Here’s New Rockstars’ breakdown and explanation of the film! #ad What if Paul Atreides had never been born? Explore an alternate version of Arrakis and create your own story in Dune: Awakening using this link: https://"
+      ],
+      "image": "https://i4.ytimg.com/vi/giYIZc4DoIg/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AVENGERS DOOMSDAY Tony Stark Variant Explained!",
+      "link": "https://www.youtube.com/watch?v=M1xE140n_uA",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-21T21:45:39+00:00",
+      "summary": "Who is this mystery Tony Stark variant who showed up at the end of Avengers Doomsday? Why does Doctor Doom look like all Tony Stark variants in the Multiverse? Erik Voss explains the big question left open by Doomsday when it comes to the E",
+      "content": [
+        "Who is this mystery Tony Stark variant who showed up at the end of Avengers Doomsday? Why does Doctor Doom look like all Tony Stark variants in the Multiverse? Erik Voss explains the big question left open by Doomsday when it comes to the E"
+      ],
+      "image": "https://i2.ytimg.com/vi/M1xE140n_uA/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
       "title": "Update On When Leon Slater's TNA Contract Is Expected To Expire - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1RpZVQwWVlINXp0bDdXRHBKU0F6dkJVRlVld1E1Ri12cGxwT0JMTnBKeHV6eUNtdXpqNXlqQzlzQU10d0dueDFEN3BfaEo5TklEQkVoZDBGZTVMSTg0M1MwaGZteDFjU01wOXpZbGI0aDNRa29Td0wtOEt5Z0R3RXc3RzdzQW10dEZXWWt3?oc=5",
       "source": "Indie Biz Wire",
@@ -4236,6 +4026,48 @@
       ],
       "image": "",
       "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Is Everyone WRONG About Avengers Doomsday?",
+      "link": "https://www.youtube.com/watch?v=u0XBIY8aAtE",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-20T16:00:34+00:00",
+      "summary": "Avengers Doomsday Spoiler Review! Why are the critics being so hard on this movie?? Check out our merch! http://www.NerdRiot.shop Welcome back to the New Rockstars podcast! In this episode, Erik Voss and Jessica Clemons share their spoiler ",
+      "content": [
+        "Avengers Doomsday Spoiler Review! Why are the critics being so hard on this movie?? Check out our merch! http://www.NerdRiot.shop Welcome back to the New Rockstars podcast! In this episode, Erik Voss and Jessica Clemons share their spoiler "
+      ],
+      "image": "https://i2.ytimg.com/vi/u0XBIY8aAtE/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AVENGERS SECRET WARS: Who Will Return & In What Form?",
+      "link": "https://www.youtube.com/watch?v=1KqYJxUS9wU",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-19T23:43:27+00:00",
+      "summary": "Now that Avengers Doomsday is complete, who will return in [spoiler] in Avengers Secret Wars? Go to https://www.sheath.com to upgrade your underwear today! Spoilers ahead! Which Avengers will return in Battleworld in Avengers Secret Wars? W",
+      "content": [
+        "Now that Avengers Doomsday is complete, who will return in [spoiler] in Avengers Secret Wars? Go to https://www.sheath.com to upgrade your underwear today! Spoilers ahead! Which Avengers will return in Battleworld in Avengers Secret Wars? W"
+      ],
+      "image": "https://i2.ytimg.com/vi/1KqYJxUS9wU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AVENGERS DOOMSDAY BREAKDOWN! 300 Easter Eggs & Details You Missed!",
+      "link": "https://www.youtube.com/watch?v=vXFfFQrjWRY",
+      "source": "YouTube • New Rockstars",
+      "category": "Marvel",
+      "pubDate": "2026-12-19T02:40:41+00:00",
+      "summary": "Avengers Doomsday full movie scene by scene breakdown & analysis by New Rockstars’ Erik Voss! Start building your credit with Kikoff for as low as $1 your first month! https://getkikoff.com/newrockstars Here’s every Easter Egg you missed in",
+      "content": [
+        "Avengers Doomsday full movie scene by scene breakdown & analysis by New Rockstars’ Erik Voss! Start building your credit with Kikoff for as low as $1 your first month! https://getkikoff.com/newrockstars Here’s every Easter Egg you missed in"
+      ],
+      "image": "https://i3.ytimg.com/vi/vXFfFQrjWRY/hqdefault.jpg",
+      "type": "video",
       "spoiler": false
     },
     {
@@ -4533,20 +4365,6 @@
       "spoiler": false
     },
     {
-      "title": "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVV6QmRHcUFOQ1hScmp4aWp5SUQ0RGRRbjJGdnppdHp1VUVsRzNKeU03ZGZDUVlHbVJJNlp5cUtDdlI0UVB5czNYdjBISlRGLXFKVHJQUmYzZkx5NUVXVmpoUW5BZVNqay1ZSXhzT1FDRVBRSldQZThpMTJPN0tYYi00LWk4ZkU0am5DVl9QLVdzVDh0N3A5aWtLV3VDWmFzM3B4blZCRFRib2s4Q0EteFhPMWNGUmZLbkZqXw?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "summary": "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says Fox News",
-      "content": [
-        "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says Fox News"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Maple Leaf Pro title changes hands with Gisele Shaw signing ‘exclusive’ NWA deal - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWRvZ0VveHBJd3dWUEZUeWxVeTF6TGFWYmRFZy01Q2JLSWhnYkJnUVJzeUo1SHpCMFo4X19kQ1g0YXpiYUxGUTAyajA2Z0MwY002ZnBaNENrcVdNbF9FeGpaeFV5S3dJanM4Y1VUNTF3ZUhha2hsb0J0MjRBY24zWW5XWkoyRFM1eDVQZlpVYkRXNnM1WUQyRXF0Z3h3VmJjWUtBcTdzRFFYZDZyOEgtRkN3ck1PS0k4YTJsWmJyalhNeS1a?oc=5",
       "source": "Collective & Indie Week",
@@ -4597,6 +4415,20 @@
       "summary": "Tony Khan and Scott D’Amore team up for the streaming fight Cageside Seats",
       "content": [
         "Tony Khan and Scott D’Amore team up for the streaming fight Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Maple Leaf Pro Weekly Show Set To Stream On MyAEW - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY25qRDNETlQwY1FESnJoUWdfRG51YjJLXy00Rm0zVk9WXzBPZDBYUmxXTTk3Ml9EM2RaY0llbXdxR3EtRmJPQkVvVkhrNVRUUU1aXzhmcDdzS3dKZHZMdE5jbGtwenh1bUx2bnV3RmJmMW5mcFQ3NFFvU01vTWwwdV9nTm1ka1JyRzdMaG9B?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "summary": "Maple Leaf Pro Weekly Show Set To Stream On MyAEW Wrestling Inc.",
+      "content": [
+        "Maple Leaf Pro Weekly Show Set To Stream On MyAEW Wrestling Inc."
       ],
       "image": "",
       "type": "article",
