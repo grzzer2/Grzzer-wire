@@ -48,9 +48,9 @@
     .kbd { font-size: 9.5px; color: var(--muted); background: rgba(255,255,255,.06); padding: 1px 5px; border-radius: 4px; }
 
     .ticker { background: #0b0f16; border-bottom: 1px solid var(--line); overflow: hidden; }
-    .ticker-in { max-width: var(--max); margin: 0 auto; height: 34px; display: flex; align-items: center; }
-    .ticker-tag { background: var(--accent); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 0 11px; height: 100%; display: flex; align-items: center; flex-shrink: 0; }
-    .ticker-track { display: flex; align-items: center; gap: 28px; padding-left: 18px; white-space: nowrap; animation: marquee 42s linear infinite; }
+    .ticker-in { max-width: var(--max); margin: 0 auto; height: 34px; display: flex; align-items: center; overflow: hidden; }
+    .ticker-tag { position: relative; z-index: 2; background: var(--accent); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 0 11px; height: 100%; display: flex; align-items: center; flex-shrink: 0; box-shadow: 8px 0 14px #0b0f16; }
+    .ticker-track { position: relative; z-index: 1; display: flex; align-items: center; gap: 36px; padding-left: 22px; white-space: nowrap; will-change: transform; animation: marquee 140s linear infinite; }
     .ticker-track:hover { animation-play-state: paused; }
     .ticker-item { font-size: 12px; color: #cbd5e1; display: inline-flex; align-items: center; gap: 8px; }
     .ticker-item::before { content: "•"; color: var(--accent-2); }
@@ -307,7 +307,8 @@
     function syncNav() {
       document.querySelectorAll("#topNav button").forEach(btn => {
         const d = btn.dataset.desk, v = btn.dataset.view;
-        btn.classList.toggle("active", (v && activeView === v) || (d && activeView === "home" && activeDesk === d));
+        const isActive = (v && activeView === v) || (d && activeView === "home" && activeDesk === d);
+        btn.classList.toggle("active", Boolean(isActive));
       });
       document.getElementById("spoilerBtn").classList.toggle("active", spoilerShield);
     }
@@ -370,7 +371,7 @@
           <defs><linearGradient id="g-${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e11d48" stop-opacity=".42"/><stop offset="100%" stop-color="#e11d48" stop-opacity="0"/></linearGradient></defs>
           <polygon points="${area}" fill="url(#g-${id})"/>
           <polyline points="${poly}" fill="none" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-          ${coords.map(c => `<circle cx="${c[0].toFixed(1)}" cy="${c[1].toFixed(1)}" r="3.5" fill="#fff" opacity="0" onmouseenter="setChartTip('${id}',${c[2].v},'${esc(c[2].t || "")}',this)"><animate attributeName="r" dur="0.1s"/></circle>`).join("")}
+          ${coords.map(c => `<circle cx="${c[0].toFixed(1)}" cy="${c[1].toFixed(1)}" r="3.5" fill="#fff" opacity="0" onmouseenter="setChartTip('${id}',${c[2].v},'${esc(c[2].t || "")}',this)"></circle>`).join("")}
         </svg>`;
     }
     function setChartTip(id, v, t, el) {
