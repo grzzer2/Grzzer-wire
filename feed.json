@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:13:35.131456+00:00",
+  "updatedAt": "2026-12-29T12:23:09.465354+00:00",
   "countsByCategory": {
     "Marvel": 23,
     "WWE": 86,
@@ -43,7 +43,7 @@
     {
       "label": "Gaming / HW",
       "query": "Gaming",
-      "count": 14
+      "count": 15
     }
   ],
   "ticketBanner": {
@@ -344,67 +344,67 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 18000
       }
     ],
     "aew-dynasty-27": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 10297
       }
     ],
     "aew-worldsend-27": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 14413
       }
     ],
     "aew-dynamite": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 14413
       }
     ],
     "aew-collision": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 5607
       }
     ],
     "aew-roh": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 12300
       }
     ],
     "wwe-rumble-27": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 26675
       }
     ],
     "wwe-chamber-27": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 16800
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 14413
       }
     ],
     "wwe-nxt": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 12300
       }
     ],
     "wwe-smackdown": [
       {
-        "t": "2026-12-29T12:13Z",
+        "t": "2026-12-29T12:23Z",
         "v": 12300
       }
     ]
@@ -772,34 +772,6 @@
       "spoiler": false
     },
     {
-      "title": "9 winners, 7 losers from Lions’ win over the Giants - Pride Of Detroit",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVVGUnRfM1Fxb3RSNnNWMHVVZTNxdGs0aTl6UTBYNXF6MXNPMk1qY1g3dGpaQVBTdkFxTjdra1I1Smx2TXIwLWRObl9ZSDJxdlNUUGVGbFM4VDJaQnFKclh5cmcyNVlLSUtwX1NKTHB0cTVQb0Y5ak84UFBJTEVVZWdRazY5ZXRZclpmV3Y3RDFQZ2ZXTWpBSWVadjJnQ19pQ3k0OUpaM1hTNXNRRXlXMFZ0VQ?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "summary": "9 winners, 7 losers from Lions’ win over the Giants Pride Of Detroit",
-      "content": [
-        "9 winners, 7 losers from Lions’ win over the Giants Pride Of Detroit"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "PlayStation Privacy Policy update now allows Sony to use your data to train AI - KitGuru",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDF0eng2UW1YZkZhUWRGT2trVzZQZUZtQVFNMTdkMW8yNnFBSzdKb2c4RENaakVCVFF2YjVEbGMxQUxCSTZVeWZFWldJVmZ0U1pNZXBNQnFDME52ZDJVblYtV0JWRnNrZHJRN2JfY1d3U0NaUUMzbGlPWjNpX1p3M3BveXo1b0Zzal8yUHVadmNjbEV1amFMaTluTlctcDVuQ0VLVmgxVFBSRTlEWG1MbE1qZkMybW12Q3lPeUpqZWJ1RHJK?oc=5",
-      "source": "Hardware & Handhelds",
-      "category": "Gaming",
-      "pubDate": "Tue, 29 Dec 2026 10:59:45 GMT",
-      "summary": "PlayStation Privacy Policy update now allows Sony to use your data to train AI KitGuru",
-      "content": [
-        "PlayStation Privacy Policy update now allows Sony to use your data to train AI KitGuru"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "AEW Dynamite tickets on sale Jan. 8 for Independence, Missouri, show - TicketNews",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVo3YmlFLWRpX25wa3J5MHJkeUE0RFlMSmxDQVFmZkZKbUcwdjF5Z082ZXAwUXNRcDNZSFBrTmdiMVFvN3RqZTE4SzVxSkFRbEZ3Sl9ZU29jWExncEhTb09hQmg4TDZMNi04U3h3WWRiazBjSU1vZUdsTEpIck1ZcGdWWkxuN3l4VmtvMHRLdkFHUzNwd3ZLRzVPVQ?oc=5",
       "source": "AEW Web Wire",
@@ -870,14 +842,14 @@
       "spoiler": false
     },
     {
-      "title": "PAC TD [FD/S140-T15](Trial Deck \"AEW：Forbidden Door\") - SNKRDUNK",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PNnZBeDV5cU1FSWV3bjVjbnRXQzV3amRCblQ0dlE1VDlZYlB4Uk9QUTNReGd5VDV6R0xaSC1MNXFGMjRRQ1JhTTVndTlfV3BjRmFWQ1k5TQ?oc=5",
+      "title": "Orange Cassidy TD [FD/S140-T08](Trial Deck \"AEW：Forbidden Door\") - SNKRDUNK",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfMFM0VllYWWtMandVb2k3QUVyNkJDT05JSFBUeU9aSHJEbjh0NnpTRVByQjJ3QWxZbFc5RXZZOFFPMi03dVROSEdwMzQ3TmdOemVOYnVRMA?oc=5",
       "source": "AEW Web Wire",
       "category": "AEW",
       "pubDate": "Tue, 29 Dec 2026 10:22:49 GMT",
-      "summary": "PAC TD [FD/S140-T15](Trial Deck \"AEW：Forbidden Door\") SNKRDUNK",
+      "summary": "Orange Cassidy TD [FD/S140-T08](Trial Deck \"AEW：Forbidden Door\") SNKRDUNK",
       "content": [
-        "PAC TD [FD/S140-T15](Trial Deck \"AEW：Forbidden Door\") SNKRDUNK"
+        "Orange Cassidy TD [FD/S140-T08](Trial Deck \"AEW：Forbidden Door\") SNKRDUNK"
       ],
       "image": "",
       "type": "article",
@@ -1168,20 +1140,6 @@
       "spoiler": false
     },
     {
-      "title": "Giants-Lions ‘Kudos & Wet Willies’ review: Late rally not enough for New York - Big Blue View",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDZnbjVWc3l1bkxPSmdJZS1jUUxCTHdMMTlDLXVmLXVvRmNiTVd0Qk1ncm9Kc1Z0eVM3VjJJbUxfWjhRcjNubHZ3WDA2eFluWjBXQjRBRGRiS2FkdVBOQWVGWDdTemZuVzJfNUNWYWVxLVdyd0dvUl9MNjVUU3FfRzhLOVlURXJDaENfakh6UnZuWE5FbGY1SzF4enZJWlhySC1ILUpIRk5kUkJLTTdfU3pFMA?oc=5",
-      "source": "Giants Beat / SNY / Post",
-      "category": "Giants",
-      "pubDate": "Tue, 29 Dec 2026 06:31:52 GMT",
-      "summary": "Giants-Lions ‘Kudos & Wet Willies’ review: Late rally not enough for New York Big Blue View",
-      "content": [
-        "Giants-Lions ‘Kudos & Wet Willies’ review: Late rally not enough for New York Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "J.J. McCarthy on injured hand that forced him out of game: 'We'll know more tomorrow'",
       "link": "https://www.youtube.com/watch?v=bmpB3L80zAI",
       "source": "YouTube • NY Jets 2",
@@ -1193,6 +1151,20 @@
       ],
       "image": "https://i3.ytimg.com/vi/bmpB3L80zAI/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "J.J. McCarthy tight-lipped about his Giants injury status: ‘Too early to tell’ - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUFTY3ZOdWdXbmRNLWhkaDA3Q3IydUJ1dzdQTWJfR19mYU1PUEtRNjBLS3cxMmM3VjgxQ0ZRUkRJcVVPdkpVLVlHbmtNMGM5elM5ZUlmVHZoSmYybGNJVXhSdjE1RGNVcTdLdXFvYjVvUDVEU2duUHVFc0pfZTJyOWs5VjNVd2x2MHg1REk5Z01EUzU2LWdvaA?oc=5",
+      "source": "Giants Beat / SNY / Post",
+      "category": "Giants",
+      "pubDate": "Tue, 29 Dec 2026 06:31:00 GMT",
+      "summary": "J.J. McCarthy tight-lipped about his Giants injury status: ‘Too early to tell’ New York Post",
+      "content": [
+        "J.J. McCarthy tight-lipped about his Giants injury status: ‘Too early to tell’ New York Post"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -1804,6 +1776,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/tpldgqtNaOI/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Detroit Lions take on the New York Giants - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWZvYmQ2OXZGYUF5c2FpMTJqclg1bktQSldCcVpfLXVMYklHdWc1Tm5hVGJ4blpOUWpFSXhhRnFycThJR1R5TnBRQ1NGQ0lOQjF5OHRab0Z4TDRzME94OF9JdUFRYUItSUhJc1NJRDdBUXRwQ2IyWlJfVWhxbmg0SkVzeWt5b2YtRkNoLXh5MXJSSFF3cVY3TTdCdlJjN1ZwYzJWY0ROb0FwNG1YTVk1Z1FDemVJS3BBMG1Jb0NPTnNaRjlY?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Tue, 29 Dec 2026 03:50:11 GMT",
+      "summary": "Detroit Lions take on the New York Giants The Detroit News",
+      "content": [
+        "Detroit Lions take on the New York Giants The Detroit News"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -3503,6 +3489,20 @@
       "spoiler": false
     },
     {
+      "title": "ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027 —next-gen boards, a 520Hz triple-mode gaming monitor, a 3,000W supply, and more teased before the show opens - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPa1JEbVNtdndoUkw3NVctSU02cHpKTThRNHFJNHVFdGlsZ2lUREJrUFh5RC1lQU5Pek90M2JIdFJVNkZTSVZVLWdhUjdEN25KblFtcGxfcmxDbGJiN19Pb2d4RmV2dzAydUoxU1dSY2Fha2N6enY0Q3lXcF8tczg1elhacVVwdldReGJ3dDd6MndYTUNWaW9DS3ZWRUt1eFBLUG9vUm9oX1QzQzNPalgySUJHWWV0M3hwT0Rodm1NOWwxZVJmUWFjWEplWDBkUkZJMGlvSXJNX1FFa3BYdmpkX1RILWlPdE9iZ0U1dm4yNHlFZjVrWENONFdNUXJpOVdSS01zMjgxaGZ2T2tmaTE4ZGZvaXZxY0dhQklkNEZ5bVpoX2dyaTI2SlRHSHd2UHBxVmhlS1hEaWM5WE0taHBNb1V1RldOcnEzV1k1ekctelpieXpoSXFreHVtVQ?oc=5",
+      "source": "PC Gamer / IGN / DF",
+      "category": "Gaming",
+      "pubDate": "Mon, 28 Dec 2026 16:50:00 GMT",
+      "summary": "ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027 —next-gen boards, a 520Hz triple-mode gaming monitor, a 3,000W supply, and more teased before the show opens Tom's Hardware",
+      "content": [
+        "ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027 —next-gen boards, a 520Hz triple-mode gaming monitor, a 3,000W supply, and more teased before the show opens Tom's Hardware"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ - Variety",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmFpRTk0d3hVQ3BLVW1tQ2lfV2ZVRlJLei1XMFB6cG10MFAtYjRoMFFJdlpNdXVHeFpFeGNjNDF2UXpkdExvaGZjNUtpdk0xcUhraUZDRmNnYTh1ZS1fTV9IYTRJc0RsV3ZfRXhrMnZkdGlnRS10SkRYcHhCRmNhemYzSG44VU04UGhwREUxd04yN2NLd204YQ?oc=5",
       "source": "Marvel Trades & Comics",
@@ -3764,6 +3764,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/pIq7bS7KcNY/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "AMD Radeon RX 9000 Series Launch Driver vs Latest Driver Performance Review - The FPS Review",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmtXOTdIbGRuVm5PSVQxR0FuaUx4WElHUFVwaDR4NzU2VnhVeVN2VU5taGFSTU1ZUk11WFB4U0JxNEp6OFRjOUNUdlliSzlxY2FLei1MOGMxcTl5RTAzRE8yVGc3akdmb3FLWEdGUklicUMwdG1tYl9CV0lsSUJJbTlQVlJQaDFLWnNvLTRUM0ZmX29NNWpPZjAwLW44SmRnSTFMdUZSRkRUUDFoNmFKVTF2TzRLTGc?oc=5",
+      "source": "Hardware & Handhelds",
+      "category": "Gaming",
+      "pubDate": "Mon, 28 Dec 2026 14:00:00 GMT",
+      "summary": "AMD Radeon RX 9000 Series Launch Driver vs Latest Driver Performance Review The FPS Review",
+      "content": [
+        "AMD Radeon RX 9000 Series Launch Driver vs Latest Driver Performance Review The FPS Review"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -4908,20 +4922,6 @@
       ],
       "image": "https://i1.ytimg.com/vi/Xp0jO3NJPhU/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPenBlR1dfcG1CbVZCR2Y0ZzJQX01QUUQxeE5DVHdzWXdVb0RCcVBnRkg0M2oyRnhlMUJxWXhYUFNwVEJKX3NGclhuM0JiUlJDSkNLdFlSWWVLMDlWUzlCWk9DaHN5QVFUenhGYTdtSjVsUkp0NFlzckRCdV9QaGJEWTFDcjBEbzdPWVM0TnJaWVpGVjBGUDNaY01paDQyeHlBU0ViZmI0QnhENmlPZFJ6SWNkMFc3YlFoTFdwT0lGNTJzZ1RHNjdHdUJjLXVSTlBVcGR2cVdmZzBhVS1hYmVMVGo3eUtWanRBTy1JbXRGbkE4ZE95ak16anUxdlVHQUZlSmgxckZYdWxXTHFtLVlmZ1dfWXlFWmFhejRIR0RXa3VCUXlBOFZuNUhFVkFGaGZSbkJIa09xYw?oc=5",
-      "source": "PC Gamer / IGN / DF",
-      "category": "Gaming",
-      "pubDate": "Wed, 23 Dec 2026 17:00:00 GMT",
-      "summary": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks Tom's Hardware",
-      "content": [
-        "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks Tom's Hardware"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
