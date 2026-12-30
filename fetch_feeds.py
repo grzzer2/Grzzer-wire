@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Grzzer Wire v5.6 — Fetch web-wide RSS & YouTube feeds, auto-reclassify
+"""Grzzer Wire v5.7 — Fetch web-wide RSS & YouTube feeds, auto-reclassify
 mixed wrestling/gaming feeds (AEW/WWE/NFL/Marvel/Gaming), filter out
-casino/gambling/sportsbook noise, follow direct article links for full
-WrestleTix ticket counts, log hourly snapshots, and write feed.json."""
+casino/gambling/sportsbook noise, scope ticket counts per event, follow
+direct article links for full WrestleTix counts, log hourly snapshots,
+and write feed.json."""
 
 import copy
 import datetime as dt
@@ -21,7 +22,7 @@ OUT_FILE = Path("feed.json")
 HISTORY_FILE = Path("ticket_history.json")
 SOCIAL_FALLBACK_FILE = Path("social_posts.json")
 OVERRIDE_FILE = Path("tickets_override.json")
-USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.6)"
+USER_AGENT = "Mozilla/5.0 (compatible; GrzzerWireBot/5.7)"
 TIMEOUT = 15
 
 # Optional RSS/Atom bridge feeds for the X Timeline rail card.
@@ -158,6 +159,7 @@ KNOWN_EVENTS = [
     ("wwe-nxt", r"\bwwe\s+nxt\b"),
     ("wwe-smackdown", r"\bsmackdown\b"),
 ]
+KNOWN_EVENT_MAP = dict(KNOWN_EVENTS)
 
 CORRECTION_RE = re.compile(r"\b(?:corrected|revised|refund|cancelled|postponed|lowered|drop(?:ped)?\s+to)\b", re.I)
 TICKET_HINT_RE = re.compile(r"\b(?:wrestletix|tickets?\s+distributed|tickets?\s+sold|ticket\s+sales|attendance|sellout|current\s+setup)\b", re.I)
@@ -289,48 +291,70 @@ def parse_ticket_updates(all_items: list[dict], events: list[dict]) -> list[dict
     by_id = {ev["id"]: ev for ev in events}
 
     for item in all_items:
-        blob = f"{item.get('title', '')} {item.get('summary', '')} {' '.join(item.get('content') or [])} {item.get('_full_text', '')}"
+        title = item.get("title", "")
+        summary = item.get("summary", "")
+        full_text = item.get("_full_text", "")
+        blob = f"{title} {summary} {' '.join(item.get('content') or [])} {full_text}"
         if not ticket_context_re.search(blob):
             continue
-        new_dist = None
-        for pat in dist_patterns:
-            m = pat.search(blob)
-            if m:
-                candidate = parse_count_token(m.group(1), m.group(2))
-                if 500 <= candidate <= 120000:
-                    new_dist = candidate
-                    break
-        if new_dist is None:
+
+        sentences = re.split(r"(?<=[.!?])\s+|\s+[|•–—-]\s+", blob)
+        hit = None
+        for sent in sentences:
+            if not ticket_context_re.search(sent):
+                continue
+            for pat in dist_patterns:
+                m = pat.search(sent)
+                if m:
+                    candidate = parse_count_token(m.group(1), m.group(2))
+                    if 500 <= candidate <= 120000:
+                        hit = (candidate, sent)
+                        break
+            if hit:
+                break
+        if not hit:
             continue
 
-        matched_ids = [ev_id for ev_id, regex in KNOWN_EVENTS if re.search(regex, blob, re.I) and ev_id in by_id]
-        if not matched_ids and item.get("_ticket_event_id") in by_id:
-            matched_ids = [item["_ticket_event_id"]]
+        new_dist, matched_sent = hit
+        scoped_text = f"{title} {matched_sent}"
+        matched_ids = [ev_id for ev_id, regex in KNOWN_EVENTS if re.search(regex, scoped_text, re.I) and ev_id in by_id]
 
-        for ev_id in matched_ids:
-            matched_ev = by_id[ev_id]
-            floor = MIN_TRUSTED_COUNTS.get(ev_id)
-            if floor is not None and new_dist < floor and not CORRECTION_RE.search(blob):
+        if not matched_ids and item.get("_ticket_event_id") in by_id:
+            ev_id = item["_ticket_event_id"]
+            ev_regex = KNOWN_EVENT_MAP.get(ev_id)
+            if ev_regex and re.search(ev_regex, blob, re.I):
+                matched_ids = [ev_id]
+
+        if len(matched_ids) != 1:
+            continue
+
+        ev_id = matched_ids[0]
+        matched_ev = by_id[ev_id]
+        floor = MIN_TRUSTED_COUNTS.get(ev_id)
+        if floor is not None and new_dist < floor and not CORRECTION_RE.search(matched_sent):
+            continue
+
+        old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
+        if old_dist_str.isdigit():
+            old_dist = int(old_dist_str)
+            if new_dist < old_dist and not CORRECTION_RE.search(matched_sent):
                 continue
-            old_dist_str = str(matched_ev.get("distributed", "")).replace(",", "")
-            if old_dist_str.isdigit():
-                old_dist = int(old_dist_str)
-                if new_dist < old_dist and not CORRECTION_RE.search(blob):
-                    continue
-                if new_dist != old_dist:
-                    diff = new_dist - old_dist
-                    matched_ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
-            elif old_dist_str == "—":
-                matched_ev["delta"] = "Live"
-            matched_ev["distributed"] = f"{new_dist:,}"
-            if m_delta := delta_pat.search(blob):
-                matched_ev["delta"] = m_delta.group(1).replace(" ", "")
-            if m_setup := setup_pat.search(blob):
-                matched_ev["setup"] = f"{parse_count_token(m_setup.group(1), m_setup.group(2)):,}"
-            if m_avail := avail_pat.search(blob):
-                matched_ev["available"] = f"{parse_count_token(m_avail.group(1), m_avail.group(2)):,}"
-            if m_getin := getin_pat.search(blob):
-                matched_ev["getIn"] = m_getin.group(1)
+            if new_dist != old_dist:
+                diff = new_dist - old_dist
+                matched_ev["delta"] = f"+{diff:,}" if diff > 0 else f"{diff:,}"
+        elif old_dist_str == "—":
+            matched_ev["delta"] = "Live"
+
+        matched_ev["distributed"] = f"{new_dist:,}"
+        if m_delta := delta_pat.search(matched_sent):
+            matched_ev["delta"] = m_delta.group(1).replace(" ", "")
+        if m_setup := setup_pat.search(matched_sent):
+            matched_ev["setup"] = f"{parse_count_token(m_setup.group(1), m_setup.group(2)):,}"
+        if m_avail := avail_pat.search(matched_sent):
+            matched_ev["available"] = f"{parse_count_token(m_avail.group(1), m_avail.group(2)):,}"
+        if m_getin := getin_pat.search(matched_sent):
+            matched_ev["getIn"] = m_getin.group(1)
+
     return events
 
 
@@ -584,10 +608,11 @@ def write_summary(health_rows: list[str], total: int, social_total: int, ticket_
         return
     tix_lines = [
         f"- **{ev['label']}**: {ev['distributed']} dist ({ev['delta']}) | Setup: {ev['setup']} | Avail: {ev['available']} | Get-in: {ev['getIn']}"
-        for ev in ticket_events if ev.get("distributed") != "—" or ev["id"] in ("rev2027", "wm43")
+        for ev in ticket_events
+        if str(ev.get("distributed", "")).replace(",", "").isdigit() or ev["id"] in ("rev2027", "wm43")
     ]
     lines = [
-        "### Grzzer Wire v5.6 Hourly Feed & Ticket Sync",
+        "### Grzzer Wire v5.7 Hourly Feed & Ticket Sync",
         f"Total unique wire items written: **{total}** | Social items: **{social_total}**",
         "",
         "#### Active / Tracked Ticket Counts",
