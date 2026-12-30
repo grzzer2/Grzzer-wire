@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T21:07:55.360759+00:00",
+  "updatedAt": "2026-12-30T22:23:00.848100+00:00",
   "countsByCategory": {
-    "AEW": 59,
-    "WWE": 77,
-    "Jets": 23,
-    "Marvel": 23,
-    "Giants": 23,
+    "WWE": 83,
     "Gaming": 35,
+    "Jets": 23,
+    "AEW": 56,
+    "Giants": 23,
+    "Marvel": 23,
     "Business": 18
   },
   "trending": [
@@ -23,7 +23,7 @@
     {
       "label": "Giants",
       "query": "Giants",
-      "count": 19
+      "count": 20
     },
     {
       "label": "Tickets / Gate",
@@ -33,17 +33,17 @@
     {
       "label": "Doomsday / MCU",
       "query": "Doomsday",
-      "count": 18
-    },
-    {
-      "label": "Gaming / HW",
-      "query": "Gaming",
       "count": 17
     },
     {
       "label": "Contracts",
       "query": "Contracts",
-      "count": 16
+      "count": 15
+    },
+    {
+      "label": "Gaming / HW",
+      "query": "Gaming",
+      "count": 14
     }
   ],
   "ticketBanner": {
@@ -344,73 +344,73 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 18000
       }
     ],
     "aew-dynasty-27": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 10297
       }
     ],
     "aew-grandslam-uk-27": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 10000
       }
     ],
     "aew-worldsend-27": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 14413
       }
     ],
     "aew-dynamite": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 14413
       }
     ],
     "aew-collision": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 5607
       }
     ],
     "aew-roh": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 12300
       }
     ],
     "wwe-rumble-27": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 26675
       }
     ],
     "wwe-chamber-27": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 16800
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 14413
       }
     ],
     "wwe-nxt": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 12300
       }
     ],
     "wwe-smackdown": [
       {
-        "t": "2026-12-30T21:07Z",
+        "t": "2026-12-30T22:23Z",
         "v": 13144
       }
     ]
@@ -440,71 +440,409 @@
   ],
   "ticker": [
     {
-      "title": "WOL: AEW and NJPW stars criticize main event wrestling style, Stardom lineup change",
-      "link": "https://www.f4wonline.com/news/wol-aew-and-njpw-stars-criticize-main-event-wrestling-style-stardom-lineup-change/"
+      "title": "Penta and the winners and losers on Raw in 2026 | Big Vinny V",
+      "link": "https://www.f4wonline.com/opinion/penta-raw-winners-and-losers-2026-big-vinny-v/"
     },
     {
-      "title": "Danhausen Tops List of Pro Wrestling Tees’ Best Merchandise Sellers of 2026",
-      "link": "https://411mania.com/wrestling/danhausen-tops-list-pro-wrestling-tees-best-merchandise-sellers-2026/"
+      "title": "Jelly Roll WWE Premium Live Event Return Betting Odds Revealed",
+      "link": "https://www.ringsidenews.com/jelly-roll-wwe-premium-live-event-return-betting-odds-revealed/"
     },
     {
-      "title": "2027 WWE Hall of Fame Headliner Betting Odds Revealed",
-      "link": "https://www.ringsidenews.com/2027-wwe-hall-fame-headliner-betting-odds-revealed/"
+      "title": "10 Video Games That Defined 2026 - Sole Retriever",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFk2d0RtcTNPRTFmbmxpM0lkUWJldmdNaHg1SXhXU0JaLVRVT2ZtZlNqWlVrYWtrUUhDVERaOVM0NDNsSGtCS3pwQVdiSE5RRG9LM3hYRUN1LW9WUXpTZTcwdzE0OWpjSzZmYTg4N3RVUTg1Wm1VNU5tdEdKcFVVYVFn?oc=5"
     },
     {
-      "title": "Jets QB Geno Smith: ‘If the Doctors Clear Me to Play, I’m Going to Go Out There’ - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMHdaTmF4ZWsyZnV6Zi1yc3lHd1hMVW9hT0xadVRuLUQ4WkZBSWgyR3lkbWM1UVJmYlo0enEtdGhjMG5VRXNERzNPcW1kSnRoSXRNVUpMd1ZxX2cxSnJMTHpLZ2Nkbm5PZzRkLVBMTW0tcmhRR0dHRkxIRUlQV25oZEsyVE1OZ2RPU0hBQ0xFZDM4OFR2bEthakVwcHRfYnFCekprM2hRVGVUaGg2eXpEVWVtQjZaekdMd2lOdENCVQ?oc=5"
+      "title": "Former USA Network Employees Detail WWE Social Posting Rules & Restrictions",
+      "link": "https://411mania.com/wrestling/former-usa-network-employees-detail-wwe-social-posting-rules-restrictions/"
     },
     {
-      "title": "Tom Brady Punching Logan Paul Becomes Subject of WWE Betting Odds",
-      "link": "https://www.ringsidenews.com/tom-brady-punching-logan-paul-becomes-subject-wwe-betting-odds/"
+      "title": "Jake Paul WWE In-Ring Debut Betting Odds Revealed",
+      "link": "https://www.ringsidenews.com/jake-paul-wwe-ring-debut-betting-odds-revealed/"
     },
     {
-      "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters on New Year’s Day - GV Wire",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3NmNS1nbmozVW1CZkluWEZYcGROYXA1ODhxVDBxZHdPaHg0U1k3NXN3Qzl6Y3NaMjhhMEJvRDVmN2g5UFFZd01xM2tTZ2FqVUdiV1dXWXZBUGFyRzhMNnBsSGsyZS04YVRzRXFmNkJjRTUwck9qYXlONnNRSl93bVFOOG9oTGk3NnltOFZBaTNCU2JSV1FhVVdHaUpocDVRRmd2dS1IM3E?oc=5"
+      "title": "Jets Injury Report | Week 17 vs. Vikings- Wednesday - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEVMbXd3cld6T1dzOEJXTjF5dURjTWRWMndMVDBRTEU3NnZxejZVWlZsOE44MDEwNjdrQWJYZGhVYkZobWFXMWZkaGtKVm9fZkZNYVZBbDVvUndPS3BtTktibGxkZGlpZmNFWF9UTWhON3Y0ZmhBZGhydXFzWmhsQ19pN3ZLQ2kzbnFRWUYtOWhORXJiRXc?oc=5"
     },
     {
-      "title": "Steve Austin Delivering Another Stone Cold Stunner Becomes Subject of Betting Odds",
-      "link": "https://www.ringsidenews.com/steve-austin-delivering-another-stone-cold-stunner-becomes-subject-betting-odds/"
+      "title": "Former WWE Star Gabbi Tuft Brags About Reaching Top 0.84% of OnlyFans Creators in Just 9 Days",
+      "link": "https://www.ringsidenews.com/former-wwe-star-gabbi-tuft-brags-about-reaching-top-084-onlyfans-creators-just-9-days/"
     },
     {
-      "title": "New York Jets QB Cade Klubnik nabs first NFL award - Jets X-Factor",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnB2V2xJQzRwUGFGMVNJMG9KT1E4OTNOd1pubnZNbV9JRFlVZ0N6RXVZdDJvVFU1Ri1nb29lVWhNaTFHV3otTXlEd2U1NGF0MFhzZng3UmM2T0d1cm9iU2gyNGx4dXU0Q0poYkpGR2dFVy00UXZ2SGo2djJacDdSbzJfVkJhTnlW?oc=5"
+      "title": "Pat McAfee WWE In-Ring Return Betting Odds Revealed",
+      "link": "https://www.ringsidenews.com/pat-mcafee-wwe-ring-return-betting-odds-revealed/"
     },
     {
-      "title": "Charlotte Flair’s Love Life Becomes Subject of Betting Odds",
-      "link": "https://www.ringsidenews.com/charlotte-flairs-love-life-becomes-subject-betting-odds/"
+      "title": "NPR staffers share their favorite independent video games of 2026 - NPR",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXo3OEgzR3FsWENHenFDdDIwUjU4Y2pVY0dGUnd2VlgzTm02U2ZpNkNIaVNzR09uNTdxVzNmdkZkaXVDOXAwQXBmUFp3alBjWkpIV0xEZURIS0dkb0NiTk9xdUFaVV83VllPRkpMdUlHc1pWQkd0WU5kQjF5c0t5ancydjN0dHFrR3VOdHJyNnA1ZWNfcENKUC1yVU9aV09NdjVXSXVHUENheEI5ZlZV?oc=5"
     },
     {
-      "title": "Ric Flair Confirms He’s Still Alive After Celebrity Deadpool Site Misreports His Death",
-      "link": "https://411mania.com/wrestling/ric-flair-confirms-still-alive-celebrity-deadpool-site/"
+      "title": "Torrie Wilson Ditches Clothes for Christmas Lights in Wild Holiday Photo",
+      "link": "https://www.ringsidenews.com/torrie-wilson-ditches-clothes-christmas-lights-wild-holiday-photo/"
     },
     {
-      "title": "Kenny Omega Says AEW’s Roster Needs To Dial Things Back And Retrain Fans: “We Need To Change A Little Bit In AEW” - BodySlam.net",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ2RfbmNuMXJYN2tCa3phOXR4ZVIxVEZVWGQ0Y3M1alpxZS1kMkhubXdzaDRXcmZ4R3NQVFJMSUVrOTh0TkM2bHJVdGxQNlJYQWtUek5HY05nbFp4TnUyWG5Nb1F4Y0ZXRkZVRy1ublk0anYtR0pkX3VQU3B5V2t4ZzRScE5nOEl2VmM4S1NNVGhUVGZFUE9UVjNXaU9iVG81OUpXWjN5bW40NUFOLUJmbl9VNHNRLVpWZzBua0wzLVJFX0xJU0lwaGl3VQ?oc=5"
+      "title": "Kenny Omega Discusses Darby Allin’s In-Ring Style & Stunts, Shares His Concerns",
+      "link": "https://411mania.com/wrestling/kenny-omega-shares-concerns-darby-allin-stunts/"
     },
     {
-      "title": "Vince McMahon WWE Hall of Fame Induction Betting Odds Revealed",
-      "link": "https://www.ringsidenews.com/vince-mcmahon-wwe-hall-fame-induction-betting-odds-revealed/"
+      "title": "Former WWE on USA Employee Reveals Social Media Restrictions and Backstage Secrets",
+      "link": "https://www.ringsidenews.com/former-wwe-usa-employee-reveals-social-media-restrictions-backstage-secrets/"
     },
     {
-      "title": "Brock Lesnar WWE Comeback Betting Odds Revealed Following Retirement",
-      "link": "https://www.ringsidenews.com/brock-lesnar-wwe-comeback-betting-odds-revealed-following-retirement/"
+      "title": "4 Giants starters return to practice before Week 17 game vs. Cowboys - Big Blue View",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVU1vRV9tOUdFa2hLQmx2Q1RJc0pyUEVSb25aQkltWWprd29PVmh3QWFkazJsWWp4NHFfS0N5Z2stYklGcFR0elFTaGlQLXJoeUxFVXVXVThYRW5xQ2VyRHdfWXZnMDdTRWVURGJmN3ZlZW10TkVrWUdaWFVuclI1dTU1SE1xVm4yOExBUXAzVlM1NTU1SjhVczFwQl9Kc0ladS1GaVFyOW9YdUNsNEdzSVVsX0tPSnB6?oc=5"
     },
     {
-      "title": "Danhausen Tops Pro Wrestling Tees’ 2026 Merchandise Sales After Just Two Months",
-      "link": "https://www.ringsidenews.com/danhausen-tops-pro-wrestling-tees-2026-merchandise-sales-just-two-months/"
+      "title": "Kevin Feige Reveals the MCU's 'Canon Map' Ahead of Its 2028 Reset - Comic Book Resources",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hV2p3cHVKZ1FYZWxjOXBCV3JvcTJEUWtSQi15OHdDVC1NY0VfamVYYXFkSG5kUUI4cXZaLUZlQjNtNkxjaUs2a1NRVXp6WVAwNTVFaW1CRUxfMV9nNFc1UXliUy1TN3o3dUlHS0htRW1kaVlIOHF4d3pFWVhpQms?oc=5"
     },
     {
-      "title": "The Rock’s WWE Retirement Becomes Subject of WrestleMania 43 Betting Odds",
-      "link": "https://www.ringsidenews.com/rocks-wwe-retirement-becomes-subject-wrestlemania-43-betting-odds/"
+      "title": "Stardom president addresses company’s relationship with NJPW",
+      "link": "https://www.f4wonline.com/news/other-wrestling/stardom-president-addresses-companys-relationship-with-njpw/"
     },
     {
-      "title": "Kenny Omega Discusses AEW Revolution 2027 Running Against WrestleMania 43, Isn’t Viewing It as Going To War",
-      "link": "https://411mania.com/wrestling/kenny-omega-discusses-aew-revolution-2027-running-against-wrestlemania-43/"
+      "title": "Kevin Owens Recalls WWE SmackDown Segment With Vince McMahon, How McMahon Threatened To Fire Him",
+      "link": "https://411mania.com/wrestling/kevin-owens-recalls-wwe-smackdown-segment-vince-mcmahon/"
     }
   ],
   "items": [
+    {
+      "title": "Penta and the winners and losers on Raw in 2026 | Big Vinny V",
+      "link": "https://www.f4wonline.com/opinion/penta-raw-winners-and-losers-2026-big-vinny-v/",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 22:05:00 +0000",
+      "summary": "Pro wrestling is not a real sport, and there’s more to being a successful wrestler than winning and losing matches. But studying wins and losses can tell us a lot about which wrestlers a promotion wants to succeed. And it’s clear that the folks in WWE want Penta to succeed very badly. To find out which wrestlers won an",
+      "content": [
+        "Pro wrestling is not a real sport, and there’s more to being a successful wrestler than winning and losing matches. But studying wins and losses can tell us a lot about which wrestlers a promotion wants to succeed. And it’s clear that the folks in WWE want Penta to succeed very badly.",
+        "To find out which wrestlers won and lost the most matches this year, I went to Cagematch and downloaded win-loss records for all WWE wrestlers prior to this week’s episode of Raw. I looked only at broadcasted shows (TV shows, PLEs, and streaming events) because those, not house shows, determine which wrestlers the promotion is trying to get over.",
+        "We’re not looking at promo time or match position or which talent wrestlers are working with, so we’re not getting a full measure of each wrestler’s push. But win-loss records can still tell us a lot about who is or is not presented as a major star.",
+        "In 2026, counting draws as half a win and half a loss, the average WWE wrestler won 44.4% of the time in singles matches, and 48.7% of the time in tag team matches. Those numbers come out to less than 50% because of things like Royal Rumbles and three-way matches—sometimes, there can be one winner but multiple losers. For each wrestler, we’re looking at all their matches in WWE, including Raw, SmackDown, NXT, or PLEs, then sorting them by the brand they were on for most of the year.",
+        "Penta wrestled 23 singles matches in 2026, going 18-5. That’s 14.0 more wins than we would expect from an average WWE…"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/07/Penta-WWE-RAW.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "What a performance from Ar'Darius Washington ‼️ #nfl #podcast #giants #shorts #ardariuswashington",
+      "link": "https://www.youtube.com/shorts/iylSpzET83s",
+      "source": "YouTube • NY Giants",
+      "category": "Giants",
+      "pubDate": "2026-12-30T22:03:16+00:00",
+      "summary": "What a performance from Ar'Darius Washington ‼️ #nfl #podcast #giants #shorts #ardariuswashington Subscribe to the Giants YouTube Channel: https://bit.ly/3dcF4jo Subscribe to our Podcast Channels: https://nygnt.co/podcasts #NYGiants #NFL #G",
+      "content": [
+        "What a performance from Ar'Darius Washington ‼️ #nfl #podcast #giants #shorts #ardariuswashington Subscribe to the Giants YouTube Channel: https://bit.ly/3dcF4jo Subscribe to our Podcast Channels: https://nygnt.co/podcasts #NYGiants #NFL #G"
+      ],
+      "image": "https://i2.ytimg.com/vi/iylSpzET83s/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Jelly Roll WWE Premium Live Event Return Betting Odds Revealed",
+      "link": "https://www.ringsidenews.com/jelly-roll-wwe-premium-live-event-return-betting-odds-revealed/",
+      "source": "Ringside News",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 22:01:56 +0000",
+      "summary": "Jelly Roll might be busy selling out concerts, but apparently, oddsmakers aren’t ruling out the possibility of the country music superstar getting back inside a WWE ring and putting his body through hell again. BetOnline.ag has released special betting odds on whether Jelly Roll will wrestle at another WWE premium live",
+      "content": [
+        "Jelly Roll might be busy selling out concerts, but apparently, oddsmakers aren’t ruling out the possibility of the country music superstar getting back inside a WWE ring and putting his body through hell again.",
+        "BetOnline.ag has released special betting odds on whether Jelly Roll will wrestle at another WWE premium live event, listing the possibility at +500. Those odds translate to an implied probability of approximately 16.7%. The betting market specifically concerns Jelly Roll competing at a premium live event, meaning simply showing up on RAW, performing a song or getting involved in a ringside confrontation wouldn’t necessarily qualify.",
+        "Jelly Roll already got a taste of professional wrestling when he teamed up with Randy Orton against Logan Paul and Drew McIntyre at WWE SummerSlam 2025. The singer underwent extensive training ahead of the match, proving he was willing to put his body on the line rather than simply show up and collect a celebrity paycheck.",
+        "Interestingly enough, Jelly Roll actually asked Triple H to let him lose his WWE SummerSlam match , explaining during an August 2025 interview with Cody Rhodes that losing would give him a reason to return. The country music superstar subsequently revealed that he wanted an extended WWE run lasting several months during an October 23, 2025, interview with Chris Van Vliet.",
+        "“I’d like to wrestle every Friday — I’d like to get involved in a 6–9 month run.”"
+      ],
+      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/03/jelly-roll-wins-first-wwe-singles-match-during-327-smackdown-46.png?x90124",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "10 Video Games That Defined 2026 - Sole Retriever",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFk2d0RtcTNPRTFmbmxpM0lkUWJldmdNaHg1SXhXU0JaLVRVT2ZtZlNqWlVrYWtrUUhDVERaOVM0NDNsSGtCS3pwQVdiSE5RRG9LM3hYRUN1LW9WUXpTZTcwdzE0OWpjSzZmYTg4N3RVUTg1Wm1VNU5tdEdKcFVVYVFn?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Wed, 30 Dec 2026 22:00:00 GMT",
+      "summary": "10 Video Games That Defined 2026 Sole Retriever",
+      "content": [
+        "10 Video Games That Defined 2026 Sole Retriever"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Former USA Network Employees Detail WWE Social Posting Rules & Restrictions",
+      "link": "https://411mania.com/wrestling/former-usa-network-employees-detail-wwe-social-posting-rules-restrictions/",
+      "source": "411MANIA",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 21:59:57 +0000",
+      "summary": "The post Former USA Network Employees Detail WWE Social Posting Rules & Restrictions appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "content": [
+        "The post Former USA Network Employees Detail WWE Social Posting Rules & Restrictions appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants partner with Bob's Discount Furniture, Tunnel to Towers for Homes for the Holiday",
+      "link": "https://www.youtube.com/watch?v=Br7UeYNcZ8E",
+      "source": "YouTube • NY Giants",
+      "category": "Giants",
+      "pubDate": "2026-12-30T21:59:07+00:00",
+      "summary": "The New York Giants partnered with Bob's Discount Furniture and the Tunnel to Towers Foundation to present a fully furnished, mortgage-free home to Joanne Barkley, the widow of firefighter and 9/11 first responder Michael Barkley. Subscribe",
+      "content": [
+        "The New York Giants partnered with Bob's Discount Furniture and the Tunnel to Towers Foundation to present a fully furnished, mortgage-free home to Joanne Barkley, the widow of firefighter and 9/11 first responder Michael Barkley. Subscribe"
+      ],
+      "image": "https://i3.ytimg.com/vi/Br7UeYNcZ8E/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Jake Paul WWE In-Ring Debut Betting Odds Revealed",
+      "link": "https://www.ringsidenews.com/jake-paul-wwe-ring-debut-betting-odds-revealed/",
+      "source": "Ringside News",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 21:54:52 +0000",
+      "summary": "Logan Paul might not be the only member of his family getting booed out of WWE arenas. Oddsmakers are now entertaining the possibility of Jake Paul trading his boxing gloves for wrestling boots. BetOnline.ag has released special betting odds on whether Jake Paul will wrestle a match, listing the possibility at +500. Th",
+      "content": [
+        "Logan Paul might not be the only member of his family getting booed out of WWE arenas. Oddsmakers are now entertaining the possibility of Jake Paul trading his boxing gloves for wrestling boots.",
+        "BetOnline.ag has released special betting odds on whether Jake Paul will wrestle a match, listing the possibility at +500. Those odds translate to an implied probability of approximately 16.7%. Jake has already made a WWE appearance, but he’s never competed in an official match for the company. Considering how successfully his older brother transitioned from YouTube to professional wrestling, the possibility of Jake following in his footsteps isn’t completely ridiculous.",
+        "Back at WWE Crown Jewel in November 2022, Jake made a surprise appearance during Logan Paul’s Undisputed WWE Universal Championship match against Roman Reigns. Jake got physical with The Usos, dropping both brothers with punches while coming to Logan’s aid. But Jake has gone back and forth on whether he actually wants to wrestle. In December 2023, Jake expressed interest in becoming Logan Paul’s WWE tag team partner during an interview with MuscleManMalcolm.",
+        "“I’m trying to be his tag team partner.”",
+        "By March 2025, however, Jake had seemingly changed his tune. During an interview with Newsweek, he questioned whether his body could handle professional wrestling and expressed interest in becoming Logan’s manager instead.",
+        "“But I don’t think my body is cut out for the athleticism and the madness that the WWE takes.”"
+      ],
+      "image": "https://www.ringsidenews.com/wp-content/uploads/2025/03/jake-paul-rules-out-wwe-in-ring-career-but-has-another-role-in-mind-04.jpg?x90124",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Turning the Page to the Cowboys | Big Blue Kickoff Live | New York Giants",
+      "link": "https://www.youtube.com/watch?v=8Py2zFHXG8k",
+      "source": "YouTube • NY Giants",
+      "category": "Giants",
+      "pubDate": "2026-12-30T21:54:03+00:00",
+      "summary": "Marc Malusis and Matt Citak turn the page to the Cowboys, talk about the J.J. McCarthy news, and take calls from fans. Presented by Tri-State Cadillac. 00:00 - J.J. McCarthy news 15:00 - Lions wrap up 27:00 - Calls 36:10 - The quarterback r",
+      "content": [
+        "Marc Malusis and Matt Citak turn the page to the Cowboys, talk about the J.J. McCarthy news, and take calls from fans. Presented by Tri-State Cadillac. 00:00 - J.J. McCarthy news 15:00 - Lions wrap up 27:00 - Calls 36:10 - The quarterback r"
+      ],
+      "image": "https://i1.ytimg.com/vi/8Py2zFHXG8k/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Jets Injury Report | Week 17 vs. Vikings- Wednesday - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEVMbXd3cld6T1dzOEJXTjF5dURjTWRWMndMVDBRTEU3NnZxejZVWlZsOE44MDEwNjdrQWJYZGhVYkZobWFXMWZkaGtKVm9fZkZNYVZBbDVvUndPS3BtTktibGxkZGlpZmNFWF9UTWhON3Y0ZmhBZGhydXFzWmhsQ19pN3ZLQ2kzbnFRWUYtOWhORXJiRXc?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Wed, 30 Dec 2026 21:51:50 GMT",
+      "summary": "Jets Injury Report | Week 17 vs. Vikings- Wednesday New York Jets",
+      "content": [
+        "Jets Injury Report | Week 17 vs. Vikings- Wednesday New York Jets"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Former WWE Star Gabbi Tuft Brags About Reaching Top 0.84% of OnlyFans Creators in Just 9 Days",
+      "link": "https://www.ringsidenews.com/former-wwe-star-gabbi-tuft-brags-about-reaching-top-084-onlyfans-creators-just-9-days/",
+      "source": "Ringside News",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 21:49:37 +0000",
+      "summary": "Gabbi Tuft has been on OnlyFans for barely nine days, and she’s already flexing some serious numbers. The former WWE star claims she’s among the platform’s top 0.84% of creators, and she couldn’t resist throwing a little shade at her haters while celebrating. On December 30, 2026, Tuft took to Twitter with a screenshot",
+      "content": [
+        "Gabbi Tuft has been on OnlyFans for barely nine days, and she’s already flexing some serious numbers. The former WWE star claims she’s among the platform’s top 0.84% of creators, and she couldn’t resist throwing a little shade at her haters while celebrating.",
+        "On December 30, 2026, Tuft took to Twitter with a screenshot of her OnlyFans earnings dashboard, showing off how quickly her account has climbed the rankings. She also had a cheeky message for the people subscribing — and those who probably aren’t too happy about her success.",
+        "“TOP 0.84% of ALL creators on OnlyFans just 9 days after launching.",
+        "Thank you to all of Mommy’s good boys and girls 💋",
+        "Haters have entered the chat ”",
+        "The screenshot backed up her ranking, with a banner across the dashboard reading, “YOU ARE IN THE TOP 0.84% OF ALL CREATORS!” Below it was an earnings graph showing several spikes, including a noticeable jump toward the end of the displayed period. Tuft blacked out her actual earnings and account balances, though, so nobody’s getting a peek at how much cash she’s bringing in.",
+        "Tuft, who WWE fans will remember as Tyler Reks, launched her OnlyFans account earlier this month. She’s already celebrating her early numbers, and judging by that caption, she’s having just as much fun winding up her critics.",
+        "Bottom line: The dollar amounts might be hidden, but Tuft clearly wants everyone to see where she ranks. And with that “haters” comment, she’s practically inviting people to have something to say about it."
+      ],
+      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/former-wwe-star-gabbi-tuft-brags-about-reaching-top-0-84-of-onlyfans-creators-in-just-9-days-02.jpg?x90124",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Pat McAfee WWE In-Ring Return Betting Odds Revealed",
+      "link": "https://www.ringsidenews.com/pat-mcafee-wwe-ring-return-betting-odds-revealed/",
+      "source": "Ringside News",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 21:49:06 +0000",
+      "summary": "Pat McAfee might have sworn off professional wrestling, but apparently, the oddsmakers aren’t convinced the former NFL punter is finished running his mouth and throwing hands inside a WWE ring. BetOnline.ag has released special betting odds on whether McAfee will wrestle another match, listing the possibility at +400. ",
+      "content": [
+        "Pat McAfee might have sworn off professional wrestling, but apparently, the oddsmakers aren’t convinced the former NFL punter is finished running his mouth and throwing hands inside a WWE ring.",
+        "BetOnline.ag has released special betting odds on whether McAfee will wrestle another match, listing the possibility at +400. Those odds translate to an implied probability of 20%. The funny part is that McAfee has already gone out of his way to tell wrestling fans they’ll never have to see his face on WWE television again. Back in March 2026, McAfee addressed his lengthy absence from WWE and suggested his time with the company might be over . Of course, that didn’t stop him from returning and inserting himself into the WrestleMania 42 storyline between Randy Orton and Cody Rhodes.",
+        "McAfee subsequently promised to disappear from WWE television if Orton failed to defeat Rhodes. The Viper lost, and McAfee was left having to make good on his promise. On August 19, McAfee shut down speculation about another WWE return during an Instagram Q&A, delivering a pretty definitive message to wrestling fans.",
+        "“But no, wrestling fans can sleep soundly understanding that I will never be back over there.”",
+        "Apparently, somebody backstage didn’t get the damn memo. On December 4, Ringside News covered how WWE had scrapped an idea for a surprise Pat McAfee return at Survivor Series . The proposed scenario involved a masked individual joining the announcers at ringside before revealing himself as McAfee."
+      ],
+      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-scrapped-idea-for-surprise-pat-mcafee-return-at-survivor-series-40.jpg?x90124",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "NPR staffers share their favorite independent video games of 2026 - NPR",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXo3OEgzR3FsWENHenFDdDIwUjU4Y2pVY0dGUnd2VlgzTm02U2ZpNkNIaVNzR09uNTdxVzNmdkZkaXVDOXAwQXBmUFp3alBjWkpIV0xEZURIS0dkb0NiTk9xdUFaVV83VllPRkpMdUlHc1pWQkd0WU5kQjF5c0t5ancydjN0dHFrR3VOdHJyNnA1ZWNfcENKUC1yVU9aV09NdjVXSXVHUENheEI5ZlZV?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Wed, 30 Dec 2026 21:48:18 GMT",
+      "summary": "NPR staffers share their favorite independent video games of 2026 NPR",
+      "content": [
+        "NPR staffers share their favorite independent video games of 2026 NPR"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "\"NO F***ING DOUBT!\" Aaron Glenn Mic'd Up in 34-0 Win vs. Patriots",
+      "link": "https://www.youtube.com/watch?v=rKys8_IHAAU",
+      "source": "YouTube • NY Jets",
+      "category": "Jets",
+      "pubDate": "2026-12-30T21:43:14+00:00",
+      "summary": "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/",
+      "content": [
+        "Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://www.newyorkjets.com/"
+      ],
+      "image": "https://i3.ytimg.com/vi/rKys8_IHAAU/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Torrie Wilson Ditches Clothes for Christmas Lights in Wild Holiday Photo",
+      "link": "https://www.ringsidenews.com/torrie-wilson-ditches-clothes-christmas-lights-wild-holiday-photo/",
+      "source": "Ringside News",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 21:30:13 +0000",
+      "summary": "Torrie Wilson apparently wasn’t done celebrating Christmas — and the WWE Hall of Famer found a whole new use for those holiday decorations. On December 29, 2026, Wilson took to her Instagram Stories to share a revealing photo of herself wrapped in glowing Christmas lights while posing between two decorated trees. The 5",
+      "content": [
+        "Torrie Wilson apparently wasn’t done celebrating Christmas — and the WWE Hall of Famer found a whole new use for those holiday decorations.",
+        "On December 29, 2026, Wilson took to her Instagram Stories to share a revealing photo of herself wrapped in glowing Christmas lights while posing between two decorated trees.",
+        "The 51-year-old former WWE Superstar flashed a smile over her shoulder, showing off her physique while letting the tangled Christmas lights do most of the work. Apparently, ugly Christmas sweaters weren’t on the agenda this year.",
+        "Wilson has remained active on social media since stepping away from professional wrestling, regularly sharing fitness content, glimpses into her personal life and photos reminding fans why she was one of WWE’s most recognizable stars during the Ruthless Aggression Era.",
+        "The former WWE Diva was inducted into the WWE Hall of Fame in 2019 and has made occasional appearances for the company since retiring from full-time competition. Christmas might officially be over, but Torrie Wilson clearly isn’t ready to unplug the decorations just yet. Forget putting presents under the tree — the WWE Hall of Famer practically turned herself into one.",
+        "What do you think of Torrie Wilson’s unconventional Christmas photo? Would you like to see her make another appearance on WWE television? Sound off in the comments below!"
+      ],
+      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/torrie-wilson-ditches-clothes-for-christmas-lights-in-wild-holiday-photo-49.jpg?x90124",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Kenny Omega Discusses Darby Allin’s In-Ring Style & Stunts, Shares His Concerns",
+      "link": "https://411mania.com/wrestling/kenny-omega-shares-concerns-darby-allin-stunts/",
+      "source": "411MANIA",
+      "category": "AEW",
+      "pubDate": "Wed, 30 Dec 2026 21:24:13 +0000",
+      "summary": "The post Kenny Omega Discusses Darby Allin’s In-Ring Style & Stunts, Shares His Concerns appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "content": [
+        "The post Kenny Omega Discusses Darby Allin’s In-Ring Style & Stunts, Shares His Concerns appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Former WWE on USA Employee Reveals Social Media Restrictions and Backstage Secrets",
+      "link": "https://www.ringsidenews.com/former-wwe-usa-employee-reveals-social-media-restrictions-backstage-secrets/",
+      "source": "Ringside News",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 21:22:37 +0000",
+      "summary": "Imagine running a WWE social media account, getting blocked by one of the company’s biggest stars and having absolutely no idea what you did wrong. That’s apparently just one of the headaches that came with running the WWE on USA social media accounts. On December 30, 2026, former WWE on USA social media employee Kyle ",
+      "content": [
+        "Imagine running a WWE social media account, getting blocked by one of the company’s biggest stars and having absolutely no idea what you did wrong. That’s apparently just one of the headaches that came with running the WWE on USA social media accounts.",
+        "On December 30, 2026, former WWE on USA social media employee Kyle Lewis took to Twitter to spill some behind-the-scenes details about his time on the job, including restrictions involving AEW talent, unexpected television censorship and which WWE Superstars actually made his life easier.",
+        "Lewis revealed that he worked on the accounts for more than four years and was the person behind some of the account’s content celebrating WWE’s women’s division. However, there were certain rules when it came to acknowledging wrestlers who were no longer under contract.",
+        "“I did it from Nov 2021 to March 2026. I was the ‘Diva Stan.’ For throwbacks, we couldn’t tag non-contracted talent (AEW/Legends etc).”",
+        "So, if a former WWE Superstar appeared in a throwback clip but was working for AEW or simply wasn’t under contract anymore, tagging their social media account was off the table. Perhaps even more interesting was how little WWE actually intervened in the social media team’s day-to-day operations. Lewis admitted that some of the broadcast decisions that irritated wrestling fans caught the social media team off guard, too.",
+        "“Bleeped chants, shows getting cut off early were a surprise to us too. WWE didn’t give as many notes as you’d think besides…"
+      ],
+      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/former-wwe-on-usa-employee-reveals-social-media-restrictions-and-backstage-secrets-09.jpg?x90124",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "4 Giants starters return to practice before Week 17 game vs. Cowboys - Big Blue View",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVU1vRV9tOUdFa2hLQmx2Q1RJc0pyUEVSb25aQkltWWprd29PVmh3QWFkazJsWWp4NHFfS0N5Z2stYklGcFR0elFTaGlQLXJoeUxFVXVXVThYRW5xQ2VyRHdfWXZnMDdTRWVURGJmN3ZlZW10TkVrWUdaWFVuclI1dTU1SE1xVm4yOExBUXAzVlM1NTU1SjhVczFwQl9Kc0ladS1GaVFyOW9YdUNsNEdzSVVsX0tPSnB6?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Wed, 30 Dec 2026 21:19:49 GMT",
+      "summary": "4 Giants starters return to practice before Week 17 game vs. Cowboys Big Blue View",
+      "content": [
+        "4 Giants starters return to practice before Week 17 game vs. Cowboys Big Blue View"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Kevin Feige Reveals the MCU's 'Canon Map' Ahead of Its 2028 Reset - Comic Book Resources",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hV2p3cHVKZ1FYZWxjOXBCV3JvcTJEUWtSQi15OHdDVC1NY0VfamVYYXFkSG5kUUI4cXZaLUZlQjNtNkxjaUs2a1NRVXp6WVAwNTVFaW1CRUxfMV9nNFc1UXliUy1TN3o3dUlHS0htRW1kaVlIOHF4d3pFWVhpQms?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Wed, 30 Dec 2026 21:19:47 GMT",
+      "summary": "Kevin Feige Reveals the MCU's 'Canon Map' Ahead of Its 2028 Reset Comic Book Resources",
+      "content": [
+        "Kevin Feige Reveals the MCU's 'Canon Map' Ahead of Its 2028 Reset Comic Book Resources"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Stardom president addresses company’s relationship with NJPW",
+      "link": "https://www.f4wonline.com/news/other-wrestling/stardom-president-addresses-companys-relationship-with-njpw/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Wed, 30 Dec 2026 21:14:26 +0000",
+      "summary": "No longer under the same parent company, Stardom and NJPW still have a good relationship while maintaining healthy competition. Stardom President Taro Okada s poke with the media about his goals for the promotion heading into 2027. While Stardom has International ambitions, its primary objective is to become the best c",
+      "content": [
+        "No longer under the same parent company, Stardom and NJPW still have a good relationship while maintaining healthy competition.",
+        "Stardom President Taro Okada s poke with the media about his goals for the promotion heading into 2027. While Stardom has International ambitions, its primary objective is to become the best company in Japan. Okada knows that, for that to happen, Stardom would need to surpass NJPW.",
+        "“It means becoming number one among Japanese professional wrestling organizations in terms of content, scale, influence, and everything else. To be more specific, it means having the determination to surpass New Japan Pro Wrestling,” Okada said abut his primary goal for Stardom. “I declared this to President [Hiroshi] Tanahashi of New Japan in person on the last day before the company split. I would like to continue to follow in his footsteps as a good older brother, a good senior, and a good parent, and I always have the feeling that one day I must surpass him, that I must exceed him.”",
+        "Stardom is still owned by Bushiroad, a Japanese trading card and games company that owned NJPW from 2012-2026. NJPW’s sale to TV Asahi and CyberAgent was finalized at the start of July .",
+        "Tokyo Dome remains a goal for Stardom —",
+        "Being number one in Japan would mean Stardom would have to become big enough to run an event at the Tokyo Dome. Okada admits that the Tokyo Dome is still far away for Stardom, but he believes the promotion has been taking steps that will get them there faster than…"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/10/STARDOM-Pro-Wrestling-Logo-2026.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Kevin Owens Recalls WWE SmackDown Segment With Vince McMahon, How McMahon Threatened To Fire Him",
+      "link": "https://411mania.com/wrestling/kevin-owens-recalls-wwe-smackdown-segment-vince-mcmahon/",
+      "source": "411MANIA",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 21:13:44 +0000",
+      "summary": "The post Kevin Owens Recalls WWE SmackDown Segment With Vince McMahon, How McMahon Threatened To Fire Him appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "content": [
+        "The post Kevin Owens Recalls WWE SmackDown Segment With Vince McMahon, How McMahon Threatened To Fire Him appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Dominik Mysterio Shaving His Mullet or Mustache Becomes Subject of WWE Betting Odds",
+      "link": "https://www.ringsidenews.com/dominik-mysterio-shaving-his-mullet-mustache-becomes-subject-wwe-betting-odds/",
+      "source": "Ringside News",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 21:11:00 +0000",
+      "summary": "Forget championship matches, surprise returns and WrestleMania main events. WWE betting markets have officially gone off the rails because there’s now an actual gambling proposition involving Dominik Mysterio’s hair. BetOnline.ag has released special betting odds on Dirty Dom shaving either his signature mullet or must",
+      "content": [
+        "Forget championship matches, surprise returns and WrestleMania main events. WWE betting markets have officially gone off the rails because there’s now an actual gambling proposition involving Dominik Mysterio’s hair.",
+        "BetOnline.ag has released special betting odds on Dirty Dom shaving either his signature mullet or mustache, listing the possibility at +400. Those odds translate to an implied probability of 20%. Yes, somebody is actually putting odds on whether Dominik Mysterio will make a trip to the damn barber.",
+        "The mullet and mustache have become a huge part of Dominik’s transformation since turning heel in 2022. Gone are the days of the clean-cut kid standing alongside Rey Mysterio. Dirty Dom has embraced a look that draws comparisons to Eddie Guerrero while becoming one of WWE’s most recognizable villains.",
+        "Ironically, Dominik previously revealed that his famous mustache came about completely by accident . During an April 2025 appearance on the Untriggered podcast, Mysterio explained that he was running late one day and simply forgot to shave.",
+        "“The mustache was actually an accident. I got lazy, and usually I shave because I don’t like having facial hair.”",
+        "That little accident turned into an entire marketing opportunity. Dominik even entertained the idea of creating an Instagram account exclusively for his mustache during an appearance on Busted Open Radio. Even The Undertaker credited Dominik’s ridiculous mullet and mustache for helping him generate heat during an August…"
+      ],
+      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/09/dominik-mysterios-likely-direction-after-losing-aaa-mega-championship-17.jpg?x90124",
+      "type": "article",
+      "spoiler": false
+    },
     {
       "title": "WOL: AEW and NJPW stars criticize main event wrestling style, Stardom lineup change",
       "link": "https://www.f4wonline.com/news/wol-aew-and-njpw-stars-criticize-main-event-wrestling-style-stardom-lineup-change/",
@@ -521,6 +859,20 @@
       "spoiler": false
     },
     {
+      "title": "Yuya Uemura Criticizes AEW Style Of Wrestling: “AEW’s Style Is Destructive To True Professional Wrestling” - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT0x6Q1l4RndIbWlHR1h2amZJQzBUdk1HR0pqZ3JVOE5HLVQyR3dQQnhEZ1pycTNtQWdyLUE2S21aWW1NMVVxYlp4X1JJTGlWU2Q2a0oyNzhoeVl6bG9EVFJLR01sRW1FVUl4MFl3M2duckl5bXhuVk9zU3NMSzhEc3d4NFNzVUNpdWoyOTU3YVRtRktBeUJTeFI3d0pJTjNxeUtCcmVNUGNRZXBDMWR4MmxUVXU1ME1PNVp2U2IzNzlLNWFIek8yTnZVM2E1S202WFpRX2U4Z3N4TzgyQlV5UGVQV0JoTHBlNmZ1QkI3OXJaN3k2dmZIMjF3?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Wed, 30 Dec 2026 21:03:30 GMT",
+      "summary": "Yuya Uemura Criticizes AEW Style Of Wrestling: “AEW’s Style Is Destructive To True Professional Wrestling” NewsBreak: Local News & Alerts",
+      "content": [
+        "Yuya Uemura Criticizes AEW Style Of Wrestling: “AEW’s Style Is Destructive To True Professional Wrestling” NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Abdul brought the pressure 😈 #giants #nfl #football #abdulcarter #fumble #shorts #highlights",
       "link": "https://www.youtube.com/shorts/lPZtit6a_fk",
       "source": "YouTube • NY Giants",
@@ -532,6 +884,24 @@
       ],
       "image": "https://i1.ytimg.com/vi/lPZtit6a_fk/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Bad Bunny WWE Return Betting Odds Revealed",
+      "link": "https://www.ringsidenews.com/bad-bunny-wwe-return-betting-odds-revealed/",
+      "source": "Ringside News",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 20:58:09 +0000",
+      "summary": "Bad Bunny might be busy selling out stadiums and collecting music awards, but oddsmakers aren’t ruling out the possibility of the Puerto Rican superstar getting back inside a WWE ring and throwing hands again. BetOnline.ag has released special betting odds on whether Bad Bunny will wrestle another match, listing the po",
+      "content": [
+        "Bad Bunny might be busy selling out stadiums and collecting music awards, but oddsmakers aren’t ruling out the possibility of the Puerto Rican superstar getting back inside a WWE ring and throwing hands again.",
+        "BetOnline.ag has released special betting odds on whether Bad Bunny will wrestle another match, listing the possibility at +300. Those odds translate to an implied probability of 25%. Unlike some celebrities who show up in WWE, throw a terrible punch and collect a paycheck, Bad Bunny actually proved he could hang inside a wrestling ring.",
+        "The Grammy Award-winning artist made his in-ring debut at WrestleMania 37 in 2021, teaming with Damian Priest against The Miz and John Morrison. He subsequently competed in the 2022 Royal Rumble before taking things to another level against Priest in a San Juan Street Fight at WWE Backlash 2023. And there’s already been plenty of talk about getting Bad Bunny back in the ring. Back in October 2025, Damian Priest revealed that Bad Bunny was ready to wrestle again during an interview with TMZ Sports, explaining that scheduling was the biggest obstacle.",
+        "“He still has that itch. He loves our business, and he’s had more than enough time to recover since our match.”",
+        "Then there’s Logan Paul, who has expressed interest in facing Bad Bunny. Even Cody Rhodes publicly backed the idea of a match between the two back in February 2026. But WWE might not be the only destination for Bad Bunny’s wrestling comeback. In July, Rey Mysterio revealed that…"
+      ],
+      "image": "https://www.ringsidenews.com/wp-content/uploads/2025/07/bad-bunny-receives-open-invitation-to-make-wwe-return-43.jpg?x90124",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -568,11 +938,25 @@
       "spoiler": false
     },
     {
+      "title": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams - ABC7 New York",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVNiSWNLZHlTQkRDSXBpMUVuNzB6UDcxVThPeEdQZXhCSmNOWjBGdWxGZ1VBSlBFWncwb0ptUHJrQU10blFpd1J0UUV1T2EwNlQ3cnNDN1JjMDlET1F6R2VNMkxMUHhjZW45ZlhGekxYVkNubk5Xd3U0X2tUZEQ2MnliQ2dsY3kwdG9JcjNmVlhRLURrTDFVaV93?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Wed, 30 Dec 2026 20:41:40 GMT",
+      "summary": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams ABC7 New York",
+      "content": [
+        "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams ABC7 New York"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Jets QB Geno Smith: ‘If the Doctors Clear Me to Play, I’m Going to Go Out There’ - New York Jets",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMHdaTmF4ZWsyZnV6Zi1yc3lHd1hMVW9hT0xadVRuLUQ4WkZBSWgyR3lkbWM1UVJmYlo0enEtdGhjMG5VRXNERzNPcW1kSnRoSXRNVUpMd1ZxX2cxSnJMTHpLZ2Nkbm5PZzRkLVBMTW0tcmhRR0dHRkxIRUlQV25oZEsyVE1OZ2RPU0hBQ0xFZDM4OFR2bEthakVwcHRfYnFCekprM2hRVGVUaGg2eXpEVWVtQjZaekdMd2lOdENCVQ?oc=5",
       "source": "Jets Web Wire",
       "category": "Jets",
-      "pubDate": "Wed, 30 Dec 2026 20:41:54 GMT",
+      "pubDate": "Wed, 30 Dec 2026 20:41:25 GMT",
       "summary": "Jets QB Geno Smith: ‘If the Doctors Clear Me to Play, I’m Going to Go Out There’ New York Jets",
       "content": [
         "Jets QB Geno Smith: ‘If the Doctors Clear Me to Play, I’m Going to Go Out There’ New York Jets"
@@ -694,83 +1078,16 @@
       "spoiler": false
     },
     {
-      "title": "Vince McMahon WWE Hall of Fame Induction Betting Odds Revealed",
-      "link": "https://www.ringsidenews.com/vince-mcmahon-wwe-hall-fame-induction-betting-odds-revealed/",
-      "source": "Ringside News",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 20:21:39 +0000",
-      "summary": "Vince McMahon may no longer be running WWE, but apparently, there’s now a betting market on whether the company will roll out the red carpet and hand its former boss a Hall of Fame ring. BetOnline.ag has released special betting odds on McMahon receiving a WWE Hall of Fame induction, listing the possibility at +700. Th",
+      "title": "Jets' Geno Smith says Patriots' low hit that injured his knee 'has no place in the game' - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGkwWFp0SUFvbVpZRkxTOWdPcExZSEhTaF9uWmtyRkJSdFpEY2JHXzFnWGdMXzRzdHYyVVd4OENNbERhUmxzYmIxZ1UxNnEzSlhIa1dEZmY5ajI0SEE4NXByUTdZZEdTbVlYbHRmSFFYMjNFdF9OTGhhRHcxXzUtTHh5bEFDU3NGdF9hbVNHdDFiRFBjS3pN0gGcAUFVX3lxTE1DOXRYWUxCYUUwQUNaXzMyd0tuZTZ5QTVCc2xCalljbG44YTlVenZBSmIzakdwU1RfMXQ3SUVBSUtrT0FxMXNCb3c0R3RzUUJ3V2VUX25PaU1LS244UkxVNXp6LWtoTzZFY1FSQWFORGlHTzFOS3MwMjNaS1A1S1h2LXRya183RXlqTVRaQmRNMENrNnQwZEMwQXRVUA?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Wed, 30 Dec 2026 20:07:42 GMT",
+      "summary": "Jets' Geno Smith says Patriots' low hit that injured his knee 'has no place in the game' ABC News - Breaking News, Latest News and Videos",
       "content": [
-        "Vince McMahon may no longer be running WWE, but apparently, there’s now a betting market on whether the company will roll out the red carpet and hand its former boss a Hall of Fame ring.",
-        "BetOnline.ag has released special betting odds on McMahon receiving a WWE Hall of Fame induction, listing the possibility at +700. Those odds translate to an implied probability of just 12.5%.",
-        "The fact that this is even a betting market is insane considering everything that’s gone down between McMahon and WWE over the last several years. McMahon resigned from TKO in January 2024 following Janel Grant’s lawsuit, which included serious allegations of sexual abuse and trafficking. McMahon has denied the allegations.",
-        "But here’s where things get interesting. WWE actually accidentally listed Vince McMahon as a Hall of Famer back in April 2026 while promoting Stephanie McMahon’s commemorative championship belt on WWE Shop. The product description incorrectly claimed that Stephanie was joining her father and husband in the WWE Hall of Fame.",
-        "“The McMahon family has shaped sports entertainment for generations, and now Stephanie McMahon is joining her father and husband in the WWE Hall of Fame!”",
-        "There was just one glaring problem — Vince has never been inducted. Things got even more interesting during Stephanie’s actual induction ceremony when “Thank you, Vince” chants erupted throughout the venue after she acknowledged her father during her acceptance speech. Stephanie subsequently revealed that the…"
+        "Jets' Geno Smith says Patriots' low hit that injured his knee 'has no place in the game' ABC News - Breaking News, Latest News and Videos"
       ],
-      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/vince-mcmahon-wwe-hall-of-fame-induction-betting-odds-revealed-04.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Brock Lesnar WWE Comeback Betting Odds Revealed Following Retirement",
-      "link": "https://www.ringsidenews.com/brock-lesnar-wwe-comeback-betting-odds-revealed-following-retirement/",
-      "source": "Ringside News",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 20:11:53 +0000",
-      "summary": "Brock Lesnar may have retired from professional wrestling, but apparently, the oddsmakers aren’t convinced The Beast Incarnate is finished throwing people around for a living. BetOnline.ag has released special betting odds on Brock Lesnar wrestling another match, listing the possibility at +500. Those odds translate to",
-      "content": [
-        "Brock Lesnar may have retired from professional wrestling, but apparently, the oddsmakers aren’t convinced The Beast Incarnate is finished throwing people around for a living.",
-        "BetOnline.ag has released special betting odds on Brock Lesnar wrestling another match, listing the possibility at +500. Those odds translate to an implied probability of approximately 16.7%.",
-        "That’s certainly interesting considering Lesnar officially announced his retirement following his loss to Oba Femi inside Hell in a Cell at WWE SummerSlam 2026. Lesnar subsequently appeared on The Pat McAfee Show, where he made it clear that he was walking away from professional wrestling.",
-        "“I’m here today to let the world know that I am retired.”",
-        "Apparently, even hearing those words straight from Brock Lesnar’s mouth isn’t enough to completely kill the speculation surrounding another match. The betting market displays a February 1, 2027, deadline, although the complete settlement conditions aren’t visible. It’s also worth pointing out that the existence of these odds doesn’t mean WWE has anything planned for Lesnar.",
-        "With WrestleMania 43 on the horizon, speculation surrounding The Beast Incarnate’s future is unlikely to disappear anytime soon. Whether it’s another match, a special appearance or simply fans refusing to accept that he’s finished, Lesnar’s name continues to circulate.",
-        "Only in professional wrestling can a guy publicly announce his retirement and still have an entire betting market dedicated to him…"
-      ],
-      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/06/brock-lesnar-moved-back-to-wwe-active-roster-after-raw-return-24.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Danhausen Tops Pro Wrestling Tees’ 2026 Merchandise Sales After Just Two Months",
-      "link": "https://www.ringsidenews.com/danhausen-tops-pro-wrestling-tees-2026-merchandise-sales-just-two-months/",
-      "source": "Ringside News",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 20:11:50 +0000",
-      "summary": "Danhausen just beat some of wrestling’s biggest names in merchandise sales, and he’s making sure everyone knows it. The WWE star topped Pro Wrestling Tees’ 2026 best-sellers list despite being on the platform for just over two months. On December 30, 2026, Danhausen took to Twitter to celebrate the rankings, which plac",
-      "content": [
-        "Danhausen just beat some of wrestling’s biggest names in merchandise sales, and he’s making sure everyone knows it. The WWE star topped Pro Wrestling Tees’ 2026 best-sellers list despite being on the platform for just over two months.",
-        "On December 30, 2026, Danhausen took to Twitter to celebrate the rankings, which placed him ahead of Kenny Omega, Randy Savage, MJF and several other major names. He didn’t bother being modest about the achievement.",
-        "“2 months and 1 week of 2026 💸💸💸",
-        "Decimated. Eviscerated. Annihilated.”",
-        "The list had Kenny Omega in second place and Randy Savage in third, followed by Kyle Fletcher and MJF rounding out the top five. Hangman Adam Page, Will Ospreay, Sting, Swerve Strickland and Toni Storm completed the top ten.",
-        "The rest of the top 25 featured Mick Foley, Steve Austin, PAC, Brody King, Orange Cassidy, Darby Allin, Jon Moxley, Willow Nightingale, Tommaso Ciampa, Zilla Fatu, Skye Blue, Killer Kross, Kazuchika Okada, Konosuke Takeshita and Roddy Piper.",
-        "Danhausen’s merchandise success isn’t exactly new, either. Back in April, WrestleVotes Radio reported that his products were selling so quickly over WrestleMania weekend that Fanatics had to restock them several times . The company was surprised by the demand and revenue his merchandise generated.",
-        "So at this point, Danhausen might want to start charging the other wrestlers rent for living below him on that list. And knowing him, he’d probably demand the money in cash, along with a few teeth."
-      ],
-      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/danhausen-tops-pro-wrestling-tees-2026-merchandise-sales-after-just-two-months-12.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "The Rock’s WWE Retirement Becomes Subject of WrestleMania 43 Betting Odds",
-      "link": "https://www.ringsidenews.com/rocks-wwe-retirement-becomes-subject-wrestlemania-43-betting-odds/",
-      "source": "Ringside News",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 20:08:03 +0000",
-      "summary": "The Rock hasn’t officially retired from professional wrestling, but apparently, there’s already a betting market on when he’s going to put himself out to pasture. BetOnline.ag has released betting odds on whether The Final Boss will officially announce his retirement by WWE WrestleMania 43 — and the oddsmakers aren’t e",
-      "content": [
-        "The Rock hasn’t officially retired from professional wrestling, but apparently, there’s already a betting market on when he’s going to put himself out to pasture.",
-        "BetOnline.ag has released betting odds on whether The Final Boss will officially announce his retirement by WWE WrestleMania 43 — and the oddsmakers aren’t exactly buying the idea that he’s ready to call it a career. The sportsbook currently has the following odds listed:",
-        "The Rock announces his retirement: +550",
-        "The Rock does not announce his retirement: -1000",
-        "Those are some heavily lopsided odds against The Rock officially hanging up his boots. Then again, trying to figure out what Dwayne Johnson is doing with his wrestling career has practically become a full-time job.",
-        "The retirement speculation picked up steam after The Rock left his sunglasses and microphone inside the ring at WWE Survivor Series. Fans immediately started dissecting the moment like it was some sort of retirement ceremony. However, during his December 15 appearance on The Breakfast Club, Johnson poured cold water on that theory.",
-        "“No, it wasn’t an official retirement, because you never retire in wrestling.”",
-        "And that’s where things get messy. The Rock could disappear from WWE television for years without ever officially announcing his retirement. He could also show up, cut a promo, tease another match and disappear back into Hollywood before anybody figures out what the hell just happened."
-      ],
-      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/the-rocks-wrestlemania-43-status-revealed-amid-wwe-backstage-doubts-01.jpg?x90124",
+      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -958,25 +1275,6 @@
       "spoiler": false
     },
     {
-      "title": "Vince Russo Rips WWE for Phoning In Holiday Shows and Wasting The 946",
-      "link": "https://www.ringsidenews.com/vince-russo-rips-wwe-phoning-holiday-shows-wasting-946/",
-      "source": "Ringside News",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 19:56:11 +0000",
-      "summary": "Vince Russo isn’t giving WWE a free pass just because it’s the holidays. The former WWE writer believes the company barely put any effort into its Christmas and New Year’s programming — and he thinks WWE blew a golden opportunity to turn The 946 into a group fans absolutely despise. Speaking on Russo’s Brand , Russo di",
-      "content": [
-        "Vince Russo isn’t giving WWE a free pass just because it’s the holidays. The former WWE writer believes the company barely put any effort into its Christmas and New Year’s programming — and he thinks WWE blew a golden opportunity to turn The 946 into a group fans absolutely despise.",
-        "Speaking on Russo’s Brand , Russo didn’t waste any time calling out WWE’s holiday programming, claiming the company went through the motions instead of giving fans something worth tuning in for.",
-        "“It was Christmas and it was New Year’s, and you knew two things were going to happen. We were going to get their holiday shows, and they were going to phone them in. We all knew that going in.”",
-        "Russo already had an entirely different vision for the Christmas edition of SmackDown. Instead of delivering another lighthearted holiday show, he would have spent an entire week promoting a Christmas extravaganza — only to have The 946 show up and wreck the whole damn thing.",
-        "“All they freaking had to do on SmackDown was promote for the week in advance. It’s going to be a Christmas extravaganza, or a Christmas like no other, or a WWE Christmas. Come and celebrate with us, this, that and the other thing. And all you had to do, bro, is have 946 show up and destroy everything.”",
-        "And Russo wasn’t talking about knocking over a few presents. He wanted Christmas trees set on fire, the catering area taken over and the entire celebration thrown into chaos. Instead, WWE went in the opposite direction. The company leaned…"
-      ],
-      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwes-internal-reaction-to-946s-current-run-09.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Watch AEW Revolution 2026 Commentary-Free Livestream Tonight on YouTube; Revolution 2027 Tickets On Sale Now - All Elite Wrestling",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2k5bXlFR1djVW0xM0diMnA1d2x3Z3U4T2FRcmpvMlJJQnd0ZTlkZWRtS3RWOHY0Zlp0eTNZU2VvdUlIUVlOYXB0WENZbHZsTGVqbXJrZ1J2LVRIUVhjREppSk1rc0NqQlI4bGczY1FBYnI3VEdMbE04eXJpVTN5VXZLWEhTUE9uS0c3TTlWdFpvREx5SWdoM1VlcTcyMkxIcXpn?oc=5",
       "source": "AEW Web Wire",
@@ -1149,20 +1447,6 @@
       "spoiler": false
     },
     {
-      "title": "How Avengers: Doomsday Jeopardized 18 Years Of Customer Trust - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1VucDBmUnVmcTRkX0pHUUFlOEZIcmF1SDNFdUZ0RjhkN1JELUdYbzNIQmY0dDJVTlg4VGpzZHlOUXNyWFByMW9CWnIzd1BWVlRNbW16aHBIVXlYd1JLMkIwakl0NTI5eGlZVEZaTzRndThieUN5NU5GVEhKeEYtN2M4Z1h0VWI1RDIxdGM5ZUVsSEtOQ2h2UjdGRkNaTC1qbngwZm1jejJMT0NrMVBZTEpIRVlKUQ?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Wed, 30 Dec 2026 19:16:01 GMT",
-      "summary": "How Avengers: Doomsday Jeopardized 18 Years Of Customer Trust Forbes",
-      "content": [
-        "How Avengers: Doomsday Jeopardized 18 Years Of Customer Trust Forbes"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "The Godfather Charles Wright Undergoing Knee Replacement Surgery",
       "link": "https://411mania.com/wrestling/the-godfather-charles-wright-undergoing-knee-replacement-surgery/",
       "source": "411MANIA",
@@ -1192,24 +1476,6 @@
         "The RAF debut of Islam Makhachev has now been moved to the main event slot of the show, which itself is a pretty big get for the freestyle wrestling promotion. A rescheduled date for the Cejudo vs Arman bout has not been confirmed as of writing."
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/RAF-17-Henry-Cejudo-UFC.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Ric Flair Forced to Confirm He’s Alive After Website Declares Him Dead",
-      "link": "https://www.ringsidenews.com/ric-flair-forced-confirm-hes-alive-website-declares-him-dead/",
-      "source": "Ringside News",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 19:04:32 +0000",
-      "summary": "Ric Flair apparently has to add confirming his own existence to his list of things to do before the new year. The Nature Boy was declared dead by a website on December 30, 2026 — except there’s one massive problem. Ric Flair is very much alive. The insanity started when Stiffs.com, a celebrity dead pool website, incorr",
-      "content": [
-        "Ric Flair apparently has to add confirming his own existence to his list of things to do before the new year. The Nature Boy was declared dead by a website on December 30, 2026 — except there’s one massive problem. Ric Flair is very much alive.",
-        "The insanity started when Stiffs.com, a celebrity dead pool website, incorrectly listed the 77-year-old WWE Hall of Famer as having died Wednesday. Apparently, somebody jumped the gun on collecting those dead pool points. TMZ reached out to Flair himself, and The Nature Boy had a rather casual response to the news of his own demise.",
-        "“I’m great! Happy New Years.”",
-        "That’s right. Ric Flair is wishing people a Happy New Year while somebody on the internet is already trying to put him in the ground. The timing makes this whole thing even more absurd. Flair was backstage at WWE Monday Night RAW in Tampa, Florida, on December 28, hanging out with his daughter Charlotte Flair, Tatum Paxley, Bayley and Haku. His appearance was particularly interesting considering Flair had previously claimed WWE didn’t want him in its buildings because of his AEW ties .",
-        "Flair even shared photos from his backstage visit at RAW at the Benchmark International Arena, looking perfectly comfortable surrounded by his old WWE friends. Just one day later, Flair was back in the headlines when he announced that he no longer works for AEW . Apparently, clearing up his employment status wasn’t enough — now he’s having to clear up his living status, too. Hell, Flair was even…"
-      ],
-      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/10/ric-flair-claims-wwe-doesnt-want-him-in-the-building-because-of-his-aew-ties-50.jpg?x90124",
       "type": "article",
       "spoiler": false
     },
@@ -1256,20 +1522,6 @@
       "spoiler": false
     },
     {
-      "title": "GTA 6 Actor Calls Playing Video Games The \"Definition Of Wasted Time\" - EarlyGame",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRThKSUdTam5JUWUxNUJDV3JUU3ZIWUVXSDdzN2NOY3FWVll1Ul8tSzVJNFNlT1ZrZlZsR1VfZzRKRmJmS05qR2JWOFB2Ym1EMlZ6Y2UxRkVmdlZnbS15TXQ2UTN0UE41VW5Hc3pkbFZrVGt3QXhvZU1FejBqUGpQODZrT3FNNTdFVnRncnBJR1BjQ3Z2eGxsYzJFbE9HZC12TWVtSw?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Wed, 30 Dec 2026 19:00:00 GMT",
-      "summary": "GTA 6 Actor Calls Playing Video Games The \"Definition Of Wasted Time\" EarlyGame",
-      "content": [
-        "GTA 6 Actor Calls Playing Video Games The \"Definition Of Wasted Time\" EarlyGame"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Aaron Glenn defends Jets’ Geno Smith-Cade Klubnik decison: ‘Why would we disrespect him?’ - New York Post",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWRRSVR4eGhEc3dRUER5NVRqUmRQck5Xa2IxdUxxcnFBUkJadFVFTkJMUmhTUXJEUGNYQXpmOHd5NmI3ZTVDd3ZtbmRuek1pTXBSOGl6YXQ2bWtKc1ZIb3JMU2pOZE13emVlZF95c2lLZlZrRXdiNUZKWTVOeS1UWEwtRDlRNjRnZXBlclhGRnVGMl91WlFUWVRB?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -1278,6 +1530,20 @@
       "summary": "Aaron Glenn defends Jets’ Geno Smith-Cade Klubnik decison: ‘Why would we disrespect him?’ New York Post",
       "content": [
         "Aaron Glenn defends Jets’ Geno Smith-Cade Klubnik decison: ‘Why would we disrespect him?’ New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Diamond Dallas Page: I Would Think That John Cena Would Headline The 2027 WWE Hall Of Fame - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNam1CV0cwOUFRd09nbFU3S3UwbTFoam84TTdYZnNaQTl5MmY5RFFmTkhXdjZ5eVBwM05BREVIT3VhZF9fOWlUNXJfTG80YW02cEhZaGk2Z3NERWpaUWhDUWdQOGRPTEhMZmhEcnZCQ2duSXlRQjhvVTRhdFBWOUtFcnFPb0VzN2d4QXZYdXU3WV9Jc3I5b3ZOQTNvZTdvNElkazhKTzRjLXZ5Vk9iSloyRTBISHVmMFBnWVBtb1JrdzRQQ2M?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 18:55:06 GMT",
+      "summary": "Diamond Dallas Page: I Would Think That John Cena Would Headline The 2027 WWE Hall Of Fame Fightful",
+      "content": [
+        "Diamond Dallas Page: I Would Think That John Cena Would Headline The 2027 WWE Hall Of Fame Fightful"
       ],
       "image": "",
       "type": "article",
@@ -1334,7 +1600,7 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVVZzTldOVlMtWnRJZnhxcTZLRHRub1dGSXRKUlN1TFJTWDRPbHA1aDNwRkdDeTRITlptQnBqUGtLNDNVWU5tNmhTZ3JXRlRaZ05vOG41TGhfYm1qblZWQVVweTlPV2ZKbTB6dHF1TjB1ZlVKUUJVUkJDa1ZPWDBtaU5B?oc=5",
       "source": "Jets Web Wire",
       "category": "Jets",
-      "pubDate": "Wed, 30 Dec 2026 18:43:46 GMT",
+      "pubDate": "Wed, 30 Dec 2026 18:44:33 GMT",
       "summary": "How to Watch, Listen to & Stream Vikings at Jets in 2026 Week 17 Game Minnesota Vikings",
       "content": [
         "How to Watch, Listen to & Stream Vikings at Jets in 2026 Week 17 Game Minnesota Vikings"
@@ -1358,20 +1624,6 @@
       "spoiler": false
     },
     {
-      "title": "NY Jets Plotting Trade Up To No. 1 Pick in April? NFL Insider Makes Bold Prediction - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHBUcE8tbUxSc2k3eGJuWTZYaXpaT08wdURXcFNmUDVDQ1p0cmVtNlhYNjlTNUxvRTlaNUNCYXlkOV9hd2RwdlBjMnoyUUYwaS1uT1NEbGJEa0VGem5hdkJOYURQWnRUQ0dLcXhPa2dpT2w0TDRfY3FsM0N5TTZsSFFlZ2Q?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Wed, 30 Dec 2026 18:42:11 GMT",
-      "summary": "NY Jets Plotting Trade Up To No. 1 Pick in April? NFL Insider Makes Bold Prediction Yahoo Sports",
-      "content": [
-        "NY Jets Plotting Trade Up To No. 1 Pick in April? NFL Insider Makes Bold Prediction Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Jets Super Bowl champion Lee White dead at 80 - New York Post",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVRQWgzM1YydXpHTnNNWHZBeWlMYlRIcTEzZ3B2Mk1mbkw5SUtJb01tQnFsaUtZRlIybWlsQm9JQnQzWWg0UjZLWWxNMkhfNjd1WWNpZ2JiSjh2bmE5YnA3SlFQcW9XRERrVWR5M0c5SWZRb18tMzhNQlFKUmxrRXNDWTRHeDdyanM0?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -1380,41 +1632,6 @@
       "summary": "Jets Super Bowl champion Lee White dead at 80 New York Post",
       "content": [
         "Jets Super Bowl champion Lee White dead at 80 New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Kayla Braxton Frustrated With Raya Matches Who Don’t Respond or Only Want to Be Friends",
-      "link": "https://www.ringsidenews.com/kayla-braxton-frustrated-raya-matches-who-dont-respond-only-want-friends/",
-      "source": "Ringside News",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 18:37:32 +0000",
-      "summary": "Kayla Braxton is looking for a partner, not another buddy to hang out with. And she’s getting pretty fed up with men on Raya who apparently missed the part where it’s supposed to be a dating app. On December 30, 2026, the former WWE personality took to her Instagram Story to complain about her experience on the celebri",
-      "content": [
-        "Kayla Braxton is looking for a partner, not another buddy to hang out with. And she’s getting pretty fed up with men on Raya who apparently missed the part where it’s supposed to be a dating app.",
-        "On December 30, 2026, the former WWE personality took to her Instagram Story to complain about her experience on the celebrity-focused app. According to Braxton, she’s been matching with people who either don’t bother responding or tell her they’re only interested in friendship.",
-        "“I told you guys before, I’m on this dating app called Raya. And it is crazy to me the amount of people I’ll match with on this app who either never reach out or respond, or say they’re just looking for friends.”",
-        "Braxton couldn’t understand why someone would join a dating app just to make friends, especially when she’s made it clear she’s looking for a relationship.",
-        "“Do you think I’m on a dating app looking for friends? I have plenty of friends. Some say I have too many friends.”",
-        "She also shared a comparison from another man she’d been talking to, who described Raya as a shopping mall where everyone browses but nobody actually buys anything.",
-        "“This one guy I was talking to there said it’s like if you go to the mall with the intent of shopping, but you just look around and never buy anything. That’s literally what this app is.”",
-        "Braxton then delivered a message to anyone considering matching with her just to expand their social circle, making it clear she has no need for more friends."
-      ],
-      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/kayla-braxton-frustrated-with-raya-matches-who-dont-respond-or-only-want-to-be-friends-24.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets Prepare for Round 2 Against QB Kirk Cousins - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbTBTMGhzSDNzc1FKck5BeG9WQ2otVzQ4OVFnblRJQW1PeWx1UzdRQzUyRkhIUTYweVZqMEJjZk01dW1QY29fVTd4Q21wdjloTWE1V1pFUHA0MlJQTmZwMkJ2dVBIaXF0SldGSE5QQWgzcXBfY2x6enlEQnNSMjBTa3cxc0tyMEIydm5hUzJNdkhqckhSSXg4?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Wed, 30 Dec 2026 18:36:25 GMT",
-      "summary": "Jets Prepare for Round 2 Against QB Kirk Cousins New York Jets",
-      "content": [
-        "Jets Prepare for Round 2 Against QB Kirk Cousins New York Jets"
       ],
       "image": "",
       "type": "article",
@@ -1463,21 +1680,6 @@
       "spoiler": false
     },
     {
-      "title": "Kenny Omega Weighs In On Kyle Fletcher & MJF’s AEW Worlds End Brainbuster Spot, MJF Responds",
-      "link": "https://411mania.com/wrestling/kenny-omega-on-kyle-fletcher-mjf-brainbuster-spot/",
-      "source": "411MANIA",
-      "category": "AEW",
-      "pubDate": "Wed, 30 Dec 2026 18:25:16 +0000",
-      "summary": "Kenny Omega shared his take on Kyle Fletcher & MJF's risky brainbuster spot at AEW Worlds End, leading to a response from MJF. The post Kenny Omega Weighs In On Kyle Fletcher & MJF’s AEW Worlds End Brainbuster Spot, MJF Responds appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
-      "content": [
-        "Kenny Omega shared his take on Kyle Fletcher & MJF's risky brainbuster spot at AEW Worlds End, leading to a response from MJF.",
-        "The post Kenny Omega Weighs In On Kyle Fletcher & MJF’s AEW Worlds End Brainbuster Spot, MJF Responds appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Wealthy Businessman Hypes New York Jets Coaching Rumor - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDFxYU5SdERqdjYya2dlWThHRXRFOGJwUExGNTY0QkVnaDA3aUR6TnpraGY2SzVzS3JSVllLYlVnZnZMZjVxQ084MHlCUVN1bTkweWQ0QnhGNHpfQzdXckt0YXJ3Y3A0Qm03X09RaUxaOENHSzFDbV9LMTR5aU9mMWhGU1pLdFdwN0RkR2ViRG83UQ?oc=5",
       "source": "Jets Web Wire",
@@ -1486,6 +1688,20 @@
       "summary": "Wealthy Businessman Hypes New York Jets Coaching Rumor Yahoo Sports",
       "content": [
         "Wealthy Businessman Hypes New York Jets Coaching Rumor Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets List Geno Smith as 'Limited' For Wednesday Practice - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNFM0dkNhWV9hN3pyNnNFTzhRUFVON0NFZkk2NjQ1ZHdoNFBVcGxIVHZGYm5FTnZFTGVXSlJOdmRZSEY5RUQ2d2cwbTR4Z2dWU29CQUJnQ0FZdWQyTjNBcTVMNmFFR2EyNkV1YlRIUVROVzhDUkk1YzJFWE5mSzlVOExUNWY?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Wed, 30 Dec 2026 18:20:06 GMT",
+      "summary": "New York Jets List Geno Smith as 'Limited' For Wednesday Practice Yahoo Sports",
+      "content": [
+        "New York Jets List Geno Smith as 'Limited' For Wednesday Practice Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -1563,21 +1779,6 @@
       "spoiler": false
     },
     {
-      "title": "Jamie Hayter Replacing Marina Shafir In IWGP Women’s Title Match At STARDOM New Year Dream 2027",
-      "link": "https://411mania.com/wrestling/jamie-hayter-replace-marina-shafir-stardom-new-year-dream-2027/",
-      "source": "411MANIA",
-      "category": "AEW",
-      "pubDate": "Wed, 30 Dec 2026 18:14:25 +0000",
-      "summary": "Marina Shafir won't be competing for the IWGP Women’s Championship at STARDOM New Year Dream 2027 after all, with Jamie Hayter taking her place. The post Jamie Hayter Replacing Marina Shafir In IWGP Women’s Title Match At STARDOM New Year Dream 2027 appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
-      "content": [
-        "Marina Shafir won't be competing for the IWGP Women’s Championship at STARDOM New Year Dream 2027 after all, with Jamie Hayter taking her place.",
-        "The post Jamie Hayter Replacing Marina Shafir In IWGP Women’s Title Match At STARDOM New Year Dream 2027 appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Aaron Rodgers’ next team odds: Chances that future Hall-of-Famer joins Giants revealed - New York Post",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlRWeUJwLW5rY0JmU3BoOFpRVUg3UXlYM0ZWRlVXTldpZGdwZEhvS1JIS2VvUzhEaXNDSVlJMWxkMkh5VmZMcmhHalNkQ3BiTWh0bXRjWkJ5UEVjdlFWZVhIWHVpTFNrelhrUmlhM0ViWXJoYmVRWUpMZGtrNlFOdlhGUl9BT29OYWJZWXZEQlJCRXVKMEFaa010VFZCbDlNMmlDamVWaThqN2J0OVhzQTQ0SGUyZ1VwODVWYzZXWHk?oc=5",
       "source": "Giants Web Wire",
@@ -1650,15 +1851,14 @@
       "spoiler": false
     },
     {
-      "title": "Will Ospreay Reveals His Total Flight Time For 2026",
-      "link": "https://411mania.com/wrestling/will-ospreay-reveals-total-flight-time-2026/",
-      "source": "411MANIA",
-      "category": "AEW",
-      "pubDate": "Wed, 30 Dec 2026 18:02:12 +0000",
-      "summary": "Will Ospreay defined the term \"frequent flyer\" in 2026, as he revealed in a new social media post showing his total flight time. The post Will Ospreay Reveals His Total Flight Time For 2026 appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "title": "3 veteran QB replacements for Giants after J.J. McCarthy injury news - Lyndy's Sports Annuals",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX2N0QTQ5YURWVC1DUTlmdTU1Zm9sbDg2LWZSeVYyWFhTV0JELUxBYndJSWRhYXVyaU9neXEwZ0lsajV1LXlxNnFpeU9EX0VoUmxqbTN4TmxtS2tRdnVRMkx3Wnk5d1VFSXYyY3ZZaFRrR1FBRmwzemRGRzBQZkZUTXlzTGczUmhwMHpqODlmdVltek50QWFpeDlIMXlyT2ZOUzQ2Zi1SbnFfbVB0dkxhUkFB?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Wed, 30 Dec 2026 18:07:00 GMT",
+      "summary": "3 veteran QB replacements for Giants after J.J. McCarthy injury news Lyndy's Sports Annuals",
       "content": [
-        "Will Ospreay defined the term \"frequent flyer\" in 2026, as he revealed in a new social media post showing his total flight time.",
-        "The post Will Ospreay Reveals His Total Flight Time For 2026 appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+        "3 veteran QB replacements for Giants after J.J. McCarthy injury news Lyndy's Sports Annuals"
       ],
       "image": "",
       "type": "article",
@@ -1704,6 +1904,20 @@
       ],
       "image": "https://i3.ytimg.com/vi/vOE8cddjx3Q/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Every Marvel Movie and Show Confirmed for 2027 - TheWrap",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeU9SLUNXckxoVTBWT0RYZUxWUW9yX1JRYTlPTTM1UWo1eHlEeFBoRUtYaEZDOFAwN0FyR2NRZ212bVlQdU5mdmphVkpEd2tjMkNucFRfNGh4ZGNqNlJDTE11RlNxNkNUcFA1WnNxUElHQlppT1U5UGNtM05XN3YybmJ4RkhpNlFDV2hHUUhGbi1jbVU?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Wed, 30 Dec 2026 18:00:00 GMT",
+      "summary": "Every Marvel Movie and Show Confirmed for 2027 TheWrap",
+      "content": [
+        "Every Marvel Movie and Show Confirmed for 2027 TheWrap"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -1791,20 +2005,6 @@
       "spoiler": false
     },
     {
-      "title": "AMD Drivers RDNA 5 The code names for the PlayStation 6 and Sony's portable console chips have been revealed. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ05uQ2NDUHhaS3o2MGhYLWt5UE9rWFFOOVUzNldQdXozbnplYTlkcmZHR3BwRXNXUnVWQWZyMUg1Wk1vakZ3N19VemZoTXE3MERVTlNwZm44WWVjaDNsMjk0STl1Ym11MmhvdFZJd3lCVHZGU0RCbklGNE9pam9JUWhEeWxfV2QwVUZjMVpoUXVQUVJkbW9yVHVpVGUxaGU2QWU4SGxRa3NERkNlODlPSWM0UmNrdmZ0NnEwc0xEdGJfLVdo?oc=5",
-      "source": "Hardware & Handhelds",
-      "category": "Gaming",
-      "pubDate": "Wed, 30 Dec 2026 17:52:19 GMT",
-      "summary": "AMD Drivers RDNA 5 The code names for the PlayStation 6 and Sony's portable console chips have been revealed. GameGPU",
-      "content": [
-        "AMD Drivers RDNA 5 The code names for the PlayStation 6 and Sony's portable console chips have been revealed. GameGPU"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE Hall of Famer The Godfather undergoing surgery",
       "link": "https://www.f4wonline.com/news/wwe/wwe-hall-of-famer-the-godfather-undergoing-surgery/",
       "source": "F4WOnline",
@@ -1865,25 +2065,6 @@
       "spoiler": false
     },
     {
-      "title": "John Cena Asked Kevin Owens to Help Him Silence Critics Who Said He Couldn’t Wrestle",
-      "link": "https://www.ringsidenews.com/john-cena-asked-kevin-owens-help-him-silence-critics-who-said-he-couldnt-wrestle/",
-      "source": "Ringside News",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 17:31:12 +0000",
-      "summary": "John Cena had already won championships and headlined WrestleManias, but there was one criticism he apparently couldn’t shake — people saying he couldn’t wrestle. And when Kevin Owens arrived on WWE’s main roster in 2015, Cena actually asked the newcomer to help him prove those people wrong. Speaking on Tetragrammaton ",
-      "content": [
-        "John Cena had already won championships and headlined WrestleManias, but there was one criticism he apparently couldn’t shake — people saying he couldn’t wrestle. And when Kevin Owens arrived on WWE’s main roster in 2015, Cena actually asked the newcomer to help him prove those people wrong.",
-        "Speaking on Tetragrammaton with Rick Rubin , Owens recalled preparing for his first match against Cena. Normally, a newcomer would follow the veteran’s lead, but Cena flipped the script by asking Owens what he could teach him.",
-        "“If I’m wrestling John Cena, in the grand scheme of things, the way we usually do it is if you’re wrestling a veteran and a top guy, you listen to what he says. And I did do that a lot, but John was different. When I came and we had that first match, he was telling me, ‘What can you teach me?’”",
-        "Cena then explained exactly what was bothering him. Despite everything he’d accomplished, he knew fans questioned his in-ring ability and wanted to show them something different.",
-        "“Because people out there don’t think I can wrestle. I hear the criticism. Like, I’ve done everything. I’ve won all the titles. I’ve main-evented WrestleManias, all this. But people are saying he can’t really wrestle. I wanna change their mind. How do I do it? He’s like, ‘Well, tell me moves I can do. What moves do you think I could do?’”",
-        "Owens started suggesting moves, and Cena wasted no time trying them. He said fans can revisit their three televised matches from 2015 to see Cena pulling out…"
-      ],
-      "image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/john-cena-asked-kevin-owens-to-help-him-silence-critics-who-said-he-couldnt-wrestle-25.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Avengers: Doomsday is a lot like seeing old friends on a new team - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdTM5bmJNS2xYNFQ0ektvbl85NFc3SUhKR0NEalFCM1lpV3BwY3ZVWkN2MW5tTXJscXhoREhLTWpDcUxfcmFvb29mbVM3eFlTWDFvOEphM2NzQlp2WV9OZWhpMnJyVEh5Ujg2Vy0xbEU5a1ViSmM3bUVLYVpTaU9Md2d6UktTM1dNU3BDTjNmQjdsSk83bkhxckF0Uk5NVHBB?oc=5",
       "source": "Marvel Web Wire",
@@ -1926,14 +2107,14 @@
       "spoiler": false
     },
     {
-      "title": "Jets HC reveals good news on Geno Smith amid uncertain Week 17 status - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObG5YN0hHak1qckxaQkxPbHhMSUN5LWUtWExxV3dsOW9vQzJNVTFjUk54ejFzZ2xMYUQ0NVpQUGxwSzAzV2Z5azkzLXZ1b3JTLUFzMTZGMmtaY3VPQWVMdThYdHFId0dLamtQTWUxT1RaZVRiR2tGNzc0UXp4WkJZSTU0enM?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Wed, 30 Dec 2026 17:15:37 GMT",
-      "summary": "Jets HC reveals good news on Geno Smith amid uncertain Week 17 status Yahoo Sports",
+      "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) - The Hollywood Reporter",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2bFphYXR4ZGVfMkUyZ2NVNEJ4aQ?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Wed, 30 Dec 2026 17:20:21 GMT",
+      "summary": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) The Hollywood Reporter",
       "content": [
-        "Jets HC reveals good news on Geno Smith amid uncertain Week 17 status Yahoo Sports"
+        "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) The Hollywood Reporter"
       ],
       "image": "",
       "type": "article",
@@ -1972,24 +2153,10 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80UDU1eERHRGJZV3V0NGFrTVRacGlPaTFFRTRnTU1mN3l0RDBaOWVmV0hKM3ZLSElHRGxVc2h2NnZyN1JnQjJGUy1DZFg1X1ZDNnp1LV9hYnJWS2pjOWc?oc=5",
       "source": "AEW Web Wire",
       "category": "AEW",
-      "pubDate": "Wed, 30 Dec 2026 17:05:42 GMT",
+      "pubDate": "Wed, 30 Dec 2026 17:09:50 GMT",
       "summary": "AEW’s 10 best matches in 2026 The Big Lead",
       "content": [
         "AEW’s 10 best matches in 2026 The Big Lead"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "WWE Holiday Live Tour | Tue • Dec 29 | Bridgestone Arena at Nashville, TN - Wrestlenomics",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUk4WXZUYkNENnd3TkF2Qkp4Qm1rVUdyRlhJVVVwQXl6YndOck11bmlDRk1EVzlESWlFMERwQlR6X1I3SnI4NzFMd3I2NGhpX3JTU3ljRHFoRjlaWGlKRzVfNkI4UTZ0S1VuZjNfZkI4cVI1WVhxcFVlOGJjbnRHYTFwRHZPTkdFNzJzNko3TWs4N3RLQ01HZ0l1YXE4bEdYQm5oU3VjSTZhVnVaeUpOaGV2bWRKMEVjZUhvc0ZvVExNNG85WVROQQ?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 17:02:24 GMT",
-      "summary": "WWE Holiday Live Tour | Tue • Dec 29 | Bridgestone Arena at Nashville, TN Wrestlenomics",
-      "content": [
-        "WWE Holiday Live Tour | Tue • Dec 29 | Bridgestone Arena at Nashville, TN Wrestlenomics"
       ],
       "image": "",
       "type": "article",
@@ -2070,20 +2237,6 @@
       "spoiler": false
     },
     {
-      "title": "New Aaron Rodgers Rumors on Giants' Interest After J.J. McCarthy's Injury with Jameis Winston as QB1 - Bleacher Report",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVG1JMWFrbThJbENuSFJucHNrRDBjMHlCRE5Yc2VlLTJ5MElJODFVWUp3UUJXamRnVXFuWkF3dWdqZmJQVktPNHl6ODNuaG8tdUhDYVBXcVMzZXpxdk5kaTdyZzlnTkstUmFGT3Y1d0xzdkFQdUV6MG5pdkxTNm93ZU5oUzhaQkdsTlBOcE94b1IwZGhOS09xal9MeWxTcnJ3YldNbU1hdnprTjk3VFM2azRfRlFaSk9YQno4OEdyS3ZYdWxkdU1iODdB?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Wed, 30 Dec 2026 16:41:36 GMT",
-      "summary": "New Aaron Rodgers Rumors on Giants' Interest After J.J. McCarthy's Injury with Jameis Winston as QB1 Bleacher Report",
-      "content": [
-        "New Aaron Rodgers Rumors on Giants' Interest After J.J. McCarthy's Injury with Jameis Winston as QB1 Bleacher Report"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Bart Scott on 'signature' win for Jets, plus a bright future for QB Cade Klubnik? | Jets Game Plan",
       "link": "https://www.youtube.com/watch?v=EvXW7LCKfbU",
       "source": "YouTube • NY Jets 2",
@@ -2095,6 +2248,34 @@
       ],
       "image": "https://i2.ytimg.com/vi/EvXW7LCKfbU/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Moore Threads puts 96 GB on a gaming graphics AIB - Jon Peddie Research",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0RyZE53NEE5c2hBWE40bzcxZDhlaEhYd1B3RjFwa29PQUFhMjNWeEhCX2psLTYwdXNRRDE3UXE5RlZQdTlmWjZzVkhUXzlwTDIzOXFHVlZqS0g4N2lKNlVGZ1RDTnpmZEUxQTRiMU56SjJMVWlwVkFKbW1YSno0dzFmWkZHZXky?oc=5",
+      "source": "Hardware & Handhelds",
+      "category": "Gaming",
+      "pubDate": "Wed, 30 Dec 2026 16:40:12 GMT",
+      "summary": "Moore Threads puts 96 GB on a gaming graphics AIB Jon Peddie Research",
+      "content": [
+        "Moore Threads puts 96 GB on a gaming graphics AIB Jon Peddie Research"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONGk5YzEtNEVwWExvRmswbjd2T1dEcVFBUTRoTHZCelpNMmZtR250SThEck5HeTZxcVQxYzJxa0Jxdmp3YXhLRk1TWUpxelg3NmU4ZVZIVE5oZV9aYnVOT3VwMGJERjNPbUY1Ynd1Q21SblQyMjJlRWJxWXc1cDU5TFJkSHpaRkhCSjRicFY3SVNpZWtVV0dOckpEQ3NwYkF6OWlmb3M2LTZxOHIwY1drVEtMTWRmNXVENldVVzRvLVRIeTc5RWdXdXBGb0RFZVduQlZVR1c5a043Zmg4N0FNS1dGbl94REh3LTJ6YmQyTFEzQUhqN29xWVdYeTRaUTVSbUhfZTg3bXc?oc=5",
+      "source": "PC Gamer / IGN / DF",
+      "category": "Gaming",
+      "pubDate": "Wed, 30 Dec 2026 16:39:16 GMT",
+      "summary": "Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot Tom's Hardware",
+      "content": [
+        "Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot Tom's Hardware"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -2120,6 +2301,20 @@
       "summary": "What's Next in 2027: 5 New Video Games That Will Shake Things Up autoevolution",
       "content": [
         "What's Next in 2027: 5 New Video Games That Will Shake Things Up autoevolution"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Why WWE Pulled Bayley From Her Title Match With Liv Morgan at Madison Square Garden - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc05RWG41SWkxc0xfdHJGYjkzMUN5LVprUEZsTk9IZ3pVWTRuaUlTVUgzUW00eDIxLUliTG9OdnItQUJ2cXhzdVVsWnNZbkNMR2dGYXViTUFLMmUzQzE2b1hRcU9nOVhDZmFKNHRJRUZJMDk0NDZzOUQ1UVd6QW9rRlFCNkdMSFZKVlFQeA?oc=5",
+      "source": "Contracts & Gates",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 16:23:37 GMT",
+      "summary": "Why WWE Pulled Bayley From Her Title Match With Liv Morgan at Madison Square Garden Yahoo Sports",
+      "content": [
+        "Why WWE Pulled Bayley From Her Title Match With Liv Morgan at Madison Square Garden Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -2168,26 +2363,6 @@
       "spoiler": false
     },
     {
-      "title": "Avery Styles reveals his WWE contract status",
-      "link": "https://www.f4wonline.com/news/wwe/avery-styles-reveals-his-wwe-contract-status/",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 16:01:56 +0000",
-      "summary": "Though it’s not a full-time deal, Avery Styles already has some contractual ties to WWE. The son of AJ Styles began his in-ring career in 2026 and has made TNA his first pro wrestling home. Along with that, Avery is also under a WWE ID contract. He revealed the news during an appearance on Karl Anderson & Doc Gallows’ ",
-      "content": [
-        "Though it’s not a full-time deal, Avery Styles already has some contractual ties to WWE.",
-        "The son of AJ Styles began his in-ring career in 2026 and has made TNA his first pro wrestling home. Along with that, Avery is also under a WWE ID contract. He revealed the news during an appearance on Karl Anderson & Doc Gallows’ Talk’n Shop podcast that was recorded in November.",
-        "“I’m with TNA, yes. Also I have a WWE ID. I don’t know if my dad wanted me to say that, but there it is,” Avery said on the newly released podcast episode. “I think people know. I’m wrestling for the WWE ID belt, so you have to have a WWE ID to wrestle for that.”",
-        "Avery is 19 years old and wasn’t sure what he wanted to do with his life before getting into wrestling. When he first approached his father about the idea, Avery actually told AJ Styles that he wanted to be a referee. AJ thought Avery should try wrestling first, as it would give him valuable experience even if he did decide that refereeing was his ultimate path. Avery is loving wrestling so far and having a great time in TNA.",
-        "“Man, it’s awesome,” Avery said about his TNA experience. “All the guys in the back are so supportive and everything.”",
-        "Growing up as the son of AJ Styles —",
-        "When he was growing up, Avery watched a lot of TNA Wrestling and would see WWE stuff on YouTube. Avery was in fifth grade when his father won the WWE Championship for the first time after a storied career in TNA and success in Japan. A school-wide announcement was made…"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/07/Avery-Styles.png",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Avery Styles reveals his WWE contract status - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWF4MmtyX2lQblRVU1NGSE9rUFY2YUZzUG1CazlWYy02ektvT1hDem9TYThzc2xDMk1tckp6MEtGT0ZBcGhFNXQ1VVV3dlVMcG9fMjdpNjI4ODVVcTFSZ0hJZTNkYnVOVm45bVlULU0xVnhsZGZjNlNKNm1peVJ5Tl9wVnBkcEE?oc=5",
       "source": "WWE Web Wire",
@@ -2202,39 +2377,16 @@
       "spoiler": false
     },
     {
-      "title": "Year in Review: Our Favorite Video Games, Moments & More From 2026 - Crunchyroll",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWRDVW80ZHdEZW9ydlV4ejdhbTVSV2VacTMtZ3JYSXVBZU5DVHlFTGo0V2dhOGp4RTRyU1VZNmNXYjJQR1hoMG0tTDMzZ2NqdTFMNENIajFYMmRGRnpkdVJNODVVVXBJNFF3ZlBwM00tcVZ3bzBNVGFRLU40aXRLSmJCcHdzYjFEMC0zUTFZeUFuYTNLLVZUdzA3WQ?oc=5",
-      "source": "Gaming Web Wire",
+      "title": "PS3 Users Are Suggesting Some Pre-2010 Games Are Failing to Load on Original Hardware - Time Extension",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUxZSnlNWk9OUGVLVFhMd3VHZkV4X2tMVWM2M1FFLVp6Y0pucWtTT0U0d2JTX0ZsUDNpTFg5UDNIZTh5VlFFby1aRTBvNjRoWWVreTduREZ4OXdOV2JBcFhPLWdhTVViVHJZY2Y0N3lEREsyTnZud2lUajZ1elZRLUNNRUYtZTh5NEN4aGFJUjhxYVZFVnktMGc5WkZlMXc0bDRfVmQ5Y1djaTN6RkxlTXZjMmFWV2N4Y1VKVHktMmFMRXphSnVB?oc=5",
+      "source": "Hardware & Handhelds",
       "category": "Gaming",
       "pubDate": "Wed, 30 Dec 2026 16:00:00 GMT",
-      "summary": "Year in Review: Our Favorite Video Games, Moments & More From 2026 Crunchyroll",
+      "summary": "PS3 Users Are Suggesting Some Pre-2010 Games Are Failing to Load on Original Hardware Time Extension",
       "content": [
-        "Year in Review: Our Favorite Video Games, Moments & More From 2026 Crunchyroll"
+        "PS3 Users Are Suggesting Some Pre-2010 Games Are Failing to Load on Original Hardware Time Extension"
       ],
       "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "MJF says AEW’s wrestling style makes main eventing ‘close to impossible’",
-      "link": "https://www.f4wonline.com/news/aew/mjf-aew-wrestling-style-main-eventing-close-to-impossible/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Wed, 30 Dec 2026 15:59:57 +0000",
-      "summary": "In response to comments by Kenny Omega, MJF says the style of wrestling in AEW makes main eventing shows “close to impossible.” Omega told our Dave Meltzer and Garrett Gonzales on the December 29 edition of Wrestling Observer Radio that he is concerned about wrestlers taking unnecessary risks in AEW. “We have every mat",
-      "content": [
-        "In response to comments by Kenny Omega, MJF says the style of wrestling in AEW makes main eventing shows “close to impossible.”",
-        "Omega told our Dave Meltzer and Garrett Gonzales on the December 29 edition of Wrestling Observer Radio that he is concerned about wrestlers taking unnecessary risks in AEW.",
-        "“We have every match that’s going to try to steal the show up until the main event. The main event then feels like, well, we have to work with what we got because everything’s been done. And usually the lane that they choose is, we’ll have to go ultra dangerous now because we’re the main event, and I don’t think that’s necessary.”",
-        "Omega specifically referenced the brainbuster MJF took from Kyle Fletcher during the main event of AEW Worlds End:",
-        "“I really do worry. I think I jumped in the air when I saw the brainbuster through the ladder, which I think was supposed to be just a normal suplex. But yeah, those two failed trigonometry. There wasn’t enough space.”",
-        "MJF responded to Omega’s comments in a social media post on Wednesday, writing:",
-        "“He’s right. It makes main eventing close to impossible when nothing is sacred and everything’s been done infront of the live audience.”",
-        "“…and after all that. Daddy’s music hits. Thank god for big Hebrew. But yeah. Something’s gotta change.”",
-        "Earlier in the interview, Omega spoke about his concerns for the safety of wrestlers in AEW:",
-        "“I just hope that people realize how dangerous what they are doing actually is, what the possible outcomes of doing…"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/03_IN_RING_PROMO_MJF_KYLE_FLETCHER__ANDRADE___12_09_2026_020_large.jpg",
       "type": "article",
       "spoiler": false
     },
@@ -2253,20 +2405,6 @@
       "spoiler": false
     },
     {
-      "title": "Giants Get Major Aaron Rodgers Report After J.J. McCarthy Injury - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0lveGJwQ0duYVlxUVdoaXI2NDBXSVcxaTRtMVFreE9QZXMyX1VyVWRXd3dETDc3Ymx2SmJZYUFpUS0yMjF4M2RMejFOQ2UxUUhyVWxHRTlLTFVmNlNhMmNRTjRlZHBLd3ZtYjV3YjM4RGVGMmJCS29OY25kRVc5TldhZ0I3ZVQ3ck1pWlYyYw?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Wed, 30 Dec 2026 15:52:22 GMT",
-      "summary": "Giants Get Major Aaron Rodgers Report After J.J. McCarthy Injury Yahoo Sports",
-      "content": [
-        "Giants Get Major Aaron Rodgers Report After J.J. McCarthy Injury Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WWE Hall of Famer Ricky Morton hospitalized after shortness of breath, dizziness - New York Post",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUdDUW8tT2JPbUZGQmdBUm82bV9uNS15el9fQ2haUXlXbjE4c29kbFZycExwdUxSU1d2YjdSUVBfTGpkdnVjbHFvQU8ycXVoOE9MejdJdjBpbUVoVTAxb1I1RTFLRkMtRzBDMEVvMTY3eWFKZGxYZmlhclhzc2xLWTFDTF90RWdNMHlvZ1pKYllXRERMUzh3bU00U3ZtZ2t6dDdSSTVVRkFIeER4WGFGUDlyU0xOVUNk?oc=5",
       "source": "WWE Web Wire",
@@ -2275,34 +2413,6 @@
       "summary": "WWE Hall of Famer Ricky Morton hospitalized after shortness of breath, dizziness New York Post",
       "content": [
         "WWE Hall of Famer Ricky Morton hospitalized after shortness of breath, dizziness New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Russo Brothers Explain Those Major Deaths in Avengers: Doomsday - SYFY",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR00wcHUtVTBIYjV4TlRCN2VoYkdBN2I0RzBDZmk5bW5vQnZ5a0pZQ21XTlJIbGtuUXhyX2ViX0h4bDhuUTlfeEtCbVU1cjJoSS1XOW1pTDU2ejBwRG5NZ1NmWXNKZU5XSFVWWnFyaGlwenk3bkNWTnc0MUxKb0VWQkJFYVNUZUQ1R2s0SFJCb1pzMHQxRjFLZ0cwanc?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Wed, 30 Dec 2026 15:48:41 GMT",
-      "summary": "Russo Brothers Explain Those Major Deaths in Avengers: Doomsday SYFY",
-      "content": [
-        "Russo Brothers Explain Those Major Deaths in Avengers: Doomsday SYFY"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Listen, people: The New York Jets are damn good - Jets X-Factor",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVZzFjZzdEX25uelZxcENGTnBmXzVnMXNpc21kOHJIYUR0dnZfRUJmaXlCalpTeV82NW4zanZFQjBkMWllV2E0cjMyaTJOVWZTZnVBelNnMW92Zk8tLWF0ZWdKbDUwMTFoYmUtenFDa2VlM085dzY2bG9FcTZZdw?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Wed, 30 Dec 2026 15:47:57 GMT",
-      "summary": "Listen, people: The New York Jets are damn good Jets X-Factor",
-      "content": [
-        "Listen, people: The New York Jets are damn good Jets X-Factor"
       ],
       "image": "",
       "type": "article",
@@ -2331,6 +2441,20 @@
       "summary": "Are The Giants Actually Interested In Signing Aaron Rodgers? FOX Sports",
       "content": [
         "Are The Giants Actually Interested In Signing Aaron Rodgers? FOX Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "WWE Reportedly Looking to Make Women's Championship a Bigger Focus in 2027 - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWVJNallERnJxRlpBcEFwZmZDWm9yX3dLNHVzVzNaaUlQSmR2UFhnTUJUWEhiQ3Q0TWF3YXg3ZFlCZ1k0QkZobXZxMlJ5YzBxbUpwMVRKc1l2NU1PM2F0TWw5YThnMWxkOE1Xb3FrWjVLbUo4MkRsMWRIS1lnNVdEN1ZXbkxqN2laZUMzNWVSbVFuM3FJYUlRajF3NzJHeS1fdWlrbm9Jdw?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 15:19:27 GMT",
+      "summary": "WWE Reportedly Looking to Make Women's Championship a Bigger Focus in 2027 Sports Illustrated",
+      "content": [
+        "WWE Reportedly Looking to Make Women's Championship a Bigger Focus in 2027 Sports Illustrated"
       ],
       "image": "",
       "type": "article",
@@ -2407,20 +2531,6 @@
       "spoiler": false
     },
     {
-      "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) - The Hollywood Reporter",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2bFphYXR4ZGVfMkUyZ2NVNEJ4aQ?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Wed, 30 Dec 2026 14:01:08 GMT",
-      "summary": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) The Hollywood Reporter",
-      "content": [
-        "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) The Hollywood Reporter"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Wrestling Inc.'s Best Of 2026 Awards - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LZXhNYWpmaGRqYUJycnVFYTJ2SnFoX0pqX2o5VzExY1FiRnpteE9aWW9vLVZhanhfd1YxNEhuVXBpTXRTcTVxR0RSUTJyQmJuYmtyMzZVZ1p2ai1pOEliTW9Bc09YXzZPQng0ZVVsYS0xWDYxLWlV?oc=5",
       "source": "PWInsider / Fightful",
@@ -2491,28 +2601,42 @@
       "spoiler": false
     },
     {
-      "title": "Utahns are revved up to play a new Provo-based, family-friendly alternative to ‘Grand Theft Auto’ - The Salt Lake Tribune",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwRkhjWGdCSmhLeHlhTEE1UnQwblNtU1Q5enVuNzBKdmhDbkRUSC0zM0l1dnRYNGk3V0FGWFIxcTlIczlUa3FuTHVGS3ZfV3d2bmFNeTFlM0hPMHJRTEZXNERfdDJHS3RQcXppRE9FdUJoZGNVSFkxTW1pb3o?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Wed, 30 Dec 2026 13:09:31 GMT",
-      "summary": "Utahns are revved up to play a new Provo-based, family-friendly alternative to ‘Grand Theft Auto’ The Salt Lake Tribune",
+      "title": "Bayley Holds Major Leverage Amid WWE Contract Negotiations - ClutchPoints",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXhvU3JoUlRWWG1vSkxuMXdBR2JkeTdtaEJ5d0J5VFdQcXBNdFdzN1AtUWtLSl80ZnNkZnF5NlZHemh6WE9aTTVKb2NLWXFaV0FtcklrOE5sUjJ5NGgweHdqSVNjN3NqMjFVWU1CVkJybUROZWI0MWhOY1d3NVMyZW9jYzZ5VDBCWmd2d3Via1hjalRCalBlT3hXN2dPM2hMdldxYTd1SWpUVGZH?oc=5",
+      "source": "Contracts & Gates",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 13:29:34 GMT",
+      "summary": "Bayley Holds Major Leverage Amid WWE Contract Negotiations ClutchPoints",
       "content": [
-        "Utahns are revved up to play a new Provo-based, family-friendly alternative to ‘Grand Theft Auto’ The Salt Lake Tribune"
+        "Bayley Holds Major Leverage Amid WWE Contract Negotiations ClutchPoints"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Last Chance to Check PlayStation Gaming Stats via Wrap-Up 2026 - PlayStation LifeStyle",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZmRhdmFDclhqSE5FWm9wcXB5eEk3cTd6YkNUNnlWNnJmNUdWd1NFV2w0dVBLYXhrbHRleng5c1FHdU13MUpnM0ZVb1dkTnY0aWV5UHFzMzlTaGhiNGp6V1dXRzZUUEJPR3drLU5ULTJ5X2J5NWNhVXpRTHVvaFJGRXppR1cwdjhEZU9HZUljempoR3hJOHFXRE8yM19VQdIBowFBVV95cUxNdFEtOG9IYW5vMWtwTzY5V2xOMWgwdEQ0SThleXZiMDVINGUxbHVPWkpnTGgxUTdtaGFhLW16bGE2Vm8yMG1wWmhzNkphSUJqaE1ReWQ1WFVLVG01WGFuMi13UHhBSmNkRmV0SlFRQ3dTdnZBQnNGOVNrZE9mWXNBVUY5RnMxVHRWSVVMWFJ1X1hhQVlDdjhjUTRrQVhtY3ljNDFJ?oc=5",
+      "title": "'Oh My Heck!', it's a family-safe 'Grand Theft Auto'-style game set in Provo - The Salt Lake Tribune",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwRkhjWGdCSmhLeHlhTEE1UnQwblNtU1Q5enVuNzBKdmhDbkRUSC0zM0l1dnRYNGk3V0FGWFIxcTlIczlUa3FuTHVGS3ZfV3d2bmFNeTFlM0hPMHJRTEZXNERfdDJHS3RQcXppRE9FdUJoZGNVSFkxTW1pb3o?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Wed, 30 Dec 2026 13:09:31 GMT",
+      "summary": "'Oh My Heck!', it's a family-safe 'Grand Theft Auto'-style game set in Provo The Salt Lake Tribune",
+      "content": [
+        "'Oh My Heck!', it's a family-safe 'Grand Theft Auto'-style game set in Provo The Salt Lake Tribune"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Last Chance to Check PlayStation Gaming Stats via Wrap-Up 2026 - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT21yWjJBMmw3blJvZU9ycTVRMGN1RU4xRm9BUTFvalBwc0lUUHdVbGc4eklLMmpCQzBmWlM0Z3RjdDh6ZVNQbGJKRnZ1anNTRHQwQWYzRlM3alcyMVFmQWlweEdoRkhGQXVKdlFHZUpqdmZlMmdaRVUybndzdE92akJkell4X0U?oc=5",
       "source": "Hardware & Handhelds",
       "category": "Gaming",
       "pubDate": "Wed, 30 Dec 2026 13:00:00 GMT",
-      "summary": "Last Chance to Check PlayStation Gaming Stats via Wrap-Up 2026 PlayStation LifeStyle",
+      "summary": "Last Chance to Check PlayStation Gaming Stats via Wrap-Up 2026 AOL.com",
       "content": [
-        "Last Chance to Check PlayStation Gaming Stats via Wrap-Up 2026 PlayStation LifeStyle"
+        "Last Chance to Check PlayStation Gaming Stats via Wrap-Up 2026 AOL.com"
       ],
       "image": "",
       "type": "article",
@@ -2601,20 +2725,6 @@
       "spoiler": false
     },
     {
-      "title": "Bayley reportedly close to securing a lucrative deal amid WWE contract expiry rumors - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZERyTEpqYmhpU1hjaEFYa3RXMVVmaWxNaTZZYXFBandiNUkwUnBUSnZSczZUMzRjYjZMUy1pV3hvMGN1UlBMVm9wcFVrTjVKVnFkUWpEYlpLeXdmTXRFSnlxRUpaeU9QNDJtallUZEg5MWRKc0Fhb3VzZF9tUkoyUERWdmc0MW1aMFc2ckdKVlZLUkRkdUN3QU9xaFBvUGFaZVVR?oc=5",
-      "source": "Contracts & Gates",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 11:40:03 GMT",
-      "summary": "Bayley reportedly close to securing a lucrative deal amid WWE contract expiry rumors Yahoo Sports",
-      "content": [
-        "Bayley reportedly close to securing a lucrative deal amid WWE contract expiry rumors Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Where the Jets’ thumping of the Patriots ranks among the franchise’s most memorable recent wins - New York Post",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkREMG9YWDhkQVF1a0l0X19pOXB0T0pacm1LTFV1WjZSNVJzUDZwdllVYzAxT1hFTkRKaC1CanNOZnV0dWEzYlJONm1aeTJBbDM3RVE4MnRzMjQ1VXlPS1dJUW5BOXM4ajFDTnFydnNNalFKSzZLNGZBa012eHN3aHNWVDZnNVhhdDBxRUFzX1JxQ1FlSnZYY2hTUEExNl95bWJnYTlCaC1lNkE1?oc=5",
       "source": "Jets Beat / SNY / Post",
@@ -2637,6 +2747,20 @@
       "summary": "2026 Gaming Hardware Price Hikes: AI Memory Demand Hits Xbox, PlayStation, Switch 2 and PCs Windows Forum",
       "content": [
         "2026 Gaming Hardware Price Hikes: AI Memory Demand Hits Xbox, PlayStation, Switch 2 and PCs Windows Forum"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "How the Giants are leaning on their rookies to help fuel playoff push - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3FDZ0h1YWRjcElGTEFoVlJrLURnVFF3VnpqRy1lYVhkYlhqV2VEd2tLZWQtSC1wX3lmS0JuWnQxNmtjZEI2OVZkZmZiZnZJdjU4RkNiVVBaczgtdFI3eEpTczJCcXNjOHFkSVpScjVhZHZHc3VKV3pIdUNJSXctQ2pDeWRHV3hLOU5kRGtkc0l4el9BS0l6MmxIYVZWa3ZPRXVzZmJ3?oc=5",
+      "source": "Giants Beat / SNY / Post",
+      "category": "Giants",
+      "pubDate": "Wed, 30 Dec 2026 11:20:00 GMT",
+      "summary": "How the Giants are leaning on their rookies to help fuel playoff push New York Post",
+      "content": [
+        "How the Giants are leaning on their rookies to help fuel playoff push New York Post"
       ],
       "image": "",
       "type": "article",
@@ -2825,6 +2949,20 @@
       "spoiler": false
     },
     {
+      "title": "WWE Holiday Live Tour | Tue • Dec 29 | Bridgestone Arena at Nashville, TN - Wrestlenomics",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUk4WXZUYkNENnd3TkF2Qkp4Qm1rVUdyRlhJVVVwQXl6YndOck11bmlDRk1EVzlESWlFMERwQlR6X1I3SnI4NzFMd3I2NGhpX3JTU3ljRHFoRjlaWGlKRzVfNkI4UTZ0S1VuZjNfZkI4cVI1WVhxcFVlOGJjbnRHYTFwRHZPTkdFNzJzNko3TWs4N3RLQ01HZ0l1YXE4bEdYQm5oU3VjSTZhVnVaeUpOaGV2bWRKMEVjZUhvc0ZvVExNNG85WVROQQ?oc=5",
+      "source": "Contracts & Gates",
+      "category": "WWE",
+      "pubDate": "Wed, 30 Dec 2026 05:00:00 GMT",
+      "summary": "WWE Holiday Live Tour | Tue • Dec 29 | Bridgestone Arena at Nashville, TN Wrestlenomics",
+      "content": [
+        "WWE Holiday Live Tour | Tue • Dec 29 | Bridgestone Arena at Nashville, TN Wrestlenomics"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Darby Allin says people who tried to use AEW as a stepping stone to WWE have been 'washed out' - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lXeWVvQkJaVEVwcGdGZ3BWYnNoVWpNT0hBenlDa252TEwtcnlhclZsZ1VhOURiX2FYZVFiaEJoUW1oVWdHSXVKLXNET0pIT2lnN3VZcEpvREp5TVZtRG5PMXQyeHViazJoQ0NhelJPZ0FGemF6OG9pb3N2UmRsSHYzWkFRUlIxWmVvdXpqVXMyejlhMXdEWXdLOVhScl9IQnhBdzFwei1Cb3VxbDdQMk1fVWRhYTA2WHBfTldMbEF5Tk9WZ2Fz?oc=5",
       "source": "F4WOnline",
@@ -2917,20 +3055,6 @@
       "summary": "Report: New details on Bayley’s WWE contract negotiations F4W/WON",
       "content": [
         "Report: New details on Bayley’s WWE contract negotiations F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Kenny Omega has been trying to get WWE to work with AEW for years - Cageside Seats",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVzJMbS1yZVdKZEN1Rkl3Q3NJU2NwY0hiMW5ocGctVlNEMTlWeGZIRlB0TE5wanVkYTJ4ZjdZVE9pcjQ0TWQ1eWFJb1kxTzRKRFBGY0FEOXpWYkp6ZFBXcktrd1hHOUhOdlVVVmJINHJ2c0pTTnlPclNNUHdQdUFrRm1B?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Wed, 30 Dec 2026 04:13:00 GMT",
-      "summary": "Kenny Omega has been trying to get WWE to work with AEW for years Cageside Seats",
-      "content": [
-        "Kenny Omega has been trying to get WWE to work with AEW for years Cageside Seats"
       ],
       "image": "",
       "type": "article",
@@ -3313,34 +3437,6 @@
       "spoiler": false
     },
     {
-      "title": "Coach Harbaugh on the defense’s performance #giants #nfl #football #nygiants #shorts #coachharbaugh",
-      "link": "https://www.youtube.com/shorts/cfW5NcJugN8",
-      "source": "YouTube • NY Giants",
-      "category": "Giants",
-      "pubDate": "2026-12-29T22:20:16+00:00",
-      "summary": "Coach Harbaugh on the defense’s performance #giants #nfl #football #nygiants #shorts #coachharbaugh #defense Subscribe to the Giants YouTube Channel: https://bit.ly/3dcF4jo Subscribe to our Podcast Channels: https://nygnt.co/podcasts #NYGia",
-      "content": [
-        "Coach Harbaugh on the defense’s performance #giants #nfl #football #nygiants #shorts #coachharbaugh #defense Subscribe to the Giants YouTube Channel: https://bit.ly/3dcF4jo Subscribe to our Podcast Channels: https://nygnt.co/podcasts #NYGia"
-      ],
-      "image": "https://i4.ytimg.com/vi/cfW5NcJugN8/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "John Harbaugh Provides Updates on J.J. McCarthy | New York Giants",
-      "link": "https://www.youtube.com/watch?v=ctbrcbM5eoA",
-      "source": "YouTube • NY Giants",
-      "category": "Giants",
-      "pubDate": "2026-12-29T22:17:13+00:00",
-      "summary": "Head Coach John Harbaugh addresses the media Tuesday from the Quest Diagnostics Training Center. Subscribe to the Giants YouTube Channel: https://bit.ly/3dcF4jo Subscribe to our Podcast Channels: https://nygnt.co/podcasts #NYGiants #NFL #Gi",
-      "content": [
-        "Head Coach John Harbaugh addresses the media Tuesday from the Quest Diagnostics Training Center. Subscribe to the Giants YouTube Channel: https://bit.ly/3dcF4jo Subscribe to our Podcast Channels: https://nygnt.co/podcasts #NYGiants #NFL #Gi"
-      ],
-      "image": "https://i4.ytimg.com/vi/ctbrcbM5eoA/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "this QB room 🥹 #nyjets #nfl #qb",
       "link": "https://www.youtube.com/shorts/mVmgikph4XM",
       "source": "YouTube • NY Jets",
@@ -3423,6 +3519,34 @@
       "spoiler": false
     },
     {
+      "title": "NFL Week 16 betting trends: Jets stun bettors as Josh Allen shakes up MVP race - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNG5UdjhLT3BKVFFjZlpacE5aN2pDbFRyZFNJTGVvWDM2RVltVkV2dmlvMVFKTU8xcm53bFBUYXpLWTI2YWJvS1J4STM0T1hUbW1jcjNTbE0xbl85OW5JaU5sSWhQUnF5YnZBTlY5LTMwaUo4X2xoWXVGRGxOUEhUY0FNcGlRY25ua19weWFTT0J5OUdiWUNIcEJ2SVdCTTRsaTZSd19TZy1FVEl1RmNOTFc0dVViODg?oc=5",
+      "source": "Jets Beat / SNY / Post",
+      "category": "Jets",
+      "pubDate": "Tue, 29 Dec 2026 21:31:00 GMT",
+      "summary": "NFL Week 16 betting trends: Jets stun bettors as Josh Allen shakes up MVP race New York Post",
+      "content": [
+        "NFL Week 16 betting trends: Jets stun bettors as Josh Allen shakes up MVP race New York Post"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "How the NY Jets are wasting one of football’s best advantages - Jets X-Factor",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdzVMTlM3MWxnTVRxb29scG5KU3gzcTFlY3U2emw0cEk0RnBudW01cl9ZXzZfT2djNldMOGtkcmdUd2NPR1RuUGRVMlBnWTRJNjZWZmFoaHFsMzRoUVJYRGJkY05aaS0tTHlGRjJkTUtuM3FMeDZGMHk3R1lXT0pDOWNB?oc=5",
+      "source": "Jets Beat / SNY / Post",
+      "category": "Jets",
+      "pubDate": "Tue, 29 Dec 2026 21:29:44 GMT",
+      "summary": "How the NY Jets are wasting one of football’s best advantages Jets X-Factor",
+      "content": [
+        "How the NY Jets are wasting one of football’s best advantages Jets X-Factor"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "John Harbaugh leaves door ajar for Jaxson Dart return after Giants’ J.J. McCarthy injury crusher - New York Post",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemZnUkdRY0hOZGJXVTRLdVNhREpoWnRqV3RRbmg2RUlCQ2JBbmRSSVJSSDR5WjB0UGVCeDlzMmhaU1FYSXlqQVIwRENWS0hrRnRDVncyM19yZ1I3ZEp1SE5NWXpkMTE5d3Bra21TLTl1ano5NG5KRGEtTnBtRGYyN0NCREV0TWdpeXRtWThKTHo0UFNBYW5wODZDOVVjODg?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -3462,20 +3586,6 @@
       ],
       "image": "",
       "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Giants vs. Lions Review | Big Blue Kickoff Live | New York Giants",
-      "link": "https://www.youtube.com/watch?v=DdUndpra8zk",
-      "source": "YouTube • NY Giants",
-      "category": "Giants",
-      "pubDate": "2026-12-29T21:19:17+00:00",
-      "summary": "Marc Malusis and John Schmeelk review the Giants’ 17-10 loss to the Lions last night, talk about the offense, and take calls from fans. Presented by Tri-State Cadillac. 00:00 - Giants vs. Lions review 20:45 - Calls 27:50 - The Offense 36:35",
-      "content": [
-        "Marc Malusis and John Schmeelk review the Giants’ 17-10 loss to the Lions last night, talk about the offense, and take calls from fans. Presented by Tri-State Cadillac. 00:00 - Giants vs. Lions review 20:45 - Calls 27:50 - The Offense 36:35"
-      ],
-      "image": "https://i1.ytimg.com/vi/DdUndpra8zk/hqdefault.jpg",
-      "type": "video",
       "spoiler": false
     },
     {
@@ -3571,6 +3681,20 @@
       "summary": "Willie Mack gives update on his AEW status, still hopes WWE dream comes true F4W/WON",
       "content": [
         "Willie Mack gives update on his AEW status, still hopes WWE dream comes true F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Marvel Is Encouraging Repeat Viewings of Avengers: Doomsday Thanks to New Director's Commentary - IGN",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXQxNHpaZ0RYbE05QVJhNFl5c2REbmpCOWQ4SDRXYlYwaUt3QmRCVnd0YjloLUhQeXViYUwybHpwTjV4b25oQTZoVU15bjVhdkF3anczb2JhS05YSUZJZUp4amI4RmZLQXZyMEhFOTcxZXg4SmRRVmZNTk5sVC1WTU9EWEJVU1dBc2xET05HTm5ud1VCOER1OHZWNU9va3JaUzNlNEN2cmZvZ0NNS3B3V0VUNkQ0ck5KM2o2aHFNbw?oc=5",
+      "source": "Marvel Trades & Comics",
+      "category": "Marvel",
+      "pubDate": "Tue, 29 Dec 2026 19:54:31 GMT",
+      "summary": "Marvel Is Encouraging Repeat Viewings of Avengers: Doomsday Thanks to New Director's Commentary IGN",
+      "content": [
+        "Marvel Is Encouraging Repeat Viewings of Avengers: Doomsday Thanks to New Director's Commentary IGN"
       ],
       "image": "",
       "type": "article",
@@ -3769,34 +3893,6 @@
       "spoiler": false
     },
     {
-      "title": "Giants legend Eli Manning snubbed from Pro Football Hall of Fame again - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeWNSVXpuLWdQSmdiVDB3bjlhdkpvWUpQQ2pRVk9zUXhnXy0tVnlPYXVuWW5NV0ktU0Q4aFdOeS1kZmtTT0pqczk1Z0xRYUFDYTY1OFRCRTItS0I4OW04R1ZuNVNPTW5iTzFfSG9sa0VtXzdTWWVTc3pmeXZyNkZYU2x4cjM3Y09Mc2VCUDhCVmNxaEwyVFhDdWFVQlVnUWI2akE4M2VhZndkM3BZ?oc=5",
-      "source": "Giants Beat / SNY / Post",
-      "category": "Giants",
-      "pubDate": "Tue, 29 Dec 2026 18:15:00 GMT",
-      "summary": "Giants legend Eli Manning snubbed from Pro Football Hall of Fame again New York Post",
-      "content": [
-        "Giants legend Eli Manning snubbed from Pro Football Hall of Fame again New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Eli Manning once again snubbed by Pro Football Hall of voters - Big Blue View",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdUM5dGRZTF9iVFFiel8wZ0pMblFPUHBBOWhZMWFlWHZXSHRSdGtKalFvSkc3cm1tdlpOYlYwV25sNWJNZXRYOFl5ZmRhelllMXFJYkhCS2I5TXZZd2dUY2M0b2NuZG1VR3RhOEI4V2t1ZnlvcHNkWmFSY20tUkphd180S1N0U0lCNDhNQ2JyMDdxTXNjUVdleHFDVFBaa2tWRW1XLVVPWEJoQVh6UVQ4SHVUVEU0VVpkTmlOQUtpTHFOazVZMWpQRnI1SQ?oc=5",
-      "source": "Giants Beat / SNY / Post",
-      "category": "Giants",
-      "pubDate": "Tue, 29 Dec 2026 18:11:51 GMT",
-      "summary": "Eli Manning once again snubbed by Pro Football Hall of voters Big Blue View",
-      "content": [
-        "Eli Manning once again snubbed by Pro Football Hall of voters Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Andrade El Idolo Offers Advice On How To ‘Connect With Women’ - Fightful",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUDNISHR4OHNVOUVVNEVXQjlZZVc2S1dfbmRocjREX3E0MTFtWWt2S0ttallRWXVvaElYV3Z2SGVWZVY0TjBrc1NHeWZINVZZbDVsZWw3R1k3SzNSbUhwcDlNdU5QNnlqay1mT05ZVjhZbnNhbDRQT1dNRmNXcGQzeUJnbkUyMWFZejQtM2FST2tISzR5Z2ZzVTVxRQ?oc=5",
       "source": "PWInsider / Fightful",
@@ -3831,20 +3927,6 @@
       "summary": "Kevin Feige Says Marvel Studios Is Working on New Tech Called the 'Canon Map' IGN",
       "content": [
         "Kevin Feige Says Marvel Studios Is Working on New Tech Called the 'Canon Map' IGN"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Derek Carr advises NY Jets not to draft a quarterback in 2027 - Jets X-Factor",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkhLU3JfcGNFT29XcWFFbkotTzVaVG8zMHBsbTRXWTdjb2luTmtveWJDUE42YzRJek00Sk9EQlc0RFEtd2VDTEVwUFZXSkhGVm44VGg2YlFIdUZnajVUQTJ2WXE4dU92Y2VJVWdhaDIwVkczRlMxVXVhdTRYenFlc1Vzam01MUxZejlCQV90R2c4V1E?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Tue, 29 Dec 2026 18:06:02 GMT",
-      "summary": "Derek Carr advises NY Jets not to draft a quarterback in 2027 Jets X-Factor",
-      "content": [
-        "Derek Carr advises NY Jets not to draft a quarterback in 2027 Jets X-Factor"
       ],
       "image": "",
       "type": "article",
@@ -4024,6 +4106,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/Dq9EdADhjtc/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Where Jaxson Dart stands in Giants rehab after J.J. McCarthy injury update - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFdRekYtU0VXZVpjM0g5T2lZd0hwek9aSG9UMUlaNV9rckxyMjZtb1UzQnpXRmNsMm80MnZrU0NJaDRrQ1EteEdPM0tXYzVDTU5ONk9BdmliSTUwZWtmYi1VMElhdHE4Y0lRdVRDN2IzYk9tUmpsdGVVZm9nSzdvcmk5RnduUlFnWWpVbS1CVTZsVnBqMlJQdnF3TmFFUUFFWUdjM3FObmhDNmgwTlRWWGV2TmVpVW9HRUNoNQ?oc=5",
+      "source": "Giants Beat / SNY / Post",
+      "category": "Giants",
+      "pubDate": "Tue, 29 Dec 2026 15:19:00 GMT",
+      "summary": "Where Jaxson Dart stands in Giants rehab after J.J. McCarthy injury update New York Post",
+      "content": [
+        "Where Jaxson Dart stands in Giants rehab after J.J. McCarthy injury update New York Post"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -4317,20 +4413,6 @@
       "spoiler": false
     },
     {
-      "title": "Aaron Glenn Press Conference (12/28) | Week 17 | New York Jets",
-      "link": "https://www.youtube.com/watch?v=tpldgqtNaOI",
-      "source": "YouTube • NY Jets",
-      "category": "Jets",
-      "pubDate": "2026-12-29T03:53:21+00:00",
-      "summary": "HC Aaron Glenn speaks with reporters the day after the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://w",
-      "content": [
-        "HC Aaron Glenn speaks with reporters the day after the Patriots game. Subscribe to the New York Jets YT Channel: https://bit.ly/2KRtBJd For more Jets NFL Action: https://bit.ly/2rkCbal #NewYorkJets #Jets #NFL For more Jets action: https://w"
-      ],
-      "image": "https://i1.ytimg.com/vi/tpldgqtNaOI/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Spoiler: Title Change On 1/1 WWE SmackDown - Fightful",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2h5R0RFZkQzTUxjODQ2eGhQOUc5WlRuRHRGaU8zajZObFRrLU9QQlMyejlSZklhTHhQelJtQ2tXNXMtd1hoMk9yczlyY0JtVlVBMGd1WWtBZkw3aDlRakpLS3dDWmpIU3NlZGVxWG8wckVMV1BlSlRCazRnTzNLWXF4aw?oc=5",
       "source": "PWInsider / Fightful",
@@ -4353,20 +4435,6 @@
       "summary": "WWE Raw Winners, Live Grades, Reaction and Highlights From 2026 Finale Bleacher Report",
       "content": [
         "WWE Raw Winners, Live Grades, Reaction and Highlights From 2026 Finale Bleacher Report"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Geno Smith’s injury revealed with status for rest of Jets season uncertain - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMkM1N3NXVGpBcTlJTlE4X0ZsOVNvMUhvNmExWFRtNnd0d2lnaFg2elJKNVU5amFCX3BCbzJyV0VGZ0R1S2lPSnhnUHBLWi16NGQ4UFR3UUZpdkFUa3k1enRRdFQ0RllySFEya2FQWDItZ1o3d1RfOTNacXhFb3BhWVhERC15UVNfdEhFQWhNUlVWcnFQUF9raEtUNGxBaVRJc2FJel9KTnMycXZ3b3c?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Tue, 29 Dec 2026 00:11:00 GMT",
-      "summary": "Geno Smith’s injury revealed with status for rest of Jets season uncertain New York Post",
-      "content": [
-        "Geno Smith’s injury revealed with status for rest of Jets season uncertain New York Post"
       ],
       "image": "",
       "type": "article",
@@ -4536,20 +4604,6 @@
       "content": [],
       "image": "https://i2.ytimg.com/vi/eXsKYcHl-tw/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ - Variety",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmFpRTk0d3hVQ3BLVW1tQ2lfV2ZVRlJLei1XMFB6cG10MFAtYjRoMFFJdlpNdXVHeFpFeGNjNDF2UXpkdExvaGZjNUtpdk0xcUhraUZDRmNnYTh1ZS1fTV9IYTRJc0RsV3ZfRXhrMnZkdGlnRS10SkRYcHhCRmNhemYzSG44VU04UGhwREUxd04yN2NLd204YQ?oc=5",
-      "source": "Marvel Trades & Comics",
-      "category": "Marvel",
-      "pubDate": "Mon, 28 Dec 2026 16:34:00 GMT",
-      "summary": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ Variety",
-      "content": [
-        "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ Variety"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -4793,20 +4847,6 @@
       "spoiler": false
     },
     {
-      "title": "New PlayStation Hardware Releasing February 2027 - ScreenRant",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ybEVZdVhwM3J5T0dVV1A0aGY0bjZseFgxQnI5NDNsYkZlMmpvemNlRUdZemkwQ2FOdkJkdE1MRnNsb281Uy1hU1M5U2VITHREa2tKOTUwUGlHdE53NWdMUGQ3UGNsWm1TejEtaHVnRQ?oc=5",
-      "source": "Hardware & Handhelds",
-      "category": "Gaming",
-      "pubDate": "Sun, 27 Dec 2026 05:00:18 GMT",
-      "summary": "New PlayStation Hardware Releasing February 2027 ScreenRant",
-      "content": [
-        "New PlayStation Hardware Releasing February 2027 ScreenRant"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "The Cut Shane Taylor Promotions Death Riders AEW x The Onion - Fightful",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVmwxRTYxWUNkdm5JSnBaWm9QUnNEXzBUNGFVWDdieG5raml0dFdJUmtkX1dkMEpZdlF6a29Db1M2b0ZNekQzck1IeFZEdTVMZlBXR0RuMlpHNFVuQWdxMzZDcnIxRWVsMFY1MEVnWHh5Y25YcTEzNUxScnNEdlp1cmx6RE1RWWl2OUFNb0MwSTVuQWI4X0NkaXItME5mNllFWFlCeXBqRE83R0owdENrak9LSm9oa2xLd2pza2NyNVJ6a3VpTEN3NWNPT0owUUR6V1RCZHFfOU1lWThGcU5sWUxheHB1ZWRlQVE?oc=5",
       "source": "PWInsider / Fightful",
@@ -4874,20 +4914,6 @@
       ],
       "image": "https://i2.ytimg.com/vi/--GD9U0DWwc/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’ - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPU05tUXU0QVlsZHhYZjMxQkxGdVZoS01sc2hSS1V4MjlSSThmUXVtNHlVWVhuUUxMQzRFM2lkRjF4NlREdjd0am1LWXcyQUhZVXlyVDBRZFdFZEVXUzFfZnRLYTc3T0tDNk14WktwVUJzUUlaRVBnMXZXUG1rNzRzeGgxUnJzSmpKNnNvOTNGbFhzR0lycjd0TWxtRk9hc3NWUWZPLWNOZDd4WFFGcVRQdHNTRjA3ampFbWVqMlF1Tk1jTEw5VkpJWEs0ZFhXM01HY0NoaEdWUmZHQXJzaExPLVFCUEJVSG5MRTNXcnJkMWhhUjg5dEZHYXBUQVFwUmR2SmlsdURjQVpwMkR1NjlwOUtDTVJqN3pPV0psUEhFZU5VODFTbW1VejBFYmF4SFdxNWZYNFh2dUp4aVJLcENXUlRwTXlzNXlwaEpKMFQ3ZGNZckhzOHFpU01zZmpTQ0JWWE9id2lFX1V6MlVPeHNORkVzRkZkZ29RUkgxNXdZQQ?oc=5",
-      "source": "PC Gamer / IGN / DF",
-      "category": "Gaming",
-      "pubDate": "Sat, 26 Dec 2026 12:15:00 GMT",
-      "summary": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’ Tom's Hardware",
-      "content": [
-        "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’ Tom's Hardware"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -5319,20 +5345,6 @@
       "spoiler": false
     },
     {
-      "title": "AEW Revolution Tickets On Sale Today | SoFi Stadium 2027 - All Elite Wrestling",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUWVVVFhlVW50Rnd0YV9fQ3VFbVhEenJMUjNhT210V19uMWl4dTZVVGtpU01DSWVlZGZHVjVYZUU4Ymlodm42WWdjMXFQVmlUMFVyTjBsSlpKbVJFSmt1VV9wNmlVZFVpUTRXbURHc1BYM2MweWRmOUxBUUtJSDZqcDRZeUY0cjJ1SFhBQnNB?oc=5",
-      "source": "WrestleTix Wire",
-      "category": "AEW",
-      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "summary": "AEW Revolution Tickets On Sale Today | SoFi Stadium 2027 All Elite Wrestling",
-      "content": [
-        "AEW Revolution Tickets On Sale Today | SoFi Stadium 2027 All Elite Wrestling"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show - Forbes",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjluWVI2czllWFEzNDJPWF9ta2x3Q3dsUTFkdFdKVHhiYzlaTU02Z0lzRTFPYlB1LVZVMFVJRTZwMU91cGUybFRLZ0tXZllQZVdMWnlQOXo0bEN3dGNJQkpFbm9uWGFFeFhoRloyUFFwMkJEZFFoM0FQZ3FvdGh4WGI1NF9SZUJiWEJpTENzcHpfSjJfaVIyV0NIclRXRHhyNzF1aXYyX2RRMUFTN1BBazFTbUx0alFnamNvLWRSUUVTQ0pz?oc=5",
       "source": "WrestleTix Wire",
@@ -5568,6 +5580,20 @@
       ],
       "image": "https://i3.ytimg.com/vi/nktzyfQHhjA/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Louisville father surprises sons with WWE tickets after changing his life - WLKY",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFNRY2Z1c2hoTzNEbGFTdjBlS3YxdXBuSktERU1qOGdtZ005anVLVGpJbThZblR5LUJxRGpGeDkydGRpODhrM1J1WVE2dXpJVUU5NWhMM0ptbThoTFlwcE9XWkxweUQ5N0JEMWJtWHFpdG5DT2tabnJfemxHRFFLYzNncDQ4SU9qVU1V?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "WWE",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "summary": "Louisville father surprises sons with WWE tickets after changing his life WLKY",
+      "content": [
+        "Louisville father surprises sons with WWE tickets after changing his life WLKY"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
