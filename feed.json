@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-30T01:22:06.037625+00:00",
+  "updatedAt": "2026-12-30T01:28:49.695351+00:00",
   "countsByCategory": {
-    "AEW": 42,
+    "AEW": 47,
     "Gaming": 35,
-    "WWE": 93,
+    "WWE": 90,
     "Jets": 23,
     "Giants": 23,
-    "Business": 19,
-    "Marvel": 24
+    "Business": 18,
+    "Marvel": 23
   },
   "trending": [
     {
       "label": "GCW / Indie",
       "query": "GCW",
-      "count": 24
+      "count": 25
     },
     {
       "label": "Gaming / HW",
       "query": "Gaming",
-      "count": 22
+      "count": 21
     },
     {
       "label": "Jets",
@@ -33,17 +33,17 @@
     {
       "label": "Tickets / Gate",
       "query": "Tickets",
-      "count": 17
-    },
-    {
-      "label": "Doomsday / MCU",
-      "query": "Doomsday",
-      "count": 17
+      "count": 18
     },
     {
       "label": "Contracts",
       "query": "Contracts",
       "count": 17
+    },
+    {
+      "label": "Doomsday / MCU",
+      "query": "Doomsday",
+      "count": 16
     }
   ],
   "ticketBanner": {
@@ -344,73 +344,73 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 18000
       }
     ],
     "aew-dynasty-27": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 10297
       }
     ],
     "aew-grandslam-uk-27": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 10000
       }
     ],
     "aew-worldsend-27": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 14413
       }
     ],
     "aew-dynamite": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 14413
       }
     ],
     "aew-collision": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 5607
       }
     ],
     "aew-roh": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 12300
       }
     ],
     "wwe-rumble-27": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 26675
       }
     ],
     "wwe-chamber-27": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 16800
       }
     ],
     "wwe-raw": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 14413
       }
     ],
     "wwe-nxt": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 12300
       }
     ],
     "wwe-smackdown": [
       {
-        "t": "2026-12-30T01:22Z",
+        "t": "2026-12-30T01:28Z",
         "v": 13144
       }
     ]
@@ -440,8 +440,8 @@
   ],
   "ticker": [
     {
-      "title": "Ricky Morton Gives Update Following Hospitalization",
-      "link": "https://411mania.com/wrestling/ricky-morton-update-following-hospitalization-12-29-26/"
+      "title": "WOR: Kenny Omega on Wrestle Kingdom 21, Yota Tsuji, AEW 2026 run",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-kenny-omega-on-wrestle-kingdom-21-yota-tsuji-aew-2026-run/"
     },
     {
       "title": "Caleb Wilson long pass to Tre Jones for the finish - NBA.com",
@@ -506,17 +506,20 @@
   ],
   "items": [
     {
-      "title": "Ricky Morton Gives Update Following Hospitalization",
-      "link": "https://411mania.com/wrestling/ricky-morton-update-following-hospitalization-12-29-26/",
-      "source": "411MANIA",
+      "title": "WOR: Kenny Omega on Wrestle Kingdom 21, Yota Tsuji, AEW 2026 run",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-kenny-omega-on-wrestle-kingdom-21-yota-tsuji-aew-2026-run/",
+      "source": "F4WOnline",
       "category": "AEW",
-      "pubDate": "Wed, 30 Dec 2026 00:52:29 +0000",
-      "summary": "Ricky Morton had good news in an update to fans on social media following his hospitalization earlier this week. The post Ricky Morton Gives Update Following Hospitalization appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "pubDate": "Wed, 30 Dec 2026 01:23:40 +0000",
+      "summary": "Dave Meltzer and I are back on a special episode of Wrestling Observer Radio with Kenny Omega. We talked about the following: His upcoming match at Wrestle Kingdom 21 against Yota Tsuji Being thankful for New Japan Click here to listen or watch with a YouTube subscription .",
       "content": [
-        "Ricky Morton had good news in an update to fans on social media following his hospitalization earlier this week.",
-        "The post Ricky Morton Gives Update Following Hospitalization appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+        "Dave Meltzer and I are back on a special episode of Wrestling Observer Radio with Kenny Omega.",
+        "We talked about the following:",
+        "His upcoming match at Wrestle Kingdom 21 against Yota Tsuji",
+        "Being thankful for New Japan",
+        "Click here to listen or watch with a YouTube subscription ."
       ],
-      "image": "",
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/Wrestling-Observer-Radio-Thumbnail@1x.png",
       "type": "article",
       "spoiler": false
     },
@@ -926,14 +929,14 @@
       "spoiler": false
     },
     {
-      "title": "WWE Raw Viewership & Ratings Report: 12/21/2026 - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWsxMjUzSHNWM1hoRkUyVjRsaUNsZlRmd0hNUHNuckZBMDBGejhKX3VsM3N3bEZub2lBbmRlUURQbzM0a3h3ekJhRjRXRkhVQWhpMDROb1YzTldKUFZQeWFGZU1GQzN4RjEwTG9rYzFYVHhzZVNYRGo3eFN5U09NcnlNU2hnaEdW?oc=5",
+      "title": "WWE Raw Viewership & Ratings Report: 12/21/2026 - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUk0aG93dEN6aXoxZ1hKMVBfblFIYXNuQ0drVUdSRDNIV0RmZmFhaVBYdE1aSF8yU1JwLWhoejNxVTRNLVR4WTgxSE5XdG1ndlROVWJ4UGs5SEM0MVVCWmFLdTFCM0p5UHVON2tnSVZUUHhsTXJ3T0ZHeHU1VEF1YV9INWJjVjZCZVc5UV9aUlYyTDRPUUww?oc=5",
       "source": "Pro Wrestling Biz",
       "category": "WWE",
       "pubDate": "Tue, 29 Dec 2026 22:57:42 GMT",
-      "summary": "WWE Raw Viewership & Ratings Report: 12/21/2026 Wrestling Inc.",
+      "summary": "WWE Raw Viewership & Ratings Report: 12/21/2026 Yahoo Sports",
       "content": [
-        "WWE Raw Viewership & Ratings Report: 12/21/2026 Wrestling Inc."
+        "WWE Raw Viewership & Ratings Report: 12/21/2026 Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -1084,6 +1087,21 @@
       "spoiler": false
     },
     {
+      "title": "TNA Victory Road To Air As Live AMC Special In March",
+      "link": "https://411mania.com/wrestling/tna-victory-road-2027-live-amc-special-march/",
+      "source": "411MANIA",
+      "category": "AEW",
+      "pubDate": "Tue, 29 Dec 2026 22:24:45 +0000",
+      "summary": "TNA Victory Road is set to air as a live AMC, AMC+, and TNA+ special in March, as TNA announced on Tuesday. The post TNA Victory Road To Air As Live AMC Special In March appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "content": [
+        "TNA Victory Road is set to air as a live AMC, AMC+, and TNA+ special in March, as TNA announced on Tuesday.",
+        "The post TNA Victory Road To Air As Live AMC Special In March appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Grand Theft Auto 6: How to Beat Pool Streak and 8-Ball Break the Easy Way, All Pool Opponent Locations - AltChar",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQW9CUVB1Qng0REdaLXdCc3VLMmZxN0xvWmpGRy1JWWNiNlNneFotZGp4ZWlZQlBSSTBCMW5ZVHJDdVpneENfQWFBT20zVEFTMFRfTlZPZmRycGFaWGxMb2pIdkVuSm1wSlpHa0x1MG5CT3Uzd25iRkdBM3lfdWhoWER2OFlvUFlBcXA0WWdYZ2RYYzgxbWcya2g2bU5VbzNuTGNObVZ0cEk0VUFMS0R4MHcyMkZ6U2QxQl85OGNuRTl5S3BQeWtLMzNHRzRqaGgxNUVpUUxhamJUMi0y?oc=5",
       "source": "Gaming Web Wire",
@@ -1177,20 +1195,6 @@
       "summary": "John Harbaugh discusses Jaxson Dart timeline, possibility of playoff return Big Blue View",
       "content": [
         "John Harbaugh discusses Jaxson Dart timeline, possibility of playoff return Big Blue View"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Commentary Coming This Weekend While the Film Is Still in Theaters - ScreenCrush",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KMWVuSHhWZTlqNUhra3JKYkgxTjZjaV9FcDdHbEZnU0wtZlM5MjNUU2RpS1YyMzYzQXNVSGhFQnozS0RQMlEtNGRFUGpFR3hSeEcyS0VPbFpzeno1OFk5OEtfUXE3ZTM4VmtMN2pZWWU?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Tue, 29 Dec 2026 22:07:05 GMT",
-      "summary": "‘Avengers: Doomsday’ Commentary Coming This Weekend While the Film Is Still in Theaters ScreenCrush",
-      "content": [
-        "‘Avengers: Doomsday’ Commentary Coming This Weekend While the Film Is Still in Theaters ScreenCrush"
       ],
       "image": "",
       "type": "article",
@@ -1709,6 +1713,20 @@
         "WWE Raw Month-to-Date Performance (December 2026) Metric Month Avg Current Episode Diff % Global Views…"
       ],
       "image": "https://www.ringsidenews.com/wp-content/uploads/2026/02/WWE-RAW-Increase.jpg?x90124",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "MINI-MOVIE | Jets Dismantle Patriots in Heated Rivalry Game | 1JD Films - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMFJiQmg4WHMwajU1TWt5ZWxIYVVmT1VZSUZkcGRXUTZmQklZR1p1eWpMbkJDZWRzSUEyb0JGNXFlbDdfTVF3Y3QwNHJJNGM1YTlPSUtuaTM4azZoWlgxUGtjZkdLV0VoQnJrNGYtSEdBSFk1b2hSMFg0bjM2LUJqMDdrdWh3WklYUWdR?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Tue, 29 Dec 2026 20:02:12 GMT",
+      "summary": "MINI-MOVIE | Jets Dismantle Patriots in Heated Rivalry Game | 1JD Films New York Jets",
+      "content": [
+        "MINI-MOVIE | Jets Dismantle Patriots in Heated Rivalry Game | 1JD Films New York Jets"
+      ],
+      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -2284,25 +2302,6 @@
       "spoiler": false
     },
     {
-      "title": "‘It’s gonna put some butts in the seats’ – WWF RAW December 29 1998 | WON Flashback",
-      "link": "https://www.f4wonline.com/news/wwe/its-gonna-put-some-butts-in-the-seats-wwf-raw-december-29-1998-won-flashback/",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Tue, 29 Dec 2026 18:30:22 +0000",
-      "summary": "December 29 1998 was the date that Mankind/Mick Foley won the WWF Championship on Monday Night Raw is War. The show was pre-taped up against a live WCW Nitro on January 4 1999, but Tony Schiavone spoiling the result from the show taped in late 1998 (along with his now famous ‘it’s gonna put some butts in the seats’ rem",
-      "content": [
-        "December 29 1998 was the date that Mankind/Mick Foley won the WWF Championship on Monday Night Raw is War. The show was pre-taped up against a live WCW Nitro on January 4 1999, but Tony Schiavone spoiling the result from the show taped in late 1998 (along with his now famous ‘it’s gonna put some butts in the seats’ remark) and the amount of people that changed the channel to watch it, arguably ended up a more enduring story than the title win itself.",
-        "Roughly 600,000 households flipped over to watch Mrs Foley’s baby boy finally win the big one, and WWF Raw is War got a 5.7 in the television ratings compared to WCW Monday Nitro’s 5.0 that week to start 1999.",
-        "You can find Dave’s review of the matches from WWF RAW on December 29 1998 (which again aired on January 4 1999) in the January 11, 1999 Wrestling Observer Newsletter (which you can read in full with a subscription ).",
-        "Here is some of what Dave had to say about the title change and the audience jumping over to watch it:",
-        "“During the show on two occasions, the chimpanzees running WCW told Schiavone to say that Raw was taped and that Foley would be winning the title on the opposition show so don’t switch channels. Nitro was beyond awful, and he was telling people there’s a world title change going to happen on the other channel? Who runs this circus?",
-        "“He also knocked Foley, laughing about a company that would make him champ, which isn’t going to help Schiavone’s rep with wrestling fans since Foley is so universally respected.…"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/WWF-Raw-is-War-December-29-1998-Mankind.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "‘Spider-Man: Brand New Day’ Script: Read The Screenplay For Marvel Hit - Deadline",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVJzc0lkV1NkWWFHNHVTN1FQX3BGMEVJdkt3R2h1OFNWdWpsd1JhVmlZaGh3X3ZPVDYyWkZpanI4Z0xLak83WUxSYUVnX1lQYU5INHhBYktUcUpzV1R6eEZRR29oRFVTODFhSEczQ2c1QmFvbmFCMGc4aWY3a2hVWXBzZnV1V01mQnZocFZSTS1KU2pOaUNJ?oc=5",
       "source": "Marvel Trades & Comics",
@@ -2353,7 +2352,7 @@
     {
       "title": "This Forgotten Marvel Superhero Is Unlike Anything Else in Comics, and His Creation Story Is Just as Strange - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmNXcUozTFBVWElTLUNSU05JcU9WWC0wTGRfRGxpNkZHQ3Z3ak1yRFpwcWxqRFA2MXVRYVNJbTBGVjJyOFBxb0VseXhYLWQyZ2Y5TWtiSWdPSXJRUHhiY0VWQ1hfNXdob0kwcVZzV3VTcGlQVERPUzQ3QXZzeDNCYmhtU25Gd2JCLUV6UGJHM1ZUV19ieFhkTmRORGMxamFScW95ZW5WZnkxNTFLdlJFZHZGTFlOQlFCcEZfVUJvS2t1YmRTNHhTU3NNSEd3aGN6Z01RVm9yem5TQ3lXM3c?oc=5",
-      "source": "Marvel Trades & Comics",
+      "source": "Marvel Web Wire",
       "category": "Marvel",
       "pubDate": "Tue, 29 Dec 2026 18:19:00 GMT",
       "summary": "This Forgotten Marvel Superhero Is Unlike Anything Else in Comics, and His Creation Story Is Just as Strange ComicBook.com",
@@ -2415,6 +2414,20 @@
       "summary": "Eli Manning once again snubbed by Pro Football Hall of voters Big Blue View",
       "content": [
         "Eli Manning once again snubbed by Pro Football Hall of voters Big Blue View"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Andrade El Idolo Offers Advice On How To ‘Connect With Women’ - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUDNISHR4OHNVOUVVNEVXQjlZZVc2S1dfbmRocjREX3E0MTFtWWt2S0ttallRWXVvaElYV3Z2SGVWZVY0TjBrc1NHeWZINVZZbDVsZWw3R1k3SzNSbUhwcDlNdU5QNnlqay1mT05ZVjhZbnNhbDRQT1dNRmNXcGQzeUJnbkUyMWFZejQtM2FST2tISzR5Z2ZzVTVxRQ?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "AEW",
+      "pubDate": "Tue, 29 Dec 2026 18:09:56 GMT",
+      "summary": "Andrade El Idolo Offers Advice On How To ‘Connect With Women’ Fightful",
+      "content": [
+        "Andrade El Idolo Offers Advice On How To ‘Connect With Women’ Fightful"
       ],
       "image": "",
       "type": "article",
@@ -2800,6 +2813,20 @@
       "spoiler": false
     },
     {
+      "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNVWl6bmFkdUF1bm5TZTZaSHFNS3Q5RFpDSm9RNHNWTFQ5dUY2WGZqZ01jeDNiQTJFWjZ3N2R5LWhiUlQzUGE5elFzRmhfa00yVWpvU1FSZEswTXQ2RWxrQUlOWEI4dng0UVRYYjRBQ0RIQ2xweWd4ZzVxYkI0bmoyZzIzVEtyWVpOa19fV1hIdTZwQjRJZXBhbG1rSWVqQ0gzcmxUZG5HdnZ3U2tzNTVSYkNrQVQydTNGd2NiTktRYzNxZnZJYmJWNjYzX0NaX01VOXdnY1hGbmhrc1M3SmNzeEgzQzE5c1lEeU00NkMySkVOeER3VW9aeTJQNEg3bFdhZmhBNVp6alVhVmRNcnFVa2g0UW5ZQUdzOVdnTG9TZkV2a1BRVVJDVXI2TU5tNlc5NHllUFgtNHRTbHZHQWJkODgwRVBSbzJQTGNLZA?oc=5",
+      "source": "PC Gamer / IGN / DF",
+      "category": "Gaming",
+      "pubDate": "Tue, 29 Dec 2026 16:45:00 GMT",
+      "summary": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys Tom's Hardware",
+      "content": [
+        "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys Tom's Hardware"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "WWE Holiday Tour: Detroit & Nashville Lineups for Tonight’s Shows - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPejFtQXpuZjJYTm9FUlpaUURLaE9ndjUyRFFJSVRublVqNVNaVUpVdWVfUGF1Z09CUld6dUdxY29XQzVCY0FGYU8yd1JxeGhEMzZZZzdFQzBGRGl6VXhvUkNOSXBLVlNmV1pSb25LQy14bGJ0ZGI3Vk5acDNBUDY5RzJZY25rTVM3Y3JsaVNlaHNZWXhId0V4ag?oc=5",
       "source": "WWE Web Wire",
@@ -2989,20 +3016,6 @@
       ],
       "image": "https://i1.ytimg.com/vi/Dq9EdADhjtc/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "WWE Raw Takeaways: What WWE Got Right and Wrong on the Final Show of 2026 - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRXRLVmtMUzRJaVoxb1pDZ0MyMVhjU3BQNFpmOGtfRTRfLXVRV2dJWllSU3kxWTlxeTRhNC1fQW93OERFSEJ3ZENFc2lxRGFBYnNNYjJ1dWxpR19IcTd0T3F0MUxSQTVjUFZjWGR3a2xGRmlhMy1PMHFEYmh6RHBHcVVWemZ5NG4xTjlLWA?oc=5",
-      "source": "Pro Wrestling Biz",
-      "category": "WWE",
-      "pubDate": "Tue, 29 Dec 2026 15:39:34 GMT",
-      "summary": "WWE Raw Takeaways: What WWE Got Right and Wrong on the Final Show of 2026 Yahoo Sports",
-      "content": [
-        "WWE Raw Takeaways: What WWE Got Right and Wrong on the Final Show of 2026 Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -3244,6 +3257,20 @@
       "spoiler": false
     },
     {
+      "title": "MJF: Yota Tsuji Doesn’t Have A F**king Prayer Against Kenny Omega - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3pScEMtUTFlMUo2UG51REVQdy1sZ2xuQTUxSWtsUkxucHdnSndYcnN0blMteG9wN2ViaUJRVzhLOTVvdkxZRE9FQkJqQ194Nk9saXVVZTJ4c0NyeEMyOUJ0dW4tQnhoUS1mWExmbjVOSHRUanNGeUw0ZjNWb2UtRkJ6bEExMWVYVTNNMy1EdEUtS0lrQ3hTMVQzb2JxZw?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "AEW",
+      "pubDate": "Tue, 29 Dec 2026 14:04:27 GMT",
+      "summary": "MJF: Yota Tsuji Doesn’t Have A F**king Prayer Against Kenny Omega Fightful",
+      "content": [
+        "MJF: Yota Tsuji Doesn’t Have A F**king Prayer Against Kenny Omega Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "NFL: Jahmyr Gibbs stars as Detroit Lions beat New York Giants 17-10 to set up NFC North showdown against Chicago Bears - Sky Sports",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeWZxOUVVckVYWEtBYmoyd2VwazZnRFJmU3BER1ZLZzRlRENoN3NsNUxoSkQxc2xKYnJmc1pyc1pSMF9LdG93SXRzSzk4aEFsN0VoM29JU1FlWVdNZ3A4R2RKQmZ2Mi13N0diRDJFN2hISmtwc2hzT2NyM3A0bTVrU3pldW4zaENCNEtDU3VKSTBHWE9PcW5XUkg4N0F3X2ZSSkxkU2liRE9IdnAtTkFfbmo1UVpWNmlQNGNSRjdnUGZpLXpxUFNDOGRjQW50UHJhMmxaOXR2LV9xbGFENUJjdUZqQVdSazFUUkZzbGJBdEFVdk0?oc=5",
       "source": "Giants Web Wire",
@@ -3252,20 +3279,6 @@
       "summary": "NFL: Jahmyr Gibbs stars as Detroit Lions beat New York Giants 17-10 to set up NFC North showdown against Chicago Bears Sky Sports",
       "content": [
         "NFL: Jahmyr Gibbs stars as Detroit Lions beat New York Giants 17-10 to set up NFC North showdown against Chicago Bears Sky Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jets may miss out on Darian Mensah as rumors of gargantuan Miami payday swirl - The Jet Press",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLXlHeHpIZ20wcnVTXzc2QVJZMWdRVkMyaUc2V20tRnJSZWhhZFA5a0RnM1ZDOGhEeVFhT2R0TUhBcjMzQjRQcTk3UlY0Q3RhWGZnem5vRFB6dGxTbTAwRjRwWlZGaUk4d3F1UzNfb2FjbXhuSms5clQ4VEtnYjNtcFNUb09sNG5zcGN4cTJWY0tuSHloN3ozYzJoS1I5emJ5SC1wSXZaYUw?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Tue, 29 Dec 2026 14:00:00 GMT",
-      "summary": "Jets may miss out on Darian Mensah as rumors of gargantuan Miami payday swirl The Jet Press",
-      "content": [
-        "Jets may miss out on Darian Mensah as rumors of gargantuan Miami payday swirl The Jet Press"
       ],
       "image": "",
       "type": "article",
@@ -3772,6 +3785,20 @@
       "spoiler": false
     },
     {
+      "title": "WWE RAW 12/28/2026: 3 Things We Hated & 3 Things We Loved - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZF82eXA4V2JqZ2FnZzNEam9MVXRfLXptNWNQaW10NUJkNjRoOUhkUWJmekdlOVdlcmd1a1cwQkk0ZUpTbWlVZDVDcEdsRkNvQkdkdGFVTzR0RU1neW8zTEVVVXYybDE4cFNHTmE3cFYwV2NORWpVRFQ1WklLNnJRWVB6bWtRVU1oclpuR0I1dnhmNzA?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "WWE",
+      "pubDate": "Tue, 29 Dec 2026 04:53:00 GMT",
+      "summary": "WWE RAW 12/28/2026: 3 Things We Hated & 3 Things We Loved Wrestling Inc.",
+      "content": [
+        "WWE RAW 12/28/2026: 3 Things We Hated & 3 Things We Loved Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Raw results, Dec. 28, 2026: Jacob Fatu returns to attack The 946 and Seth Rollins - WWE",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPUEU0WUlnNnMtTjBZdkxvTUdsMVFMampVRE9TMHZJOGJUS3BaeEROb2xFQWxpZmtKLWVnWjhDWm1fYWxLeXZHUWxselA5ZnNuOHc?oc=5",
       "source": "Pro Wrestling Biz",
@@ -3906,20 +3933,6 @@
       "summary": "WWE Raw Winners, Live Grades, Reaction and Highlights From 2026 Finale Bleacher Report",
       "content": [
         "WWE Raw Winners, Live Grades, Reaction and Highlights From 2026 Finale Bleacher Report"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Jacob Fatu Returns, Attacks Seth Rollins On 12/28 WWE Raw - Fightful",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM09YaWhIc0ltSUF0MDcwVV85UXVNVTRBcHZsSTVqMVNMMi0xdVZOMjc2c0xsM3B4UTZGV2VTVWRtQWtqelBfUDU5clVKQ1FUc1VPeUdLbWZnWGluQTR1VVB0czVSV2duQWpOX1hVdzZEaGNYOEY5cnpHSl8yUFR3cUpNWGQwUzdocktzWFVrRkZrcVlEbDhj?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "WWE",
-      "pubDate": "Tue, 29 Dec 2026 02:30:05 GMT",
-      "summary": "Jacob Fatu Returns, Attacks Seth Rollins On 12/28 WWE Raw Fightful",
-      "content": [
-        "Jacob Fatu Returns, Attacks Seth Rollins On 12/28 WWE Raw Fightful"
       ],
       "image": "",
       "type": "article",
@@ -4133,6 +4146,20 @@
       ],
       "image": "https://i1.ytimg.com/vi/8nTj1_Ln2Z0/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Update On AEW Revolution 2027 Ticket Sales - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWtRaXQyR0lrR0dyYjlNM0JHNC1RekNZWmVucjVkOERzX0hxVnBVcUctenVITGlQSmhMQkVHMDJBNGJXN0F4N0NqdmM4Tmd5RnJ6VDlwV041RWNTaEs5T0dEODdDRGRCSzZOVTJPbDhRMHd5YmJUbzF4UTB2ZWFjd0xWVW9yWVVWZG43OXZhWTBmV0FB?oc=5",
+      "source": "Pro Wrestling Biz",
+      "category": "AEW",
+      "pubDate": "Mon, 28 Dec 2026 19:19:30 GMT",
+      "summary": "Update On AEW Revolution 2027 Ticket Sales Wrestling Inc.",
+      "content": [
+        "Update On AEW Revolution 2027 Ticket Sales Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -4414,20 +4441,6 @@
       "spoiler": false
     },
     {
-      "title": "In a year to forget for graphics cards, the AMD Radeon RX 9070 GRE is our best GPU of 2026 - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUFRtWW9peExOME9DVDdoUDEybmxsYnJWbDFCQ3p5TjJ6UHRMVXVKLVVBR1d0UW5iNDBhQjF5UmxrSmQ2RzEtbFQ5c2ZhaFR3U29yUzVkWmFleWFLS1hHXzE3dDdsd2dpZExCYzJfcUVCWFRwVFpBTkgyVWtxMkpfOHlHRnVxRGEza3M4TzZlbTRld3pSS3d2V3RSU2dfcFZCMmZFMmMxa0dKRDF4S3BkYjJsa2pfWmhVUFRqZ2xQaGtOZw?oc=5",
-      "source": "PC Gamer / IGN / DF",
-      "category": "Gaming",
-      "pubDate": "Mon, 28 Dec 2026 12:00:00 GMT",
-      "summary": "In a year to forget for graphics cards, the AMD Radeon RX 9070 GRE is our best GPU of 2026 PC Gamer",
-      "content": [
-        "In a year to forget for graphics cards, the AMD Radeon RX 9070 GRE is our best GPU of 2026 PC Gamer"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WrestleTix: AAA Live Tour | Sun • Dec 27 | Selland Arena at Fresno, CA",
       "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-aaa-live-tour-sun-dec-27-selland-arena-at-fresno-ca/",
       "source": "Wrestlenomics",
@@ -4486,20 +4499,6 @@
       "summary": "WOR: WWE MSG fallout, Cody’s wild cage dive, AEW Revolution ticket sales update F4W/WON",
       "content": [
         "WOR: WWE MSG fallout, Cody’s wild cage dive, AEW Revolution ticket sales update F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Paige Names Rhea Ripley As A Dream Match: The OG Goth Girl Against The Ultimate Goth Girl, It’d Be Incredible - Fightful",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQellyNFluZHdKU3BoUEVLczJvV3d3NHh2dUMyc1BMcUktbFpndVplMmMxeUN0TEtNZGZVYVV6cXpSdGRZZWRMeWNObE5hZkpLckZweEthb0xmTHRQTGRKLVczdDRETmhEUkg2QzZ3WFZHbE14MnJJWVhybDRPUVhuWlc3Slk5ZDNNRE9QelUzUWJtbFM0Xzg5MFZ4dVRYeG5ZZmt6UmlTWTNTblV6bHlRb2JlTGp5M3I3Ym9GZnl5Sk4wbm5fQV85dmJqYkJBc2RhNlFENHloSktxQQ?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "WWE",
-      "pubDate": "Mon, 28 Dec 2026 08:35:20 GMT",
-      "summary": "Paige Names Rhea Ripley As A Dream Match: The OG Goth Girl Against The Ultimate Goth Girl, It’d Be Incredible Fightful",
-      "content": [
-        "Paige Names Rhea Ripley As A Dream Match: The OG Goth Girl Against The Ultimate Goth Girl, It’d Be Incredible Fightful"
       ],
       "image": "",
       "type": "article",
@@ -5686,7 +5685,7 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbmxQNEJpbnAzOVdRUFpwRzlJOHViVkM0MlpPbDg3d3NHOGMwRTl5S2FURm83Qk1RS1lCTjFFd0xPdW5fblVJNjJwZlh4TGUxVGh5RVpWSEF4a2o4N1NYYzVIdXJKREFENFBWM0NHUmpKVDJvLU1fZEpXVTVpQUc1bFBTY3ZjNXZiUU11dFFvSDdoamRGUVFjU05HS1RuQzF3UWx6OUxQVTZUMy1DZXpkbGVzY0dpaHAwa1BLM3lnLUJTTlFOYjlv?oc=5",
       "source": "Collective & Indie Week",
       "category": "AEW",
-      "pubDate": "Mon, 07 Dec 2026 08:35:25 GMT",
+      "pubDate": "Mon, 07 Dec 2026 17:58:38 GMT",
       "summary": "DEFY Wrestling joins GCW’s The Collective during AEW Revolution week NewsBreak: Local News & Alerts",
       "content": [
         "DEFY Wrestling joins GCW’s The Collective during AEW Revolution week NewsBreak: Local News & Alerts"
@@ -5805,20 +5804,6 @@
       ],
       "image": "https://i3.ytimg.com/vi/6eiCJeiv3lU/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Indie Promotion Adds Show to AEW Revolution 2027 Weekend - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGJIZUNzUjVBdk0tSjJyTGxLX2tTcm5FalVwM2lOb0hyUTZKSXJ6UGRwNnV6QVlqaHdCeTdwcTExSDVkMG9BSjFlNXJ0OEQ4bUMyOGhOTmtTLUFWcVVKQkhJb0pIMUN0OXNDLXBCOWYxZXhuQ2tsb3FTdk1seXNfN25ueTZhLUloaVY3MnUyWDlpZw?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "AEW",
-      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "summary": "Indie Promotion Adds Show to AEW Revolution 2027 Weekend Yahoo Sports",
-      "content": [
-        "Indie Promotion Adds Show to AEW Revolution 2027 Weekend Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -5948,6 +5933,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVZWaktrWHFkQkNWaXUyNDBISUt0LTdBb0M0SGxsM3N0SXAzeGk0dGh2S2JDRXNNVnB4OXc3cmJaSURuNUJoWXk3aFdlc3U2dGVNOGs5MVd4QTUwLWdpdF9PZGFJaVFKRmRWUjd5MUJOQ0J6UVdUZjBobEdEZGlPMTRZbDZaeFhmSVBz?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "AEW",
+      "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
+      "summary": "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley Yahoo Sports",
+      "content": [
+        "AEW's Adam Copeland: Wrestling In Maple Leaf Gardens Was More Important Than Wembley Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Crown Jewel 2019 Revisited | Location change in Saudi | Pollock & Thurston",
       "link": "https://www.youtube.com/watch?v=Ld1ULdPYE7s",
       "source": "YouTube • Wrestlenomics",
@@ -6060,6 +6059,20 @@
       "spoiler": false
     },
     {
+      "title": "Tony Khan and Scott D’Amore team up for the streaming fight - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenZZbHE1amlCNXdjX3ZHTmZjVVlGLXJxM2lLQmxBdk13dkxBZm5yYVJZQW1pcXJzak1JVVhmV0Jua3BpYkEwb0E1NmwwNjVvaVNXQWJkSkhFa0JIUWFGRG5DNDNJSm5LUjV0OWMyVTRpa0RFVFh6djc3M1hLb19Bbkl5bFFGOTNSNVdRZ3pfTVVTNFNrZ01mOEFLTzBBazdrZDFITUxlLXhQUGNXdGNJdDF3Unh4OUNPVV9PZDNZaVU?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "AEW",
+      "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "summary": "Tony Khan and Scott D’Amore team up for the streaming fight Cageside Seats",
+      "content": [
+        "Tony Khan and Scott D’Amore team up for the streaming fight Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Maple Leaf Pro Weekly Show Set To Stream On MyAEW - Wrestling Inc.",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY25qRDNETlQwY1FESnJoUWdfRG51YjJLXy00Rm0zVk9WXzBPZDBYUmxXTTk3Ml9EM2RaY0llbXdxR3EtRmJPQkVvVkhrNVRUUU1aXzhmcDdzS3dKZHZMdE5jbGtwenh1bUx2bnV3RmJmMW5mcFQ3NFFvU01vTWwwdV9nTm1ka1JyRzdMaG9B?oc=5",
       "source": "Collective & Indie Week",
@@ -6068,20 +6081,6 @@
       "summary": "Maple Leaf Pro Weekly Show Set To Stream On MyAEW Wrestling Inc.",
       "content": [
         "Maple Leaf Pro Weekly Show Set To Stream On MyAEW Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Maple Leaf Pro Wrestling announces TV deal - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVNlaTdjODBkQS02bngyTGgxQnJpbGQ0NEs4V2MwQ3Fjb0ViaGVCLUo4WGVvdkZyT0Q0VHl5emZtRDh1am44MW1nLUtXN1Nid0VOQXZpLWN2V0JDRlZEWV95VFU0RzYyZVFRWjl6RW5TTWtvaWdJb0tQVXJVU0ZOUU14Q1dCWGNX?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Fri, 27 Mar 2026 07:00:00 GMT",
-      "summary": "Maple Leaf Pro Wrestling announces TV deal F4W/WON",
-      "content": [
-        "Maple Leaf Pro Wrestling announces TV deal F4W/WON"
       ],
       "image": "",
       "type": "article",
