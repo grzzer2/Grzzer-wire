@@ -100,7 +100,7 @@
     .tele-big strong { font-family: "Barlow Condensed", sans-serif; font-size: 46px; font-weight: 800; line-height: 1; }
     .tele-delta { font-size: 12px; font-weight: 800; color: #34d399; background: rgba(16,185,129,.14); padding: 3px 8px; border-radius: 6px; }
     .ring-wrap { position: relative; width: 54px; height: 54px; flex-shrink: 0; }
-    .ring-label { position: inset: 0; position: absolute; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; }
+    .ring-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; }
     .chart-box { position: relative; background: #090d14; border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
     .chart-tip { font-size: 10.5px; color: var(--muted); margin-bottom: 4px; display: flex; justify-content: space-between; }
     .tele-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -116,7 +116,7 @@
     .video-rail { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
     @media (max-width: 1100px) { .video-rail { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 560px) { .video-rail { grid-template-columns: 1fr; } }
-    .vcard { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+    .vcard { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; cursor: pointer; }
     .vthumb { position: relative; aspect-ratio: 16/9; background: #05070b; overflow: hidden; }
     .vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .vplay { position: absolute; left: 8px; bottom: 8px; background: rgba(7,9,13,.88); border: 1px solid rgba(255,255,255,.22); color: #fff; font-size: 10px; font-weight: 800; padding: 3px 7px; border-radius: 5px; }
@@ -228,6 +228,24 @@
     </div>
   </div>
 
+  <div class="modal-backdrop" id="videoModal" onclick="if(event.target===this)closeVideo()">
+    <div class="modal" style="max-width:860px;padding:16px;">
+      <div class="modal-head" style="margin-bottom:10px;padding-bottom:8px;">
+        <div>
+          <div class="kicker" id="videoMeta">YouTube</div>
+          <h2 id="videoTitle" style="margin:0;font-family:'Barlow Condensed',sans-serif;font-size:22px;text-transform:uppercase;"></h2>
+        </div>
+        <button class="btn-sec" onclick="closeVideo()">✕</button>
+      </div>
+      <div style="position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;">
+        <iframe id="videoFrame" src="" title="Video player" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div style="display:flex;gap:10px;margin-top:12px;">
+        <a class="btn-pri" id="videoOrig" href="#" target="_blank" rel="noopener">Open on YouTube ↗</a>
+      </div>
+    </div>
+  </div>
+
   <script>
     const FEED_URL = "./feed.json";
     const FALLBACK = {
@@ -240,15 +258,22 @@
         { label: "Giants", query: "Giants", count: 9 }
       ],
       ticketEvents: [
-        { id: "rev2027", promo: "AEW", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "2027-04-10T19:00:00-07:00", distributed: "18,021", setup: "25,358", available: "7,337", getIn: "$78.95", delta: "+378" },
+        { id: "rev2027", promo: "AEW", label: "AEW Rev", event: "AEW Revolution 2027 • SoFi Stadium", date: "2027-04-10T19:00:00-07:00", distributed: "18,821", setup: "25,358", available: "6,537", getIn: "$78.95", delta: "+800" },
         { id: "aew-dynasty-27", promo: "AEW", label: "Dynasty", event: "AEW Dynasty • M&S Bank Arena (Liverpool)", date: "2027-02-07T17:00:00Z", distributed: "—", setup: "10,297", available: "—", getIn: "—", delta: "Tracking" },
         { id: "aew-grandslam-uk-27", promo: "AEW", label: "Grand Slam", event: "AEW Grand Slam: London • The O2 Arena", date: "2027-02-10T19:00:00Z", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
         { id: "wwe-rumble-27", promo: "WWE", label: "Rumble", event: "WWE Royal Rumble • State Farm Stadium", date: "2027-02-06T15:30:00-07:00", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" },
         { id: "wm43", promo: "WWE", label: "WM 43", event: "WWE WrestleMania 43 • Riyadh", date: "2027-04-10T19:00:00+03:00", distributed: "—", setup: "—", available: "—", getIn: "—", delta: "Tracking" }
       ],
-      ticketHistory: { rev2027: [{ t: "2026-12-28T20:00Z", v: 18021 }] },
+      ticketHistory: {
+        rev2027: [
+          { t: "2026-12-24T17:00Z", v: 16944 },
+          { t: "2026-12-25T17:00Z", v: 17643 },
+          { t: "2026-12-28T20:00Z", v: 18021 },
+          { t: "2027-01-01T17:00Z", v: 18821 }
+        ]
+      },
       social: [
-        { handle: "@WrestleTix", tag: "AEW", text: "AEW Revolution 2027 (SoFi Stadium) • 18,021 distributed (+378), 25,358 setup, 7,337 available, $78.95 get-in.", link: "https://x.com/WrestleTix" },
+        { handle: "@WrestleTix", tag: "AEW", text: "AEW Revolution 2027 (SoFi Stadium) • 18,821 distributed, 25,358 setup.", link: "https://x.com/WrestleTix" },
         { handle: "@AEWTicketMap", tag: "AEW", text: "Tracking Revolution 2027 seating chart adjustments and upcoming Dynasty / Grand Slam UK presale maps.", link: "https://x.com/AEWTicketMap" },
         { handle: "@grzzer1", tag: "Wire", text: "Broadcast desk monitoring AEW, WWE, Jets/Giants, Marvel, Gaming/Hardware, and wrestling business wire updates.", link: "https://x.com/grzzer1" }
       ],
@@ -298,6 +323,27 @@
       const m = Math.floor((diff % 3600000) / 60000);
       return `${d}d ${h}h ${m}m`;
     };
+
+    function getYouTubeId(url) {
+      const m = String(url || "").match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+      return m ? m[1] : "";
+    }
+    function openVideo(link, title, source) {
+      const id = getYouTubeId(link);
+      if (!id) {
+        window.open(link, "_blank", "noopener");
+        return;
+      }
+      document.getElementById("videoMeta").textContent = source || "YouTube";
+      document.getElementById("videoTitle").textContent = title || "";
+      document.getElementById("videoOrig").href = link;
+      document.getElementById("videoFrame").src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
+      document.getElementById("videoModal").classList.add("open");
+    }
+    function closeVideo() {
+      document.getElementById("videoFrame").src = "";
+      document.getElementById("videoModal").classList.remove("open");
+    }
 
     function setDesk(desk) {
       activeDesk = desk;
@@ -457,7 +503,7 @@
       const blur = spoilerShield && isSpoiler(v) ? "spoiler-blur" : "";
       const thumb = v.image || "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg";
       return `
-        <a class="vcard spot" href="${esc(v.link)}" target="_blank" rel="noopener">
+        <a class="vcard spot" href="${esc(v.link)}" onclick="openVideo('${esc(v.link)}','${esc(v.title)}','${esc(v.source || "YouTube")}');return false;">
           <div class="vthumb">
             <img class="${blur}" src="${esc(thumb)}" alt="" loading="lazy" />
             <span class="vplay">▶ WATCH</span>
@@ -602,7 +648,7 @@
     });
     window.addEventListener("keydown", e => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openJump(); }
-      if (e.key === "Escape") { closeReader(); closeJump(); }
+      if (e.key === "Escape") { closeReader(); closeJump(); closeVideo(); }
     });
 
     const searchEl = document.getElementById("search");
