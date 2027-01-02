@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T09:31:55.309711+00:00",
+  "updatedAt": "2027-01-02T12:12:46.704436+00:00",
   "countsByCategory": {
-    "Gaming": 35,
-    "WWE": 83,
-    "Marvel": 23,
-    "AEW": 47,
+    "WWE": 84,
     "Giants": 23,
-    "Jets": 23,
-    "Business": 15
+    "Jets": 12,
+    "AEW": 55,
+    "Marvel": 23,
+    "Gaming": 35,
+    "Business": 17
   },
   "trending": [
     {
@@ -21,29 +21,29 @@
       "count": 21
     },
     {
-      "label": "Jets",
-      "query": "Jets",
-      "count": 20
-    },
-    {
       "label": "Tickets / Gate",
       "query": "Tickets",
-      "count": 16
+      "count": 17
     },
     {
       "label": "Doomsday / MCU",
       "query": "Doomsday",
-      "count": 16
+      "count": 17
+    },
+    {
+      "label": "Contracts",
+      "query": "Contracts",
+      "count": 17
     },
     {
       "label": "Gaming / HW",
       "query": "Gaming",
-      "count": 14
+      "count": 13
     },
     {
-      "label": "Revolution",
-      "query": "Revolution",
-      "count": 9
+      "label": "Jets",
+      "query": "Jets",
+      "count": 12
     }
   ],
   "ticketBanner": {
@@ -52,11 +52,11 @@
     "label": "AEW Rev",
     "event": "AEW Revolution 2027 • SoFi Stadium",
     "date": "2027-04-10T19:00:00-07:00",
-    "distributed": "18,000",
+    "distributed": "18,821",
     "setup": "25,358",
-    "available": "7,715",
+    "available": "6,537",
     "getIn": "$78.95",
-    "delta": "+357",
+    "delta": "+800",
     "status": "On Sale"
   },
   "ticketEvents": [
@@ -66,11 +66,11 @@
       "label": "AEW Rev",
       "event": "AEW Revolution 2027 • SoFi Stadium",
       "date": "2027-04-10T19:00:00-07:00",
-      "distributed": "18,000",
+      "distributed": "18,821",
       "setup": "25,358",
-      "available": "7,715",
+      "available": "6,537",
       "getIn": "$78.95",
-      "delta": "+357",
+      "delta": "+800",
       "status": "On Sale"
     },
     {
@@ -344,89 +344,85 @@
   "ticketHistory": {
     "rev2027": [
       {
-        "t": "2026-12-24T17:00Z",
+        "t": "2026-12-23T17:00Z",
         "v": 16944
-      },
-      {
-        "t": "2026-12-25T17:00Z",
-        "v": 17643
       },
       {
         "t": "2026-12-28T20:00Z",
         "v": 18021
       },
       {
-        "t": "2027-01-01T17:00Z",
+        "t": "2027-01-01T21:00Z",
         "v": 18821
       },
       {
-        "t": "2027-01-02T09:31Z",
-        "v": 18000
+        "t": "2027-01-02T12:12Z",
+        "v": 18821
       }
     ],
     "aew-dynasty-27": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 10297
       }
     ],
     "aew-grandslam-uk-27": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 10000
       }
     ],
     "aew-worldsend-27": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 14413
       }
     ],
     "aew-dynamite": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 14413
       }
     ],
     "aew-collision": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 5607
       }
     ],
     "aew-roh": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 12300
       }
     ],
     "wwe-rumble-27": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 27366
       }
     ],
     "wwe-chamber-27": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 16800
       }
     ],
     "wwe-raw": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 14413
       }
     ],
     "wwe-nxt": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 12300
       }
     ],
     "wwe-smackdown": [
       {
-        "t": "2027-01-02T09:31Z",
+        "t": "2027-01-02T12:12Z",
         "v": 13144
       }
     ]
@@ -456,80 +452,300 @@
   ],
   "ticker": [
     {
-      "title": "The GeForce RTX 5080 runs Grand Theft Auto VI in Tequila 2.0 at 60 FPS at 3440x1440. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0ExWkJOYnkyd2Uwcnd3Wml5SEVXZ3F6d1Jqdm5pSnlYRVBwM1dnVGN6YXZ5d05JOXZzUzR5aXdfbkdYVnlvRUFlRWpycWE3cDZTRFVXbWFTOThUajZuWFpyd1ExaDAwMlpvdmJTNU42X0pXc1J4T0M1bVZHdlFPcnBELUFicEdtV3hzY3ZxZzdEbnp0b1NOZDE4NzZ6RlVjNS05SmszUURKSUNQYmxhMjd6c3dfWEp2S2IzUUhTaHVJc3Y4X1Z3?oc=5"
+      "title": "BS Meter on Bayley Contract Rumors, Randy Orton's WWE Return and More - Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTWpNd3hybWhhdEdyTTdCSHRvbjJEZmJ4S3F5OElGTjduMTFDMUx6MVBnbU55aDJScUNjM2Yyd1BjQ013NzJPcENxdFY4OUZ3a25WblBwRWQ0YUYzMHZpRFZFRzVEVy1RT0tsUDJpNFZTVHdkOWFmeVU4a2YtOUFobG9PVnJhd1VGZ3U5QkVNWDJSczhLNUloQTFCMnhLMUdua3dHTWw0SHA3bnQwY0E?oc=5"
     },
     {
-      "title": "Hall’s Smackdown Review – 1.1.27",
-      "link": "https://411mania.com/wrestling/halls-smackdown-review-1-1-27/"
+      "title": "CeeDee Lamb not expected to play tomorrow against New York Giants - Inside The Star",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmxqdmdaMVdranJhazZ2LVZNX1J0YWp6cVRnY01sTkNzMWprTE9SUER0d3doSHkxQWJHTnBpbUxxRHdHUGtocm5LamJRVFMyRW1FdVJlR0tEUVAwclNwYzhTcWVBNHVQeElQcEZqZEZDeEpGaUpjbEQ1cURuMVJXOUlaYnpUNjMyQ21SUzNVWHdibG95RWc?oc=5"
     },
     {
-      "title": "Avengers: Secret Wars Should Start With 1 Big Tony Stark Scene to Answer Doomsday's Wildest Tease - ComicBook.com",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWEJUYTRjVUFaUjhEYnFicVJucVlmS3ZSdFo4YWMtXzN6NWJ1Y0Q2QncxNklBenBzb1JFY3A2a2FXNHFiNHdpbi14Y0s3LXdndTNSdFhlUjdLbV9MRHJkbXVhckNHTk50VHY5VDNLU1FfWl9OT2cwS3VlZEROOVRYZHJZVVQtVzVrdlV2RXc1MWk3UUNVeUJkTU53VzZsY29iOVFUUFREOEw0Y0xzXzRwV3UwNW9zVThEUXdqN2cwN2IxeUZScXJ6c29TREQ4UQ?oc=5"
+      "title": "New York Jets News: Vikings Massive Injury Issues are Great News for NYJ - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnY4d2gtOEpfTGIxaGVGa0IyMk5nN2s4eEhaaGtHWWM0SXdTWHk0ZTEyaVpSVHZURUk2OUNqeU5SRDV6NEUydENzYVBVNGxlcEliVUhrNEpxRFVRMkkxaGViTTBEeURUbU5OcUNsU1A2UGJYakhibFBReWFoQmpMOUZUQk9Mb3pta25j?oc=5"
     },
     {
-      "title": "The PS6 Portable console will feature a Tandem OLED screen and native play of PS5 and PS6 games. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXAtSjJySTRuaFZrREUwemxkVjV2UE51VnJXc1FmZlJkNHdCRGQxZENtbGc5YmEyRUNWdm9oYlMweGFselhfY0EyeTZ5ajdSNjJlOEpPNmxTQkNlRXhjdXpBSDNPd2JvNUVqRVhIU0VXR0M1akZuS0hha20wOXB5MzRTNF91SHlmRDY1NXlteEdycGFxWFpia3FyVExCSzhpVzBVeVA2eWppY1haLWR2SDRrdHI5ZWRLMVZkX2lTcGxndHJWX0E?oc=5"
+      "title": "Minnesota Vikings must clinch playoff spot against surging New York Jets team that's far more dangerous than its record says - A to Z Sports",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlRQZlF4cTl1eE1NemJkamFnZTlHMDhSOC1aR1dvb3RoNUsxaW5ZcTJkRzdfVGZSRkpSU1JnUlIwczZVcHNXWTE1Y1VObmhITXhEZGNPMnhiYnlxX0JDSkxOQ0Q0VGt4WXVqSjcwTXpFN0VJcFpRVTg4NXNlTlRtNzRKbmg4YnZNRTVNTFhGdThZMzl0UFVycng4c0RicWsyRGtZMC1KcFowR0dpTk5jSmx4TnpIN1JDZmFpTWw5SWhBLUtMX3dSNG1LTER3SVJxaXBXTHRvcXM2a2JOWDkyTEZfUnZQUUU0VDFxRTlpaW0wbzd1NFk0MEcwUDdWM1JCb0gwUQ?oc=5"
+    },
+    {
+      "title": "Bryan Alvarez’s AEW Dynamite January 1 report for subscribers",
+      "link": "https://www.f4wonline.com/news/aew/bryan-alvarez-aew-dynamite-january-1-2027-report/"
     },
     {
       "title": "Is There a New Version of ‘Avengers: Doomsday’ in Theaters? What Changes on January 1 - Parade Magazine",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkJ4MTlhbzBPNnBOUFFiOHNPYzhJamtjZU92OHR1ME8zOXJuaUJwYk9iNFdVYnVoRWJLWUQ5YWV5VG9MdE15U3FnTmUyekpIcnNCWjNHN25BZm83N0lVZWxEMDhhZEM5Ynlrd091b29HYmpVUmpVLWFOemVnQUYwbVo0TWZXYURBeWVjbkthNDRFMHEzR1FfMWFLT3BaN3BwbWM5SXVROE1LVTg?oc=5"
     },
     {
-      "title": "‘Avengers: Doomsday’ Hid a Stan Lee Tribute in Plain Sight, and It’s Actually Part of the Plot - IMDb",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1TzJiME1zT2pxbnJQSzk4c28zbDh4dXZzeXN0c292N1Y2YXFjS2FxZjI2Q3FZbzk0eThDVXJNVk1YTGFiOXdpTHZHbDd4eXZaM01zaUF5eWdVek43R19yQWpZSGFVTXc?oc=5"
+      "title": "Grand Theft Auto VI could be released on PC between January and March 2027, according to four sources. - GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaWR1ZllxVzNlT3A5bFVjZDN2R1FrQkFiRUdaXzZYck85cnBaVUJDMF8waGVpTGw2N1FnNGVySGFIQ0k3WE5YS09DX0VkUGtQRG9ZbldRSnBxZzU1REQxYWtIVFpkQldBbW4zWDlweUZaQU1iVzVWdk5LaTdpa0toandFZkhmTEVSUWhoUkdERUdOZjRubThhMzlIdXBnclRRdkhNNnN0MThCUmh4UjlZS1pZSTJKRXduVW5MZmVlY1ZUQ3RLTFNpclZCYU5xSUljcWc?oc=5"
     },
     {
-      "title": "What are we all playing this weekend? - Rock Paper Shotgun",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wblRSaUFJU0RNeE5zMUtWblBjTnlaLVRVbFZPTUdJZEYySE5MeEJib1RTU1dTYmFsbXRTa3JLYTNzcm00bE9UN2tLbmdPSUN2V2I3aV82a3FXSE5jR0FhRUxhNEFQaTFPREZhOTdFaXZXTzcxSnY1cDVMdlVmUQ?oc=5"
+      "title": "AEW Dynamite New Year's Smash 2027: Every Match Ranked & Reviewed - TheSportster",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUtZek9ScFJVNTk1cUl3cXg1WVlLSFZzNW55RWJ0Y1hJNVFPako5b1ZsMnQ1VUIwMWZGa0h3UnpXbk5GWjhROTA5bzZWeEM2WmVQcVdCRVF6UGxqbkkwcWd0VnhWUmdoeDJKNzM5aFpRdDhNTGVrckJOVlJReXdfT3NvYnJVOGdUaGxFVHhCcDZoOVJQVUE?oc=5"
     },
     {
-      "title": "Celebrating the best video games of 2026 - Newswav",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkpTblBXakkwczRXVGtUYnlqbTFMMkd0NW9Rc2QzQnAyb0ZsbHdVYzRKQ1F5UklwMkNpMmcwc05kcWprS2wyQ1ZmM1d5ZlBMWVI5Q1c4ekFFLU1wTFd1d0FRRE90b1NtYzNaMGV3V0FjWVB4OEc4bFZBd2REbmF3SmVWdkNKR1dR?oc=5"
-    },
-    {
-      "title": "AEW World title match official for NJPW Wrestle Kingdom 21",
-      "link": "https://www.f4wonline.com/news/aew-world-title-match-official-for-njpw-wrestle-kingdom-21/"
-    },
-    {
-      "title": "AEW World title match official for NJPW Wrestle Kingdom 21 - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzByUVdtNGhvRWo5eU8xRkw4ODZDVk9hRk1ibUZ5b3o0YkZKVGhCYVk3YkdnTkJReEFxV1lHS3ZjUkZ4eU9wUkpWZ0RPZGg4YnVCblZpQkhtekx2el9ZMnNlR3FHNGkxb2YxQlFRbExLX2lrQUlobHV4QWhQRmVZOFgwTU85alRuUjVWUXMtbkNzMFds?oc=5"
-    },
-    {
-      "title": "AEW Dynamite New Year’s Smash Results – Atlanta, Georgia – January 1st, 2026 - BodySlam.net",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVng5LVJCeUY0dEY5dkVoU2RpMEdPeHhmeXN2U014UjhZOW1RQnNTU1VPMU5RdjJjbEQ3blNFQ0UxcXJ2N2lDcUFUS1pJR2J0eFlZZWdPRUlsenRtbE51WUJqbVJFTUdkSndNR0doRFFTNi1KM2lJV3Vpd0d5dzJZWFY0Zk41Z1BkRlVELUhnYU9lRzAyYXc?oc=5"
-    },
-    {
-      "title": "Cody Rhodes Refuses To Apologize For Live Event Cage Spot, WWE SmackDown Lineup (1/8/27) - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJ0cHJFejJIQmQ3OHJOVFltb3dWcTBzUWJIbWpHRGRIRzJtT01tMWR1emRMakxjY1UwZkZRRFh3RVBTYlR1TjBuc0Voek9fY1hkWmRoSVppSWIwYmpqNGNobUlLVUlwNFc5Z3NjQ1pTSXFtZlhTSi05T2Y1cTVLZG1rUHY1M0I0WlNhMTRyMWJpTlhhclNaT3NsZ2syRXozMlF3dWpzalhRdk9MVjdfaGQyTkVtMXpYTEdnd29QRkdEOU0yWmpBUExoODRtTTF4TFZ2aFdLanZDY0EwOUEwakctSTI?oc=5"
+      "title": "NFL Playoff Picture: How the Giants can clinch the NFC East - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFFHZVo5WjZua0Z1WVNzNWtsVVhmdi1yQ0JMZjNKUVFwcncyc2VCeWNHWHowbV9lV1RGa0RKMUtBcW44ZVB2OHRQS1dzLXR5WVhSOXByLTZaVHZtV2NWV1hHbzdoMHBjaFEtYnp0V3lfZWhTeHZ3YVBRclR2dEl0dmFyNnEtekVRWEpnelpseV9lRUxRNEpaVnhwN0NzTlZIYWhMR2JvMTBUYzZoS29vQ2ZZZWdrdy1sSnpHZzk4ZE5rZw?oc=5"
     },
     {
       "title": "Injury Report: Statuses for Giants vs. Cowboys - Giants.com",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjQ3ck5YQnhsR3RKTUxhdmRlT1Y3ZFItcm9Hd3gtMFZ1YVdwY0tXSXN4VnhGeFNQZUNiS3JBdUE0aUlFNERWNzQ5aGJCalFZY002THpmLUxRWDdsd0RvcUx0NmtTaVZ6S1VTcmZBMUNUcUZtTWoyWTdjaVZDcVdPQ1NUQ04zUWs?oc=5"
     },
     {
-      "title": "A 1996 PlayStation 1 Masterpiece Officially Returns February 2027 - ScreenRant",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWVEZmMwUENSb2VSdVMyV0gyZUtUcV90NElPcFQ0bE1UYVpzWWFhODBQS2FBTndodnRHYVpVUUIyS2huQU1mUjd5Y3Bxa3R4dWVZaTYzdTAwMGpZLWhsY0p6LTV1emQydy02LW5mb0padFV4MnZ0ZDl2MjI2LTFocw?oc=5"
+      "title": "U.S. raises Saudi Arabia travel advisory to Level 4 ahead of WWE WrestleMania 43",
+      "link": "https://www.f4wonline.com/news/wwe/us-saudi-travel-advisory-wrestlemania-43/"
     },
     {
-      "title": "2026 TV: Marvel, Ritchie, Chosen, Gilded, Pitt & Potter - Patheos",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZERqU0tJZldYOGtHTnJ3NlhhOGFKeUoxYzJZRDBHd0I1SkxIVkdtYUhTZGlZLVNSaTB3d3Z1NUF4TzlvTlAtWlVNNVVDQkdIZDl0bnVLdGRpWlZ1VEVwTmJNYWVOXzRETk5hVzJiWjdHTGk0a2ZFclRGMTJqMHB1Qy1hYkdhRWJVTkJHekEzSVBiUG4xajh2YVlWV3lyUQ?oc=5"
+      "title": "Lineup For Tonight’s AEW Collision: Austin Creed vs. Kevin Knight, More",
+      "link": "https://411mania.com/wrestling/lineup-aew-collision-1-2-27/"
     },
     {
-      "title": "AEW Dynamite New Year's Smash/WWE SmackDown - 1/1/2027: 4 Things We Hated & 4 Things We Loved - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM2pPNmdqcHpWbVRVWE5sQXdXT2VKZnhqeTRDTDR6MlpqZGlJcUhlNU1sSzNwS05ZOHFJMWlHUkdkNGZIcF9OUmw0emw0UE5keThXMmF3bWZCcUdrTXhuU2w5WjgzRHFhNFlEOHlQeERfYUVJRWxYY0NQMDZoOUFSY1ZKN0FleDFTRUlOakpnUmFRTjFvMGtFZk5JMUtJNHlKRW5JbUg0aWRhaG1UY3NoLXNHSlJEdU1mSTVIQkJ2N2tJWEpjRzJJblE1bw?oc=5"
+      "title": "When the PS5 is costing PC money, when should you consider a gaming PC in 2027 instead? - GamesRadar+",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ081V0k5b3JyQUQ4RnN4azVwRjFWekw4QlNUTGg3OUkwYnJkbXpvTzVGSnN5cmhRYVBjME1MYjFOSGNSNjJfVHlnSEctb0h2dmRrWGxMeFRKVlR4LUlUejN3VS1OTHRnUmwtMTdvNmJmWlpSZUY2WE5Tdkl4ZEQ1YTFadFQ2ck1XT3BfWjBHeHByU3pNTHpZSFlkNGpQWU43S2FiS2thbkZ4WjBGbExCUmIyOEpaRC1kLWxfR2FWVDRHYWc?oc=5"
+    },
+    {
+      "title": "The Giants want Aaron Rodgers. Will he say yes? - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUtNajFmajhUNFI5SWU1cW8tY3hxM09vZ0w0cDBGNGdMSVp2OEdMWTZZY09FN0xmUU5JcTJsbHVVWWhIeWNpWEpnWWxsVUQtWjd0Ti1POUlkT3RTMFpaaGhUZmlOODBKTGpTeVo1VFVUeDJnMkd3S1pLUkNCTW5QTmZ6ZVZQSEc2VE9PTXhoTnFYa014YXdqRzJ3YUZpOUE?oc=5"
+    },
+    {
+      "title": "Best of 2026: The Quest to Save Computer & Video Games, the UK's First Games Magazine - Time Extension",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3ZIUXRnRlpDaUx4aUlvbDZhbnhzSTdubkVUV21JVndFQ3NTOWp3bzZmNy1wYWdQVnhacnNsdHd2b1BiOGY5X2czM284OE9zMnQyMWxqRVNKbk1nOTRTdEVoNEt4V0FGdFhvZHg2ZWlyV1dmcVBCWl9rb3lWVm5JNm9DN1lJdm43SmtqLWhSTFAtclhQODl3MTJFYlRXbWVpWVhlUWlIdzNNSzVvZDBTWTJNMTJwMFRBV29Lelhacmg?oc=5"
+    },
+    {
+      "title": "Hall’s Smackdown Review – 1.1.27",
+      "link": "https://411mania.com/wrestling/halls-smackdown-review-1-1-27/"
     }
   ],
   "items": [
     {
-      "title": "The GeForce RTX 5080 runs Grand Theft Auto VI in Tequila 2.0 at 60 FPS at 3440x1440. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0ExWkJOYnkyd2Uwcnd3Wml5SEVXZ3F6d1Jqdm5pSnlYRVBwM1dnVGN6YXZ5d05JOXZzUzR5aXdfbkdYVnlvRUFlRWpycWE3cDZTRFVXbWFTOThUajZuWFpyd1ExaDAwMlpvdmJTNU42X0pXc1J4T0M1bVZHdlFPcnBELUFicEdtV3hzY3ZxZzdEbnp0b1NOZDE4NzZ6RlVjNS05SmszUURKSUNQYmxhMjd6c3dfWEp2S2IzUUhTaHVJc3Y4X1Z3?oc=5",
+      "title": "BS Meter on Bayley Contract Rumors, Randy Orton's WWE Return and More - Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTWpNd3hybWhhdEdyTTdCSHRvbjJEZmJ4S3F5OElGTjduMTFDMUx6MVBnbU55aDJScUNjM2Yyd1BjQ013NzJPcENxdFY4OUZ3a25WblBwRWQ0YUYzMHZpRFZFRzVEVy1RT0tsUDJpNFZTVHdkOWFmeVU4a2YtOUFobG9PVnJhd1VGZ3U5QkVNWDJSczhLNUloQTFCMnhLMUdua3dHTWw0SHA3bnQwY0E?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Sat, 02 Jan 2027 12:10:42 GMT",
+      "summary": "BS Meter on Bayley Contract Rumors, Randy Orton's WWE Return and More Bleacher Report",
+      "content": [
+        "BS Meter on Bayley Contract Rumors, Randy Orton's WWE Return and More Bleacher Report"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "CeeDee Lamb not expected to play tomorrow against New York Giants - Inside The Star",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmxqdmdaMVdranJhazZ2LVZNX1J0YWp6cVRnY01sTkNzMWprTE9SUER0d3doSHkxQWJHTnBpbUxxRHdHUGtocm5LamJRVFMyRW1FdVJlR0tEUVAwclNwYzhTcWVBNHVQeElQcEZqZEZDeEpGaUpjbEQ1cURuMVJXOUlaYnpUNjMyQ21SUzNVWHdibG95RWc?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sat, 02 Jan 2027 12:00:23 GMT",
+      "summary": "CeeDee Lamb not expected to play tomorrow against New York Giants Inside The Star",
+      "content": [
+        "CeeDee Lamb not expected to play tomorrow against New York Giants Inside The Star"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "New York Jets News: Vikings Massive Injury Issues are Great News for NYJ - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnY4d2gtOEpfTGIxaGVGa0IyMk5nN2s4eEhaaGtHWWM0SXdTWHk0ZTEyaVpSVHZURUk2OUNqeU5SRDV6NEUydENzYVBVNGxlcEliVUhrNEpxRFVRMkkxaGViTTBEeURUbU5OcUNsU1A2UGJYakhibFBReWFoQmpMOUZUQk9Mb3pta25j?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sat, 02 Jan 2027 12:00:00 GMT",
+      "summary": "New York Jets News: Vikings Massive Injury Issues are Great News for NYJ Yahoo Sports",
+      "content": [
+        "New York Jets News: Vikings Massive Injury Issues are Great News for NYJ Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Minnesota Vikings must clinch playoff spot against surging New York Jets team that's far more dangerous than its record says - A to Z Sports",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlRQZlF4cTl1eE1NemJkamFnZTlHMDhSOC1aR1dvb3RoNUsxaW5ZcTJkRzdfVGZSRkpSU1JnUlIwczZVcHNXWTE1Y1VObmhITXhEZGNPMnhiYnlxX0JDSkxOQ0Q0VGt4WXVqSjcwTXpFN0VJcFpRVTg4NXNlTlRtNzRKbmg4YnZNRTVNTFhGdThZMzl0UFVycng4c0RicWsyRGtZMC1KcFowR0dpTk5jSmx4TnpIN1JDZmFpTWw5SWhBLUtMX3dSNG1LTER3SVJxaXBXTHRvcXM2a2JOWDkyTEZfUnZQUUU0VDFxRTlpaW0wbzd1NFk0MEcwUDdWM1JCb0gwUQ?oc=5",
+      "source": "Jets Web Wire",
+      "category": "Jets",
+      "pubDate": "Sat, 02 Jan 2027 12:00:00 GMT",
+      "summary": "Minnesota Vikings must clinch playoff spot against surging New York Jets team that's far more dangerous than its record says A to Z Sports",
+      "content": [
+        "Minnesota Vikings must clinch playoff spot against surging New York Jets team that's far more dangerous than its record says A to Z Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Bryan Alvarez’s AEW Dynamite January 1 report for subscribers",
+      "link": "https://www.f4wonline.com/news/aew/bryan-alvarez-aew-dynamite-january-1-2027-report/",
+      "source": "F4WOnline",
+      "category": "AEW",
+      "pubDate": "Sat, 02 Jan 2027 11:58:35 +0000",
+      "summary": "Bryan Alvarez’s report on the January 1, 2027 edition of AEW Dynamite is now available for subscribers. Bryan Alvarez’s AEW Dynamite January 1 report for subscribers",
+      "content": [
+        "Bryan Alvarez’s report on the January 1, 2027 edition of AEW Dynamite is now available for subscribers.",
+        "Bryan Alvarez’s AEW Dynamite January 1 report for subscribers"
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2027/01/09___MJF_VS_Konosuke_Takeshita_2027_01_01_AEW_Dynamite_060_large.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Is There a New Version of ‘Avengers: Doomsday’ in Theaters? What Changes on January 1 - Parade Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkJ4MTlhbzBPNnBOUFFiOHNPYzhJamtjZU92OHR1ME8zOXJuaUJwYk9iNFdVYnVoRWJLWUQ5YWV5VG9MdE15U3FnTmUyekpIcnNCWjNHN25BZm83N0lVZWxEMDhhZEM5Ynlrd091b29HYmpVUmpVLWFOemVnQUYwbVo0TWZXYURBeWVjbkthNDRFMHEzR1FfMWFLT3BaN3BwbWM5SXVROE1LVTg?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sat, 02 Jan 2027 11:30:18 GMT",
+      "summary": "Is There a New Version of ‘Avengers: Doomsday’ in Theaters? What Changes on January 1 Parade Magazine",
+      "content": [
+        "Is There a New Version of ‘Avengers: Doomsday’ in Theaters? What Changes on January 1 Parade Magazine"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Chris Jericho invites Jon Moxley to join the INNER CIRCLE! | AEW Homecoming 2020",
+      "link": "https://www.youtube.com/watch?v=pwKAQfFSsU4",
+      "source": "YouTube • AEW Wrestling",
+      "category": "AEW",
+      "pubDate": "2027-01-02T11:30:17+00:00",
+      "summary": "Following a hard-fought match against Trent Beretta, Jon Moxley gets a VERY intriguing offer from Chris Jericho and the Inner Circle! #aew #aewdynamite #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️",
+      "content": [
+        "Following a hard-fought match against Trent Beretta, Jon Moxley gets a VERY intriguing offer from Chris Jericho and the Inner Circle! #aew #aewdynamite #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️"
+      ],
+      "image": "https://i1.ytimg.com/vi/pwKAQfFSsU4/hqdefault.jpg",
+      "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Grand Theft Auto VI could be released on PC between January and March 2027, according to four sources. - GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaWR1ZllxVzNlT3A5bFVjZDN2R1FrQkFiRUdaXzZYck85cnBaVUJDMF8waGVpTGw2N1FnNGVySGFIQ0k3WE5YS09DX0VkUGtQRG9ZbldRSnBxZzU1REQxYWtIVFpkQldBbW4zWDlweUZaQU1iVzVWdk5LaTdpa0toandFZkhmTEVSUWhoUkdERUdOZjRubThhMzlIdXBnclRRdkhNNnN0MThCUmh4UjlZS1pZSTJKRXduVW5MZmVlY1ZUQ3RLTFNpclZCYU5xSUljcWc?oc=5",
       "source": "Gaming Web Wire",
       "category": "Gaming",
-      "pubDate": "Sat, 02 Jan 2027 09:26:51 GMT",
-      "summary": "The GeForce RTX 5080 runs Grand Theft Auto VI in Tequila 2.0 at 60 FPS at 3440x1440. GameGPU",
+      "pubDate": "Sat, 02 Jan 2027 11:26:31 GMT",
+      "summary": "Grand Theft Auto VI could be released on PC between January and March 2027, according to four sources. GameGPU",
       "content": [
-        "The GeForce RTX 5080 runs Grand Theft Auto VI in Tequila 2.0 at 60 FPS at 3440x1440. GameGPU"
+        "Grand Theft Auto VI could be released on PC between January and March 2027, according to four sources. GameGPU"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Dynamite New Year's Smash 2027: Every Match Ranked & Reviewed - TheSportster",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUtZek9ScFJVNTk1cUl3cXg1WVlLSFZzNW55RWJ0Y1hJNVFPako5b1ZsMnQ1VUIwMWZGa0h3UnpXbk5GWjhROTA5bzZWeEM2WmVQcVdCRVF6UGxqbkkwcWd0VnhWUmdoeDJKNzM5aFpRdDhNTGVrckJOVlJReXdfT3NvYnJVOGdUaGxFVHhCcDZoOVJQVUE?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Sat, 02 Jan 2027 11:18:16 GMT",
+      "summary": "AEW Dynamite New Year's Smash 2027: Every Match Ranked & Reviewed TheSportster",
+      "content": [
+        "AEW Dynamite New Year's Smash 2027: Every Match Ranked & Reviewed TheSportster"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "NFL Playoff Picture: How the Giants can clinch the NFC East - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFFHZVo5WjZua0Z1WVNzNWtsVVhmdi1yQ0JMZjNKUVFwcncyc2VCeWNHWHowbV9lV1RGa0RKMUtBcW44ZVB2OHRQS1dzLXR5WVhSOXByLTZaVHZtV2NWV1hHbzdoMHBjaFEtYnp0V3lfZWhTeHZ3YVBRclR2dEl0dmFyNnEtekVRWEpnelpseV9lRUxRNEpaVnhwN0NzTlZIYWhMR2JvMTBUYzZoS29vQ2ZZZWdrdy1sSnpHZzk4ZE5rZw?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sat, 02 Jan 2027 11:18:13 GMT",
+      "summary": "NFL Playoff Picture: How the Giants can clinch the NFC East Giants.com",
+      "content": [
+        "NFL Playoff Picture: How the Giants can clinch the NFC East Giants.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Injury Report: Statuses for Giants vs. Cowboys - Giants.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjQ3ck5YQnhsR3RKTUxhdmRlT1Y3ZFItcm9Hd3gtMFZ1YVdwY0tXSXN4VnhGeFNQZUNiS3JBdUE0aUlFNERWNzQ5aGJCalFZY002THpmLUxRWDdsd0RvcUx0NmtTaVZ6S1VTcmZBMUNUcUZtTWoyWTdjaVZDcVdPQ1NUQ04zUWs?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sat, 02 Jan 2027 11:13:10 GMT",
+      "summary": "Injury Report: Statuses for Giants vs. Cowboys Giants.com",
+      "content": [
+        "Injury Report: Statuses for Giants vs. Cowboys Giants.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "U.S. raises Saudi Arabia travel advisory to Level 4 ahead of WWE WrestleMania 43",
+      "link": "https://www.f4wonline.com/news/wwe/us-saudi-travel-advisory-wrestlemania-43/",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Sat, 02 Jan 2027 11:03:55 +0000",
+      "summary": "The U.S. State Department has raised its travel advisory for Saudi Arabia to Level 4, the highest level possible, 99 days before WWE WrestleMania 43 is scheduled to take place in the country. In an updated advisory issued on Friday, January 1, the State Department advised Americans not to travel to Saudi Arabia, citing",
+      "content": [
+        "The U.S. State Department has raised its travel advisory for Saudi Arabia to Level 4, the highest level possible, 99 days before WWE WrestleMania 43 is scheduled to take place in the country.",
+        "In an updated advisory issued on Friday, January 1, the State Department advised Americans not to travel to Saudi Arabia, citing renewed hostilities in the region.",
+        "The updated warning reads:",
+        "“Do not travel to Saudi Arabia due to risk of drone and missile targeting of American interests by Iran and the Iranian-supported Houthis, armed conflict, terrorism, exit bans, and local laws regarding social media activity. Some areas have increased risk.”",
+        "The travel advisory history reads:",
+        "“The advisory level was increased to 4. Advisory summary was updated to reflect an increase in potential armed attacks by Iran and the Iranian-supported Houthis and Iranian efforts to target U.S. interests and U.S. government officials in the region.”",
+        "In a separate security alert , the U.S. Embassy in Saudi Arabia wrote:",
+        "“Americans in the Middle East should exercise heightened vigilance due to the resumption of active hostilities, the increased threat of armed attacks by Iranian-supported Houthis, and Iranian efforts to target U.S. government officials and facilities in the region. Civilian infrastructure and transportation hubs have also been targeted.",
+        "All U.S. embassy and consulate personnel have been directed to shelter in place due to escalating hostilities."
+      ],
+      "image": "https://www.f4wonline.com/wp-content/uploads/2026/09/WWE-WrestleMania-Saudi-Arabia-43-Poster.jpg",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Lineup For Tonight’s AEW Collision: Austin Creed vs. Kevin Knight, More",
+      "link": "https://411mania.com/wrestling/lineup-aew-collision-1-2-27/",
+      "source": "411MANIA",
+      "category": "AEW",
+      "pubDate": "Sat, 02 Jan 2027 11:00:27 +0000",
+      "summary": "Tonight's AEW Collision is the company's New Year's Smash episode and the card for the show features includes Austin Creed in action and more. The post Lineup For Tonight’s AEW Collision: Austin Creed vs. Kevin Knight, More appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
+      "content": [
+        "Tonight's AEW Collision is the company's New Year's Smash episode and the card for the show features includes Austin Creed in action and more.",
+        "The post Lineup For Tonight’s AEW Collision: Austin Creed vs. Kevin Knight, More appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "When the PS5 is costing PC money, when should you consider a gaming PC in 2027 instead? - GamesRadar+",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ081V0k5b3JyQUQ4RnN4azVwRjFWekw4QlNUTGg3OUkwYnJkbXpvTzVGSnN5cmhRYVBjME1MYjFOSGNSNjJfVHlnSEctb0h2dmRrWGxMeFRKVlR4LUlUejN3VS1OTHRnUmwtMTdvNmJmWlpSZUY2WE5Tdkl4ZEQ1YTFadFQ2ck1XT3BfWjBHeHByU3pNTHpZSFlkNGpQWU43S2FiS2thbkZ4WjBGbExCUmIyOEpaRC1kLWxfR2FWVDRHYWc?oc=5",
+      "source": "Hardware & Handhelds",
+      "category": "Gaming",
+      "pubDate": "Sat, 02 Jan 2027 11:00:00 GMT",
+      "summary": "When the PS5 is costing PC money, when should you consider a gaming PC in 2027 instead? GamesRadar+",
+      "content": [
+        "When the PS5 is costing PC money, when should you consider a gaming PC in 2027 instead? GamesRadar+"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "The Giants want Aaron Rodgers. Will he say yes? - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUtNajFmajhUNFI5SWU1cW8tY3hxM09vZ0w0cDBGNGdMSVp2OEdMWTZZY09FN0xmUU5JcTJsbHVVWWhIeWNpWEpnWWxsVUQtWjd0Ti1POUlkT3RTMFpaaGhUZmlOODBKTGpTeVo1VFVUeDJnMkd3S1pLUkNCTW5QTmZ6ZVZQSEc2VE9PTXhoTnFYa014YXdqRzJ3YUZpOUE?oc=5",
+      "source": "Giants Web Wire",
+      "category": "Giants",
+      "pubDate": "Sat, 02 Jan 2027 10:42:57 GMT",
+      "summary": "The Giants want Aaron Rodgers. Will he say yes? The New York Times",
+      "content": [
+        "The Giants want Aaron Rodgers. Will he say yes? The New York Times"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Best of 2026: The Quest to Save Computer & Video Games, the UK's First Games Magazine - Time Extension",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3ZIUXRnRlpDaUx4aUlvbDZhbnhzSTdubkVUV21JVndFQ3NTOWp3bzZmNy1wYWdQVnhacnNsdHd2b1BiOGY5X2czM284OE9zMnQyMWxqRVNKbk1nOTRTdEVoNEt4V0FGdFhvZHg2ZWlyV1dmcVBCWl9rb3lWVm5JNm9DN1lJdm43SmtqLWhSTFAtclhQODl3MTJFYlRXbWVpWVhlUWlIdzNNSzVvZDBTWTJNMTJwMFRBV29Lelhacmg?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Sat, 02 Jan 2027 10:02:47 GMT",
+      "summary": "Best of 2026: The Quest to Save Computer & Video Games, the UK's First Games Magazine Time Extension",
+      "content": [
+        "Best of 2026: The Quest to Save Computer & Video Games, the UK's First Games Magazine Time Extension"
       ],
       "image": "",
       "type": "article",
@@ -551,6 +767,20 @@
       "spoiler": false
     },
     {
+      "title": "'Avengers: Doomsday' pummels competition at N. America box office - AFP.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTNndzSlBMYlY5SmU5Z2dKMjJsZUZvTzdUc2RqUDlZMEFxdGJqaFp0RkxkdkplOHFtaG1YTWRseUxaaldHYlZab19sUQ?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Sat, 02 Jan 2027 08:35:35 GMT",
+      "summary": "'Avengers: Doomsday' pummels competition at N. America box office AFP.com",
+      "content": [
+        "'Avengers: Doomsday' pummels competition at N. America box office AFP.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Avengers: Secret Wars Should Start With 1 Big Tony Stark Scene to Answer Doomsday's Wildest Tease - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWEJUYTRjVUFaUjhEYnFicVJucVlmS3ZSdFo4YWMtXzN6NWJ1Y0Q2QncxNklBenBzb1JFY3A2a2FXNHFiNHdpbi14Y0s3LXdndTNSdFhlUjdLbV9MRHJkbXVhckNHTk50VHY5VDNLU1FfWl9OT2cwS3VlZEROOVRYZHJZVVQtVzVrdlV2RXc1MWk3UUNVeUJkTU53VzZsY29iOVFUUFREOEw0Y0xzXzRwV3UwNW9zVThEUXdqN2cwN2IxeUZScXJ6c29TREQ4UQ?oc=5",
       "source": "Marvel Web Wire",
@@ -559,48 +789,6 @@
       "summary": "Avengers: Secret Wars Should Start With 1 Big Tony Stark Scene to Answer Doomsday's Wildest Tease ComicBook.com",
       "content": [
         "Avengers: Secret Wars Should Start With 1 Big Tony Stark Scene to Answer Doomsday's Wildest Tease ComicBook.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "The PS6 Portable console will feature a Tandem OLED screen and native play of PS5 and PS6 games. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXAtSjJySTRuaFZrREUwemxkVjV2UE51VnJXc1FmZlJkNHdCRGQxZENtbGc5YmEyRUNWdm9oYlMweGFselhfY0EyeTZ5ajdSNjJlOEpPNmxTQkNlRXhjdXpBSDNPd2JvNUVqRVhIU0VXR0M1akZuS0hha20wOXB5MzRTNF91SHlmRDY1NXlteEdycGFxWFpia3FyVExCSzhpVzBVeVA2eWppY1haLWR2SDRrdHI5ZWRLMVZkX2lTcGxndHJWX0E?oc=5",
-      "source": "Hardware & Handhelds",
-      "category": "Gaming",
-      "pubDate": "Sat, 02 Jan 2027 08:29:58 GMT",
-      "summary": "The PS6 Portable console will feature a Tandem OLED screen and native play of PS5 and PS6 games. GameGPU",
-      "content": [
-        "The PS6 Portable console will feature a Tandem OLED screen and native play of PS5 and PS6 games. GameGPU"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Is There a New Version of ‘Avengers: Doomsday’ in Theaters? What Changes on January 1 - Parade Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkJ4MTlhbzBPNnBOUFFiOHNPYzhJamtjZU92OHR1ME8zOXJuaUJwYk9iNFdVYnVoRWJLWUQ5YWV5VG9MdE15U3FnTmUyekpIcnNCWjNHN25BZm83N0lVZWxEMDhhZEM5Ynlrd091b29HYmpVUmpVLWFOemVnQUYwbVo0TWZXYURBeWVjbkthNDRFMHEzR1FfMWFLT3BaN3BwbWM5SXVROE1LVTg?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sat, 02 Jan 2027 08:29:47 GMT",
-      "summary": "Is There a New Version of ‘Avengers: Doomsday’ in Theaters? What Changes on January 1 Parade Magazine",
-      "content": [
-        "Is There a New Version of ‘Avengers: Doomsday’ in Theaters? What Changes on January 1 Parade Magazine"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Hid a Stan Lee Tribute in Plain Sight, and It’s Actually Part of the Plot - IMDb",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1TzJiME1zT2pxbnJQSzk4c28zbDh4dXZzeXN0c292N1Y2YXFjS2FxZjI2Q3FZbzk0eThDVXJNVk1YTGFiOXdpTHZHbDd4eXZaM01zaUF5eWdVek43R19yQWpZSGFVTXc?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Sat, 02 Jan 2027 08:25:42 GMT",
-      "summary": "‘Avengers: Doomsday’ Hid a Stan Lee Tribute in Plain Sight, and It’s Actually Part of the Plot IMDb",
-      "content": [
-        "‘Avengers: Doomsday’ Hid a Stan Lee Tribute in Plain Sight, and It’s Actually Part of the Plot IMDb"
       ],
       "image": "",
       "type": "article",
@@ -629,6 +817,20 @@
       "summary": "Celebrating the best video games of 2026 Newswav",
       "content": [
         "Celebrating the best video games of 2026 Newswav"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "AEW Dynamite New Year’s Smash Results – Atlanta, Georgia – January 1st, 2026 - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWWx3eC15clRneHJzSklCT2JwcW9XUHpBWnJRRHlRanB0a2hvbDE1VEpTSUl0Mnh3ci1nSXhERmNweml5aExjS3VpVjlkRkd0Tm9taFh0WmxPWGNYazlkN0VDTmRCSWFFYTZJd2JvUnc4SDFmeG45bFJqNFZBdUEwbjZoSmI1TTl5U01zbmtLRFJWLXgwNWV6cG03VjFlWmhXSHU4RkJ2aXZySHdTLU5oanhyNFVUUXFJeFBTYmZ3b24tTFh1Z0ppWU5IREwyQQ?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Sat, 02 Jan 2027 07:16:50 GMT",
+      "summary": "AEW Dynamite New Year’s Smash Results – Atlanta, Georgia – January 1st, 2026 NewsBreak: Local News & Alerts",
+      "content": [
+        "AEW Dynamite New Year’s Smash Results – Atlanta, Georgia – January 1st, 2026 NewsBreak: Local News & Alerts"
       ],
       "image": "",
       "type": "article",
@@ -689,20 +891,6 @@
       "spoiler": false
     },
     {
-      "title": "AEW Dynamite New Year’s Smash Results – Atlanta, Georgia – January 1st, 2026 - BodySlam.net",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVng5LVJCeUY0dEY5dkVoU2RpMEdPeHhmeXN2U014UjhZOW1RQnNTU1VPMU5RdjJjbEQ3blNFQ0UxcXJ2N2lDcUFUS1pJR2J0eFlZZWdPRUlsenRtbE51WUJqbVJFTUdkSndNR0doRFFTNi1KM2lJV3Vpd0d5dzJZWFY0Zk41Z1BkRlVELUhnYU9lRzAyYXc?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Sat, 02 Jan 2027 07:13:50 GMT",
-      "summary": "AEW Dynamite New Year’s Smash Results – Atlanta, Georgia – January 1st, 2026 BodySlam.net",
-      "content": [
-        "AEW Dynamite New Year’s Smash Results – Atlanta, Georgia – January 1st, 2026 BodySlam.net"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Cody Rhodes Refuses To Apologize For Live Event Cage Spot, WWE SmackDown Lineup (1/8/27) - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJ0cHJFejJIQmQ3OHJOVFltb3dWcTBzUWJIbWpHRGRIRzJtT01tMWR1emRMakxjY1UwZkZRRFh3RVBTYlR1TjBuc0Voek9fY1hkWmRoSVppSWIwYmpqNGNobUlLVUlwNFc5Z3NjQ1pTSXFtZlhTSi05T2Y1cTVLZG1rUHY1M0I0WlNhMTRyMWJpTlhhclNaT3NsZ2syRXozMlF3dWpzalhRdk9MVjdfaGQyTkVtMXpYTEdnd29QRkdEOU0yWmpBUExoODRtTTF4TFZ2aFdLanZDY0EwOUEwakctSTI?oc=5",
       "source": "WWE Web Wire",
@@ -717,14 +905,14 @@
       "spoiler": false
     },
     {
-      "title": "Injury Report: Statuses for Giants vs. Cowboys - Giants.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjQ3ck5YQnhsR3RKTUxhdmRlT1Y3ZFItcm9Hd3gtMFZ1YVdwY0tXSXN4VnhGeFNQZUNiS3JBdUE0aUlFNERWNzQ5aGJCalFZY002THpmLUxRWDdsd0RvcUx0NmtTaVZ6S1VTcmZBMUNUcUZtTWoyWTdjaVZDcVdPQ1NUQ04zUWs?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Sat, 02 Jan 2027 06:27:06 GMT",
-      "summary": "Injury Report: Statuses for Giants vs. Cowboys Giants.com",
+      "title": "Roman Reigns Fans Names Child After WWE World Heavyweight Champion - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblBFN29mVTZWd3Jiako2WTlzU3dlTjJKR1Z6SFpxSnhLeU54bHQtWnJmZWh4Rld2RWlfeC1DQzRrU1Z4cDVtUTAtS2N5M19lU2xYZ1RuS2l3QjZBaTJWc3lxbUh2Y1JSa2tqODhYVFBTTWt6S0xpRk1GQ3pLMXZRUVM4bDN0WC1wUlFMMnpJWnBGYy05NVpEY0I1SXd5V1ptZ1FkQWgySndPQkZrMDNReDRRdENhSlpZQnNUQUhFd19jYm5nanNVR2l2UQ?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Sat, 02 Jan 2027 07:02:26 GMT",
+      "summary": "Roman Reigns Fans Names Child After WWE World Heavyweight Champion NewsBreak: Local News & Alerts",
       "content": [
-        "Injury Report: Statuses for Giants vs. Cowboys Giants.com"
+        "Roman Reigns Fans Names Child After WWE World Heavyweight Champion NewsBreak: Local News & Alerts"
       ],
       "image": "",
       "type": "article",
@@ -773,28 +961,14 @@
       "spoiler": false
     },
     {
-      "title": "AEW Dynamite New Year's Smash/WWE SmackDown - 1/1/2027: 4 Things We Hated & 4 Things We Loved - Wrestling Inc.",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM2pPNmdqcHpWbVRVWE5sQXdXT2VKZnhqeTRDTDR6MlpqZGlJcUhlNU1sSzNwS05ZOHFJMWlHUkdkNGZIcF9OUmw0emw0UE5keThXMmF3bWZCcUdrTXhuU2w5WjgzRHFhNFlEOHlQeERfYUVJRWxYY0NQMDZoOUFSY1ZKN0FleDFTRUlOakpnUmFRTjFvMGtFZk5JMUtJNHlKRW5JbUg0aWRhaG1UY3NoLXNHSlJEdU1mSTVIQkJ2N2tJWEpjRzJJblE1bw?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Sat, 02 Jan 2027 05:28:00 GMT",
-      "summary": "AEW Dynamite New Year's Smash/WWE SmackDown - 1/1/2027: 4 Things We Hated & 4 Things We Loved Wrestling Inc.",
+      "title": "PlayStation 6 and PS6 Handheld chips have reached revision B0, confirming a 2027 release date. - GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUWZVb0diSDR6RWhyb19RVDJ4MjMxMTMtNFdnNzVIcWdibDBheE5pTGRicTB2aU40bnp6d2t4U1RrTXhiWEhkaDBhSVlnVDdVRTFIMXh0bE1tNFYtU3dOYUZOYnFHdHQwQU5MaFNoWjUwc1lxa2hmUnQyX25OSno1R0VWTFpxdmtJMG1pMUNXQ2J5RWF5OUdTVkF3UDV0X1dPVHRwTU0telVISVYtNERPQUhNSXlNdi0yQjdGbmF0LWs5eFNqYVVuUkpHY0k?oc=5",
+      "source": "Hardware & Handhelds",
+      "category": "Gaming",
+      "pubDate": "Sat, 02 Jan 2027 05:21:09 GMT",
+      "summary": "PlayStation 6 and PS6 Handheld chips have reached revision B0, confirming a 2027 release date. GameGPU",
       "content": [
-        "AEW Dynamite New Year's Smash/WWE SmackDown - 1/1/2027: 4 Things We Hated & 4 Things We Loved Wrestling Inc."
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "NFL Playoff Picture: How the Giants can clinch the NFC East - Giants.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFFHZVo5WjZua0Z1WVNzNWtsVVhmdi1yQ0JMZjNKUVFwcncyc2VCeWNHWHowbV9lV1RGa0RKMUtBcW44ZVB2OHRQS1dzLXR5WVhSOXByLTZaVHZtV2NWV1hHbzdoMHBjaFEtYnp0V3lfZWhTeHZ3YVBRclR2dEl0dmFyNnEtekVRWEpnelpseV9lRUxRNEpaVnhwN0NzTlZIYWhMR2JvMTBUYzZoS29vQ2ZZZWdrdy1sSnpHZzk4ZE5rZw?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Sat, 02 Jan 2027 05:18:13 GMT",
-      "summary": "NFL Playoff Picture: How the Giants can clinch the NFC East Giants.com",
-      "content": [
-        "NFL Playoff Picture: How the Giants can clinch the NFC East Giants.com"
+        "PlayStation 6 and PS6 Handheld chips have reached revision B0, confirming a 2027 release date. GameGPU"
       ],
       "image": "",
       "type": "article",
@@ -844,20 +1018,6 @@
       "spoiler": false
     },
     {
-      "title": "Charlotte Flair Wins WWE US Title, Watch Match from Huge Surprise on SmackDown - Bleacher Report",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUlwSWtUUTNuUkFNeDZPRUNaUWNJRng1VXdKYnVFRkdSSU5RTXFHdUY1R0lKTTJzUFBPcWZUN1pOaG5aX1VTR2J0MHNyR19hQ2padHlkQVA4RFg4QkFCVXFRUWsxN2Z2R3RweDVYS3hvUVJnZ1pIU2hnSmJuUDVGelBJeUhXRjJtaG96eE5tTktlVlMxUFo2VHh6V1FUTjdwanM3YVROYWllTkhRazh3OGRpRlY?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sat, 02 Jan 2027 05:03:09 GMT",
-      "summary": "Charlotte Flair Wins WWE US Title, Watch Match from Huge Surprise on SmackDown Bleacher Report",
-      "content": [
-        "Charlotte Flair Wins WWE US Title, Watch Match from Huge Surprise on SmackDown Bleacher Report"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Winfree’s 2026 Year End MMA Awards",
       "link": "https://411mania.com/mma/winfrees-2026-year-end-mma-awards/",
       "source": "411MANIA",
@@ -887,6 +1047,20 @@
       "spoiler": false
     },
     {
+      "title": "Drew McIntyre Releases Statement Addressing Online Impersonation Scams - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVl0TlFUY3VSUENVaTlCVUxMUWYzUWE4T05kcUgweVZlbXUyd2duaVJreHRZTjBFZkltLTRpQWV3cFJ2R3d5ZVVmdjRtVHp5b1NWTkIwSDFjVUIwbllTNWxQWHAtRUtPRDE5QUoxR0ZXcWhXRVJrVVJ4MlFnYTM2VjE0Ym1HM3NxV05VbGdXTFpFc010aF9BVHl0Y0xqMkpyYnR6dFBhdUVCdw?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "WWE",
+      "pubDate": "Sat, 02 Jan 2027 04:52:49 GMT",
+      "summary": "Drew McIntyre Releases Statement Addressing Online Impersonation Scams Fightful",
+      "content": [
+        "Drew McIntyre Releases Statement Addressing Online Impersonation Scams Fightful"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Queen Aminata Comments On TBS Title Loss After AEW Dynamite",
       "link": "https://411mania.com/wrestling/queen-aminata-on-tbs-title-loss-aew-dynamite-1-1-27/",
       "source": "411MANIA",
@@ -910,21 +1084,6 @@
       "summary": "WWE SmackDown results, grades for Jan. 1: Baron Corbin lays out Cody Rhodes again; Sami Zayn angry again CBS Sports",
       "content": [
         "WWE SmackDown results, grades for Jan. 1: Baron Corbin lays out Cody Rhodes again; Sami Zayn angry again CBS Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Why Aaron Rodgers has nothing left to prove after Giants move | See link below ⬇️ 📸 Kirby Lee, IMAGN IMAGES via Reuters Connect - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0ZTWVVqX0U1cFNrT21LQzNwc1VnZWVCNFVvZU1MV0VSOHc1YTFlaWxweDlwODlPNV9LalVWdUNGRFAyY185ajJPOTZRZTVraXJibUthcWtKUDdDT2xVNFlWWnU2cWd4Q2Z6d3N5dWFzUE4zcUlYT3EyR2Y4WXlTVG9JSEhOTDZIQ3VKajdpZzZCTktxd2NCV0hRNjNHbFpmbktFUV9iM0FvNjY3RTR0MmVyZDJiWFNfam05YllEcHozMmZxMjd3SmpGNTg0R1RkZlg3RWdXZFVlQQ?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Sat, 02 Jan 2027 04:30:09 GMT",
-      "summary": "Why Aaron Rodgers has nothing left to prove after Giants move | See link below ⬇️ 📸 Kirby Lee, IMAGN IMAGES via Reuters Connect Facebook",
-      "content": [
-        "Why Aaron Rodgers has nothing left to prove after Giants move | See link below ⬇️",
-        "📸 Kirby Lee, IMAGN IMAGES via Reuters Connect Facebook"
       ],
       "image": "",
       "type": "article",
@@ -1122,6 +1281,20 @@
       "spoiler": false
     },
     {
+      "title": "Tag Team title match, Shiloh Hill & Kevin Owens to team up on next WWE SmackDown - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnc3dXFTcFlWWVV2c0pBR0JHZVliVE9fMnhSUDdVR1V0bjEtRWRIXzViRkdpMGFNLVo2S1ZlTEM3SmU5NVM2WjIyRmtvMmhqV1JCaXAycXNITlJ1elYyYzE0MUpHQ3lNYjRDRldnRXdZb3J1dC1vZmZ0MHZrX2hQV09wLUdBbU5ucmVpY0I1XzFMSlFwNzl4WlI2X3YtTFlWdXBteTFEWFNabUN1ZWFOOEYtOA?oc=5",
+      "source": "WWE Web Wire",
+      "category": "WWE",
+      "pubDate": "Sat, 02 Jan 2027 03:59:49 GMT",
+      "summary": "Tag Team title match, Shiloh Hill & Kevin Owens to team up on next WWE SmackDown F4W/WON",
+      "content": [
+        "Tag Team title match, Shiloh Hill & Kevin Owens to team up on next WWE SmackDown F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "NXT wrestler makes appearance on WWE SmackDown",
       "link": "https://www.f4wonline.com/news/wwe/nxt-wrestler-makes-appearance-on-wwe-smackdown/",
       "source": "F4WOnline",
@@ -1140,14 +1313,14 @@
       "spoiler": false
     },
     {
-      "title": "Best of Video Games 2026 - The Foothill Dragon Press",
+      "title": "Best of 2026 Video Games - The Foothill Dragon Press",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSEkxb2JNRU1QcGdhd202R3dwUC00Slp5N1VRWnB0OGY3LWF4LUZtYW1lOHB0WXJIMmlyWXJMNXgyT1NlT0JxY285ME5BZlIyV3NpQ3VxbkJJMllsVTFXdnYxSVQ3UkZBZzVFSTI2VWJoX0tfUDhhYVN1XzZPRFVoUHhQS1VSN3ZMaTdCbU43di1CUk90WEx3eUdFRExMMjF1OV9Xalh2TEFzelNrRDFOYVlfdnFKM3dMNmsw?oc=5",
       "source": "Gaming Web Wire",
       "category": "Gaming",
       "pubDate": "Sat, 02 Jan 2027 03:57:09 GMT",
-      "summary": "Best of Video Games 2026 The Foothill Dragon Press",
+      "summary": "Best of 2026 Video Games The Foothill Dragon Press",
       "content": [
-        "Best of Video Games 2026 The Foothill Dragon Press"
+        "Best of 2026 Video Games The Foothill Dragon Press"
       ],
       "image": "",
       "type": "article",
@@ -1169,14 +1342,14 @@
       "spoiler": false
     },
     {
-      "title": "Jets' David Bailey thrilled to get Pro Bowl 'honor' during rookie season - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2ZRV01CMm1tUExhUHpDRnNhRlVUNS1ZbnplOUlGNnI1SEpNd1dzWGY1UDh5dXVxNGdDNzlmcHVPRXhHZDRYVjZSSUJGemp3WnRYRmQ5TE5UM1JsSWV6QUZMSXNNXy1kWURONTU0cjlYQ2NldkJ4UXlEVTNXMUI1UFJqd0VwWnZVUm9oOUNQb0dZRzVqYUZzTkc0WWhGYnhfN2Ywc2RYZVE0TUk?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Sat, 02 Jan 2027 03:49:00 GMT",
-      "summary": "Jets' David Bailey thrilled to get Pro Bowl 'honor' during rookie season New York Post",
+      "title": "Queen Aminata Reacts To AEW TBS Title Loss - Fightful",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM05PMndQbTI0aXl1ZlFZVDBQa2psQUZDaFRDNXlKenRQbmtadjA4dGlhUXJKd0tHX0tna3FwWHRsNlRmS1ZlRHhhTzNoYW5zcUpQYWplVWdMVlhhc2wwQ2xfSEFLM1h2RGYwaUdhVTU5YUNYSnloM3JRQkJ6V2RlS3hLSzM?oc=5",
+      "source": "PWInsider / Fightful",
+      "category": "AEW",
+      "pubDate": "Sat, 02 Jan 2027 03:51:09 GMT",
+      "summary": "Queen Aminata Reacts To AEW TBS Title Loss Fightful",
       "content": [
-        "Jets' David Bailey thrilled to get Pro Bowl 'honor' during rookie season New York Post"
+        "Queen Aminata Reacts To AEW TBS Title Loss Fightful"
       ],
       "image": "",
       "type": "article",
@@ -1301,20 +1474,6 @@
       "spoiler": false
     },
     {
-      "title": "Dragon Bane & Alpha Wolf Bid Farewell To Pro Wrestling NOAH - Fightful",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFZzZlBUNUtDVS1yVjdYVUVMeHlQaW5QUlBiZ1FKNU8xU0RBZzVsS3pGZE93cTlMVHQwMXhJdzQ3YVdmc0J4NHRwcE9fdU1rdzhZcmVUbHFEbFJFb1A4ZTd1aFVxMnFRQlk0WUNtek5qbDdFNWtjNHdvOExBcGhOQUdqTDkxT18wekRSUjBRWTlBR08wa1JiZQ?oc=5",
-      "source": "PWInsider / Fightful",
-      "category": "WWE",
-      "pubDate": "Sat, 02 Jan 2027 03:13:26 GMT",
-      "summary": "Dragon Bane & Alpha Wolf Bid Farewell To Pro Wrestling NOAH Fightful",
-      "content": [
-        "Dragon Bane & Alpha Wolf Bid Farewell To Pro Wrestling NOAH Fightful"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Charlotte Flair Beats Jacy Jayne, Wins Women’s US Title On WWE Smackdown",
       "link": "https://411mania.com/wrestling/charlotte-flair-wins-womens-us-title-wwe-smackdown-1-1-27/",
       "source": "411MANIA",
@@ -1355,6 +1514,34 @@
       ],
       "image": "https://i4.ytimg.com/vi/glUJ9hduxDM/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "Mercedes Moné Signs New Multi-Year AEW Contract - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm1CMUlTdHB2N2VVSXBJTTBLVTR3NVlkNXJQYW9PZWRiTGlTakl4OHBRdWFBdTFaV1lFR0ZXUEV5aEhoY2ZZSXZhSTA3ZmJsY19tLW1MVFNzQlozNzNsODFERnpnb2h0RThrMzhTSGtSWUMxMWtiM3AzYUZPZ0h1VkIyZlFjZmtMN2YyUGlnUm1BLXA3YnVJYVQtam4xcTBkbUxxbC01ekg2NjhXaHFyRVM1d3N6SUdTczFhQXZEazFEdw?oc=5",
+      "source": "Contracts & Gates",
+      "category": "AEW",
+      "pubDate": "Sat, 02 Jan 2027 03:06:18 GMT",
+      "summary": "Mercedes Moné Signs New Multi-Year AEW Contract Forbes",
+      "content": [
+        "Mercedes Moné Signs New Multi-Year AEW Contract Forbes"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mercedes Moné Says She's Now The Highest-Paid Woman In Wrestling History - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09uNDc4YXVYSzV6OG90anZaQlU4U0NBXzVtRWV5S3lMR1k5VHZLM01KNDdBQUZFMGNpMWt5TFdXZFJGQUhxNkUzVkVlcDVNUXR6S25xbTZrRk03VG41YlBOZU5sd20ycV9rUTZfc2tBaHhnckxMV1dZNnd5OE9IQkpBc0xDTUo4WG5SMWRB?oc=5",
+      "source": "Contracts & Gates",
+      "category": "Business",
+      "pubDate": "Sat, 02 Jan 2027 03:06:00 GMT",
+      "summary": "Mercedes Moné Says She's Now The Highest-Paid Woman In Wrestling History Yahoo Sports",
+      "content": [
+        "Mercedes Moné Says She's Now The Highest-Paid Woman In Wrestling History Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -1419,34 +1606,6 @@
         "Jayne had held the championship since defeating Tiffany Stratton on August 14. She recently surpassed Giulia’s 133-day reign to become the longest-reigning Women’s United States Champion in WWE history."
       ],
       "image": "https://www.f4wonline.com/wp-content/uploads/2027/01/Ha_myJPXYAAtEQb.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Charlotte Flair wins Women’s United States title on WWE SmackDown - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDRfZXpFZWMwdWNfYXNaQVM5TFl4SHBTX09RblBrOFRrYk9WOXhDQzAyMGNmV3FEVEFsaEhmNjBfWFY3bGgteEJ6NmppLXF2TDRrN1FoVTF0QmxWOVNKOFBuRVlDb3NoN0U5R2YzeEw0cFNnUXFVT3RrZHRIQTFaVWZROFE2SWozTFl2dWNLU3QtQ3VqVkRfTjZzZGt4eTFoU0E?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Sat, 02 Jan 2027 02:45:01 GMT",
-      "summary": "Charlotte Flair wins Women’s United States title on WWE SmackDown F4W/WON",
-      "content": [
-        "Charlotte Flair wins Women’s United States title on WWE SmackDown F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "5 Marvel Villains Who Should Be Less Popular Including the Most Talked About Supervillain of 2026 - ComicBook.com",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON0ttOE11ako2WG5BdjU4Y19ObkVJWjVuZnBhMU9WNVZyMDdMMjFCc2kyY1d6SkxVTHRGeVEzbGt5bm50VGpURWNRT3VvcnFueGZNUUpvN3FkTEhkd3NtXzFaeU9NVDFJVkppWFJQaGlJOEJmVm5aSE5nNEVOaHZnck5jRVFlN1R0YjZicFpmYjZuM0R4cDVDbXh0WklLdzVTNjRXNkw5elFIWTg5dzdwbEtzWWpOMjJWbUxxQ2VWc2VKN2RFak1mUlVZcFM?oc=5",
-      "source": "Marvel Trades & Comics",
-      "category": "Marvel",
-      "pubDate": "Sat, 02 Jan 2027 02:44:00 GMT",
-      "summary": "5 Marvel Villains Who Should Be Less Popular Including the Most Talked About Supervillain of 2026 ComicBook.com",
-      "content": [
-        "5 Marvel Villains Who Should Be Less Popular Including the Most Talked About Supervillain of 2026 ComicBook.com"
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1552,21 +1711,6 @@
         "But here’s where the entire narrative starts looking ridiculous. As Ringside News covered on December 28, Flair was backstage at the final WWE RAW of 2026 at the Benchmark International Arena in Tampa, Florida. The Nature Boy shared photographs alongside Charlotte Flair, Tatum Paxley, Bayley and Haku. That same night, WWE taped its New Year’s Day episode of SmackDown. That means Cole’s acknowledgment was recorded during the very same event that supposedly had WWE concerned about Flair’s association with AEW."
       ],
       "image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/michael-coles-ric-flair-mention-on-wwe-smackdown-blows-up-backstage-narrative-08.jpg?x90124",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Shiloh Hill Picks Up First Main Roster Win On WWE Smackdown",
-      "link": "https://411mania.com/wrestling/shiloh-hill-win-wwe-smackdown-1-1-27/",
-      "source": "411MANIA",
-      "category": "WWE",
-      "pubDate": "Sat, 02 Jan 2027 02:21:02 +0000",
-      "summary": "Shiloh Hill was victorious in his first main roster match, beating Kit Wilson on this week's WWE Smackdown. The post Shiloh Hill Picks Up First Main Roster Win On WWE Smackdown appeared first on 411MANIA | Wrestling News, WWE & AEW Results .",
-      "content": [
-        "Shiloh Hill was victorious in his first main roster match, beating Kit Wilson on this week's WWE Smackdown.",
-        "The post Shiloh Hill Picks Up First Main Roster Win On WWE Smackdown appeared first on 411MANIA | Wrestling News, WWE & AEW Results ."
-      ],
-      "image": "",
       "type": "article",
       "spoiler": false
     },
@@ -1734,14 +1878,14 @@
       "spoiler": false
     },
     {
-      "title": "Cade Klubnik is Ready If The New York Jets Need Him to Start vs. the Minnesota Vikings - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHhuQ1JKbGpIV2dwTXJ0X3ZLNnlaN0NiTTIwdG9FeV9YQjZKSGFFOXExalF4WG5qV2d5b1hBajVwc3FaN3pyWktOejJlU0F1TVh1dk5jWVhYbHBrR0xqVzRJeHJ3enozX2tKbkpBZ25JcWNxbWFOc1JxZ194NDZJN1V4NXp3TTNN?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sat, 02 Jan 2027 01:11:18 GMT",
-      "summary": "Cade Klubnik is Ready If The New York Jets Need Him to Start vs. the Minnesota Vikings Yahoo Sports",
+      "title": "Drew McIntyre issues statement regarding online impersonation scams - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWW0wVm1pMktmaDBEbUxFTFZWN3Q4QVFKT05OUXkwbmVzUFdGbkV4RkJ6RlFfSnptRUlwSlJXUGhIM2lrZ2RvWE9IX3d3TE1fYzFwSFhBLWZlSDRpTW16V0VIbjhPclIxTnZ5eTJPSmJaU21tTEUweFhIMzlQSXVaaklINHpWRHJTelRTb2lQd1FINS1DRWd1dExGeVNtQVFna0ZlQmRR?oc=5",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Sat, 02 Jan 2027 01:15:02 GMT",
+      "summary": "Drew McIntyre issues statement regarding online impersonation scams F4W/WON",
       "content": [
-        "Cade Klubnik is Ready If The New York Jets Need Him to Start vs. the Minnesota Vikings Yahoo Sports"
+        "Drew McIntyre issues statement regarding online impersonation scams F4W/WON"
       ],
       "image": "",
       "type": "article",
@@ -1798,20 +1942,6 @@
       "summary": "New York Jets Team Needs Ahead of the 2027 NFL Draft NewsBreak: Local News & Alerts",
       "content": [
         "New York Jets Team Needs Ahead of the 2027 NFL Draft NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "New York Jets Team Needs Ahead of the 2027 NFL Draft - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHFhVGp4LVpJbWJrODFXYmNjRWxua3UtVTNNMU1oTm1vRkFnWmJhaTRzdUZBQUtEM1RRYWRZQmM2TzVITHYxM1NpVXdtYVNZNGFPczdxSEZPZWFhWV9nRXNReXl5S0VhSnFvd25meGZLSUVaLW1zWjR4djgtQmNlaHdHYXRSc0pl?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Sat, 02 Jan 2027 00:59:00 GMT",
-      "summary": "New York Jets Team Needs Ahead of the 2027 NFL Draft Yahoo Sports",
-      "content": [
-        "New York Jets Team Needs Ahead of the 2027 NFL Draft Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -1947,20 +2077,6 @@
       "spoiler": false
     },
     {
-      "title": "Andrade El Ídolo ruins MJF's night ... TWICE! | AEW Dynamite New Year's Smash",
-      "link": "https://www.youtube.com/watch?v=Q4Lim6IPtLg",
-      "source": "YouTube • AEW Wrestling",
-      "category": "AEW",
-      "pubDate": "2027-01-02T00:30:20+00:00",
-      "summary": "Andrade El Ídolo arrived with a huge announcement and left with a shocking interaction! #aew #aewdynamite #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV",
-      "content": [
-        "Andrade El Ídolo arrived with a huge announcement and left with a shocking interaction! #aew #aewdynamite #allelitewrestling Subscribe to HBO MAX to not miss a minute of DYNAMITE or COLLISION ➡️ https://www.HBOMAX.com How To Watch AEW on TV"
-      ],
-      "image": "https://i2.ytimg.com/vi/Q4Lim6IPtLg/hqdefault.jpg",
-      "type": "video",
-      "spoiler": false
-    },
-    {
       "title": "Cageside Roundtable: Let’s talk about the ‘AEW style’ and wrestlers doing too much - Cageside Seats",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZnBURTFLVDVOV25XZTNZTFVSVGxoMlRFWWZncGttbDM2S0ljc25JblF2cTlpdzBXRzhIQWtqczBxWDZvUFFQUlhkZnozLTFSYXVhVUlCOXFTMXdwUmgzcGhfMDFVN25kd3BHWlhvdXRrMExCVlBKYUFvdFR1MTRoNTZoSG44NWdkeVZabW13LUdoTDA2cy1FSHdMejdPd2UtOTB3NlJveHNIZzBnejFXRmpycUFoQnVSVEtB?oc=5",
       "source": "AEW Web Wire",
@@ -2013,6 +2129,20 @@
       "spoiler": false
     },
     {
+      "title": "Andrade El Idolo Signs Contract For AEW World Title Match - Wrestling Inc.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdi1HMWdud0hhN1RxSkhWbWxMRTFDTVkzMzBXaFFvLW83d0JCX1Rjek01R3VFU05MdVVIZFJOQzIzQXJHb3E3alpEMHRFSmdETTkwWEdaVkp2UTFkWGhaNkZSekRXZ0I5bjdnZFgzU1JsZ21ReHhLczNOM3RadFNONGp2OFJfeHhkME9vYWRXUGU3TUd1b3c?oc=5",
+      "source": "Contracts & Gates",
+      "category": "AEW",
+      "pubDate": "Sat, 02 Jan 2027 00:07:00 GMT",
+      "summary": "Andrade El Idolo Signs Contract For AEW World Title Match Wrestling Inc.",
+      "content": [
+        "Andrade El Idolo Signs Contract For AEW World Title Match Wrestling Inc."
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Where WWE, AEW, and the wrestling industry stand entering 2027 | Opinion",
       "link": "https://www.f4wonline.com/opinion/where-wwe-aew-and-the-wrestling-industry-stand-entering-2027-opinion/",
       "source": "F4WOnline",
@@ -2032,6 +2162,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Dynamite New Year’s Smash Results & Highlights: Two New Champions Crowned (Jan. 01, 2027) - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORGFWWms4UE1lRXRsak40RXBYU2h6YWYzY0JDekwwakNDVDJpMWY2WG9DYXJGUndtWDlQQlVqRHpsSXp1bHhxYnZEYXF5bTF6QV9mWE5JOXZyVmhoVlRpMWE2TG9PVmVqVC1NdzdJRFFuNmJvQ1d4TXFzc3c2X2k5SFBUYTB2NUNxckV3S19SUWpoYzJM?oc=5",
+      "source": "AEW Web Wire",
+      "category": "AEW",
+      "pubDate": "Fri, 01 Jan 2027 23:53:00 GMT",
+      "summary": "AEW Dynamite New Year’s Smash Results & Highlights: Two New Champions Crowned (Jan. 01, 2027) Yahoo Sports",
+      "content": [
+        "AEW Dynamite New Year’s Smash Results & Highlights: Two New Champions Crowned (Jan. 01, 2027) Yahoo Sports"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "World title main event official for AEW Dynasty",
       "link": "https://www.f4wonline.com/news/aew/mjf-vs-andrade-world-title-match-official-aew-dynasty-2027/",
       "source": "F4WOnline",
@@ -2042,7 +2186,7 @@
         "AEW’s first pay-per-view of 2027 has its main event after the events of Friday’s New Year’s Smash edition of Dynamite .",
         "Following MJF’s successful title defense over Konosuke Takeshita, Andrade El Idolo came out to confront the champion who mocked him until Andrade signed his guaranteed title contract. Tony Schiavone then came to the ring to read it and reveal the date: February’s AEW Dynasty from Liverpool, England.",
         "Afterward, Andrade approached MJF’s sister at ringside, leading to a brawl to end the show.",
-        "Andrade earned the shot by winning a Casino Gauntlet match at last August’s All In, giving him a one week window to challenge the champion at any time — a match that also included MJF.",
+        "Andrade earned the shot by winning a Casino Gauntlet match at last August’s All In, giving him the right to challenge the champion with at least one week’s notice. The match also included MJF.",
         "The two have been rivals since last summer’s Forbidden Door when Andrade departed the Don Callis Family, causing the MJF/Callis team to lose a 12-man cage match that gave Mark Briscoe a title shot against MJF.",
         "Andrade will be looking for his first AEW World title run while MJF will be looking to extend his fourth run that began at December’s Worlds End.",
         "Current AEW Dynasty lineup | Sunday, February 7 | Liverpool, England",
@@ -2153,29 +2297,8 @@
       "spoiler": false
     },
     {
-      "title": "Result of Queen Aminata vs. Megan Bayne TBS title match on AEW Dynamite",
-      "link": "https://www.f4wonline.com/news/aew/result-of-queen-aminata-vs-megan-bayne-tbs-title-match-on-aew-dynamite/",
-      "source": "F4WOnline",
-      "category": "AEW",
-      "pubDate": "Fri, 01 Jan 2027 23:18:55 +0000",
-      "summary": "On a night full of title matches, a second championship changed hands on Friday’s New Year’s Smash edition of AEW Dynamite. After Kyle Fletcher regained the TNT title in the show opener and Ilja Dragunov retained the National title, Megan Bayne defeated Queen Aminata to win her first TBS title. Bayne won the hard-hitti",
-      "content": [
-        "On a night full of title matches, a second championship changed hands on Friday’s New Year’s Smash edition of AEW Dynamite.",
-        "After Kyle Fletcher regained the TNT title in the show opener and Ilja Dragunov retained the National title, Megan Bayne defeated Queen Aminata to win her first TBS title.",
-        "Bayne won the hard-hitting match in which both women unloaded their offense, recovering after missing a shoulder block into the ring post and getting the pin after a running power bomb.",
-        "It’s Bayne’s first AEW singles title run after losing the Women’s Tag Team titles this past August. It was her second-ever shot at the title, losing in a four-way this past February when Willow Nightingale then held the title. She is now the tenth total woman to hold the title and the ninth unique woman to hold it.",
-        "The loss ends Aminata’s first TBS title run, one that began 66 days ago when she defeated Persephone on the Fright Night edition of Dynamite. She had six successful title defenses before Friday.",
-        "#AndNEW 🏆 @meganbayne dethrones Queen Aminata to capture the TBS Championship!",
-        "Watch #AEWDynamite : New Year’s Smash LIVE on TBS & HBO Max! pic.twitter.com/B0tdauTTqD",
-        "— All Elite Wrestling (@AEW) January 1, 2027"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2027/01/queen-bayne.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Video card Gigabyte Radeon RX 9070 XT The Gaming OC scored 30510 points in 3DMark Time Spy at a temperature of 36 °C - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTUtGRHB5LU1OLXYyQ3hvNDhfSGNQNGYzYkR4aUJFemVpVm5DZkh4dnNUWlhYcnJiRGthUUJUWHlscm9kLU1DVU1Bb2RoTWlleEVoYl9pUzdFRjFERk9OVzlDc0hVV0ltQkdOYmFHTlJ2R2VGVFVmcm41OU1VMUxGekJMQXhNeS1oU25WRndXenRDbmpUanR5MmtUaS1ET0xGS0RxOXowb1dDVkVnZzlIbUt3cVczVnI4NjBWX3Y4RVU2czl3bXY1M0dlaG1NVmZyMEtRVmhWQ1YwZ1k?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQajhZQmE5UVpKdTE2MGVUbmpfdVM2a3lqRG4zZjNjNFI2cUwxRWhtT3gwTGotSTVRREVuaE5Xd0U4Q2dKamh5ckthTHluX18wODEyZGdpbzNoWGFZd0VITy1pQ2Nla2VENnlaOURUZ1IzR2JWSnBWRmt0T2NuX1dGMUp1SG1aMVIwY25BSjVtNFRFb1FZOWNUV05BcG14U1dwWmVHd0hWR203OXE4N2pacUNObmpJbEFuZzZBMk1BVGlhbE9XeUJ0X3Z4Yk9mZVoyMm5XQzBNWG12ZXRMN0ZXdGZucHMteU5xdHJGbUFudlA2RGNLaVlnWmNuVnVhSVY2RThiZVRJbmt3Sk82V1JZbkhrdHJoZWRlVEwxOWd6ekVtWXI5X3c5NEQzWQ?oc=5",
       "source": "Hardware & Handhelds",
       "category": "Gaming",
       "pubDate": "Fri, 01 Jan 2027 23:08:23 GMT",
@@ -2188,49 +2311,98 @@
       "spoiler": false
     },
     {
-      "title": "Mercedes Mone says she has signed historic new AEW contract",
-      "link": "https://www.f4wonline.com/news/aew/mercedes-mone-says-she-has-signed-historic-new-aew-contract/",
-      "source": "F4WOnline",
+      "title": "Mercedes Moné Signs New Multi-Year Contract With AEW in 2027 - Last Word On Sports",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XajRUeXJXdUpzTi1IRlZnTVJNZGU4ZjI2R055Q3FSUnlya1o1UzAyOGtORHBXRnJaYmpITGx4UWdrTTd4MHBtdnBUNkwyREQ5NmhrRVBjRVpjSmZwRllSaF80bE9wQm8zT3ZET1hnVnd1OWJrSDFJUVRqd2pYN0k?oc=5",
+      "source": "Contracts & Gates",
       "category": "AEW",
-      "pubDate": "Fri, 01 Jan 2027 22:28:36 +0000",
-      "summary": "AEW Women’s World Champion Mercedes Mone said she is now the highest-paid women’s wrestler in history after signing a new multi-year contract. Mone appeared on Friday’s New Year’s Smash edition of AEW Dynamite to announce that while people were celebrating the holidays, she was handling “big business” and has signed a ",
+      "pubDate": "Fri, 01 Jan 2027 22:43:15 GMT",
+      "summary": "Mercedes Moné Signs New Multi-Year Contract With AEW in 2027 Last Word On Sports",
       "content": [
-        "AEW Women’s World Champion Mercedes Mone said she is now the highest-paid women’s wrestler in history after signing a new multi-year contract.",
-        "Mone appeared on Friday’s New Year’s Smash edition of AEW Dynamite to announce that while people were celebrating the holidays, she was handling “big business” and has signed a new multi-year contract.",
-        "An emotional Mone said that despite being told by people that she was asking for too much, she kept pushing for more so future generations can also push for more.",
-        "She then re-iterated she wants a big challenge for April’s Revolution pay-per-view from SoFi Stadium in Los Angeles and “loves” the rumors she is hearing about who fans want. She gave whoever is challenging her 99 days days to prove they can do it and gives herself 99 days to show why she is the best.",
-        "After signing in January 2024, Mone made her AEW debut on the March 14, 2024, special edition of AEW Dynamite built around her debut. It’s unreported how many years she had left on her existing deal or if it was a two-year contract.",
-        "Business is BOOMING for “The CEO!” 🤑 @MercedesVarnado announces a historic new multi-year contract with AEW!",
-        "Watch #AEWDynamite : New Year’s Smash LIVE on TBS & HBO Max! pic.twitter.com/9Sb8EKnFMR",
-        "— All Elite Wrestling (@AEW) January 1, 2027"
-      ],
-      "image": "https://www.f4wonline.com/wp-content/uploads/2026/12/04_IN_RING_PROMO_MERCEDES_MONE___12_23_2026_006_large.jpg",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "The Reason Oba Femi Is Returning To WWE When He Is Revealed - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkYwblVLdFF2NEJMa1lncDFDcUlELXJ3SHBQWThKcEVmUktmSDdzNHFBQ1dHOUJjNGxBMjRrNnRZMC1IZVdWV0NTZHEwai1xRm9fMDJXb3ZSeFFSNU5GMkxFX3Rhd1c4eXNDeFZpblNaVXFUVUo5YjBoOVJOSGNZTENERC04bGdoSUxTVkNydEdoeEZmeUkxY25QRnNTeWdsWkJGNDdjbkV1d3RTbFV3NXNoLTFPOHNranB6cUNqZDBUQQ?oc=5",
-      "source": "WWE Web Wire",
-      "category": "WWE",
-      "pubDate": "Fri, 01 Jan 2027 22:19:06 GMT",
-      "summary": "The Reason Oba Femi Is Returning To WWE When He Is Revealed NewsBreak: Local News & Alerts",
-      "content": [
-        "The Reason Oba Femi Is Returning To WWE When He Is Revealed NewsBreak: Local News & Alerts"
+        "Mercedes Moné Signs New Multi-Year Contract With AEW in 2027 Last Word On Sports"
       ],
       "image": "",
       "type": "article",
       "spoiler": false
     },
     {
-      "title": "Everything Coming to World of Warcraft: Forever in 2027 - Geek Vibes Nation",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmhnQnlyT0NGZjJUcHExMklBT3Q1QTc0RnJTQlNpY3UzNnB3RDAxd04yRUdYSTBJZjlnaS0tMk93OHZhY2dJeGxTQlBUcmc2aW9Dc0NUbUlnWUlSQkNVVlRKMUdtWW9CdTJ3VmprS2tzeENzRzV1bmxuOU9lSDdVSXlia2dDN0NmXzdj?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Fri, 01 Jan 2027 22:18:54 GMT",
-      "summary": "Everything Coming to World of Warcraft: Forever in 2027 Geek Vibes Nation",
+      "title": "Mercedes Moné Announces New Multi-Year Contract On AEW New Year’s Smash - BodySlam.net",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0MyWWFjT1F2dUt2YWM0ZGZ0eVpkektaUkpQXzBKSUQ1VnlKY0MtcG9oak9MVVpBc1Z2Sl9NY1k1THA4bFBQRUw4XzA4dlBCMGp3WTBkOWlXemRSZUwxdGZRTlNGdmJJeU5TMHpkeDEtRnQxVTBfU040NWt4bjIxcnhxS0IyS0tzZENuYzFOQWJGR2FVT2Zv?oc=5",
+      "source": "Contracts & Gates",
+      "category": "AEW",
+      "pubDate": "Fri, 01 Jan 2027 22:42:30 GMT",
+      "summary": "Mercedes Moné Announces New Multi-Year Contract On AEW New Year’s Smash BodySlam.net",
       "content": [
-        "Everything Coming to World of Warcraft: Forever in 2027 Geek Vibes Nation"
+        "Mercedes Moné Announces New Multi-Year Contract On AEW New Year’s Smash BodySlam.net"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Kamille Awaits “Freedom” As AEW Contract Nears Expiration - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHRCLXQyX1FveFhKM3dBNFJyME83aEx0YmFxaFlBb1YxR0ttSV9YWnZmTENzZ3VQbktrRWNoc1dBUnZRRUxXRE9qMWRwSUQwaWgta25vVWU4M2txOTVZZ0FUZmlJdEZSRFl5MUpXaDN2NDBERjJjQllSV3V5SWZWbUVBX0Nqd1ZrUk9reXliLVNyWmh0SHdTOTZBZnJqNi1HRVpfSHRHOWZpMEpBZGVtV1F4MktyRFQxeXc?oc=5",
+      "source": "Contracts & Gates",
+      "category": "AEW",
+      "pubDate": "Fri, 01 Jan 2027 22:42:30 GMT",
+      "summary": "Kamille Awaits “Freedom” As AEW Contract Nears Expiration NewsBreak: Local News & Alerts",
+      "content": [
+        "Kamille Awaits “Freedom” As AEW Contract Nears Expiration NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mercedes Moné re-signs with AEW on the highest paying women’s contract in history - Cageside Seats",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDVkV1dVbVR1TUg0M25LRFRBNDhfeU1NV0JYbm43U1ZyWlZzdWVCb2ZWSDFTY0lxaVhEaWlTZDRZYW14Y3lsbktLcXVsRmFCV1d5b0hDaUVMazdnQ01fd1otc1E2ZzVQOWZkVU52WmFPUHlnSHFId0JZU1BlaVpRcHgwUnNCZkkxNEpuNXVaZDJ0ZVA0TXVrcmF3dG5XVFJLOERheHMzR1BRVk5QbVBRYWRnS3VSS3pFRG82eWdoZk9DVDRiek84bFZBNGZQblU?oc=5",
+      "source": "Contracts & Gates",
+      "category": "AEW",
+      "pubDate": "Fri, 01 Jan 2027 22:42:13 GMT",
+      "summary": "Mercedes Moné re-signs with AEW on the highest paying women’s contract in history Cageside Seats",
+      "content": [
+        "Mercedes Moné re-signs with AEW on the highest paying women’s contract in history Cageside Seats"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "5 Secret Wars Moments That Overshadowed Even Doctor Doom That We Want to See in Marvel's Next Movie - ComicBook.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNGJGNDZ3SDdINXZKTHJYcXdvcTBJdEdWd2FPTnhjNnFudXUzeXNPbHd3MVpVb28xN19KUGRaTnJvNjFJaGRlbkZUcmNNRUZRMUhVYk5BZjd1V3BvUkFyQ1dYT1Nhd1VkdE5LZWFFYXI0UWR2Qi1MSjF2NVNNZ094Ykp6SDl2WlU1LTRNN2J3dlVUdHFydGM0MzdjaXE5a2p0R24xQTBmVWkwcEhGM3FvdG9XSGhabmpXdTg4c3BfemJkRzVXX2xtVm9XWUt2QQ?oc=5",
+      "source": "Marvel Trades & Comics",
+      "category": "Marvel",
+      "pubDate": "Fri, 01 Jan 2027 22:35:00 GMT",
+      "summary": "5 Secret Wars Moments That Overshadowed Even Doctor Doom That We Want to See in Marvel's Next Movie ComicBook.com",
+      "content": [
+        "5 Secret Wars Moments That Overshadowed Even Doctor Doom That We Want to See in Marvel's Next Movie ComicBook.com"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mercedes Mone says she has signed historic new AEW contract - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFVyNmNoSzJFNWljQjZlclRKbS1IRldna1RDQWRMNks2THNhQTJzS05ieDFLWDhwZFZEMVpBaG0wUDRlWXV6d2o0OUN5YzVjMnEwZkJZWEZIQndvRXpwMEl5RnFZSDJ0R2pVM3FuVTVSLWpfSzdBV1E4dld2ZnlEOVRCdGhKQXBuN3VKdUFCWXZLSTV4djBuNTYtVQ?oc=5",
+      "source": "Contracts & Gates",
+      "category": "AEW",
+      "pubDate": "Fri, 01 Jan 2027 22:28:36 GMT",
+      "summary": "Mercedes Mone says she has signed historic new AEW contract F4W/WON",
+      "content": [
+        "Mercedes Mone says she has signed historic new AEW contract F4W/WON"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Mercedes Mone says she has signed historic new AEW contract - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSVRlVlRYRVFpcWtzZDBvQVdGY0tJcFg5WUNJUWNqTE14MnV4bUIwSFJhVVVjLXU0Ry1HVFZ4eHRwdTNpMDNmcVl6NGFuWVNHZFByWFVNM1pQVDNKTHhTMjVvcWd1Yk11dTRCUm5aS0w5eDBJVXpzSmk5OWFYLV9abjJuVmVWb1k4eTVlY3Z3ekRRSGRYSjdmbE9KZS1zOGtzbXR4T09wNnF0SUs4YVlwcjZTWjc1TU10dFVZ?oc=5",
+      "source": "Contracts & Gates",
+      "category": "AEW",
+      "pubDate": "Fri, 01 Jan 2027 22:22:58 GMT",
+      "summary": "Mercedes Mone says she has signed historic new AEW contract NewsBreak: Local News & Alerts",
+      "content": [
+        "Mercedes Mone says she has signed historic new AEW contract NewsBreak: Local News & Alerts"
       ],
       "image": "",
       "type": "article",
@@ -2265,20 +2437,6 @@
       "spoiler": false
     },
     {
-      "title": "Geno Smith a game-time decision vs. Vikings in Week 17 following Cade Klubnik breakout - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUmdleXdtd0lYbmg1Q0hKbjU1ZzNIcUlfRUlMVVhQamtweHlGVnJURXViSjlCaENORm9sZkZNT2FyT1lQcXI2c1Y3WmlYX3RYRlJrb01DYVV5aVBrS3FtdmxpWTE3Q1RER0hZSW1aMWwydzFkeDM0bVRoRmM5T04yeDlFMGY5NXRRaElBQzBieDl6bDlJWXM5MDBZV1E3WGJQdlR6T1FYeDJkWTMyNHF5b3NJTEpXQkQ2WExCRUIxQmQ?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Fri, 01 Jan 2027 22:08:24 GMT",
-      "summary": "Geno Smith a game-time decision vs. Vikings in Week 17 following Cade Klubnik breakout New York Post",
-      "content": [
-        "Geno Smith a game-time decision vs. Vikings in Week 17 following Cade Klubnik breakout New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Giants place J.J. McCarthy on injured reserve in telling move - New York Post",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlpfcS1TajJfYVduWnJyUWJUcnV6RHd0cjVUbTVGS3RHaEYyQXMya2NITTJhRzE0c0ZnelR5MFN2MzdNRXBZSVRnM1FJUk90ZVJvWUpqa0JsYldnSHA1emRyY3RJQWlpTVU1cFpRd0M0ZVJZN0E4Y0JIcHN4UVJ1MDVPb0F4U1M3OHN5RE9tSDFYQ19sQzZSWjZlUGkxOC1tS0dZ?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -2301,6 +2459,20 @@
       "summary": "AEW Dynamite New Year's Smash Results (1/1/27): Kyle Fletcher Wins the TNT Title Sports Illustrated",
       "content": [
         "AEW Dynamite New Year's Smash Results (1/1/27): Kyle Fletcher Wins the TNT Title Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Giants-Cowboys final injury report: New York should get boost at cornerback - Big Blue View",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSkNRb1ZDVklUMmZsV2xOOUhNSDhZNHFsYmV4SWZjVy12V3BqdTNBQlYwZ0FOQzdoeGRWNjc0ZzJ5aVZkYXJZcjZvWXl0RGx0VWRDTVhPaDQwTWtNYndnTWk0QnF3RmRkOVlFZVVMa0lQSTVleXBuTjdPZ3hYSS1Ud0R6bHBCaE4yR04zRkFDYjBzMTA1YWFPZWI1aW04enBZb2NXT3BfdEpxdV9vUUVWS1NFOWdVMnJqNG9MUWczSTBoaDE3LUJwOHZGbUtnZw?oc=5",
+      "source": "Giants Beat / SNY / Post",
+      "category": "Giants",
+      "pubDate": "Fri, 01 Jan 2027 21:55:53 GMT",
+      "summary": "Giants-Cowboys final injury report: New York should get boost at cornerback Big Blue View",
+      "content": [
+        "Giants-Cowboys final injury report: New York should get boost at cornerback Big Blue View"
       ],
       "image": "",
       "type": "article",
@@ -2349,20 +2521,6 @@
       "spoiler": false
     },
     {
-      "title": "Hornswoggle was 'very, very worried' before WWE return appearance: 'No one's going to remember' - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0lnblc1by05YkZxSVRUdlhfbC1UVTJCUHNycmVyYjN1U2w3MlA0V2pBTjNhTVk0NmV4RE1QVzdaTGh0WmVjS0JhTzhCanA1c05lUUdYLVdNOEhHN2Q5VWhndGx4MTBvMXp4RW1OenB6REE2UlFiM0hNSXEydnBCUzRIYnBIMG05Wm93UjRRamN6SEVNNE1aS2dZMF8xVVhxa255bTFRQ0lucWNOM2J1ZzUwbzNia2p1LWUwb0tFWk1Jdw?oc=5",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Fri, 01 Jan 2027 21:36:25 GMT",
-      "summary": "Hornswoggle was 'very, very worried' before WWE return appearance: 'No one's going to remember' F4W/WON",
-      "content": [
-        "Hornswoggle was 'very, very worried' before WWE return appearance: 'No one's going to remember' F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston - CBS Sports",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaTJaSGs2NzBvRXdNcDNaYjNjRk5VT09aa3VPRVNZc0JsWjMtLXdEZ1lJRFBxUjYwWHAwVFk3Zkl0QVJ5dWNwaV85ZDJqTk9Dd2xyNFl6RGNmSVR3MFhXMkFHYUVHTGdXdW0yQ18wVlJxbDl0Q3VqOVhXenVrZjh6Zmg3TDRhUXBhTElVcU45RlZuYTlpa19XX3ZRYXpOQWF0NFZEZVUxVmdQcDQ?oc=5",
       "source": "Giants Web Wire",
@@ -2385,20 +2543,6 @@
       "summary": "AEW Dynamite: New Year's Smash Results | Jan. 1, 2027 Recap All Elite Wrestling",
       "content": [
         "AEW Dynamite: New Year's Smash Results | Jan. 1, 2027 Recap All Elite Wrestling"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTA4Smc2dUVqLUtRb1I2NmdiRi1lTkRMQmEzcnhiZVg2c0hWZ3VCY29ySTRySzlMTWFBaVdhSDhSQXJ3a3I0RXQwRnVfTXJGdGV6cm9vZFpGRG95R3p6R3B2RU96T25Ic25nMmI1a3laaTVQUm4wREZPelhUX013cVVDMzlFLWRDUU1lUEViSHdKdnVRd3FldQ?oc=5",
-      "source": "Giants Web Wire",
-      "category": "Giants",
-      "pubDate": "Fri, 01 Jan 2027 21:22:00 GMT",
-      "summary": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve ESPN",
-      "content": [
-        "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve ESPN"
       ],
       "image": "",
       "type": "article",
@@ -2472,6 +2616,20 @@
       ],
       "image": "https://i2.ytimg.com/vi/ApupVgEbotM/hqdefault.jpg",
       "type": "video",
+      "spoiler": false
+    },
+    {
+      "title": "60 Details, Easter Eggs & Facts We Learned From the 'Avengers: Doomsday' Directors Commentary - The HoloFiles",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONmZqU0Q2cVFIZFBPZDNXaGszLWIxcmxLZzI0c0lwTUFVRERwN2djTW4tLXl4dV9sX3A5UG5HRVlrZDE4WDVHdW9sdVN6V3U3ZFpVa1BlSEY0WW5iN3hMUm9FMG9xdUItVndJZHhkSW5XZzJTVzUyX2N4OVY4TWMyaw?oc=5",
+      "source": "Marvel Web Wire",
+      "category": "Marvel",
+      "pubDate": "Fri, 01 Jan 2027 20:49:55 GMT",
+      "summary": "60 Details, Easter Eggs & Facts We Learned From the 'Avengers: Doomsday' Directors Commentary The HoloFiles",
+      "content": [
+        "60 Details, Easter Eggs & Facts We Learned From the 'Avengers: Doomsday' Directors Commentary The HoloFiles"
+      ],
+      "image": "",
+      "type": "article",
       "spoiler": false
     },
     {
@@ -2627,6 +2785,20 @@
       "spoiler": false
     },
     {
+      "title": "AMD Adrenalin 26.12.1 Driver Hints at 12-Engine GFX13 Limit, Not a Confirmed 192-CU RDNA 5 GPU - Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZFd1QzJBaUR6RXlqY1pJY0FSOF9veGQxQXVrc0lBTnZ5X19mOGZKdE1FT0U3RDFsazQ3Mi1BazVWYzlRbE5MaDhyS3lpclg4YXVENldaMFlkcnM5NzhfREYzUncwR1FsaVM4eXVQTTRrRHpHaDNOMlFEZzRRRjFmSjVtYjY1UXNZV05pYXZNQlhuVXdoc1ZPaFgzMkVFamxnWkhueXVQVzFGTm1WeURkb24wcGpFMEZBbXRzSUwtZHpyMWhFbVZYX0QwWQ?oc=5",
+      "source": "Hardware & Handhelds",
+      "category": "Gaming",
+      "pubDate": "Fri, 01 Jan 2027 19:32:31 GMT",
+      "summary": "AMD Adrenalin 26.12.1 Driver Hints at 12-Engine GFX13 Limit, Not a Confirmed 192-CU RDNA 5 GPU Windows Forum",
+      "content": [
+        "AMD Adrenalin 26.12.1 Driver Hints at 12-Engine GFX13 Limit, Not a Confirmed 192-CU RDNA 5 GPU Windows Forum"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192 - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVk5XS21CZ0JkbGJvRTJpWThOa1hEUjFkX0JWdlNnUzZRdV9tOFR5TUpVaTBxVTZldXh1Wnk4cEY4NzdwczI3SG5QTDJER0Zlcm9DazFTYUo1NU5qWVRPRVhxMlVudHJSdW9sM3llbkpvX1hKbllaWUVQN3RJNWdRY0s0bVJqVEFpS2c4U1BvdVlBb2tLLXBkSDVmcTYwMXd4czQwa3BZazhMNWlXdFlEeXJ6UG9fOG4zUHlmckhVZ3J0VVJqM1hPaUN1TXJIcV9pQ0tnTjZxNllrMDZLcXdfZUY5MXhVOUw0aEQtSEs5RmItR2sxb2ttajZfYjF1dS1tcTJkVWJHeU9zWWFTRDkzTzF6ZUpIZVpZSFp5NXFB?oc=5",
       "source": "Hardware & Handhelds",
@@ -2641,15 +2813,14 @@
       "spoiler": false
     },
     {
-      "title": "The Marvel Cinematic Universe racked up $4.4 billion from 'Avengers: Doomsday', 'Spider-Man: Brand New Day' in 2026, its best year since 2019 and more than annual take of many studios. Read more below. - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTEdERFVWUlpPZnNVNGk3bjV6c1dTUGtjTmxKU0lpenBqNXRpQmNqZ2xaM3RqTXVNOGtjLU0ySTFhVjNaXzJtbTltdFlGTnlxZlBHNTVTMExmMEF0S1pTNFI2Z1FUX1B3aVVfc2xpa3RFUFlKcEhYdC1ZRGhoT3lMZnJSUGIxUEtzZ2lyVzZNaFlhUWI4bk9mLUVveFZ0cG5MckhfVXNzOFplUmxoNzU0LVVhYlk5RWU4dTZwbEROV1ZmWFVZOHItRS1waTJ3VWd0alFLOQ?oc=5",
-      "source": "Marvel Web Wire",
-      "category": "Marvel",
-      "pubDate": "Fri, 01 Jan 2027 19:00:08 GMT",
-      "summary": "The Marvel Cinematic Universe racked up $4.4 billion from 'Avengers: Doomsday', 'Spider-Man: Brand New Day' in 2026, its best year since 2019 and more than annual take of many studios. Read more below. Facebook",
+      "title": "NVIDIA SLI Lives Again As Dual RTX 5090 GPUs Hit 3DMark Hall Of Fame - HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb2JMclV1OGJkOGJLQl9KRkhxMDE2UmM3R2tVUVhhQmdSYy1JdmZjSllQdC1PRVFmOGlfOEwybVMzaXpNS0JPclVIUG53ODRWclIzNFA4MFJXbkhaYk1CMW5HTDhIcHcwSDJlYnJLc0FDQWE1WENEZDZiSmp1cXV6TDFteGJULUdod3phSEZ6WW0xOXJ2YnRXRnZUV2pVUQ?oc=5",
+      "source": "Hardware & Handhelds",
+      "category": "Gaming",
+      "pubDate": "Fri, 01 Jan 2027 18:50:00 GMT",
+      "summary": "NVIDIA SLI Lives Again As Dual RTX 5090 GPUs Hit 3DMark Hall Of Fame HotHardware",
       "content": [
-        "The Marvel Cinematic Universe racked up $4.4 billion from 'Avengers: Doomsday', 'Spider-Man: Brand New Day' in 2026, its best year since 2019 and more than annual take of many studios.",
-        "Read more below. Facebook"
+        "NVIDIA SLI Lives Again As Dual RTX 5090 GPUs Hit 3DMark Hall Of Fame HotHardware"
       ],
       "image": "",
       "type": "article",
@@ -2726,20 +2897,6 @@
       "spoiler": false
     },
     {
-      "title": "Mac External GPU Breakthrough: Windfall Open-Source Driver Runs RTX 6000 on M4, AI Inference Nearly 5x Faster - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zbVowVU5HRHplNkdESWRFQlNiRlY5THpGZlN6Y3ppNmwwakhmeS1xeHJ2SG9JRk5GSkZSZDNqX3BtNmxoZTBWeXVLWFVtdnJvai0wSWFWek1lSENCQjd2ZzU0RElrdTAxNWhxVjZyWnlXd3d0QUE?oc=5",
-      "source": "Hardware & Handhelds",
-      "category": "Gaming",
-      "pubDate": "Fri, 01 Jan 2027 18:15:00 GMT",
-      "summary": "Mac External GPU Breakthrough: Windfall Open-Source Driver Runs RTX 6000 on M4, AI Inference Nearly 5x Faster BigGo Finance",
-      "content": [
-        "Mac External GPU Breakthrough: Windfall Open-Source Driver Runs RTX 6000 on M4, AI Inference Nearly 5x Faster BigGo Finance"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Jordynne Grace Launches Ringside Ready; Deonna Purrazzo, Steve Maclin, Ivy Nile & Jonathan Gresham Involved - Fightful",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWWVkdkhBaEJ5V2J2Rlh6VDBNNkhLUkYzc25Yam1SeUJSb1VycFlWTFBUVXU5ZS0wWlg1LS01RjAwODM3eGdQeHRXaERjNWIwdXUyZmgzOGxBd3hZZXBpZEl0MUxORGJvd0cwUFNzVTNEaDVGQVNneE0yYnY5N0ZiOGhITVVpQkU2YjM3OTZweHZaUENmaURJdE5CcmJtTkM1VDRqbXJzY2xrbDQxY1BKS29OcU9WX3hfaGRweF9mRlJ0RGFvRlR2UGx5SEY3Y3N0TjdfQw?oc=5",
       "source": "PWInsider / Fightful",
@@ -2808,20 +2965,6 @@
       "spoiler": false
     },
     {
-      "title": "Best of 2026: The Quest to Save Computer & Video Games, the UK's First Games Magazine - Time Extension",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3ZIUXRnRlpDaUx4aUlvbDZhbnhzSTdubkVUV21JVndFQ3NTOWp3bzZmNy1wYWdQVnhacnNsdHd2b1BiOGY5X2czM284OE9zMnQyMWxqRVNKbk1nOTRTdEVoNEt4V0FGdFhvZHg2ZWlyV1dmcVBCWl9rb3lWVm5JNm9DN1lJdm43SmtqLWhSTFAtclhQODl3MTJFYlRXbWVpWVhlUWlIdzNNSzVvZDBTWTJNMTJwMFRBV29Lelhacmg?oc=5",
-      "source": "Gaming Web Wire",
-      "category": "Gaming",
-      "pubDate": "Fri, 01 Jan 2027 17:55:26 GMT",
-      "summary": "Best of 2026: The Quest to Save Computer & Video Games, the UK's First Games Magazine Time Extension",
-      "content": [
-        "Best of 2026: The Quest to Save Computer & Video Games, the UK's First Games Magazine Time Extension"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Cowboys give bleak CeeDee Lamb injury update ahead of important Giants clash - New York Post",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjFORGo4X0RIQk9tMmlrZlFCNjZrSG1ZWmhsQzhnNE1WRWZPOFdIcjF5c3VhODRzQWdxSXRQVUNHZHJJX0RDMnNqeDUzeUNyMzM1aVRMQ3ZoT1pjUlpVX3daU2JrSnJXakM5MnljQ240VmdybVFhOXJ1bnZKX0lOTko0cmtxLUZrakZPYmtMWWNwZU5JNnBueV9IeHlyaGZOQjBRTmhZYWhaaThBcTBuelpiMUg?oc=5",
       "source": "Giants Beat / SNY / Post",
@@ -2830,20 +2973,6 @@
       "summary": "Cowboys give bleak CeeDee Lamb injury update ahead of important Giants clash New York Post",
       "content": [
         "Cowboys give bleak CeeDee Lamb injury update ahead of important Giants clash New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "AEW Dynamite: New Year’s Smash Live Results & Highlights (Jan. 01, 2027) - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORGFWWms4UE1lRXRsak40RXBYU2h6YWYzY0JDekwwakNDVDJpMWY2WG9DYXJGUndtWDlQQlVqRHpsSXp1bHhxYnZEYXF5bTF6QV9mWE5JOXZyVmhoVlRpMWE2TG9PVmVqVC1NdzdJRFFuNmJvQ1d4TXFzc3c2X2k5SFBUYTB2NUNxckV3S19SUWpoYzJM?oc=5",
-      "source": "AEW Web Wire",
-      "category": "AEW",
-      "pubDate": "Fri, 01 Jan 2027 17:45:00 GMT",
-      "summary": "AEW Dynamite: New Year’s Smash Live Results & Highlights (Jan. 01, 2027) Yahoo Sports",
-      "content": [
-        "AEW Dynamite: New Year’s Smash Live Results & Highlights (Jan. 01, 2027) Yahoo Sports"
       ],
       "image": "",
       "type": "article",
@@ -2934,14 +3063,14 @@
       "spoiler": false
     },
     {
-      "title": "Weekly Gaming Reports Recap: December 28 - January 1 (2027) - Substack",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFFLSWxYN3RYenBTTkdOaDlVay1vY3hrd2xqc3lUcmtzdmRXRnBmWldfc1A4NGZoOURtY0JfMTc4SnBFSk1KMXp4a0ZsSjAxZ3pmOF9qeldVLXNSb3YzSnFlSDVTT1dJMGxLbUpEdEhucnI4UXl3STY4SVJOVjNlcDRJTFc?oc=5",
-      "source": "Hardware & Handhelds",
-      "category": "Gaming",
-      "pubDate": "Fri, 01 Jan 2027 17:17:29 GMT",
-      "summary": "Weekly Gaming Reports Recap: December 28 - January 1 (2027) Substack",
+      "title": "MLW wrestler announces free agency, interested in helping talent behind the scenes - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM09NRkFwcjJqTERWX2NfNFBzbzVnamNKeXpvcUtKc2s3QjJtNUdaSU40d3IzMTh5OENfblIxd0NXSTI2Uzdpci1fWXU3MTNLVm9ZUzliZWc3aUI5R1lobTlCZG1fdDVtTk9PTjRxR0xjNEVFQzNJRm9JX09Cb3hRdjhsRDlhc0xwdmJ2MXVyYTF3blJ1WW5fbVdMOHY0UHpadVZmd2syZjBwTFBNVS1LYkZNZTZhcUxvUHJNaUJlU1BacU4xdUl2Mw?oc=5",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Fri, 01 Jan 2027 17:07:21 GMT",
+      "summary": "MLW wrestler announces free agency, interested in helping talent behind the scenes F4W/WON",
       "content": [
-        "Weekly Gaming Reports Recap: December 28 - January 1 (2027) Substack"
+        "MLW wrestler announces free agency, interested in helping talent behind the scenes F4W/WON"
       ],
       "image": "",
       "type": "article",
@@ -3015,20 +3144,6 @@
       ],
       "image": "https://i1.ytimg.com/vi/tSgkzHM6YuU/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Aaron Glenn Press Conference (1/1) | Week 17 - New York Jets",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSm9ha3FUTDZQM3I1UXJiOUpKbHVpVVV3eEdRUVdhenBGWHJXai05dTlPSGd5bDc1bVEyTzdpNmI0VHRLQlczVGxoREdJU19hWE4yb1I1SHFiZEl4QnJmMmpGRkY0elJGdHp3WG9RM21ibEdjeV9YT3pzdlFoQzdtX2EyWnE?oc=5",
-      "source": "Jets Web Wire",
-      "category": "Jets",
-      "pubDate": "Fri, 01 Jan 2027 16:15:45 GMT",
-      "summary": "Aaron Glenn Press Conference (1/1) | Week 17 New York Jets",
-      "content": [
-        "Aaron Glenn Press Conference (1/1) | Week 17 New York Jets"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -3270,20 +3385,6 @@
       "spoiler": false
     },
     {
-      "title": "Windfall Nvidia GPU driver for Mac Mini - Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpSmprT2Frb0s0Y0tuVEVJYUdtQ2JqZEZQYnRxVVBydkxndXJDN1Zrd0tUdnpfZ29GUTdYbl9IMlkzb2UzQ2VvS3hYWW9QZGFPR0NSVmJuNndMWDJxSWJXaWhRUlpYX3VMdW5UREV5ajVZMllHbnlHWm04Zw?oc=5",
-      "source": "Hardware & Handhelds",
-      "category": "Gaming",
-      "pubDate": "Fri, 01 Jan 2027 12:35:52 GMT",
-      "summary": "Windfall Nvidia GPU driver for Mac Mini Startup Fortune",
-      "content": [
-        "Windfall Nvidia GPU driver for Mac Mini Startup Fortune"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Stories to Watch in 2027 | Year-End Wrap Up | Pollock & Thurston",
       "link": "https://wrestlenomics.com/articles/2027/stories-to-watch-in-2027-year-end-wrap-up-pollock-thurston/",
       "source": "Wrestlenomics",
@@ -3340,20 +3441,6 @@
       "spoiler": false
     },
     {
-      "title": "Jets’ young safety finding niche while learning from vets: ‘blessing in disguise’ - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVFCd3B0c05xTkhhZ0YzeG8ya3p3SlJzMW5CcWdPOEt4SWphS2R5aUxmUk1iYmVkVl9yUkRLRUR0cU1ibVY4M1F4Zy01Z3BnRmVKUDRMcWh5cTVHUC1lNlZXeEV5R2lLeW9pbmhiR19PUTE2X0FjdlVmUy16QkJwU2pJbnZTSnhyaExibnhrNWkxNzltRUVoV2Jn?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Fri, 01 Jan 2027 09:36:00 GMT",
-      "summary": "Jets’ young safety finding niche while learning from vets: ‘blessing in disguise’ New York Post",
-      "content": [
-        "Jets’ young safety finding niche while learning from vets: ‘blessing in disguise’ New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Avengers: Doomday's Mistakes Have Caused This 4-Year Old MCU Show To Rise In Popularity - ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXhONjFiOVhrNW13ZHdMa1pjZU1rV1hVbk5yNnQ0bTJIOENSNHlILTcyLV9saFNPNWlxZjZ4dTdyeW14LWxramN5cmhIbzhYaEEwdE1QLWxxb3ROYlcwd293ZzhRV3p1R2sxOTlWWkZVd3JILVYtbEl0S0VSSmZBR0l5NElESlVmZDlCM3VUUkJMSHBtNHhpZFpwZnEzTmZxa0FOaE1JVkRoMV9QNUJZTGNxejJ2WUM4YWgzSU5WWWJoQjQ?oc=5",
       "source": "Marvel Trades & Comics",
@@ -3362,20 +3449,6 @@
       "summary": "Avengers: Doomday's Mistakes Have Caused This 4-Year Old MCU Show To Rise In Popularity ComicBook.com",
       "content": [
         "Avengers: Doomday's Mistakes Have Caused This 4-Year Old MCU Show To Rise In Popularity ComicBook.com"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Garrett Wilson quietly building elite career without elite Jets QB - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSE5ZTHRPekY4S1F5TUdHR214dzVpTDRkX1N5VlA3aFQ3UFVnWUM3ZnBYa1NnaTRnMkg2NWw0UWJMLTRXQnpubk1acVl6RXZTRU5vd1B1QnRoTE1QcFh1Y3FzMTdMNDk1aTBTTlp5NUVpR3J5bkRmZ3NwQ2tsNkxoVklNZXg3cTFSUE10cG93alpGZWNpWGxJZGZ4X2swdFJfZDM3dUNjaw?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Fri, 01 Jan 2027 08:01:00 GMT",
-      "summary": "Garrett Wilson quietly building elite career without elite Jets QB New York Post",
-      "content": [
-        "Garrett Wilson quietly building elite career without elite Jets QB New York Post"
       ],
       "image": "",
       "type": "article",
@@ -3410,20 +3483,6 @@
       "spoiler": false
     },
     {
-      "title": "Frank Reich knows what Cade Klubnik needs — and sees parallels in their careers - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXhNN1Y0TGZnVWVTOXBjR3NzRXNLd3lSby1GcWhaem56RC00aHJVdzFGSl80bi1vQ2xPQWJrd3c0a0k1VnJUc3NSbzlfa1Q1S2VPcFV1andZVFZkNXJkd0V4VTF4NTk0c204Q1JWbktNUVpjT0N3RWt6NFRqaHdRX1I1cV9jQWNSZG5zQTVXSUhfQnplTXBjeG91dXptVThfLVRYdC02aXRuQUtVU1QzLXAzTmt0QVRGYmc?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Fri, 01 Jan 2027 03:14:00 GMT",
-      "summary": "Frank Reich knows what Cade Klubnik needs — and sees parallels in their careers New York Post",
-      "content": [
-        "Frank Reich knows what Cade Klubnik needs — and sees parallels in their careers New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "9 Video Games That Impressed Us In 2026 - Deadline",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQmhFUjJ5V09UOVp3SmJkUmx3bW1wTG5WMi1fUFV6X2FoaUhkUVBpUHU4MWlyWmY5Q2NHTXBDMnJRa2t1RGJXZ3I3SlF1RzVwd01DU2pCNTdzZW50ejFIX0puWjBwakpzY3BKbTBNeVRZRm9DUXdNaUptTHBqbDNfUHZXUkg5Zy1iMEZtYUl0VkJ3QTByLVQyMnhlaGQyOTlwZTJqdFU2WnJ1d2VUMzBqdklScURxVGxjeXA0QXhZal9nbGJVcnFKUEo1eVRUc09yYXIybHpZVGJZanBwV280ZFoxSl9sdUk5VVUtRXh5czZqaFBBMmt5Q3huWkE?oc=5",
       "source": "Gaming Web Wire",
@@ -3452,14 +3511,14 @@
       "spoiler": false
     },
     {
-      "title": "Jet-setting ‘CEO of Everything Gay’ with 6 boyfriends accused of milking millions from federal drug program - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWVvbFlyQVI4cnNISktTNFZCQklVcE42VHpxY3VnRjNrbW50SUVrXzhnRHVZQ2VSaWNRMWxYVU1sR18ybGEyNTY2Rm5zSGhuU2UxQXU2QmkyR3hEbjgxaEhVQk5OVl9FaWNwSUNZVEZqdl9MNlFmVGt0THJuZDFtUEJwSTlmWlNEVnEzVjdXMHVGaXZkUi1EcUJNOHlkNHJwQ1lsQXR2SXJjb2lzX0EzeHB2TE5pX3ktRzFqTEM0TGlsV0pJaGU3Njk4al8xRXA0LWxLVWxIaEE3QWNr?oc=5",
-      "source": "Jets Beat / SNY / Post",
+      "title": "Jets-Vikings Game Preview | Fight Fire with Fire - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQV92RHNfNG5kQ3Yzb2lBYWVMVUplZW9uOF8xS19Bc3ZjLVJDdk1rd05Yazg1MDVTNU5Ba3VFcnItMGZHdlkzMkVpMXZ1REpzWlluQ2htWkxGcno1U3QtVmIyUlFYS080VXRxQUpJNHJkZ2drb1ZNU2tNSm1FRExJc2xiQnV2QQ?oc=5",
+      "source": "Jets Web Wire",
       "category": "Jets",
-      "pubDate": "Thu, 31 Dec 2026 22:59:00 GMT",
-      "summary": "Jet-setting ‘CEO of Everything Gay’ with 6 boyfriends accused of milking millions from federal drug program New York Post",
+      "pubDate": "Thu, 31 Dec 2026 23:11:25 GMT",
+      "summary": "Jets-Vikings Game Preview | Fight Fire with Fire New York Jets",
       "content": [
-        "Jet-setting ‘CEO of Everything Gay’ with 6 boyfriends accused of milking millions from federal drug program New York Post"
+        "Jets-Vikings Game Preview | Fight Fire with Fire New York Jets"
       ],
       "image": "",
       "type": "article",
@@ -3550,20 +3609,6 @@
       "spoiler": false
     },
     {
-      "title": "Carson Wentz waived by Vikings as Giants’ QB options grow - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDZsYjY1V09uTWU3OGNSMUNNUkVMVGdWLW1LMy14Vkgtb2ZSbmtUNXpnT3M4QlFSQ0NpWEFpSzduV05IX2p3d1FVdFRrWlpBbWNNVWctNjc1U2pzbUo5emlyRVpYWnBkU1RNV3N1ZkkwdVEwYll6cS1nOWtrSDJma3YwNF85Z0RKaXpIVG1XXzJKaGtla2YzWUdR?oc=5",
-      "source": "Giants Beat / SNY / Post",
-      "category": "Giants",
-      "pubDate": "Thu, 31 Dec 2026 20:14:00 GMT",
-      "summary": "Carson Wentz waived by Vikings as Giants’ QB options grow New York Post",
-      "content": [
-        "Carson Wentz waived by Vikings as Giants’ QB options grow New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Uhhh yeah sure why not",
       "link": "https://www.youtube.com/shorts/5xpMJ2O5QaI",
       "source": "YouTube • Smosh",
@@ -3589,20 +3634,6 @@
       ],
       "image": "https://i2.ytimg.com/vi/MvOaP7OhudY/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "How TNF will significantly impact the NY Jets’ draft positioning - Jets X-Factor",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOG5hRnFqUGY4Zkw4Y2RuQ2V0X1gwZ2RVZ1VqcEFaRWM1NU9kekFDY3NMM0VTZXBwU3RHVjExRGgwMXhzOTQwejlUOHNSV0ZCR0U3dThHcUd3Um4zbGZWUG4wVzA2SXhLdERLVHM3VDNVa2RrbFNsWUNRMktjc1dQOS1keFItU2RtM2Z1WXY3Ni1kcE9HdEVwV3dqaGs2Tmlo?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Thu, 31 Dec 2026 19:31:00 GMT",
-      "summary": "How TNF will significantly impact the NY Jets’ draft positioning Jets X-Factor",
-      "content": [
-        "How TNF will significantly impact the NY Jets’ draft positioning Jets X-Factor"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -3812,6 +3843,20 @@
       "spoiler": false
     },
     {
+      "title": "Flowers in a Hurricane – Grand Theft Auto VI Review in Progress - Lords of Gaming",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTldhZnBOQ05BUEYyVUhhdjM4SjJWNjhBdzNvRnVpalRGdjNBbFhBVHF6bWhBN0gxTmNRbGNMdURlbVZXWVByX2xlSlRic0VOYkhoS2VCcHJiM2ZQa3F6ZGpEeUQ1WjNjOHZSckN5M2pIaHVqNGxQcFlka05iODZsRHZ0cHdobmVxalJPSkNYelNmWjBMM0dNS3lGTk8?oc=5",
+      "source": "Gaming Web Wire",
+      "category": "Gaming",
+      "pubDate": "Thu, 31 Dec 2026 16:03:19 GMT",
+      "summary": "Flowers in a Hurricane – Grand Theft Auto VI Review in Progress Lords of Gaming",
+      "content": [
+        "Flowers in a Hurricane – Grand Theft Auto VI Review in Progress Lords of Gaming"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "EVERYTHING WE GOT WRONG in 2026!",
       "link": "https://www.youtube.com/watch?v=u5Yxb6ixpZY",
       "source": "YouTube • New Rockstars",
@@ -3946,20 +3991,6 @@
       "spoiler": false
     },
     {
-      "title": "FAA orders emergency inspections of Boeing jets over potentially catastrophic wing cracks - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTUtRDFLc2FEdjByelY0N2hPd2taU1MyM0s4RUd1XzlrT09QR3FMZVJHNGJ2TXhYVDZfM1EtakFialdlTXdsMmZaZ0xmNEljRDZRUzhvdVhCaDlVQk1lRllOaTVrcUJiU0pXTGdpRFFZbHRMWTNPeDltYnRNY0JQRzU5R2R4cmNMQzJOQjAzVE9oUTZCRzlJUVNXOTZ6V2NjX29abWI2azNlQQ?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Thu, 31 Dec 2026 04:27:00 GMT",
-      "summary": "FAA orders emergency inspections of Boeing jets over potentially catastrophic wing cracks New York Post",
-      "content": [
-        "FAA orders emergency inspections of Boeing jets over potentially catastrophic wing cracks New York Post"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Update On Deonna Purrazzo And AEW - Fightful",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wWXVnSlFqMExheXgwSi1YRThBWXRTN2FiTVVUU1ljNHZzSEVkdVEtOVEyQVEwV29XNWdnVkRFalBORHpkT0dXeDhocGxvTkpRNDJsc21ab01nRF95WExDdFo1Qi1qTUFscEwtUG4wT05EUUtRQjdaTA?oc=5",
       "source": "PWInsider / Fightful",
@@ -4070,20 +4101,6 @@
       "spoiler": false
     },
     {
-      "title": "Where the New York Jets’ Three First-Round Picks Stand With Two Weeks Left - Gang Green Nation",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSUx1X1YwdUpsTHl4MGcyalFxWnlGQ3Z0c2JneDBPX2V1T2pWNll4aUktVTJoc2lOcjlpMldROE4wblg1NUJrQVVzR1FlaHNDSGZvQlk3RFdIaWdJRnN6cmxra051R1JXQzFiaXR2aWk5Zzl4dUtmWVZQQm5iT0czTENqMU1yT1N5a2pGUEZvS2JOUHhWRFM0UmxFNHlubUdxQVNMWU1XQTBrcXgxNkpTOEw2QnltOWlicTVRZVFLeVo3eFk?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Wed, 30 Dec 2026 18:30:00 GMT",
-      "summary": "Where the New York Jets’ Three First-Round Picks Stand With Two Weeks Left Gang Green Nation",
-      "content": [
-        "Where the New York Jets’ Three First-Round Picks Stand With Two Weeks Left Gang Green Nation"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "Yuya Uemura’s AEW Criticisms; Bayley Bonanza Continues - Fightful",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmhac3NaRjdKbjFnZmlOSjRaemxJZ0hSdGdDMDB0Nk5PelFFeXNxSFAtMFhfTzdnanZNQ2Z0WkEtRTByMkk1RE1BZG8yajJoOU8wQjNhT1FzaVpQVGhlUi03SThiYW8xYzJOM0dZWkFHVUQ1YzVRX2RRbERNTnYydmdXSnM1TG1TMDRMVWkzZHY?oc=5",
       "source": "PWInsider / Fightful",
@@ -4168,20 +4185,6 @@
       "spoiler": false
     },
     {
-      "title": "What Cade Klubnik Has To Show The Jets In The Last Two Games - Gang Green Nation",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2lLTmxDUm4xcUdKd2tLZzY4azVud01TOVlqZU1LR2hNQTNyWll4RVd4UWJsMndNYnRqX3N2UTltOWxkY1FhTFFLaHhTeGdRdzktVmttTlBDR3BBcWdtX3dwTDhaYm1maHZJVVR4Z1VQZ1EtcWozbk50SWswOWYxU25SSWwySTVLb3lIb24xYnp1OUotcVRlR2RRTFkwRjJ2UUtSQ25wYWJHUQ?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Wed, 30 Dec 2026 12:30:00 GMT",
-      "summary": "What Cade Klubnik Has To Show The Jets In The Last Two Games Gang Green Nation",
-      "content": [
-        "What Cade Klubnik Has To Show The Jets In The Last Two Games Gang Green Nation"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WrestleTix: WWE Holiday Live Tour | Tue • Dec 29 | Bridgestone Arena at Nashville, TN",
       "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-wwe-holiday-live-tour-tue-dec-29-bridgestone-arena-at-nashville-tn/",
       "source": "Wrestlenomics",
@@ -4208,20 +4211,6 @@
       "spoiler": false
     },
     {
-      "title": "Killer Kross explains why he was relieved not to join WWE’s Wyatt Sicks - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeERTS0lyY2hBZFBmR0M3aHdDZjdFbnhxcklrV1lqODlmV1JrOHlVb1QyVTJzT25lbHBwTV8ybEJqaGZ2UGRLRlduc25VQzh4VVJGR1lSajV1U1NWMDFEZlQ4RU9fQVE0ODFFbFZqOUViLXNHLXBMN0ZpVEZ1Z3NWY2l3TnFPZk1INWFaYkhXU1JKeEhnVWtwOUw0cW9HdEF4OWFUYWE3RUtvUQ?oc=5",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 06:30:00 GMT",
-      "summary": "Killer Kross explains why he was relieved not to join WWE’s Wyatt Sicks F4W/WON",
-      "content": [
-        "Killer Kross explains why he was relieved not to join WWE’s Wyatt Sicks F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "NXT Year-End Awards: WWE NXT Review 12/29/26 | upNXT",
       "link": "https://www.youtube.com/watch?v=0GEofLseHsk",
       "source": "YouTube • POST Wrestling",
@@ -4233,20 +4222,6 @@
       ],
       "image": "https://i1.ytimg.com/vi/0GEofLseHsk/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "Kenny Omega breaks down why AEW vs. WWE might never happen | Exclusive - F4W/WON",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUpNQkVwbFVCNEFWOFZxSTZUWUc2MV9pLWwxckNPMG5CWUZaa2MzR0dfVGl6V3R5WTRSeC11V1pCQmVic0FFRGdWUVhPUF9UR0FncnFzSnVxWlgycHNReUxUa3ZyaVVIdGNBUXpZcUtCYzhoR0pHd2NFcmhnelo5WmtfeHFKSmhNWDNLbDBJWW9xRnZleFNiWXZrb0pqN3pPeDE4WG1n?oc=5",
-      "source": "F4WOnline",
-      "category": "WWE",
-      "pubDate": "Wed, 30 Dec 2026 03:43:24 GMT",
-      "summary": "Kenny Omega breaks down why AEW vs. WWE might never happen | Exclusive F4W/WON",
-      "content": [
-        "Kenny Omega breaks down why AEW vs. WWE might never happen | Exclusive F4W/WON"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -4320,6 +4295,20 @@
       "spoiler": false
     },
     {
+      "title": "Bayley Reportedly in Unique Negotiating Position With WWE - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVdDbk41SU4xUndYSmRrUEVCQkZ4d1V0dExzT3NwZW9yWGhsX3pGeDFET3dYNmJxRW5QNFU1M0dUbm5yeUZBeEFzMEVTeHlDQXRUcjFyYnhOY09MSnZSZmJBX2U2M0VEc0p2NlEwYm5VNmRSY1dqaTBQRDBJWG13cDB6SHBvVXVsZUhXNHM0azhKQ1g2VTdEVWNFMmxodFR2V2c?oc=5",
+      "source": "Contracts & Gates",
+      "category": "WWE",
+      "pubDate": "Tue, 29 Dec 2026 21:39:05 GMT",
+      "summary": "Bayley Reportedly in Unique Negotiating Position With WWE Sports Illustrated",
+      "content": [
+        "Bayley Reportedly in Unique Negotiating Position With WWE Sports Illustrated"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Doomsday’s Best Scene Shows Everything That Went Wrong",
       "link": "https://www.youtube.com/watch?v=7uMIUdJCmV0",
       "source": "YouTube • ScreenCrush",
@@ -4356,6 +4345,20 @@
       "summary": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI Tom's Hardware",
       "content": [
         "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI Tom's Hardware"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
+      "title": "Willie Mack gives update on his AEW status, still hopes WWE dream comes true - F4W/WON",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRzVpZDhmV2pTRTI4eXVGeU5zQ21LeFJ6b09qd2xPdkwzaFJQUWQ0amJ2ZF9ISnVhcEx2M3I0cG9HU2FfUnZRTFVSSnZVVGxMcFR0YUtUcmo5d3dNMEJES1RYdnUtT2RzcktuZ2lDZ0ZidUI5X0VPdmcza1VmWWFSeEhlVWJBaDE4UFFsZjdtQUloX3V6ZnpqcXZiaFhXS09uMkRwR1lITW85NHUxem1DdA?oc=5",
+      "source": "F4WOnline",
+      "category": "WWE",
+      "pubDate": "Tue, 29 Dec 2026 19:55:54 GMT",
+      "summary": "Willie Mack gives update on his AEW status, still hopes WWE dream comes true F4W/WON",
+      "content": [
+        "Willie Mack gives update on his AEW status, still hopes WWE dream comes true F4W/WON"
       ],
       "image": "",
       "type": "article",
@@ -4744,20 +4747,6 @@
       "spoiler": false
     },
     {
-      "title": "NY Jets are on track to do something they haven’t done since 2015 - Jets X-Factor",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vMnRna05yaU1FX3JZenBESG9nbjZLSThBcWI1VnNlWkR4c0NrOS1kdzFWejBhLUhZUnBPd19tZWJ6eDBQbE5EV3ZIa2xqb2s3TVFUUzVJdmZFRUZENURiTDF0cGZ6TS1mUlloSFJCenlvNW1haG1zZ0lRQl8?oc=5",
-      "source": "Jets Beat / SNY / Post",
-      "category": "Jets",
-      "pubDate": "Mon, 28 Dec 2026 14:10:32 GMT",
-      "summary": "NY Jets are on track to do something they haven’t done since 2015 Jets X-Factor",
-      "content": [
-        "NY Jets are on track to do something they haven’t done since 2015 Jets X-Factor"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
       "title": "WrestleTix: AAA Live Tour | Sun • Dec 27 | Selland Arena at Fresno, CA",
       "link": "https://wrestlenomics.com/articles/2026/wrestletix-wrestletix-aaa-live-tour-sun-dec-27-selland-arena-at-fresno-ca/",
       "source": "Wrestlenomics",
@@ -4819,20 +4808,6 @@
       ],
       "image": "https://i4.ytimg.com/vi/WzaqVAn67Co/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "AEW New Year’s Smash Nears Sellout In Georgia - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW8xY0pnUm1TRGg5Q3VKQmtlMmpfMHJGbEVrWll3UXJ0aTlLdlZ4clhzSmp3Z0x4dVpNbzF6emhoUnFHQ2FFclFMWWFZX05IVVd2VzFiSEx1cTREMzQ2MXJnc19yZDVjVDBBaExXd0picTJ5aVlSellXQVM1WG0yMTZNN2pFMWNKQ1p2VlRhb216cTJxa3VjSW80NHBQODN3UnRyUWZBNDExWUp1TzdJ?oc=5",
-      "source": "WrestleTix Wire",
-      "category": "AEW",
-      "pubDate": "Sun, 27 Dec 2026 04:24:45 GMT",
-      "summary": "AEW New Year’s Smash Nears Sellout In Georgia NewsBreak: Local News & Alerts",
-      "content": [
-        "AEW New Year’s Smash Nears Sellout In Georgia NewsBreak: Local News & Alerts"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -4906,6 +4881,20 @@
       "spoiler": false
     },
     {
+      "title": "AEW Dynamite: New Year’s Smash Nears Sellout - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjBJMkpXb0hCaGFXcG9HaV9RZlNXLTltMzNrLXh0RWJLa0ZiLXplUk02akpzMUc2VzFsMmlrSVNlZ2Z4UkNiamtqbjU2eUtkNHVXOF9XcXl5RC02R3VwaEIwN2ZrWXA3ZFV0VDBPbHhGeFFHS2kxV0xLZ2s0c1lxUjU2QTZIQ0VsdEhScndvU21pQVNCaUw0Sk00QzQ1MEJzNTdkVmZaRlp3eHdI?oc=5",
+      "source": "WrestleTix Wire",
+      "category": "AEW",
+      "pubDate": "Fri, 25 Dec 2026 03:38:11 GMT",
+      "summary": "AEW Dynamite: New Year’s Smash Nears Sellout NewsBreak: Local News & Alerts",
+      "content": [
+        "AEW Dynamite: New Year’s Smash Nears Sellout NewsBreak: Local News & Alerts"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Who should Mercedes Moné face at AEW Revolution?",
       "link": "https://www.youtube.com/watch?v=l-JGzFBRl7s",
       "source": "YouTube • POST Wrestling",
@@ -4931,20 +4920,6 @@
       ],
       "image": "https://i3.ytimg.com/vi/VJy61oUQVnQ/hqdefault.jpg",
       "type": "video",
-      "spoiler": false
-    },
-    {
-      "title": "GCW’s The Collective Expands To Four Days For The Collective Hangover - PWPonderings",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHVfZ2VTS0hnYTNfSzBzMFg1dkp1WW96X2NkVWMwREtFSVRBc0Iwa0ZvUDAzeWFrQmNINzRFaFRyQ1FPUU9JMXZMSklISENiOHFUb0J0eG9OLWctT3lJZ1lGVVdLQlNpbGJJN2FBbU9RU0tYTzIxZF9RaFlTQWJjaEhCQVZnQUVRTXVzbjRSVDdaOU5zN0pUNHZYdnU1THhNUG9OYW41ejE?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "Business",
-      "pubDate": "Thu, 24 Dec 2026 19:53:03 GMT",
-      "summary": "GCW’s The Collective Expands To Four Days For The Collective Hangover PWPonderings",
-      "content": [
-        "GCW’s The Collective Expands To Four Days For The Collective Hangover PWPonderings"
-      ],
-      "image": "",
-      "type": "article",
       "spoiler": false
     },
     {
@@ -5490,6 +5465,20 @@
       "spoiler": false
     },
     {
+      "title": "Dreamwave Wrestling Added To GCW’s The Collective - PWPonderings",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnhYSDd1OHUyaUx0d25PelpTdGNqSDZMUG13c3cyT3o5eFM2eWNrQkZlc3BkMkdYQWJ2ejRFSlFkMVlZcTN2ekhFUkZoQUxwRVU0QlNvNVNaZ24tVEFoYloxQXZwTjFhdG5JV3QxQjBOd0pFSXZwRnlxYkRVZW5TQnBkZFZYczN1OUJmMVFR?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "Dreamwave Wrestling Added To GCW’s The Collective PWPonderings",
+      "content": [
+        "Dreamwave Wrestling Added To GCW’s The Collective PWPonderings"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Karaoke For Charity! (Jingle Jam 2026 - Part 2)",
       "link": "https://www.youtube.com/watch?v=J2SROtF8GpM",
       "source": "YouTube • Smosh",
@@ -5508,7 +5497,7 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbmxQNEJpbnAzOVdRUFpwRzlJOHViVkM0MlpPbDg3d3NHOGMwRTl5S2FURm83Qk1RS1lCTjFFd0xPdW5fblVJNjJwZlh4TGUxVGh5RVpWSEF4a2o4N1NYYzVIdXJKREFENFBWM0NHUmpKVDJvLU1fZEpXVTVpQUc1bFBTY3ZjNXZiUU11dFFvSDdoamRGUVFjU05HS1RuQzF3UWx6OUxQVTZUMy1DZXpkbGVzY0dpaHAwa1BLM3lnLUJTTlFOYjlv?oc=5",
       "source": "Collective & Indie Week",
       "category": "AEW",
-      "pubDate": "Mon, 07 Dec 2026 08:52:07 GMT",
+      "pubDate": "Mon, 07 Dec 2026 08:24:10 GMT",
       "summary": "DEFY Wrestling joins GCW’s The Collective during AEW Revolution week NewsBreak: Local News & Alerts",
       "content": [
         "DEFY Wrestling joins GCW’s The Collective during AEW Revolution week NewsBreak: Local News & Alerts"
@@ -5560,14 +5549,14 @@
       "spoiler": false
     },
     {
-      "title": "Popular Pro Wrestling Streaming Platform Shuts Down - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdzFMeWdWRFc2U2dMRC1zR2Z2N0k2LW5HOV9rUDlQcDhHZmkteXd0U0hiSmtGYjc5cVFHOTF5VWRoalZxOG45emRDcnQyQU83cmN0MFVQWjlSaHdiaG1HbUl4alA2VUYxdm15VUw0RTJwSzF2eFpHZmE2REIza2pYLVE5bFBSR3BqSUI2eUxPeXY5T0tn?oc=5",
+      "title": "The Hardy Boyz’ TNA Contract Situation Takes Major Turn - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNXVzUXJXNHFhcHdyUU9QRnBFS19OWkRldlZyU0FHdTZQNFVwRjhtS0VrQWI5WHp6aDRQSEo1ZUlod3FPenppRkZtb1dLQlNFQlRTN0syVFBOSjBYaVhqUDJHamp5VEIwMFVHQ2xGLUdabmR0eDBJQ2c5dEJkV3ZzZkNiV3MtaWNnZ3p1SnV1RmtiTUNEam55VHd6MVZuRXR1czQ0RGw4Vm4wRUxiY1BtZmNFVmt4V2tFMFdv?oc=5",
       "source": "Indie Biz Wire",
       "category": "Business",
-      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "summary": "Popular Pro Wrestling Streaming Platform Shuts Down Sports Illustrated",
+      "pubDate": "Sat, 05 Dec 2026 06:47:44 GMT",
+      "summary": "The Hardy Boyz’ TNA Contract Situation Takes Major Turn NewsBreak: Local News & Alerts",
       "content": [
-        "Popular Pro Wrestling Streaming Platform Shuts Down Sports Illustrated"
+        "The Hardy Boyz’ TNA Contract Situation Takes Major Turn NewsBreak: Local News & Alerts"
       ],
       "image": "",
       "type": "article",
@@ -5742,14 +5731,14 @@
       "spoiler": false
     },
     {
-      "title": "TKO reports $1.36 billion in Q3 revenue, with UFC alone pulling in $519.2 million from July to September - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMzVabHVGQ3NZNlVkaDJ2bzJQT0N5Y05oTmlTaGQ4SEVvWEw5Tk5qRjEwekZuR1Axa2VKaFlLOEt5bEhlN0NRSmFhX3VacXc1dlgzUGlPS2R6UWo5N3RVQVhtRjNwajNNY0F4eWlXS0xIbUF2MVVoczZSeDBfenMzUlhtd2NrTi1nQ0dZUU1YTmd2ZlczS0RnV1A2eGM2QWNteExIa2c5V3cxaDZObDUza0MyZW5qZm9HZk10Y3ItRHZzaXVfVnZHVk80RzllUkJGcGJGSmJHMUtobnBQS3BfdGZsVUdHZw?oc=5",
+      "title": "UFC’s Event Sellout Spree Powers TKO Q3 Earnings - Variety",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBraFl3NzY1SzNEbm55ajVRb1BzLWNOYjdFYmRnMURmQUhUbER5cHRENkRlOFhJR2tSNlR5X3pBVkIyMUp3Smp5ODgtZ1JkUlBkLVVfVVE4YVhUOEdtUHpaTVBuWE1jQ3F5b3RGVzFRSzhmcDM4?oc=5",
       "source": "Pro Wrestling Biz",
       "category": "WWE",
       "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "summary": "TKO reports $1.36 billion in Q3 revenue, with UFC alone pulling in $519.2 million from July to September Yahoo Sports",
+      "summary": "UFC’s Event Sellout Spree Powers TKO Q3 Earnings Variety",
       "content": [
-        "TKO reports $1.36 billion in Q3 revenue, with UFC alone pulling in $519.2 million from July to September Yahoo Sports"
+        "UFC’s Event Sellout Spree Powers TKO Q3 Earnings Variety"
       ],
       "image": "",
       "type": "article",
@@ -5826,6 +5815,20 @@
       "spoiler": false
     },
     {
+      "title": "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVV6QmRHcUFOQ1hScmp4aWp5SUQ0RGRRbjJGdnppdHp1VUVsRzNKeU03ZGZDUVlHbVJJNlp5cUtDdlI0UVB5czNYdjBISlRGLXFKVHJQUmYzZkx5NUVXVmpoUW5BZVNqay1ZSXhzT1FDRVBRSldQZThpMTJPN0tYYi00LWk4ZkU0am5DVl9QLVdzVDh0N3A5aWtLV3VDWmFzM3B4blZCRFRib2s4Q0EteFhPMWNGUmZLbkZqXw?oc=5",
+      "source": "Collective & Indie Week",
+      "category": "Business",
+      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "summary": "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says Fox News",
+      "content": [
+        "Adam Copeland's Maple Leaf Pro match makes Northern Rising 'a big deal,' Rohan Raja says Fox News"
+      ],
+      "image": "",
+      "type": "article",
+      "spoiler": false
+    },
+    {
       "title": "Maple Leaf Pro title changes hands with Gisele Shaw signing ‘exclusive’ NWA deal - F4W/WON",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWRvZ0VveHBJd3dWUEZUeWxVeTF6TGFWYmRFZy01Q2JLSWhnYkJnUVJzeUo1SHpCMFo4X19kQ1g0YXpiYUxGUTAyajA2Z0MwY002ZnBaNENrcVdNbF9FeGpaeFV5S3dJanM4Y1VUNTF3ZUhha2hsb0J0MjRBY24zWW5XWkoyRFM1eDVQZlpVYkRXNnM1WUQyRXF0Z3h3VmJjWUtBcTdzRFFYZDZyOEgtRkN3ck1PS0k4YTJsWmJyalhNeS1a?oc=5",
       "source": "Collective & Indie Week",
@@ -5876,20 +5879,6 @@
       "summary": "Backstage Report On Maple Leaf Pro Wrestling's New TV Deal Yahoo Sports",
       "content": [
         "Backstage Report On Maple Leaf Pro Wrestling's New TV Deal Yahoo Sports"
-      ],
-      "image": "",
-      "type": "article",
-      "spoiler": false
-    },
-    {
-      "title": "Former TNA president is making moves with broadcast deal, AEW/ROH, and indies - Cageside Seats",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR01RcmRZQWZzUF9JSWpyQmRITGEwdEpubzY3VzdRNzFnd3VFbVJmdFBMbVhZLWZjOWIyelgyeUh6Yi1za3pHUjhBYy1jYnlCeTlGT1JVVU1Td0trbnlzck1Ua1h4ZmJDWVZDdjVaV05IVHloRFNtQTVCWERHZ1lqUWpFRWRGbHdhOUlzbHg0RDN3U0dCYjMwMmIxMGI2a3VBUXNKR0QyTENTUnB4dXFmM1NDenNYX2RGTDBHVW1fWF8xZm9QVVMwZVVYR2tvYVM4eE8tSTYta05abzdGVU51SUxuTmlCUFRrN0E?oc=5",
-      "source": "Collective & Indie Week",
-      "category": "AEW",
-      "pubDate": "Wed, 21 Jan 2026 08:00:00 GMT",
-      "summary": "Former TNA president is making moves with broadcast deal, AEW/ROH, and indies Cageside Seats",
-      "content": [
-        "Former TNA president is making moves with broadcast deal, AEW/ROH, and indies Cageside Seats"
       ],
       "image": "",
       "type": "article",
